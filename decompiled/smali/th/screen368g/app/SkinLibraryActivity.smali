@@ -5059,6 +5059,24 @@
 
     invoke-virtual {v1, v2}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
+    new-instance v5, Lth/screen368g/app/SkinExportAllButton;
+
+    invoke-direct {v5, v0}, Lth/screen368g/app/SkinExportAllButton;-><init>(Landroid/app/Activity;)V
+
+    const-string v2, "K1177_EXPORT"
+
+    invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    const/4 v3, 0x0
+
+    invoke-direct {v0, v2, v3, v5}, Lth/screen368g/app/SkinLibraryActivity;->btn(Ljava/lang/String;ZLandroid/view/View$OnClickListener;)Landroid/widget/TextView;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
+
     .line 156
     iget-object v1, v0, Lth/screen368g/app/SkinLibraryActivity;->skins:Ljava/util/List;
 

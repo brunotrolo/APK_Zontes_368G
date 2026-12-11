@@ -1,75 +1,53 @@
-Painel 368G — APK PT-BR / EN / ES
-==================================
+Zontes 368G Painel — v0.01 beta
+===============================
 
-APK RECOMENDADO (mais recente, com exportar/importar visuais):
-  Painel368G-v1.26.11-skins.apk
-  SHA-256: 0c08623009b8bd84d7fea31ff226852d3226a9e97bf3c1535738a8e58481d66f
-
-APK ANTERIOR (sem o recurso de visuais):
-  Painel368G-v1.26.11.apk
-  SHA-256: 60889d49b06e394397045cc38631da84061c4e79c6a9ddad5d4be78f9be473b5
+APK: Zontes368G-Painel-v0.01-beta.apk
+SHA-256: 810421efb80b3a23a4a9f1b44a1333e740f493f789e526442fd8da7fb3ccb9da
 
 Pacote   : th.screen368g.app.ptbr
-Versão   : 1.26.11 (versionCode 124)
-Assinatura: v2 + v3, zipalinhado
+Versão   : 0.01-beta (versionCode 125)
 Android  : 8.0+ (minSdk 26, targetSdk 36)
+Assinatura: v2 + v3, zipalinhado
 Download : https://github.com/brunotrolo/APK_Zontes_368G/releases/latest
 
-COMO INSTALAR
-  1. Desinstale qualquer rascunho antigo com o pacote th.screen368g.app.ptbr.
-  2. Ative "instalar apps desconhecidos" para o navegador/gerenciador de arquivos.
+INSTALAR
+  1. Desinstale builds antigos com o pacote th.screen368g.app.ptbr.
+  2. Ative "instalar apps desconhecidos" no navegador/gerenciador de arquivos.
   3. Instale o APK. Ele convive com o app original (th.screen368g.app).
 
-COMO CONECTAR NA MOTO (resumo)
-  1. Na moto: ligue a chave e abra Ajustes > Informações (a página com o QR
-     do app oficial). Isso liga o Wi-Fi da moto.
-  2. No celular: conecte no Wi-Fi que começa com ZT_ (senha padrão 12345678).
-  3. Quando o Android avisar "este Wi-Fi não tem internet", escolha
-     "Manter" / "Permanecer conectado".
-  4. Deixe os dados móveis ligados.
-  5. Abra o app e vá em Mapa > Ligar o mapa.
-  Teste rápido: no navegador do celular, abra http://192.168.3.1:8090.
+CONECTAR NA MOTO (resumo)
+  1. Na moto: chave ligada, abra Ajustes > Informações (a página com o QR).
+     Isso liga o Wi-Fi da moto.
+  2. No celular: Wi-Fi que começa com ZT_ (senha padrão 12345678).
+  3. Escolha "Manter" / "Permanecer conectado" quando o Android avisar que
+     o Wi-Fi não tem internet. Mantenha os dados móveis ligados.
+  4. Abra o app: Mapa > Ligar o mapa.
+  Teste: no navegador do celular, abra http://192.168.3.1:8090.
 
   Pelo app (Android 10+):
     Ajustes > Moto e conexão > "Conectar ao Wi-Fi da moto pelo app"
-    - Nome: ZT_xxxx (ou vazio para escolher da lista)
-    - Senha: 12345678
-    - Marque "Conectar sempre que o app abrir" se quiser
-    - Toque em "Salvar e conectar" e aceite a confirmação do Android.
+    Nome: ZT_xxxx | Senha: 12345678 | "Salvar e conectar".
 
-  Conexão manual (Android 8/9 ou se a automática falhar):
-    Wi-Fi do celular > rede ZT_... > senha 12345678 > Manter conectado.
+  Conexão automática (opcional):
+    Pareie o Bluetooth da moto (nome começa com ICANTRON_BT) e ative
+    "Conectar sozinho ao ligar a chave". No Android 13+, permita o
+    dispositivo companion. No kit da moto, ative "Wi-Fi da moto ligado ao
+    ligar a chave".
 
-  Conectar sozinho ao ligar a chave (opcional):
-    1. Pareie o celular com o Bluetooth da moto (nome começa com ICANTRON_BT).
-    2. Ajustes > Moto e conexão > "Conectar sozinho ao ligar a chave"
-       e escolha o Bluetooth da moto.
-    3. Android 13+: permita o dispositivo companion.
-    4. No kit de painel da moto, ative "Wi-Fi da moto ligado ao ligar a chave".
-    O Bluetooth é só o sinal de chave ligada; os dados vão pelo Wi-Fi.
-
-  Se não conectar:
-    - Wi-Fi não encontrado: chave ligada e Ajustes > Informações na moto.
-    - Celular em outro Wi-Fi: escolha o ZT_... nos ajustes de Wi-Fi.
-    - O Wi-Fi cai ~15-20 s depois de desligar a chave; é normal.
-    - "Registro da moto" é aprovação do vendedor; não é necessário para o Wi-Fi.
-
-VISUAIS (exportar/importar)
+VISUAIS
   - Download: Android 10+ grava em Download/368G/<arquivo>;
-    Android 8/9 grava Download/368G_<arquivo> (arquivo plano).
-  - Importar: botão "Pick file / Escolher arquivo" na galeria de cores.
-  - Exportar o último importado: toque longo nesse botão.
-  - Itens importados aparecem no fim da lista.
-  - Formatos: .rcc (recurso Qt: "qres" no início, "SKCR" em tamanho-8);
-    .u1l/.u3l (tar ustar com nome interno <id>_...).
-    A moto pode validar mais que o app.
+    Android 8/9 grava Download/368G_<arquivo> (fallback do sistema).
+  - Botão "Pick file / Escolher arquivo": importa .rcc/.u1l/.u3l.
+  - Botão "Export": copia todos os visuais já baixados para Download/368G.
+  - Toque longo em "Pick file": exporta o último importado.
+  - Itens importados aparecem no fim da galeria.
+
+LICENÇA
+  MIT para o código, scripts, traduções e ferramentas deste repositório.
+  O app base e as marcas de terceiros não são cobertos. Veja LICENSE e
+  NOTICE.md no repositório.
 
 ATUALIZAÇÕES
   Use sempre a mesma keystore:
-    release/painel368g-ptbr-release.jks  (alias: painel368g)
+    release/painel368g-ptbr-release.jks (alias: painel368g)
   Credenciais em: release/painel368g-ptbr-release.README.txt
-  Se a keystore for perdida, será preciso desinstalar o app para instalar
-  uma nova versão assinada com outra chave.
-
-Os APKs antigos com "RASCUNHO" no nome foram removidos da pasta (continuam
-no histórico do git) porque ainda tinham o bloqueio PairIP.

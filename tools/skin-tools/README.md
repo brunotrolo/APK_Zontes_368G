@@ -1,6 +1,6 @@
 # Skin export/import (Colour sets)
 
-Recurso adicionado ao APK `release/Painel368G-v1.26.11-skins.apk`:
+Recurso adicionado ao APK `release/Zontes368G-Painel-v0.01-beta.apk`:
 
 1. **Exportação automática no download**: quando a app baixa um visual da loja
    para `files/skins/`, uma cópia é gravada na pasta pública de Downloads.

@@ -11,6 +11,7 @@ import android.database.Cursor;
 import android.graphics.Bitmap;
 import android.graphics.Canvas;
 import android.graphics.Paint;
+import android.media.MediaScannerConnection;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Environment;
@@ -62,7 +63,52 @@ public class SkinImport {
         }
     }
 
+    public static boolean ensurePermission(Activity a) {
+        if (Build.VERSION.SDK_INT >= 29) return true;
+        if (a.checkSelfPermission("android.permission.WRITE_EXTERNAL_STORAGE") == PackageManager.PERMISSION_GRANTED) return true;
+        a.requestPermissions(new String[]{"android.permission.WRITE_EXTERNAL_STORAGE"}, 0x3682);
+        return false;
+    }
+
+    public static String exportAll(Activity a) {
+        if (!ensurePermission(a)) {
+            String m = Lang.t("K1440_THE_APP_NEEDS_PERMISSION_TO_STORE_FILES");
+            toast(a, m);
+            return m;
+        }
+        int ok = 0, flat = 0, fail = 0;
+        String last = null;
+        File dir = Skins.dir(a);
+        File[] fs = dir.listFiles();
+        if (fs != null) {
+            for (int i = 0; i < fs.length; i++) {
+                File f = fs[i];
+                String n = f.getName().toLowerCase(Locale.US);
+                if (!(n.endsWith(".rcc") || n.endsWith(".u1l") || n.endsWith(".u3l"))) continue;
+                if (!f.isFile() || f.length() < 20000) continue;
+                String err = exportToDownloadsEx(a, f, false);
+                if (err == null) ok++;
+                else if ("flat".equals(err)) { ok++; flat++; }
+                else { fail++; last = err; }
+            }
+        }
+        String msg;
+        if (ok == 0 && fail == 0) {
+            msg = Lang.t("K1537_NOTHING_NEW_TO_IMPORT");
+        } else {
+            String path = (ok > 0 && flat == ok) ? "Download/368G_..." : Lang.t("K1448_DOWNLOAD_368G_FOLDER");
+            msg = "\u2713 " + ok + " \u2192 " + path;
+            if (fail > 0) msg += "\n" + Lang.t("K1280_COULDN_T_SAVE_THE_FILE") + " " + (last != null ? last : "");
+        }
+        toast(a, msg);
+        return msg;
+    }
+
     public static void exportLast(Activity a) {
+        if (!ensurePermission(a)) {
+            toast(a, Lang.t("K1440_THE_APP_NEEDS_PERMISSION_TO_STORE_FILES"));
+            return;
+        }
         File f = lastImported;
         if (f == null || !f.isFile()) {
             toast(a, Lang.t("K1537_NOTHING_NEW_TO_IMPORT"));
@@ -189,57 +235,126 @@ public class SkinImport {
 
     public static void exportToDownloads(Context c, File src) {
         lastExportOk = false;
-        try {
-            if (src == null || !src.isFile()) return;
-            String name = src.getName();
-            if (Build.VERSION.SDK_INT >= 29) {
-                ContentValues v = new ContentValues();
-                v.put("_display_name", name);
-                v.put("mime_type", "application/octet-stream");
-                v.put("relative_path", Environment.DIRECTORY_DOWNLOADS + "/368G");
-                v.put("is_pending", 1);
-                Uri uri = c.getContentResolver().insert(Uri.parse("content://media/external/downloads"), v);
-                if (uri == null) throw new IOException("insert");
-                OutputStream os = c.getContentResolver().openOutputStream(uri);
-                copy(new FileInputStream(src), os);
-                ContentValues done = new ContentValues();
-                done.put("is_pending", 0);
-                c.getContentResolver().update(uri, done, null, null);
+        String err = exportToDownloadsEx(c, src, true);
+        lastExportOk = (err == null || "flat".equals(err));
+        if ("flat".equals(err)) {
+            toast(c, "\u2713 Download/368G_...");
+        } else if (err == null) {
+            toast(c, "\u2713 " + Lang.t("K1448_DOWNLOAD_368G_FOLDER"));
+        } else {
+            Log.e("SkinImport", "export failed: " + err);
+            if ("permission".equals(err)) {
+                toast(c, Lang.t("K1440_THE_APP_NEEDS_PERMISSION_TO_STORE_FILES"));
             } else {
-                if (c.checkSelfPermission("android.permission.WRITE_EXTERNAL_STORAGE") != PackageManager.PERMISSION_GRANTED) {
-                    toast(c, Lang.t("K1440_THE_APP_NEEDS_PERMISSION_TO_STORE_FILES"));
-                    return;
+                toast(c, Lang.t("K1280_COULDN_T_SAVE_THE_FILE") + " " + err);
+            }
+        }
+    }
+
+    private static long findDownloadsId(Context c, String name) {
+        Cursor cur = null;
+        try {
+            Uri uri = Uri.parse("content://media/external/downloads");
+            cur = c.getContentResolver().query(uri, new String[]{"_id"},
+                    "_display_name=? AND relative_path=?",
+                    new String[]{name, Environment.DIRECTORY_DOWNLOADS + "/368G"}, null);
+            if (cur != null && cur.moveToFirst()) return cur.getLong(0);
+        } catch (Exception e) {
+            // ignore: some providers do not allow this query
+        } finally {
+            if (cur != null) cur.close();
+        }
+        return -1;
+    }
+
+    private static String exportToDownloadsEx(Context c, File src, boolean overwrite) {
+        try {
+            if (src == null || !src.isFile()) return "file";
+            String name = src.getName();
+
+            if (Build.VERSION.SDK_INT >= 29) {
+                long existing = findDownloadsId(c, name);
+                if (existing >= 0) {
+                    if (!overwrite) return null;
+                    try { c.getContentResolver().delete(Uri.parse("content://media/external/downloads/" + existing), null, null); }
+                    catch (Exception ignored) { }
                 }
-                File base = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS);
-                String[] paths = new String[] {
-                        base.getAbsolutePath() + "/368G/" + name,
-                        base.getAbsolutePath() + "/368G_" + name
-                };
-                Exception last = null;
-                for (int i = 0; i < paths.length; i++) {
-                    try {
-                        ContentValues v = new ContentValues();
-                        v.put("_data", paths[i]);
-                        v.put("_display_name", name);
-                        v.put("mime_type", "application/octet-stream");
-                        Uri uri = c.getContentResolver().insert(MediaStore.Files.getContentUri("external"), v);
-                        if (uri == null) throw new IOException("insert " + paths[i]);
-                        OutputStream os = c.getContentResolver().openOutputStream(uri);
-                        copy(new FileInputStream(src), os);
-                        lastExportOk = true;
-                        toast(c, "\u2713 " + Lang.t("K1448_DOWNLOAD_368G_FOLDER"));
-                        return;
-                    } catch (Exception e) {
-                        last = e;
+                Uri uri = null;
+                try {
+                    ContentValues v = new ContentValues();
+                    v.put("_display_name", name);
+                    v.put("mime_type", "application/octet-stream");
+                    v.put("relative_path", Environment.DIRECTORY_DOWNLOADS + "/368G");
+                    v.put("is_pending", 1);
+                    uri = c.getContentResolver().insert(Uri.parse("content://media/external/downloads"), v);
+                    if (uri == null) return "insert";
+                    OutputStream os = c.getContentResolver().openOutputStream(uri);
+                    if (os == null) return "open";
+                    copy(new FileInputStream(src), os);
+                    ContentValues done = new ContentValues();
+                    done.put("is_pending", 0);
+                    c.getContentResolver().update(uri, done, null, null);
+                    return null;
+                } catch (Exception e) {
+                    if (uri != null) {
+                        try { c.getContentResolver().delete(uri, null, null); } catch (Exception ignored) { }
+                    }
+                    return e.toString();
+                }
+            }
+
+            if (c.checkSelfPermission("android.permission.WRITE_EXTERNAL_STORAGE") != PackageManager.PERMISSION_GRANTED) {
+                return "permission";
+            }
+            File base = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS);
+            File dir = new File(base, "368G");
+            File dst = new File(dir, name);
+            if (dir.isDirectory() || dir.mkdirs()) {
+                if (dst.isFile() && !overwrite) return null;
+                try {
+                    copy(new FileInputStream(src), new FileOutputStream(dst));
+                    MediaScannerConnection.scanFile(c, new String[]{dst.getAbsolutePath()}, null, null);
+                    return null;
+                } catch (Exception e) {
+                    // fall through to MediaStore / flat
+                }
+            }
+
+            File flat = new File(base, "368G_" + name);
+            if (flat.isFile() && !overwrite) return "flat";
+            try {
+                copy(new FileInputStream(src), new FileOutputStream(flat));
+                MediaScannerConnection.scanFile(c, new String[]{flat.getAbsolutePath()}, null, null);
+                return "flat";
+            } catch (Exception e) {
+                // fall through to MediaStore
+            }
+
+            String[] paths = new String[] { flat.getAbsolutePath(), base.getAbsolutePath() + "/368G/" + name };
+            String last = "mkdir";
+            for (int i = 0; i < paths.length; i++) {
+                Uri uri = null;
+                try {
+                    ContentValues v = new ContentValues();
+                    v.put("_data", paths[i]);
+                    v.put("_display_name", name);
+                    v.put("mime_type", "application/octet-stream");
+                    uri = c.getContentResolver().insert(MediaStore.Files.getContentUri("external"), v);
+                    if (uri == null) return "insert " + paths[i];
+                    OutputStream os = c.getContentResolver().openOutputStream(uri);
+                    if (os == null) return "open " + paths[i];
+                    copy(new FileInputStream(src), os);
+                    return i == 0 ? "flat" : null;
+                } catch (Exception e) {
+                    last = e.toString();
+                    if (uri != null) {
+                        try { c.getContentResolver().delete(uri, null, null); } catch (Exception ignored) { }
                     }
                 }
-                if (last != null) throw last;
             }
-            lastExportOk = true;
-            toast(c, "\u2713 " + Lang.t("K1448_DOWNLOAD_368G_FOLDER"));
+            return last;
         } catch (Exception e) {
-            Log.e("SkinImport", "export failed", e);
-            toast(c, Lang.t("K1280_COULDN_T_SAVE_THE_FILE"));
+            return e.toString();
         }
     }
 

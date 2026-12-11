@@ -5,7 +5,7 @@
 Map: OpenFreeMap © OpenMapTiles · Data © OpenStreetMap contributors (ODbL)
 Routing: OSRM (FOSSGIS) · Search: Nominatim
 Fonts: Chakra Petch, IBM Plex Sans Thai (SIL OFL)</string>
-    <string name="app_name">368G Dashboard</string>
+    <string name="app_name">Zontes 368G Painel</string>
     <string name="btn_cancel">Cancel</string>
     <string name="btn_check">Check</string>
     <string name="btn_clips">Clips</string>
