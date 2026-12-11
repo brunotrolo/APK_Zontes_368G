@@ -22,3 +22,10 @@ A keystore NÃO está no repositório. Atualizações devem usar a mesma chave p
 - Página web da moto (8090) só em th/en/zh → abre em inglês.
 - Parser de notificações do Google Maps reconhece só th/en/zh.
 - Compras Google Play podem falhar (assinatura diferente).
+
+## ⚠ Bloqueio identificado (2026-12-11)
+O app original usa a verificação de licença do Google Play (`com.pairip.application.Application` / `com.pairip.licensecheck`): confere o instalador (Play Store), o nome do pacote e uma resposta de licença assinada; se falhar, abre a tela de paywall ("obter no Google Play").
+- Instalação lateral sobre o app original falha ("Aplicativo não instalado") por conflito de assinatura.
+- Mesmo instalando (desinstalando o original ou renomeando o pacote), o APK modificado tende a ser bloqueado em execução pela verificação de licença.
+- Remover/contornar essa proteção não faz parte deste projeto.
+Caminho recomendado: enviar as traduções (`translations/tr4.json`, `translations/resources/`) ao desenvolvedor para inclusão na versão oficial.
