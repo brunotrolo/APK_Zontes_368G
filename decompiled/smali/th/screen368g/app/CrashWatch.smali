@@ -158,13 +158,13 @@
     .line 45
     new-array v2, v1, [Ljava/lang/String;
 
-    const-string v3, "\u0e43\u0e2a\u0e48\u0e01\u0e23\u0e30\u0e40\u0e1b\u0e4b\u0e32 / \u0e43\u0e19\u0e15\u0e31\u0e27 (\u0e41\u0e1a\u0e1a\u0e40\u0e14\u0e34\u0e21)"
+    const-string v3, "K2607_IN_A_POCKET_BAG_AS_BEFORE"
 
     const/4 v4, 0x0
 
     aput-object v3, v2, v4
 
-    const-string v3, "\u0e15\u0e34\u0e14\u0e17\u0e35\u0e48\u0e41\u0e2e\u0e19\u0e14\u0e4c (\u0e14\u0e39\u0e27\u0e48\u0e32\u0e23\u0e16\u0e40\u0e2d\u0e35\u0e22\u0e07\u0e25\u0e49\u0e21\u0e08\u0e23\u0e34\u0e07\u0e44\u0e2b\u0e21)"
+    const-string v3, "K2608_ON_THE_HANDLEBAR_CHECKS_IF_THE_BIKE_REAL"
 
     const/4 v5, 0x1
 
@@ -180,15 +180,15 @@
     .line 59
     new-array v0, v0, [Ljava/lang/String;
 
-    const-string v2, "\u0e44\u0e27\u0e21\u0e32\u0e01 (3 g)"
+    const-string v2, "K1567_VERY_SENSITIVE_3_G"
 
     aput-object v2, v0, v4
 
-    const-string v2, "\u0e1b\u0e01\u0e15\u0e34 (4 g)"
+    const-string v2, "K0836_NORMAL_4_G"
 
     aput-object v2, v0, v5
 
-    const-string v2, "\u0e44\u0e27\u0e19\u0e49\u0e2d\u0e22 (6 g)"
+    const-string v2, "K1565_LESS_SENSITIVE_6_G"
 
     aput-object v2, v0, v1
 
@@ -318,12 +318,12 @@
     if-eqz p1, :cond_1
 
     .line 242
-    const-string p1, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e08\u0e33\u0e25\u0e2d\u0e07\u0e23\u0e16\u0e25\u0e49\u0e21"
+    const-string p1, "K0432_SIMULATING_A_CRASH"
 
     goto :goto_0
 
     :cond_1
-    const-string p1, "\u0e15\u0e23\u0e27\u0e08\u0e1e\u0e1a\u0e23\u0e16\u0e25\u0e49\u0e21 \u00b7 \u0e19\u0e31\u0e1a\u0e16\u0e2d\u0e22\u0e2b\u0e25\u0e31\u0e07"
+    const-string p1, "K0668_CRASH_DETECTED_COUNTING_DOWN"
 
     :goto_0
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -578,12 +578,12 @@
     if-eqz v0, :cond_1
 
     .line 302
-    const-string v0, "\u0e08\u0e33\u0e25\u0e2d\u0e07\u0e23\u0e16\u0e25\u0e49\u0e21: \u0e01\u0e14\u0e22\u0e01\u0e40\u0e25\u0e34\u0e01\u0e41\u0e25\u0e49\u0e27"
+    const-string v0, "K0586_CRASH_SIMULATION_CANCELLED"
 
     goto :goto_0
 
     :cond_1
-    const-string v0, "\u0e15\u0e23\u0e27\u0e08\u0e1e\u0e1a\u0e23\u0e16\u0e25\u0e49\u0e21 \u0e41\u0e15\u0e48\u0e01\u0e14 \"\u0e09\u0e31\u0e19\u0e44\u0e21\u0e48\u0e40\u0e1b\u0e47\u0e19\u0e44\u0e23\" \u0e41\u0e25\u0e49\u0e27"
+    const-string v0, "K0669_CRASH_DETECTED_BUT_I_M_OK_WAS_TAPPED"
 
     :goto_0
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -697,7 +697,7 @@
     .line 192
     sget-object v1, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    const-string v2, "%.1f g \u0e17\u0e35\u0e48 %.0f \u0e01\u0e21./\u0e0a\u0e21."
+    const-string v2, "K0205_1F_G_AT_0F_KM_H"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -733,9 +733,9 @@
     cmpl-float v3, v0, v3
 
     .line 194
-    const-string v4, "\u0e15\u0e23\u0e27\u0e08\u0e25\u0e49\u0e21: "
+    const-string v4, "K0678_CRASH_DETECTION"
 
-    const-string v8, "\u0e01\u0e23\u0e30\u0e41\u0e17\u0e01 "
+    const-string v8, "K0408_IMPACT"
 
     const-wide/16 v9, 0x0
 
@@ -767,7 +767,7 @@
 
     move-result-object p1
 
-    const-string p2, " \u0e41\u0e15\u0e48\u0e23\u0e16\u0e27\u0e34\u0e48\u0e07\u0e15\u0e48\u0e2d ("
+    const-string p2, "K0181_BUT_THE_BIKE_KEPT_MOVING"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -785,7 +785,7 @@
 
     move-result-object p1
 
-    const-string p2, " \u0e01\u0e21./\u0e0a\u0e21.) \u0e44\u0e21\u0e48\u0e43\u0e0a\u0e48\u0e23\u0e16\u0e25\u0e49\u0e21"
+    const-string p2, "K0102_KM_H_NOT_A_CRASH"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -858,7 +858,7 @@
 
     move-result-object v0
 
-    const-string v1, " \u00b7 GPS \u0e44\u0e21\u0e48\u0e21\u0e35\u0e2a\u0e31\u0e0d\u0e0d\u0e32\u0e13 \u0e23\u0e2d\u0e14\u0e39\u0e15\u0e48\u0e2d\u0e2d\u0e35\u0e01\u0e2a\u0e31\u0e01\u0e04\u0e23\u0e39\u0e48"
+    const-string v1, "K1765_NO_GPS_SIGNAL_WATCHING_A_LITTLE_LONGER"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -897,12 +897,12 @@
     if-gez v0, :cond_3
 
     .line 209
-    const-string p2, " \u0e41\u0e25\u0e49\u0e27 GPS \u0e44\u0e21\u0e48\u0e21\u0e35\u0e2a\u0e31\u0e0d\u0e0d\u0e32\u0e13 1 \u0e19\u0e32\u0e17\u0e35 (\u0e44\u0e21\u0e48\u0e23\u0e39\u0e49\u0e27\u0e48\u0e32\u0e23\u0e16\u0e2b\u0e22\u0e38\u0e14\u0e44\u0e2b\u0e21)"
+    const-string p2, "K1766_THEN_NO_GPS_SIGNAL_FOR_1_MINUTE_UNKNOWN"
 
     goto :goto_0
 
     :cond_3
-    const-string p2, " \u0e41\u0e25\u0e49\u0e27\u0e23\u0e16\u0e2b\u0e22\u0e38\u0e14"
+    const-string p2, "K0196_AND_THE_BIKE_STOPPED"
 
     :goto_0
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -970,7 +970,7 @@
 
     move-result-object p2
 
-    const-string v0, " \u0e41\u0e15\u0e48\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e44\u0e21\u0e48\u0e40\u0e2d\u0e35\u0e22\u0e07 (\u0e21\u0e32\u0e01\u0e2a\u0e38\u0e14 "
+    const-string v0, "K2616_BUT_THE_PHONE_DID_NOT_GO_DOWN_AT_MOST"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -984,7 +984,7 @@
 
     move-result-object p2
 
-    const-string v0, "\u00b0) \u0e44\u0e21\u0e48\u0e43\u0e0a\u0e48\u0e23\u0e16\u0e25\u0e49\u0e21 \u0e44\u0e21\u0e48\u0e40\u0e15\u0e37\u0e2d\u0e19"
+    const-string v0, "K2617_NOT_A_CRASH_NO_ALARM"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1037,7 +1037,7 @@
     if-eqz v5, :cond_5
 
     .line 223
-    const-string v0, " \u00b7 \u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e19\u0e2d\u0e19\u0e23\u0e32\u0e1a (\u0e2b\u0e25\u0e38\u0e14\u0e08\u0e32\u0e01\u0e17\u0e35\u0e48\u0e22\u0e36\u0e14)"
+    const-string v0, "K2618_THE_PHONE_LIES_FLAT_OFF_ITS_HOLDER"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1050,7 +1050,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v2, " \u00b7 \u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e40\u0e2d\u0e35\u0e22\u0e07 "
+    const-string v2, "K2619_THE_PHONE_TILTED"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1080,7 +1080,7 @@
     if-ne v0, v2, :cond_7
 
     .line 224
-    const-string v0, " \u00b7 \u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e44\u0e21\u0e48\u0e40\u0e2d\u0e35\u0e22\u0e07 \u0e41\u0e15\u0e48\u0e41\u0e23\u0e07\u0e01\u0e23\u0e30\u0e41\u0e17\u0e01\u0e2a\u0e39\u0e07\u0e21\u0e32\u0e01 \u0e08\u0e36\u0e07\u0e40\u0e15\u0e37\u0e2d\u0e19"
+    const-string v0, "K2620_THE_PHONE_DID_NOT_GO_DOWN_BUT_THE_KNOCK"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1090,7 +1090,7 @@
 
     .line 225
     :cond_7
-    const-string v0, " \u00b7 \u0e1a\u0e2d\u0e01\u0e08\u0e32\u0e01\u0e21\u0e38\u0e21\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49 (\u0e43\u0e0a\u0e49\u0e41\u0e1a\u0e1a\u0e40\u0e14\u0e34\u0e21)"
+    const-string v0, "K2621_THE_PHONE_S_ANGLE_CANNOT_TELL_THE_OLD_W"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1113,7 +1113,7 @@
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v4, "\u0e15\u0e23\u0e27\u0e08\u0e1e\u0e1a\u0e23\u0e16\u0e25\u0e49\u0e21: \u0e01\u0e23\u0e30\u0e41\u0e17\u0e01 "
+    const-string v4, "K0672_CRASH_DETECTED_IMPACT"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1174,7 +1174,7 @@
     if-eqz v0, :cond_0
 
     .line 286
-    const-string v0, "\u0e08\u0e33\u0e25\u0e2d\u0e07\u0e23\u0e16\u0e25\u0e49\u0e21\u0e40\u0e2a\u0e23\u0e47\u0e08 \u00b7 \u0e16\u0e49\u0e32\u0e40\u0e1b\u0e47\u0e19\u0e40\u0e2b\u0e15\u0e38\u0e08\u0e23\u0e34\u0e07 \u0e15\u0e23\u0e07\u0e19\u0e35\u0e49\u0e08\u0e30\u0e2a\u0e48\u0e07 SOS \u0e41\u0e25\u0e49\u0e27 (\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e2a\u0e48\u0e07)"
+    const-string v0, "K0588_CRASH_SIMULATION_FINISHED_IN_A_REAL_EVEN"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1183,7 +1183,7 @@
     sput-object v0, Lth/screen368g/app/CrashWatch;->last:Ljava/lang/String;
 
     .line 287
-    const-string v0, "\u0e08\u0e33\u0e25\u0e2d\u0e07\u0e23\u0e16\u0e25\u0e49\u0e21: \u0e04\u0e23\u0e1a 30 \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35 (\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e2a\u0e48\u0e07\u0e08\u0e23\u0e34\u0e07)"
+    const-string v0, "K0587_CRASH_SIMULATION_30_SECONDS_ELAPSED_NOTH"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1195,7 +1195,7 @@
 
     .line 290
     :cond_0
-    const-string v0, "\u0e44\u0e21\u0e48\u0e21\u0e35\u0e43\u0e04\u0e23\u0e01\u0e14\u0e22\u0e01\u0e40\u0e25\u0e34\u0e01 \u00b7 \u0e40\u0e23\u0e34\u0e48\u0e21\u0e2a\u0e48\u0e07 SOS (\u0e14\u0e39\u0e1c\u0e25\u0e43\u0e19\u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e14\u0e49\u0e32\u0e19\u0e25\u0e48\u0e32\u0e07)"
+    const-string v0, "K1767_NOBODY_CANCELLED_SOS_IS_STARTING_SEE_THE"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1204,7 +1204,7 @@
     sput-object v0, Lth/screen368g/app/CrashWatch;->last:Ljava/lang/String;
 
     .line 291
-    const-string v0, "\u0e15\u0e23\u0e27\u0e08\u0e1e\u0e1a\u0e23\u0e16\u0e25\u0e49\u0e21: \u0e44\u0e21\u0e48\u0e21\u0e35\u0e43\u0e04\u0e23\u0e01\u0e14\u0e22\u0e01\u0e40\u0e25\u0e34\u0e01\u0e43\u0e19 30 \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35 \u2192 \u0e2a\u0e48\u0e07 SOS"
+    const-string v0, "K0673_CRASH_DETECTED_NOBODY_CANCELLED_WITHIN_3"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1385,7 +1385,7 @@
     .line 333
     new-instance v2, Landroid/app/NotificationChannel;
 
-    const-string v4, "\u0e15\u0e23\u0e27\u0e08\u0e1e\u0e1a\u0e23\u0e16\u0e25\u0e49\u0e21"
+    const-string v4, "K0667_CRASH_DETECTED"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1474,7 +1474,7 @@
 
     if-eqz v6, :cond_1
 
-    const-string v6, "\u0e08\u0e33\u0e25\u0e2d\u0e07: "
+    const-string v6, "K0583_SIMULATION"
 
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1490,7 +1490,7 @@
 
     move-result-object v0
 
-    const-string v6, "\u0e15\u0e23\u0e27\u0e08\u0e1e\u0e1a\u0e23\u0e16\u0e25\u0e49\u0e21! \u0e2a\u0e48\u0e07 SOS \u0e43\u0e19 "
+    const-string v6, "K0671_CRASH_DETECTED_SENDING_SOS_IN"
 
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1504,7 +1504,7 @@
 
     move-result-object p1
 
-    const-string v0, " \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35"
+    const-string v0, "K0163_SECONDS"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1522,7 +1522,7 @@
 
     move-result-object p0
 
-    const-string p1, "\u0e44\u0e21\u0e48\u0e40\u0e1b\u0e47\u0e19\u0e44\u0e23 \u0e01\u0e14 \"\u0e09\u0e31\u0e19\u0e44\u0e21\u0e48\u0e40\u0e1b\u0e47\u0e19\u0e44\u0e23\""
+    const-string p1, "K1552_IF_YOU_RE_FINE_TAP_I_M_OK"
 
     .line 344
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -1569,7 +1569,7 @@
 
     new-instance p1, Landroid/app/Notification$Action$Builder;
 
-    const-string v0, "\u0e09\u0e31\u0e19\u0e44\u0e21\u0e48\u0e40\u0e1b\u0e47\u0e19\u0e44\u0e23 (\u0e22\u0e01\u0e40\u0e25\u0e34\u0e01)"
+    const-string v0, "K0590_I_M_OK_CANCEL"
 
     .line 351
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -1939,7 +1939,7 @@
     if-nez v2, :cond_2
 
     .line 101
-    const-string p0, "\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e19\u0e35\u0e49\u0e44\u0e21\u0e48\u0e21\u0e35\u0e40\u0e0b\u0e47\u0e19\u0e40\u0e0b\u0e2d\u0e23\u0e4c\u0e27\u0e31\u0e14\u0e41\u0e23\u0e07\u0e01\u0e23\u0e30\u0e41\u0e17\u0e01"
+    const-string p0, "K0899_THIS_PHONE_HAS_NO_IMPACT_SENSOR"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2055,7 +2055,7 @@
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v5, "\u0e40\u0e1d\u0e49\u0e32\u0e2d\u0e22\u0e39\u0e48 ("
+    const-string v5, "K1352_WATCHING"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2145,7 +2145,7 @@
 
     sget-object v3, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    const-string v4, " \u00b7 \u0e40\u0e0b\u0e47\u0e19\u0e40\u0e0b\u0e2d\u0e23\u0e4c\u0e02\u0e2d\u0e07\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e19\u0e35\u0e49\u0e27\u0e31\u0e14\u0e44\u0e14\u0e49\u0e16\u0e36\u0e07 %.1f g \u0e08\u0e36\u0e07\u0e43\u0e0a\u0e49 %.1f g"
+    const-string v4, "K1919_THIS_PHONE_S_SENSOR_READS_UP_TO_1F_G_SO"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2201,7 +2201,7 @@
 
     move-result-object p0
 
-    const-string v2, " \u00b7 \u26a0 \u0e40\u0e0b\u0e47\u0e19\u0e40\u0e0b\u0e2d\u0e23\u0e4c\u0e02\u0e2d\u0e07\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e19\u0e35\u0e49\u0e27\u0e31\u0e14\u0e41\u0e23\u0e07\u0e44\u0e14\u0e49\u0e19\u0e49\u0e2d\u0e22 \u0e2d\u0e32\u0e08\u0e40\u0e15\u0e37\u0e2d\u0e19\u0e1c\u0e34\u0e14\u0e1a\u0e48\u0e2d\u0e22"
+    const-string v2, "K1920_THIS_PHONE_S_SENSOR_HAS_A_SMALL_RANGE_F"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2245,7 +2245,7 @@
 
     move-result-object p0
 
-    const-string v1, " \u00b7 \u0e40\u0e0b\u0e47\u0e19\u0e40\u0e0b\u0e2d\u0e23\u0e4c\u0e02\u0e2d\u0e07\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e19\u0e35\u0e49\u0e27\u0e31\u0e14\u0e41\u0e23\u0e07\u0e44\u0e14\u0e49\u0e19\u0e49\u0e2d\u0e22 \u0e01\u0e32\u0e23\u0e14\u0e39\u0e21\u0e38\u0e21\u0e40\u0e2d\u0e35\u0e22\u0e07\u0e08\u0e36\u0e07\u0e0a\u0e48\u0e27\u0e22\u0e44\u0e14\u0e49\u0e19\u0e49\u0e2d\u0e22"
+    const-string v1, "K2615_THIS_PHONE_S_SENSOR_MEASURES_LITTLE_FOR"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2708,7 +2708,7 @@
     :cond_8
     sget-object v1, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    const-string v4, "\u0e01\u0e23\u0e30\u0e41\u0e17\u0e01 %.1f g \u0e17\u0e35\u0e48 %.0f \u0e01\u0e21./\u0e0a\u0e21. \u00b7 \u0e23\u0e2d\u0e14\u0e39\u0e27\u0e48\u0e32\u0e23\u0e16\u0e27\u0e34\u0e48\u0e07\u0e15\u0e48\u0e2d\u0e44\u0e2b\u0e21"
+    const-string v4, "K0409_IMPACT_1F_G_AT_0F_KM_H_WAITING_TO_SEE_IF"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

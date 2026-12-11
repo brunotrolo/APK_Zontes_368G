@@ -226,7 +226,7 @@
 
     .line 314
     :cond_6
-    const-string v2, "\u0e1b\u0e34\u0e14"
+    const-string v2, "K0857_CLOSE"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -661,7 +661,7 @@
     invoke-direct {v2, p0}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
 
     .line 285
-    const-string v3, "\u0e22\u0e01\u0e40\u0e25\u0e34\u0e01"
+    const-string v3, "K0904_CANCEL"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1188,7 +1188,7 @@
     invoke-virtual {v1, p3}, Landroid/widget/ImageView;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 214
-    const-string p3, "\u0e01\u0e25\u0e31\u0e1a"
+    const-string p3, "K0410_BACK"
 
     invoke-static {p3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1780,7 +1780,7 @@
     new-array p1, v1, [Landroid/app/Dialog;
 
     .line 332
-    const-string v2, "\u0e15\u0e01\u0e25\u0e07"
+    const-string v2, "K0664_OK"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

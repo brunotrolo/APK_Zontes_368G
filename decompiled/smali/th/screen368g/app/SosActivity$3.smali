@@ -90,7 +90,7 @@
 
     move-result-object v0
 
-    const-string v1, "\u0e1b\u0e25\u0e48\u0e2d\u0e22\u0e44\u0e14\u0e49"
+    const-string v1, "K0848_RELEASE_NOW"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -116,7 +116,7 @@
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v4, "\u0e01\u0e14\u0e04\u0e49\u0e32\u0e07\u0e44\u0e27\u0e49... "
+    const-string v4, "K0397_KEEP_HOLDING"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

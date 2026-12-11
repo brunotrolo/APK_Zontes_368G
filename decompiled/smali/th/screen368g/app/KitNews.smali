@@ -779,7 +779,7 @@
     .line 142
     new-instance v2, Landroid/app/NotificationChannel;
 
-    const-string v5, "\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e23\u0e16\u0e21\u0e35\u0e23\u0e38\u0e48\u0e19\u0e43\u0e2b\u0e21\u0e48"
+    const-string v5, "K1759_NEW_BIKE_SCREEN_VERSION"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -860,7 +860,7 @@
 
     move-result-object v2
 
-    const-string v4, "\u0e41\u0e15\u0e30\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e14\u0e39"
+    const-string v4, "K1760_TAP_TO_SEE"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -917,7 +917,7 @@
 
     invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v9, "\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e23\u0e16\u0e21\u0e35\u0e23\u0e38\u0e48\u0e19\u0e43\u0e2b\u0e21\u0e48 "
+    const-string v9, "K1761_NEW_BIKE_SCREEN_VERSION"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

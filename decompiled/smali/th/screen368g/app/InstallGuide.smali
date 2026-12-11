@@ -791,7 +791,7 @@
     if-eq p1, v0, :cond_0
 
     .line 241
-    const-string p1, "\u0e14\u0e39\u0e27\u0e34\u0e18\u0e35\u0e17\u0e33"
+    const-string p1, "K2750_SEE_HOW"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -801,7 +801,7 @@
 
     .line 240
     :cond_0
-    const-string p1, "\u0e19\u0e31\u0e1a 30 \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35"
+    const-string p1, "K2749_COUNT_30_SECONDS"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -811,7 +811,7 @@
 
     .line 239
     :cond_1
-    const-string p1, "\u0e15\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07"
+    const-string p1, "K0700_INSTALL"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -821,7 +821,7 @@
 
     .line 238
     :cond_2
-    const-string p1, "\u0e14\u0e32\u0e27\u0e19\u0e4c\u0e42\u0e2b\u0e25\u0e14"
+    const-string p1, "K0633_DOWNLOAD"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -835,12 +835,12 @@
     if-ne v0, p1, :cond_4
 
     .line 237
-    const-string p1, "\u0e22\u0e37\u0e19\u0e22\u0e31\u0e19\u0e01\u0e32\u0e23\u0e0b\u0e37\u0e49\u0e2d"
+    const-string p1, "K0988_CONFIRM_PURCHASE"
 
     goto :goto_0
 
     :cond_4
-    const-string p1, "\u0e0b\u0e37\u0e49\u0e2d"
+    const-string p1, "K0624_BUY"
 
     :goto_0
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -851,7 +851,7 @@
 
     .line 236
     :cond_5
-    const-string p1, "\u0e15\u0e23\u0e27\u0e08\u0e23\u0e16"
+    const-string p1, "K0674_CHECK_BIKE"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -917,7 +917,7 @@
 
     iget-object v0, p0, Lth/screen368g/app/InstallGuide;->a:Lth/screen368g/app/MainActivity;
 
-    const-string v1, "\u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16\u0e01\u0e48\u0e2d\u0e19 (\u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08 \u0e41\u0e25\u0e49\u0e27\u0e15\u0e48\u0e2d Wi-Fi ZT_...) \u0e41\u0e25\u0e49\u0e27\u0e01\u0e14\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07"
+    const-string v1, "K2837_JOIN_THE_BIKE_S_WI_FI_FIRST_KEY_ON_THEN"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1031,7 +1031,7 @@
     .line 406
     iget-object v0, p0, Lth/screen368g/app/InstallGuide;->a:Lth/screen368g/app/MainActivity;
 
-    const-string v1, "\u0e40\u0e23\u0e35\u0e22\u0e1a\u0e23\u0e49\u0e2d\u0e22 \u2713\n\n\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e25\u0e32\u0e22\u0e44\u0e14\u0e49\u0e17\u0e35\u0e48\u0e41\u0e17\u0e47\u0e1a \"\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\" \u00b7 \u0e21\u0e35\u0e1b\u0e31\u0e0d\u0e2b\u0e32\u0e40\u0e1b\u0e34\u0e14\u0e2b\u0e19\u0e49\u0e32\u0e19\u0e35\u0e49\u0e44\u0e14\u0e49\u0e2d\u0e35\u0e01\u0e08\u0e32\u0e01\u0e01\u0e32\u0e23\u0e4c\u0e14 \"\u0e15\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e23\u0e16\u0e04\u0e31\u0e19\u0e19\u0e35\u0e49\""
+    const-string v1, "K2812_ALL_DONE_CHANGE_LOOKS_ON_THE_SCREEN_TAB"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1251,13 +1251,13 @@
     .locals 4
 
     .line 412
-    const-string v0, "\u0e21\u0e35\u0e1b\u0e31\u0e0d\u0e2b\u0e32? \u0e25\u0e2d\u0e07\u0e40\u0e2d\u0e07\u0e01\u0e48\u0e2d\u0e19"
+    const-string v0, "K2813_A_PROBLEM_TRY_THIS_FIRST"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    const-string v1, "\u0e40\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e17\u0e35\u0e48\u0e40\u0e08\u0e2d\u0e1a\u0e48\u0e2d\u0e22 \u00b7 \u0e2a\u0e48\u0e27\u0e19\u0e43\u0e2b\u0e0d\u0e48\u0e41\u0e01\u0e49\u0e44\u0e14\u0e49\u0e43\u0e19\u0e44\u0e21\u0e48\u0e01\u0e35\u0e48\u0e19\u0e32\u0e17\u0e35"
+    const-string v1, "K2814_THE_COMMON_ONES_MOST_ARE_FIXED_IN_A_FEW"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1270,13 +1270,13 @@
     invoke-direct {p0, v0, v1, v2}, Lth/screen368g/app/InstallGuide;->frame(Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/Runnable;)V
 
     .line 413
-    const-string v0, "\u0e08\u0e2d\u0e23\u0e16\u0e22\u0e31\u0e07\u0e40\u0e1b\u0e47\u0e19\u0e41\u0e1a\u0e1a\u0e40\u0e14\u0e34\u0e21"
+    const-string v0, "K2815_THE_BIKE_S_SCREEN_IS_STILL_THE_OLD_ONE"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    const-string v1, "\u0e21\u0e31\u0e01\u0e40\u0e01\u0e34\u0e14\u0e08\u0e32\u0e01\u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08\u0e40\u0e23\u0e47\u0e27\u0e44\u0e1b\n1. \u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08\u0e23\u0e16 \u0e23\u0e2d 30 \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35 (\u0e41\u0e2d\u0e1b\u0e19\u0e31\u0e1a\u0e43\u0e2b\u0e49)\n2. \u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08\n3. \u0e23\u0e16 V2: \u0e17\u0e35\u0e48\u0e08\u0e2d\u0e23\u0e16 \u0e40\u0e25\u0e37\u0e2d\u0e01\u0e2b\u0e31\u0e27\u0e02\u0e49\u0e2d 4 \"\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e43\u0e2b\u0e21\u0e48\""
+    const-string v1, "K2816_USUALLY_THE_KEY_WAS_TURNED_ON_TOO_SOON_1"
 
     .line 414
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -1289,7 +1289,7 @@
     move-result-object v0
 
     .line 415
-    const-string v1, "\u0e19\u0e31\u0e1a 30 \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35"
+    const-string v1, "K2749_COUNT_30_SECONDS"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1302,13 +1302,13 @@
     invoke-direct {p0, v0, v1, v2}, Lth/screen368g/app/InstallGuide;->in(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/Runnable;)V
 
     .line 416
-    const-string v0, "\u0e08\u0e2d\u0e02\u0e36\u0e49\u0e19 \"\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e04\u0e27\u0e32\u0e21\u0e1b\u0e25\u0e2d\u0e14\u0e20\u0e31\u0e22\" \u0e2b\u0e23\u0e37\u0e2d\u0e01\u0e25\u0e31\u0e1a\u0e40\u0e1b\u0e47\u0e19\u0e08\u0e2d\u0e40\u0e14\u0e34\u0e21\u0e40\u0e2d\u0e07"
+    const-string v0, "K2817_THE_SCREEN_SAYS_FOR_SAFETY_OR_WENT_BACK"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    const-string v1, "\u0e23\u0e16\u0e1b\u0e34\u0e14\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e43\u0e2b\u0e21\u0e48\u0e44\u0e27\u0e49\u0e40\u0e2d\u0e07\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e08\u0e2d\u0e40\u0e1b\u0e34\u0e14\u0e44\u0e21\u0e48\u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08\u0e2b\u0e25\u0e32\u0e22\u0e04\u0e23\u0e31\u0e49\u0e07\u0e15\u0e34\u0e14\u0e01\u0e31\u0e19 (\u0e40\u0e0a\u0e48\u0e19 \u0e1b\u0e34\u0e14-\u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08\u0e40\u0e23\u0e47\u0e27 \u0e46)\n\u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16 \u0e41\u0e25\u0e49\u0e27\u0e01\u0e14\u0e1b\u0e38\u0e48\u0e21\u0e19\u0e35\u0e49 \u00b7 \u0e41\u0e2d\u0e1b\u0e16\u0e32\u0e21\u0e23\u0e16\u0e01\u0e48\u0e2d\u0e19\u0e27\u0e48\u0e32\u0e1b\u0e34\u0e14\u0e44\u0e27\u0e49\u0e08\u0e23\u0e34\u0e07\u0e44\u0e2b\u0e21"
+    const-string v1, "K2818_THE_BIKE_SWITCHES_THE_NEW_SCREEN_OFF_BY"
 
     .line 417
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -1321,7 +1321,7 @@
     move-result-object v0
 
     .line 418
-    const-string v1, "\u0e40\u0e1b\u0e34\u0e14\u0e43\u0e0a\u0e49\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07"
+    const-string v1, "K2652_SWITCH_ON_AGAIN"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1334,13 +1334,13 @@
     invoke-direct {p0, v0, v1, v2}, Lth/screen368g/app/InstallGuide;->in(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/Runnable;)V
 
     .line 419
-    const-string v0, "\u0e15\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07\u0e44\u0e21\u0e48\u0e08\u0e1a / Wi-Fi \u0e2b\u0e25\u0e38\u0e14\u0e01\u0e25\u0e32\u0e07\u0e17\u0e32\u0e07"
+    const-string v0, "K2819_THE_INSTALL_DID_NOT_FINISH_THE_WI_FI_DRO"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    const-string v1, "\u0e44\u0e21\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e0b\u0e37\u0e49\u0e2d\u0e43\u0e2b\u0e21\u0e48 \u0e44\u0e21\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e14\u0e32\u0e27\u0e19\u0e4c\u0e42\u0e2b\u0e25\u0e14\u0e43\u0e2b\u0e21\u0e48\n1. \u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08\u0e04\u0e49\u0e32\u0e07\u0e44\u0e27\u0e49 \u0e23\u0e2d 1 \u0e19\u0e32\u0e17\u0e35\n2. \u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07\n3. \u0e01\u0e14 \"\u0e15\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07\" \u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07\n\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e2d\u0e22\u0e39\u0e48\u0e43\u0e01\u0e25\u0e49\u0e23\u0e16 \u0e40\u0e1b\u0e34\u0e14\u0e08\u0e2d\u0e44\u0e27\u0e49 \u0e44\u0e21\u0e48\u0e2a\u0e25\u0e31\u0e1a\u0e44\u0e1b\u0e41\u0e2d\u0e1b\u0e2d\u0e37\u0e48\u0e19"
+    const-string v1, "K2820_NO_NEED_TO_BUY_OR_DOWNLOAD_AGAIN_1_LEAVE"
 
     .line 420
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -1353,7 +1353,7 @@
     move-result-object v0
 
     .line 421
-    const-string v1, "\u0e44\u0e1b\u0e02\u0e31\u0e49\u0e19\u0e15\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07"
+    const-string v1, "K2821_GO_TO_THE_INSTALL_STEP"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1366,13 +1366,13 @@
     invoke-direct {p0, v0, v1, v2}, Lth/screen368g/app/InstallGuide;->in(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/Runnable;)V
 
     .line 423
-    const-string v0, "\u0e0b\u0e37\u0e49\u0e2d\u0e41\u0e25\u0e49\u0e27 \u0e41\u0e15\u0e48\u0e44\u0e21\u0e48\u0e02\u0e36\u0e49\u0e19\u0e1b\u0e38\u0e48\u0e21\u0e14\u0e32\u0e27\u0e19\u0e4c\u0e42\u0e2b\u0e25\u0e14"
+    const-string v0, "K2823_BOUGHT_BUT_NO_DOWNLOAD_BUTTON"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    const-string v1, "\u0e44\u0e21\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e0b\u0e37\u0e49\u0e2d\u0e43\u0e2b\u0e21\u0e48\n\u0e43\u0e2b\u0e49\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15 (\u0e40\u0e19\u0e47\u0e15\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d \u0e2b\u0e23\u0e37\u0e2d Wi-Fi \u0e17\u0e35\u0e48\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15) \u0e41\u0e25\u0e49\u0e27\u0e01\u0e14\u0e1b\u0e38\u0e48\u0e21\u0e19\u0e35\u0e49"
+    const-string v1, "K2920_NO_NEED_TO_BUY_AGAIN_GIVE_THE_PHONE_INTE"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1383,7 +1383,7 @@
     move-result-object v0
 
     .line 424
-    const-string v1, "\u0e01\u0e39\u0e49\u0e04\u0e37\u0e19\u0e17\u0e35\u0e48\u0e0b\u0e37\u0e49\u0e2d\u0e41\u0e25\u0e49\u0e27"
+    const-string v1, "K0479_RESTORE_PURCHASES"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1400,7 +1400,7 @@
     invoke-direct {p0, v0, v1, v3}, Lth/screen368g/app/InstallGuide;->in(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/Runnable;)V
 
     .line 429
-    const-string v0, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49"
+    const-string v0, "K2828_STILL_NOT_WORKING"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1410,7 +1410,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v2, "\u0e2a\u0e48\u0e07\u0e23\u0e32\u0e22\u0e07\u0e32\u0e19\u0e43\u0e2b\u0e49\u0e23\u0e49\u0e32\u0e19: \u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e08\u0e32\u0e01\u0e41\u0e2d\u0e1b\u0e41\u0e25\u0e30\u0e23\u0e16 \u0e44\u0e21\u0e48\u0e21\u0e35\u0e0a\u0e37\u0e48\u0e2d / \u0e23\u0e2b\u0e31\u0e2a Wi-Fi\n\u0e2b\u0e23\u0e37\u0e2d\u0e17\u0e31\u0e01 LINE: "
+    const-string v2, "K2829_SEND_A_REPORT_TO_THE_SHOP_DATA_FROM_THE"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1451,7 +1451,7 @@
 
     if-nez v1, :cond_0
 
-    const-string v1, "\u0e2a\u0e48\u0e07\u0e23\u0e32\u0e22\u0e07\u0e32\u0e19\u0e43\u0e2b\u0e49\u0e23\u0e49\u0e32\u0e19"
+    const-string v1, "K2830_SEND_A_REPORT_TO_THE_SHOP"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1465,7 +1465,7 @@
 
     .line 431
     :cond_0
-    const-string v1, "\u0e40\u0e1b\u0e34\u0e14 LINE"
+    const-string v1, "K2831_OPEN_LINE"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1482,13 +1482,13 @@
     invoke-direct {p0, v0, v1, v3}, Lth/screen368g/app/InstallGuide;->in(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/Runnable;)V
 
     .line 432
-    const-string v0, "\u0e40\u0e21\u0e19\u0e39\u0e2d\u0e37\u0e48\u0e19"
+    const-string v0, "K2850_OTHER_MENU"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    const-string v1, "\u0e16\u0e2d\u0e14\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e43\u0e2b\u0e21\u0e48\u0e2d\u0e2d\u0e01\u0e08\u0e32\u0e01\u0e23\u0e16 \u00b7 \u0e04\u0e37\u0e19\u0e04\u0e48\u0e32\u0e42\u0e23\u0e07\u0e07\u0e32\u0e19\u0e17\u0e31\u0e49\u0e07\u0e2b\u0e21\u0e14 \u00b7 \u0e2a\u0e48\u0e07\u0e23\u0e32\u0e22\u0e07\u0e32\u0e19\u0e15\u0e23\u0e27\u0e08\u0e23\u0e16 \u00b7 \u0e15\u0e23\u0e27\u0e08\u0e23\u0e16\u0e43\u0e2b\u0e21\u0e48"
+    const-string v1, "K2851_TAKE_THE_NEW_SCREEN_OFF_THE_BIKE_BACK_TO"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1499,7 +1499,7 @@
     move-result-object v0
 
     .line 433
-    const-string v1, "\u0e40\u0e1b\u0e34\u0e14\u0e40\u0e21\u0e19\u0e39\u0e2d\u0e37\u0e48\u0e19 \u0e46"
+    const-string v1, "K2852_OPEN_THE_OTHER_MENU"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1516,7 +1516,7 @@
     invoke-direct {p0, v0, v1, v3}, Lth/screen368g/app/InstallGuide;->in(Landroid/widget/LinearLayout;Ljava/lang/String;Ljava/lang/Runnable;)V
 
     .line 434
-    const-string v0, "\u0e01\u0e25\u0e31\u0e1a\u0e44\u0e1b\u0e23\u0e32\u0e22\u0e01\u0e32\u0e23\u0e02\u0e31\u0e49\u0e19\u0e15\u0e2d\u0e19"
+    const-string v0, "K2803_BACK_TO_THE_LIST_OF_STEPS"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1748,7 +1748,7 @@
     .line 475
     iget-object p1, p0, Lth/screen368g/app/InstallGuide;->a:Lth/screen368g/app/MainActivity;
 
-    const-string v0, "\u0e23\u0e16\u0e44\u0e21\u0e48\u0e15\u0e2d\u0e1a \u0e2b\u0e23\u0e37\u0e2d\u0e23\u0e16\u0e04\u0e31\u0e19\u0e19\u0e35\u0e49\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e15\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e43\u0e2b\u0e21\u0e48\n\u0e40\u0e0a\u0e47\u0e01\u0e27\u0e48\u0e32\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16\u0e2d\u0e22\u0e39\u0e48 \u0e41\u0e25\u0e49\u0e27\u0e25\u0e2d\u0e07\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07"
+    const-string v0, "K2838_THE_BIKE_DID_NOT_ANSWER_OR_THIS_BIKE_HAS"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1768,7 +1768,7 @@
 
     iget-object p1, p0, Lth/screen368g/app/InstallGuide;->a:Lth/screen368g/app/MainActivity;
 
-    const-string v0, "\u0e23\u0e16\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e1b\u0e34\u0e14\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e43\u0e2b\u0e21\u0e48\u0e44\u0e27\u0e49 \u2713\n\n\u0e16\u0e49\u0e32\u0e08\u0e2d\u0e22\u0e31\u0e07\u0e40\u0e1b\u0e47\u0e19\u0e41\u0e1a\u0e1a\u0e40\u0e14\u0e34\u0e21: \u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08 \u0e23\u0e2d 30 \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35 \u0e40\u0e1b\u0e34\u0e14\u0e43\u0e2b\u0e21\u0e48 \u0e41\u0e25\u0e49\u0e27\u0e17\u0e35\u0e48\u0e08\u0e2d\u0e23\u0e16\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e2b\u0e31\u0e27\u0e02\u0e49\u0e2d 4 \"\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e43\u0e2b\u0e21\u0e48\""
+    const-string v0, "K2839_THE_BIKE_HAS_NOT_SWITCHED_THE_NEW_SCREEN"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1786,7 +1786,7 @@
 
     invoke-direct {v0, v1}, Landroid/app/AlertDialog$Builder;-><init>(Landroid/content/Context;)V
 
-    const-string v1, "\u0e23\u0e16\u0e1b\u0e34\u0e14\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e43\u0e2b\u0e21\u0e48\u0e44\u0e27\u0e49\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e04\u0e27\u0e32\u0e21\u0e1b\u0e25\u0e2d\u0e14\u0e20\u0e31\u0e22"
+    const-string v1, "K2840_THE_BIKE_SWITCHED_THE_NEW_SCREEN_OFF_FOR"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1800,7 +1800,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v2, "\u0e40\u0e2b\u0e15\u0e38\u0e1c\u0e25\u0e17\u0e35\u0e48\u0e23\u0e16\u0e08\u0e14\u0e44\u0e27\u0e49: "
+    const-string v2, "K2841_THE_REASON_THE_BIKE_NOTED"
 
     .line 478
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -1815,7 +1815,7 @@
 
     move-result-object p1
 
-    const-string v1, "\n\n\u0e01\u0e14 \"\u0e40\u0e1b\u0e34\u0e14\u0e43\u0e0a\u0e49\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07\" \u0e41\u0e25\u0e49\u0e27\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08 \u0e23\u0e2d 30 \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35 \u0e40\u0e1b\u0e34\u0e14\u0e43\u0e2b\u0e21\u0e48 \u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e43\u0e2b\u0e21\u0e48\u0e08\u0e30\u0e01\u0e25\u0e31\u0e1a\u0e21\u0e32\n\u0e16\u0e49\u0e32\u0e40\u0e1b\u0e47\u0e19\u0e0b\u0e49\u0e33\u0e2d\u0e35\u0e01 \u0e43\u0e2b\u0e49\u0e2a\u0e48\u0e07\u0e23\u0e32\u0e22\u0e07\u0e32\u0e19\u0e43\u0e2b\u0e49\u0e23\u0e49\u0e32\u0e19"
+    const-string v1, "K2842_TAP_SWITCH_ON_AGAIN_THEN_KEY_OFF_WAIT_30"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1833,7 +1833,7 @@
 
     move-result-object p1
 
-    const-string v0, "\u0e40\u0e1b\u0e34\u0e14\u0e43\u0e0a\u0e49\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07"
+    const-string v0, "K2652_SWITCH_ON_AGAIN"
 
     .line 479
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -1848,7 +1848,7 @@
 
     move-result-object p1
 
-    const-string v0, "\u0e1b\u0e34\u0e14"
+    const-string v0, "K0857_CLOSE"
 
     .line 480
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -1941,7 +1941,7 @@
     .line 496
     iget-object p1, p0, Lth/screen368g/app/InstallGuide;->a:Lth/screen368g/app/MainActivity;
 
-    const-string v0, "\u0e23\u0e16\u0e44\u0e21\u0e48\u0e15\u0e2d\u0e1a \u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e40\u0e1b\u0e34\u0e14\u0e43\u0e0a\u0e49\n\u0e40\u0e0a\u0e47\u0e01\u0e27\u0e48\u0e32\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16\u0e2d\u0e22\u0e39\u0e48 \u0e41\u0e25\u0e49\u0e27\u0e01\u0e14\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07"
+    const-string v0, "K2843_THE_BIKE_DID_NOT_ANSWER_NOTHING_WAS_SWIT"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1955,13 +1955,13 @@
     :cond_1
     iget-object p1, p0, Lth/screen368g/app/InstallGuide;->a:Lth/screen368g/app/MainActivity;
 
-    const-string v0, "\u2713 \u0e40\u0e1b\u0e34\u0e14\u0e43\u0e0a\u0e49\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07\u0e41\u0e25\u0e49\u0e27"
+    const-string v0, "K2844_SWITCHED_ON_AGAIN"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    const-string v1, "\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e43\u0e2b\u0e21\u0e48\u0e01\u0e25\u0e31\u0e1a\u0e21\u0e32\u0e40\u0e2d\u0e07\n\u0e16\u0e49\u0e32\u0e22\u0e31\u0e07\u0e40\u0e1b\u0e47\u0e19\u0e08\u0e2d\u0e40\u0e14\u0e34\u0e21: \u0e17\u0e35\u0e48\u0e08\u0e2d\u0e23\u0e16 \u0e40\u0e25\u0e37\u0e2d\u0e01\u0e2b\u0e31\u0e27\u0e02\u0e49\u0e2d 4 \"\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e43\u0e2b\u0e21\u0e48\""
+    const-string v1, "K2845_THE_NEW_SCREEN_COMES_BACK_BY_ITSELF_IF_I"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2100,7 +2100,7 @@
     :cond_0
     iget-object v0, p0, Lth/screen368g/app/InstallGuide;->a:Lth/screen368g/app/MainActivity;
 
-    const-string v1, "\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e16\u0e36\u0e07\u0e02\u0e31\u0e49\u0e19\u0e15\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07 \u00b7 \u0e14\u0e39\u0e02\u0e31\u0e49\u0e19\u0e17\u0e35\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e17\u0e33\u0e43\u0e19\u0e23\u0e32\u0e22\u0e01\u0e32\u0e23\u0e02\u0e31\u0e49\u0e19\u0e15\u0e2d\u0e19"
+    const-string v1, "K2822_NOT_AT_THE_INSTALL_STEP_YET_SEE_THE_STEP"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2546,13 +2546,13 @@
     iget v0, p0, Lth/screen368g/app/InstallGuide;->drawnCur:I
 
     .line 249
-    const-string v1, "\u0e27\u0e34\u0e18\u0e35\u0e15\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e43\u0e2b\u0e21\u0e48"
+    const-string v1, "K2751_HOW_TO_INSTALL_THE_NEW_SCREEN"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    const-string v2, "\u0e17\u0e33\u0e40\u0e2d\u0e07\u0e44\u0e14\u0e49 \u00b7 8 \u0e02\u0e31\u0e49\u0e19 \u00b7 \u0e41\u0e2d\u0e1b\u0e1a\u0e2d\u0e01\u0e17\u0e35\u0e25\u0e30\u0e02\u0e31\u0e49\u0e19"
+    const-string v2, "K2752_DO_IT_YOURSELF_8_STEPS_THE_APP_GUIDES_EA"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2594,7 +2594,7 @@
     :cond_0
     iget-object v2, p0, Lth/screen368g/app/InstallGuide;->a:Lth/screen368g/app/MainActivity;
 
-    const-string v4, "\u0e41\u0e15\u0e30\u0e02\u0e31\u0e49\u0e19\u0e44\u0e2b\u0e19\u0e01\u0e47\u0e44\u0e14\u0e49\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e14\u0e39\u0e27\u0e34\u0e18\u0e35\u0e17\u0e33\u0e25\u0e30\u0e40\u0e2d\u0e35\u0e22\u0e14 \u00b7 \u0e17\u0e31\u0e49\u0e07\u0e2b\u0e21\u0e14\u0e43\u0e0a\u0e49\u0e40\u0e27\u0e25\u0e32\u0e23\u0e32\u0e27 10-15 \u0e19\u0e32\u0e17\u0e35"
+    const-string v4, "K2753_TAP_ANY_STEP_FOR_THE_DETAILS_ABOUT_10_15"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2633,7 +2633,7 @@
     if-ne v0, v1, :cond_1
 
     .line 254
-    const-string v0, "\u0e40\u0e23\u0e34\u0e48\u0e21\u0e02\u0e31\u0e49\u0e19\u0e17\u0e35\u0e48 1"
+    const-string v0, "K2754_START_STEP_1"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2657,7 +2657,7 @@
 
     if-nez v2, :cond_2
 
-    const-string v0, "\u0e17\u0e33\u0e02\u0e31\u0e49\u0e19\u0e17\u0e35\u0e48 6 \u00b7 \u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16\u0e01\u0e48\u0e2d\u0e19"
+    const-string v0, "K2755_DO_STEP_6_JOIN_THE_BIKE_S_WI_FI_FIRST"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2675,7 +2675,7 @@
     if-ne v0, v3, :cond_3
 
     .line 256
-    const-string v0, "\u0e17\u0e33\u0e02\u0e31\u0e49\u0e19\u0e17\u0e35\u0e48 8"
+    const-string v0, "K2756_DO_STEP_8"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2695,7 +2695,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v3, "\u0e17\u0e33\u0e02\u0e31\u0e49\u0e19\u0e17\u0e35\u0e48 "
+    const-string v3, "K2710_DO_STEP"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2735,7 +2735,7 @@
 
     .line 258
     :goto_1
-    const-string v0, "\u0e21\u0e35\u0e1b\u0e31\u0e0d\u0e2b\u0e32? \u0e14\u0e39\u0e27\u0e34\u0e18\u0e35\u0e41\u0e01\u0e49\u0e40\u0e2d\u0e07"
+    const-string v0, "K2757_A_PROBLEM_SEE_HOW_TO_FIX_IT_YOURSELF"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2758,7 +2758,7 @@
 
     if-nez v0, :cond_0
 
-    const-string v0, "\u2713 \u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15\u0e41\u0e25\u0e49\u0e27 \u0e17\u0e33\u0e02\u0e31\u0e49\u0e19\u0e19\u0e35\u0e49\u0e44\u0e14\u0e49\u0e40\u0e25\u0e22"
+    const-string v0, "K2854_THE_PHONE_HAS_INTERNET_NOW_GO_AHEAD_WIT"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2776,7 +2776,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15\n"
+    const-string v1, "K2855_NO_INTERNET_YET"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2934,7 +2934,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "\u0e08\u0e2d\u0e2b\u0e22\u0e38\u0e14\u0e17\u0e33\u0e07\u0e32\u0e19\u0e15\u0e2d\u0e19 "
+    const-string v1, "K2832_THE_SCREEN_STOPPED"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2952,7 +2952,7 @@
 
     move-result-object p0
 
-    const-string v0, " \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35 \u0e2b\u0e25\u0e31\u0e07\u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08"
+    const-string v0, "K2833_SECONDS_AFTER_KEY_ON"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2991,7 +2991,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "\u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08\u0e41\u0e25\u0e49\u0e27\u0e08\u0e2d\u0e43\u0e2b\u0e21\u0e48\u0e44\u0e21\u0e48\u0e02\u0e36\u0e49\u0e19\u0e19\u0e32\u0e19\u0e1e\u0e2d "
+    const-string v1, "K2834_THE_NEW_SCREEN_DID_NOT_STAY_UP_LONG_ENOU"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3009,7 +3009,7 @@
 
     move-result-object p0
 
-    const-string v0, " \u0e04\u0e23\u0e31\u0e49\u0e07\u0e15\u0e34\u0e14\u0e01\u0e31\u0e19"
+    const-string v0, "K2835_TIMES_IN_A_ROW"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3027,7 +3027,7 @@
 
     .line 459
     :cond_8
-    const-string p0, "\u0e08\u0e2d\u0e40\u0e1b\u0e34\u0e14\u0e44\u0e21\u0e48\u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08\u0e2b\u0e25\u0e32\u0e22\u0e04\u0e23\u0e31\u0e49\u0e07"
+    const-string p0, "K2836_THE_SCREEN_FAILED_TO_START_SEVERAL_TIMES"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3237,7 +3237,7 @@
     .line 280
     iget-object p2, p0, Lth/screen368g/app/InstallGuide;->a:Lth/screen368g/app/MainActivity;
 
-    const-string v7, "\u0e17\u0e33\u0e02\u0e31\u0e49\u0e19\u0e19\u0e35\u0e49\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49"
+    const-string v7, "K2758_DO_THIS_STEP_NOW"
 
     invoke-static {v7}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3574,7 +3574,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v2, "\u0e02\u0e31\u0e49\u0e19\u0e17\u0e35\u0e48 "
+    const-string v2, "K2759_STEP"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3588,7 +3588,7 @@
 
     move-result-object v1
 
-    const-string v2, " \u0e08\u0e32\u0e01 8"
+    const-string v2, "K2760_OF_8"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3621,7 +3621,7 @@
     if-le p1, v1, :cond_0
 
     .line 301
-    const-string v3, "\u2713 \u0e02\u0e31\u0e49\u0e19\u0e19\u0e35\u0e49\u0e17\u0e33\u0e41\u0e25\u0e49\u0e27"
+    const-string v3, "K2761_THIS_STEP_IS_DONE"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3646,7 +3646,7 @@
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v4, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e16\u0e36\u0e07\u0e02\u0e31\u0e49\u0e19\u0e19\u0e35\u0e49 \u00b7 \u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49\u0e2d\u0e22\u0e39\u0e48\u0e02\u0e31\u0e49\u0e19\u0e17\u0e35\u0e48 "
+    const-string v4, "K2762_NOT_AT_THIS_STEP_YET_YOU_ARE_NOW_AT_STEP"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3671,17 +3671,17 @@
     .line 303
     :cond_2
     :goto_0
-    const-string v3, "\u0e27\u0e34\u0e18\u0e35\u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16"
+    const-string v3, "K2774_HOW_TO_JOIN_THE_BIKE_S_WI_FI"
 
-    const-string v4, "\u0e40\u0e1b\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07\u0e04\u0e48\u0e32 Wi-Fi \u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d"
+    const-string v4, "K2768_OPEN_THE_PHONE_S_WI_FI_SETTINGS"
 
-    const-string v5, "\u0e15\u0e23\u0e27\u0e08\u0e23\u0e16"
+    const-string v5, "K0674_CHECK_BIKE"
 
     const/4 v6, 0x7
 
     const/4 v7, 0x6
 
-    const-string v8, "\u0e44\u0e1b\u0e02\u0e31\u0e49\u0e19\u0e17\u0e35\u0e48 "
+    const-string v8, "K2775_GO_TO_STEP"
 
     const/4 v9, 0x0
 
@@ -3696,13 +3696,13 @@
 
     if-eq p1, v10, :cond_e
 
-    const-string p1, "\u0e23\u0e16 V2"
+    const-string p1, "K2794_V2_BIKE"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
-    const-string v2, "1. \u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08 \u0e23\u0e2d\u0e08\u0e2d\u0e23\u0e16\u0e02\u0e36\u0e49\u0e19\n2. \u0e40\u0e02\u0e49\u0e32\u0e40\u0e21\u0e19\u0e39\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e02\u0e2d\u0e07\u0e23\u0e16 (\u0e17\u0e35\u0e48\u0e40\u0e04\u0e22\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d 1 2 3)\n3. \u0e40\u0e25\u0e37\u0e2d\u0e01\u0e2b\u0e31\u0e27\u0e02\u0e49\u0e2d 4 \"\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e43\u0e2b\u0e21\u0e48\"\n\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07\u0e40\u0e14\u0e35\u0e22\u0e27 \u0e23\u0e16\u0e08\u0e33\u0e44\u0e27\u0e49"
+    const-string v2, "K2795_1_KEY_ON_WAIT_FOR_THE_BIKE_S_SCREEN_2_OP"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3714,13 +3714,13 @@
 
     .line 360
     :pswitch_0
-    const-string p1, "\u0e17\u0e33\u0e44\u0e21\u0e15\u0e49\u0e2d\u0e07\u0e23\u0e2d 30 \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35"
+    const-string p1, "K2790_WHY_WAIT_30_SECONDS"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
-    const-string v0, "\u0e08\u0e2d\u0e23\u0e16\u0e15\u0e49\u0e2d\u0e07\u0e14\u0e31\u0e1a\u0e2a\u0e19\u0e34\u0e17\u0e01\u0e48\u0e2d\u0e19 \u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e43\u0e2b\u0e21\u0e48\u0e08\u0e36\u0e07\u0e40\u0e23\u0e34\u0e48\u0e21\u0e17\u0e33\u0e07\u0e32\u0e19\u0e15\u0e2d\u0e19\u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08\u0e04\u0e23\u0e31\u0e49\u0e07\u0e16\u0e31\u0e14\u0e44\u0e1b\n\u0e40\u0e1b\u0e34\u0e14\u0e40\u0e23\u0e47\u0e27\u0e44\u0e1b = \u0e08\u0e2d\u0e22\u0e31\u0e07\u0e40\u0e1b\u0e47\u0e19\u0e41\u0e1a\u0e1a\u0e40\u0e14\u0e34\u0e21"
+    const-string v0, "K2791_THE_BIKE_S_SCREEN_MUST_BE_FULLY_OFF_FIRS"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3729,13 +3729,13 @@
     invoke-direct {p0, p1, v0}, Lth/screen368g/app/InstallGuide;->card(Ljava/lang/String;Ljava/lang/String;)Landroid/widget/LinearLayout;
 
     .line 361
-    const-string p1, "\u0e17\u0e33\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e19\u0e35\u0e49"
+    const-string p1, "K2792_DO_THIS"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
-    const-string v0, "1. \u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08\u0e23\u0e16\n2. \u0e23\u0e2d 30 \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35 (\u0e41\u0e2d\u0e1b\u0e19\u0e31\u0e1a\u0e43\u0e2b\u0e49 \u0e04\u0e23\u0e1a\u0e41\u0e25\u0e49\u0e27\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e2a\u0e31\u0e48\u0e19)\n3. \u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08"
+    const-string v0, "K2793_1_KEY_OFF_2_WAIT_30_SECONDS_THE_APP_COUN"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3764,13 +3764,13 @@
 
     .line 351
     :cond_3
-    const-string p1, "\u0e01\u0e48\u0e2d\u0e19\u0e01\u0e14\u0e15\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07"
+    const-string p1, "K2783_BEFORE_YOU_INSTALL"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
-    const-string v1, "\u2022 \u0e01\u0e38\u0e0d\u0e41\u0e08\u0e23\u0e16\u0e40\u0e1b\u0e34\u0e14\u0e2d\u0e22\u0e39\u0e48 \u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e22\u0e31\u0e07\u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16 (\u0e2b\u0e25\u0e38\u0e14\u0e41\u0e25\u0e49\u0e27\u0e15\u0e48\u0e2d\u0e43\u0e2b\u0e21\u0e48\u0e41\u0e1a\u0e1a\u0e02\u0e31\u0e49\u0e19\u0e17\u0e35\u0e48 2)\n\u2022 \u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e2d\u0e22\u0e39\u0e48\u0e43\u0e01\u0e25\u0e49\u0e23\u0e16 \u0e40\u0e1b\u0e34\u0e14\u0e08\u0e2d\u0e44\u0e27\u0e49 \u0e44\u0e21\u0e48\u0e2a\u0e25\u0e31\u0e1a\u0e44\u0e1b\u0e41\u0e2d\u0e1b\u0e2d\u0e37\u0e48\u0e19"
+    const-string v1, "K2784_KEY_ON_PHONE_STILL_ON_THE_BIKE_S_WI_FI"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3779,7 +3779,7 @@
     invoke-direct {p0, p1, v1}, Lth/screen368g/app/InstallGuide;->card(Ljava/lang/String;Ljava/lang/String;)Landroid/widget/LinearLayout;
 
     .line 352
-    const-string p1, "\u0e23\u0e30\u0e2b\u0e27\u0e48\u0e32\u0e07\u0e15\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07"
+    const-string p1, "K2785_WHILE_INSTALLING"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3792,7 +3792,7 @@
     if-ne v1, v10, :cond_4
 
     .line 353
-    const-string v1, "\u2022 \u0e43\u0e0a\u0e49\u0e40\u0e27\u0e25\u0e32 1-3 \u0e19\u0e32\u0e17\u0e35\n\u2022 \u0e2b\u0e49\u0e32\u0e21\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08 \u0e2b\u0e49\u0e32\u0e21\u0e15\u0e34\u0e14\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07 \u0e08\u0e19\u0e41\u0e2d\u0e1b\u0e02\u0e36\u0e49\u0e19 \"\u2713 \u0e15\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07\u0e40\u0e2a\u0e23\u0e47\u0e08\u0e41\u0e25\u0e49\u0e27\""
+    const-string v1, "K2786_TAKES_1_3_MINUTES_DO_NOT_KEY_OFF_OR_STA"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3802,7 +3802,7 @@
 
     .line 354
     :cond_4
-    const-string v1, "\u2022 \u0e40\u0e25\u0e37\u0e2d\u0e01\u0e25\u0e32\u0e22\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d 1 \u0e25\u0e32\u0e22 (\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e17\u0e35\u0e2b\u0e25\u0e31\u0e07\u0e44\u0e14\u0e49)\n\u2022 \u0e43\u0e0a\u0e49\u0e40\u0e27\u0e25\u0e32 1-3 \u0e19\u0e32\u0e17\u0e35 (\u0e23\u0e16\u0e17\u0e35\u0e48\u0e22\u0e31\u0e07\u0e40\u0e1b\u0e47\u0e19\u0e42\u0e1b\u0e23\u0e41\u0e01\u0e23\u0e21\u0e02\u0e2d\u0e07\u0e42\u0e23\u0e07\u0e07\u0e32\u0e19 5-10 \u0e19\u0e32\u0e17\u0e35)\n\u2022 \u0e2b\u0e49\u0e32\u0e21\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08 \u0e2b\u0e49\u0e32\u0e21\u0e15\u0e34\u0e14\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07 \u0e08\u0e19\u0e41\u0e2d\u0e1b\u0e02\u0e36\u0e49\u0e19 \"\u2713 \u0e15\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07\u0e40\u0e2a\u0e23\u0e47\u0e08\u0e41\u0e25\u0e49\u0e27\""
+    const-string v1, "K2787_CHOOSE_1_SCREEN_LOOK_YOU_CAN_CHANGE_IT"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3813,13 +3813,13 @@
     invoke-direct {p0, p1, v1}, Lth/screen368g/app/InstallGuide;->card(Ljava/lang/String;Ljava/lang/String;)Landroid/widget/LinearLayout;
 
     .line 355
-    const-string p1, "\u0e16\u0e49\u0e32\u0e2b\u0e25\u0e38\u0e14\u0e01\u0e25\u0e32\u0e07\u0e17\u0e32\u0e07"
+    const-string p1, "K2788_IF_IT_BREAKS_OFF"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
-    const-string v1, "\u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16\u0e43\u0e2b\u0e21\u0e48 \u0e41\u0e25\u0e49\u0e27\u0e01\u0e14 \"\u0e15\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07\" \u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07 \u0e44\u0e21\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e0b\u0e37\u0e49\u0e2d\u0e2b\u0e23\u0e37\u0e2d\u0e14\u0e32\u0e27\u0e19\u0e4c\u0e42\u0e2b\u0e25\u0e14\u0e43\u0e2b\u0e21\u0e48"
+    const-string v1, "K2789_JOIN_THE_BIKE_S_WI_FI_AGAIN_THEN_TAP_INS"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3909,13 +3909,13 @@
 
     .line 346
     :cond_7
-    const-string v1, "\u0e14\u0e32\u0e27\u0e19\u0e4c\u0e42\u0e2b\u0e25\u0e14\u0e0a\u0e38\u0e14\u0e15\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07"
+    const-string v1, "K2781_DOWNLOAD_THE_INSTALL_KIT"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    const-string v2, "\u2022 \u0e40\u0e1b\u0e34\u0e14\u0e40\u0e19\u0e47\u0e15\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e44\u0e27\u0e49 \u0e44\u0e21\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e1b\u0e34\u0e14 Wi-Fi \u0e23\u0e16 (\u0e43\u0e0a\u0e49 Wi-Fi \u0e1a\u0e49\u0e32\u0e19\u0e01\u0e47\u0e44\u0e14\u0e49)\n\u2022 \u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e17\u0e35\u0e48\u0e44\u0e21\u0e48\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d (\u0e41\u0e17\u0e47\u0e1a\u0e40\u0e25\u0e47\u0e15): \u0e2d\u0e2d\u0e01\u0e08\u0e32\u0e01 Wi-Fi \u0e23\u0e16 \u0e44\u0e1b\u0e15\u0e48\u0e2d Wi-Fi \u0e17\u0e35\u0e48\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15\u0e01\u0e48\u0e2d\u0e19 \u0e41\u0e25\u0e49\u0e27\u0e04\u0e48\u0e2d\u0e22\u0e01\u0e25\u0e31\u0e1a\u0e21\u0e32\u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16\u0e43\u0e19\u0e02\u0e31\u0e49\u0e19\u0e17\u0e35\u0e48 6\n\u2022 \u0e02\u0e19\u0e32\u0e14 30-60 MB \u0e43\u0e0a\u0e49\u0e40\u0e27\u0e25\u0e32 1-3 \u0e19\u0e32\u0e17\u0e35\n\u2022 \u0e40\u0e1b\u0e34\u0e14\u0e41\u0e2d\u0e1b\u0e04\u0e49\u0e32\u0e07\u0e44\u0e27\u0e49\u0e08\u0e19\u0e40\u0e2a\u0e23\u0e47\u0e08 \u00b7 \u0e2b\u0e25\u0e38\u0e14\u0e01\u0e25\u0e32\u0e07\u0e17\u0e32\u0e07\u0e01\u0e14 \"\u0e14\u0e32\u0e27\u0e19\u0e4c\u0e42\u0e2b\u0e25\u0e14\" \u0e43\u0e2b\u0e21\u0e48\u0e44\u0e14\u0e49 \u0e44\u0e21\u0e48\u0e40\u0e2a\u0e35\u0e22\u0e40\u0e07\u0e34\u0e19\u0e40\u0e1e\u0e34\u0e48\u0e21\n\u2022 \u0e16\u0e49\u0e32\u0e14\u0e32\u0e27\u0e19\u0e4c\u0e42\u0e2b\u0e25\u0e14\u0e44\u0e21\u0e48\u0e44\u0e1b: \u0e1b\u0e34\u0e14 Wi-Fi \u0e17\u0e35\u0e48\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e0a\u0e31\u0e48\u0e27\u0e04\u0e23\u0e32\u0e27 \u0e41\u0e25\u0e49\u0e27\u0e01\u0e14\u0e43\u0e2b\u0e21\u0e48"
+    const-string v2, "K2864_KEEP_MOBILE_DATA_ON_NO_NEED_TO_LEAVE_TH"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3977,13 +3977,13 @@
 
     .line 331
     :cond_9
-    const-string v1, "\u0e01\u0e48\u0e2d\u0e19\u0e01\u0e14\u0e0b\u0e37\u0e49\u0e2d"
+    const-string v1, "K2776_BEFORE_YOU_BUY"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    const-string v2, "\u2022 \u0e40\u0e1b\u0e34\u0e14\u0e40\u0e19\u0e47\u0e15\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e44\u0e27\u0e49 \u0e44\u0e21\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e1b\u0e34\u0e14 Wi-Fi \u0e23\u0e16\n\u2022 \u0e16\u0e49\u0e32\u0e2b\u0e19\u0e49\u0e32\u0e0b\u0e37\u0e49\u0e2d\u0e02\u0e2d\u0e07 Google Play \u0e44\u0e21\u0e48\u0e02\u0e36\u0e49\u0e19 \u0e2b\u0e23\u0e37\u0e2d\u0e1a\u0e2d\u0e01\u0e27\u0e48\u0e32\u0e44\u0e21\u0e48\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15: \u0e1b\u0e34\u0e14 Wi-Fi \u0e17\u0e35\u0e48\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e0a\u0e31\u0e48\u0e27\u0e04\u0e23\u0e32\u0e27 \u0e41\u0e25\u0e49\u0e27\u0e01\u0e14\u0e43\u0e2b\u0e21\u0e48\n\u2022 \u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e17\u0e35\u0e48\u0e44\u0e21\u0e48\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d (\u0e41\u0e17\u0e47\u0e1a\u0e40\u0e25\u0e47\u0e15): \u0e2d\u0e2d\u0e01\u0e08\u0e32\u0e01 Wi-Fi \u0e23\u0e16 \u0e44\u0e1b\u0e15\u0e48\u0e2d Wi-Fi \u0e17\u0e35\u0e48\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15\u0e01\u0e48\u0e2d\u0e19\n\u2022 \u0e44\u0e21\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e15\u0e23\u0e27\u0e08\u0e23\u0e16\u0e43\u0e2b\u0e21\u0e48 \u0e41\u0e2d\u0e1b\u0e08\u0e33\u0e23\u0e16\u0e04\u0e31\u0e19\u0e19\u0e35\u0e49\u0e44\u0e27\u0e49\u0e41\u0e25\u0e49\u0e27"
+    const-string v2, "K2919_KEEP_MOBILE_DATA_ON_NO_NEED_TO_LEAVE_TH"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3992,13 +3992,13 @@
     invoke-direct {p0, v1, v2}, Lth/screen368g/app/InstallGuide;->card(Ljava/lang/String;Ljava/lang/String;)Landroid/widget/LinearLayout;
 
     .line 332
-    const-string v1, "\u0e01\u0e32\u0e23\u0e0b\u0e37\u0e49\u0e2d"
+    const-string v1, "K2777_BUYING"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    const-string v2, "\u2022 \u0e08\u0e48\u0e32\u0e22\u0e1c\u0e48\u0e32\u0e19 Google Play \u0e23\u0e32\u0e04\u0e32\u0e02\u0e36\u0e49\u0e19\u0e43\u0e19\u0e2b\u0e19\u0e49\u0e32\u0e0b\u0e37\u0e49\u0e2d\n\u2022 \u0e0b\u0e37\u0e49\u0e2d 1 \u0e04\u0e23\u0e31\u0e49\u0e07 = \u0e15\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07\u0e44\u0e14\u0e49 1 \u0e04\u0e31\u0e19 (\u0e04\u0e31\u0e19\u0e17\u0e35\u0e48\u0e15\u0e23\u0e27\u0e08\u0e44\u0e27\u0e49)\n\u2022 \u0e0b\u0e37\u0e49\u0e2d\u0e41\u0e25\u0e49\u0e27\u0e44\u0e21\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e23\u0e2d\u0e43\u0e04\u0e23\u0e2d\u0e19\u0e38\u0e21\u0e31\u0e15\u0e34 \u0e02\u0e36\u0e49\u0e19\u0e1b\u0e38\u0e48\u0e21 \"\u0e14\u0e32\u0e27\u0e19\u0e4c\u0e42\u0e2b\u0e25\u0e14\" \u0e40\u0e25\u0e22\n\u2022 \u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d / \u0e25\u0e07\u0e41\u0e2d\u0e1b\u0e43\u0e2b\u0e21\u0e48: \u0e01\u0e14 \"\u0e01\u0e39\u0e49\u0e04\u0e37\u0e19\u0e17\u0e35\u0e48\u0e0b\u0e37\u0e49\u0e2d\u0e41\u0e25\u0e49\u0e27\" \u0e44\u0e21\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e08\u0e48\u0e32\u0e22\u0e2d\u0e35\u0e01"
+    const-string v2, "K2778_PAID_THROUGH_GOOGLE_PLAY_THE_PRICE_SHOW"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4056,13 +4056,13 @@
     invoke-direct {p0}, Lth/screen368g/app/InstallGuide;->wifiBox()V
 
     .line 318
-    const-string p1, "\u0e41\u0e2d\u0e1b\u0e17\u0e33\u0e2d\u0e30\u0e44\u0e23"
+    const-string p1, "K2769_WHAT_THE_APP_DOES"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
-    const-string v1, "\u2022 \u0e2d\u0e48\u0e32\u0e19\u0e23\u0e38\u0e48\u0e19\u0e02\u0e2d\u0e07\u0e42\u0e1b\u0e23\u0e41\u0e01\u0e23\u0e21\u0e08\u0e2d\u0e43\u0e19\u0e23\u0e16 \u0e14\u0e39\u0e27\u0e48\u0e32\u0e23\u0e2d\u0e07\u0e23\u0e31\u0e1a\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e43\u0e2b\u0e21\u0e48\u0e44\u0e2b\u0e21\n\u2022 \u0e2d\u0e48\u0e32\u0e19\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e40\u0e14\u0e35\u0e22\u0e27 \u0e44\u0e21\u0e48\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e2d\u0e30\u0e44\u0e23\u0e43\u0e19\u0e23\u0e16\n\u2022 \u0e43\u0e0a\u0e49\u0e40\u0e27\u0e25\u0e32\u0e23\u0e32\u0e27 1 \u0e19\u0e32\u0e17\u0e35 \u0e2b\u0e49\u0e32\u0e21\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08\u0e23\u0e30\u0e2b\u0e27\u0e48\u0e32\u0e07\u0e15\u0e23\u0e27\u0e08"
+    const-string v1, "K2770_READS_THE_VERSION_OF_THE_BIKE_S_SCREEN"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4071,13 +4071,13 @@
     invoke-direct {p0, p1, v1}, Lth/screen368g/app/InstallGuide;->card(Ljava/lang/String;Ljava/lang/String;)Landroid/widget/LinearLayout;
 
     .line 319
-    const-string p1, "\u0e1c\u0e25\u0e17\u0e35\u0e48\u0e44\u0e14\u0e49"
+    const-string p1, "K2771_THE_RESULT"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
-    const-string v1, "\u2022 \u0e23\u0e16\u0e23\u0e2d\u0e07\u0e23\u0e31\u0e1a: \u0e02\u0e36\u0e49\u0e19\u0e1b\u0e38\u0e48\u0e21 \"\u0e0b\u0e37\u0e49\u0e2d\"\n\u2022 \u0e23\u0e16\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e23\u0e2d\u0e07\u0e23\u0e31\u0e1a: \u0e44\u0e21\u0e48\u0e02\u0e36\u0e49\u0e19\u0e1b\u0e38\u0e48\u0e21\u0e0b\u0e37\u0e49\u0e2d \u0e44\u0e21\u0e48\u0e40\u0e2a\u0e35\u0e22\u0e40\u0e07\u0e34\u0e19"
+    const-string v1, "K2772_BIKE_SUPPORTED_THE_BUY_BUTTON_SHOWS_BIK"
 
     .line 320
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -4147,7 +4147,7 @@
     if-lt v0, v6, :cond_12
 
     .line 325
-    const-string p1, "\u0e15\u0e23\u0e27\u0e08\u0e23\u0e16\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07 (\u0e23\u0e16\u0e2d\u0e35\u0e01\u0e04\u0e31\u0e19 / \u0e40\u0e23\u0e34\u0e48\u0e21\u0e43\u0e2b\u0e21\u0e48)"
+    const-string p1, "K2849_CHECK_A_BIKE_AGAIN_ANOTHER_BIKE_START_OV"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4197,7 +4197,7 @@
     if-ne v0, v7, :cond_d
 
     .line 313
-    const-string p1, "\u0e15\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07"
+    const-string p1, "K0700_INSTALL"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4230,13 +4230,13 @@
 
     .line 305
     :pswitch_6
-    const-string p1, "\u0e17\u0e35\u0e48\u0e23\u0e16"
+    const-string p1, "K2763_AT_THE_BIKE"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
-    const-string v0, "\u2022 \u0e08\u0e2d\u0e14\u0e1a\u0e19\u0e1e\u0e37\u0e49\u0e19\u0e40\u0e23\u0e35\u0e22\u0e1a \u0e15\u0e31\u0e49\u0e07\u0e02\u0e32\u0e15\u0e31\u0e49\u0e07\u0e43\u0e2b\u0e49\u0e21\u0e31\u0e48\u0e19\u0e04\u0e07\n\u2022 \u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08\u0e43\u0e2b\u0e49\u0e08\u0e2d\u0e23\u0e16\u0e15\u0e34\u0e14 \u0e44\u0e21\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e15\u0e34\u0e14\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07\n\u2022 \u0e2b\u0e49\u0e32\u0e21\u0e17\u0e33\u0e23\u0e30\u0e2b\u0e27\u0e48\u0e32\u0e07\u0e02\u0e35\u0e48"
+    const-string v0, "K2764_PARK_ON_LEVEL_GROUND_STAND_DOWN_FIRMLY"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4245,13 +4245,13 @@
     invoke-direct {p0, p1, v0}, Lth/screen368g/app/InstallGuide;->card(Ljava/lang/String;Ljava/lang/String;)Landroid/widget/LinearLayout;
 
     .line 306
-    const-string p1, "\u0e17\u0e35\u0e48\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d"
+    const-string p1, "K2765_ON_THE_PHONE"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
-    const-string v0, "\u2022 \u0e41\u0e1a\u0e15\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e40\u0e2b\u0e25\u0e37\u0e2d\u0e40\u0e01\u0e34\u0e19 30%\n\u2022 \u0e40\u0e1b\u0e34\u0e14\u0e40\u0e19\u0e47\u0e15\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e44\u0e27\u0e49\u0e15\u0e25\u0e2d\u0e14 (\u0e43\u0e0a\u0e49\u0e15\u0e2d\u0e19\u0e0b\u0e37\u0e49\u0e2d / \u0e2a\u0e48\u0e07\u0e04\u0e33\u0e02\u0e2d \u0e41\u0e25\u0e30\u0e14\u0e32\u0e27\u0e19\u0e4c\u0e42\u0e2b\u0e25\u0e14)\n\u2022 \u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e17\u0e35\u0e48\u0e44\u0e21\u0e48\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d (\u0e41\u0e17\u0e47\u0e1a\u0e40\u0e25\u0e47\u0e15): \u0e02\u0e31\u0e49\u0e19\u0e17\u0e35\u0e48 4-5 \u0e15\u0e49\u0e2d\u0e07\u0e2d\u0e2d\u0e01\u0e08\u0e32\u0e01 Wi-Fi \u0e23\u0e16 \u0e44\u0e1b\u0e15\u0e48\u0e2d Wi-Fi \u0e17\u0e35\u0e48\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15\n\u2022 \u0e2d\u0e22\u0e39\u0e48\u0e43\u0e01\u0e25\u0e49\u0e23\u0e16\u0e15\u0e25\u0e2d\u0e14 \u0e44\u0e21\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e43\u0e0a\u0e49\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e21\u0e37\u0e2d\u0e2d\u0e30\u0e44\u0e23"
+    const-string v0, "K2859_PHONE_BATTERY_ABOVE_30_KEEP_MOBILE_DATA"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4260,7 +4260,7 @@
     invoke-direct {p0, p1, v0}, Lth/screen368g/app/InstallGuide;->card(Ljava/lang/String;Ljava/lang/String;)Landroid/widget/LinearLayout;
 
     .line 307
-    const-string p1, "\u0e15\u0e48\u0e2d\u0e44\u0e1b: \u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16"
+    const-string p1, "K2767_NEXT_JOIN_THE_BIKE_S_WI_FI"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4283,13 +4283,13 @@
 
     if-eq p1, v1, :cond_f
 
-    const-string p1, "\u0e23\u0e16 V1"
+    const-string p1, "K2796_V1_BIKE"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
-    const-string v1, "\u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08\u0e41\u0e25\u0e49\u0e27\u0e25\u0e32\u0e22 \"\u0e21\u0e32\u0e15\u0e23\u0e10\u0e32\u0e19 \u0e1f\u0e49\u0e32\" \u0e02\u0e36\u0e49\u0e19\u0e08\u0e2d\u0e40\u0e2d\u0e07\n\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e25\u0e32\u0e22 / \u0e04\u0e25\u0e31\u0e07\u0e2a\u0e35: \u0e41\u0e17\u0e47\u0e1a \"\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\" \u0e02\u0e2d\u0e07\u0e41\u0e2d\u0e1b"
+    const-string v1, "K3124_TURN_THE_KEY_ON_AND_THE_LOOK_STANDARD_BL"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4299,13 +4299,13 @@
 
     .line 367
     :cond_f
-    const-string p1, "\u0e15\u0e48\u0e2d\u0e08\u0e32\u0e01\u0e19\u0e35\u0e49"
+    const-string p1, "K2798_FROM_NOW_ON"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
-    const-string v1, "\u2022 \u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e25\u0e32\u0e22: \u0e41\u0e17\u0e47\u0e1a \"\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\" \u0e02\u0e2d\u0e07\u0e41\u0e2d\u0e1b\n\u2022 \u0e41\u0e2d\u0e1b\u0e41\u0e08\u0e49\u0e07\u0e40\u0e2d\u0e07\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e21\u0e35\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e23\u0e38\u0e48\u0e19\u0e43\u0e2b\u0e21\u0e48"
+    const-string v1, "K2799_CHANGE_LOOKS_THE_APP_S_SCREEN_TAB_THE_A"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4318,7 +4318,7 @@
     if-ne v0, p1, :cond_10
 
     .line 368
-    const-string p1, "\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e43\u0e2b\u0e21\u0e48\u0e02\u0e36\u0e49\u0e19\u0e41\u0e25\u0e49\u0e27 \u2713 \u0e40\u0e2a\u0e23\u0e47\u0e08"
+    const-string p1, "K2800_THE_NEW_SCREEN_IS_UP_DONE"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4336,7 +4336,7 @@
     if-ne v0, v6, :cond_11
 
     .line 369
-    const-string p1, "\u0e44\u0e1b\u0e02\u0e31\u0e49\u0e19\u0e17\u0e35\u0e48 7"
+    const-string p1, "K2801_GO_TO_STEP_7"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4382,7 +4382,7 @@
     if-lt v0, v6, :cond_12
 
     .line 371
-    const-string p1, "\u0e08\u0e2d\u0e22\u0e31\u0e07\u0e40\u0e1b\u0e47\u0e19\u0e41\u0e1a\u0e1a\u0e40\u0e14\u0e34\u0e21? \u0e14\u0e39\u0e27\u0e34\u0e18\u0e35\u0e41\u0e01\u0e49"
+    const-string p1, "K2802_SCREEN_STILL_THE_OLD_ONE_SEE_THE_FIX"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4397,7 +4397,7 @@
     .line 373
     :cond_12
     :goto_5
-    const-string p1, "\u0e01\u0e25\u0e31\u0e1a\u0e44\u0e1b\u0e23\u0e32\u0e22\u0e01\u0e32\u0e23\u0e02\u0e31\u0e49\u0e19\u0e15\u0e2d\u0e19"
+    const-string p1, "K2803_BACK_TO_THE_LIST_OF_STEPS"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4439,7 +4439,7 @@
 
     if-ne p1, v0, :cond_0
 
-    const-string p1, "\u0e25\u0e32\u0e22 \"\u0e21\u0e32\u0e15\u0e23\u0e10\u0e32\u0e19 \u0e1f\u0e49\u0e32\" \u0e02\u0e36\u0e49\u0e19\u0e40\u0e2d\u0e07 \u00b7 \u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e25\u0e32\u0e22\u0e44\u0e14\u0e49\u0e43\u0e19\u0e41\u0e2d\u0e1b"
+    const-string p1, "K2746_THE_LOOK_STANDARD_BLUE_COMES_UP_BY_ITSEL"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4449,7 +4449,7 @@
 
     .line 225
     :pswitch_0
-    const-string p1, "\u0e41\u0e2d\u0e1b\u0e19\u0e31\u0e1a\u0e16\u0e2d\u0e22\u0e2b\u0e25\u0e31\u0e07\u0e43\u0e2b\u0e49 \u00b7 \u0e40\u0e1b\u0e34\u0e14\u0e40\u0e23\u0e47\u0e27\u0e44\u0e1b \u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e43\u0e2b\u0e21\u0e48\u0e08\u0e30\u0e44\u0e21\u0e48\u0e02\u0e36\u0e49\u0e19"
+    const-string p1, "K2745_THE_APP_COUNTS_DOWN_FOR_YOU_KEYING_ON_TO"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4459,7 +4459,7 @@
 
     .line 224
     :pswitch_1
-    const-string p1, "\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16\u0e2d\u0e22\u0e39\u0e48 \u00b7 1-3 \u0e19\u0e32\u0e17\u0e35 \u00b7 \u0e2b\u0e49\u0e32\u0e21\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08"
+    const-string p1, "K2744_PHONE_ON_THE_BIKE_S_WI_FI_1_3_MINUTES_DO"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4469,7 +4469,7 @@
 
     .line 223
     :pswitch_2
-    const-string p1, "\u0e43\u0e0a\u0e49\u0e40\u0e19\u0e47\u0e15 30-60 MB \u00b7 \u0e40\u0e19\u0e47\u0e15\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d \u0e2b\u0e23\u0e37\u0e2d Wi-Fi \u0e17\u0e35\u0e48\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15"
+    const-string p1, "K2857_USES_30_60_MB_MOBILE_DATA_OR_A_WI_FI_WIT"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4479,7 +4479,7 @@
 
     .line 222
     :pswitch_3
-    const-string p1, "\u0e0b\u0e37\u0e49\u0e2d\u0e1c\u0e48\u0e32\u0e19 Google Play \u00b7 \u0e0b\u0e37\u0e49\u0e2d 1 \u0e04\u0e23\u0e31\u0e49\u0e07 = \u0e15\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07\u0e44\u0e14\u0e49 1 \u0e04\u0e31\u0e19"
+    const-string p1, "K2741_BOUGHT_ON_GOOGLE_PLAY_1_PURCHASE_1_BIKE"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4489,7 +4489,7 @@
 
     .line 221
     :pswitch_4
-    const-string p1, "\u0e15\u0e23\u0e27\u0e08\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e40\u0e14\u0e35\u0e22\u0e27 \u0e44\u0e21\u0e48\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e2d\u0e30\u0e44\u0e23\u0e43\u0e19\u0e23\u0e16 \u00b7 \u0e23\u0e32\u0e27 1 \u0e19\u0e32\u0e17\u0e35"
+    const-string p1, "K2740_A_CHECK_ONLY_NOTHING_IN_THE_BIKE_CHANGES"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4499,7 +4499,7 @@
 
     .line 220
     :pswitch_5
-    const-string p1, "\u0e17\u0e35\u0e48\u0e08\u0e2d\u0e23\u0e16: \u0e15\u0e31\u0e49\u0e07\u0e04\u0e48\u0e32 \u203a \u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25 \u00b7 \u0e17\u0e35\u0e48\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d: \u0e40\u0e25\u0e37\u0e2d\u0e01 Wi-Fi ZT_... \u0e23\u0e2b\u0e31\u0e2a 12345678"
+    const-string p1, "K2739_ON_THE_BIKE_SETTINGS_INFO_ON_THE_PHONE_P"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4509,7 +4509,7 @@
 
     .line 219
     :pswitch_6
-    const-string p1, "\u0e44\u0e21\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e15\u0e34\u0e14\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07 \u00b7 \u0e08\u0e2d\u0e14\u0e43\u0e2b\u0e49\u0e40\u0e23\u0e35\u0e22\u0e1a\u0e23\u0e49\u0e2d\u0e22 \u0e2b\u0e49\u0e32\u0e21\u0e17\u0e33\u0e15\u0e2d\u0e19\u0e02\u0e35\u0e48"
+    const-string p1, "K2738_NO_NEED_TO_START_THE_ENGINE_PARK_PROPERL"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4527,7 +4527,7 @@
 
     if-ne p1, v0, :cond_1
 
-    const-string p1, "\u0e40\u0e21\u0e19\u0e39\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e02\u0e2d\u0e07\u0e23\u0e16 \u00b7 \u0e40\u0e25\u0e37\u0e2d\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07\u0e40\u0e14\u0e35\u0e22\u0e27 \u0e23\u0e16\u0e08\u0e33\u0e44\u0e27\u0e49"
+    const-string p1, "K2747_THE_BIKE_S_OWN_SCREEN_MENU_CHOOSE_ONCE_T"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4537,7 +4537,7 @@
 
     .line 228
     :cond_1
-    const-string p1, "\u0e23\u0e16 V2: \u0e40\u0e25\u0e37\u0e2d\u0e01\u0e2b\u0e31\u0e27\u0e02\u0e49\u0e2d 4 \"\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e43\u0e2b\u0e21\u0e48\" \u00b7 \u0e23\u0e16 V1: \u0e25\u0e32\u0e22\u0e02\u0e36\u0e49\u0e19\u0e08\u0e2d\u0e40\u0e2d\u0e07"
+    const-string p1, "K2748_V2_BIKE_CHOOSE_ITEM_4_NEW_SCREEN_V1_BIKE"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4573,7 +4573,7 @@
 
     if-ne p1, v0, :cond_0
 
-    const-string p1, "\u0e25\u0e32\u0e22\u0e02\u0e36\u0e49\u0e19\u0e08\u0e2d\u0e23\u0e16\u0e40\u0e2d\u0e07"
+    const-string p1, "K2736_THE_LOOK_COMES_UP_ON_THE_BIKE_BY_ITSELF"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4583,7 +4583,7 @@
 
     .line 212
     :pswitch_0
-    const-string p1, "\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08 \u0e23\u0e2d 30 \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35 \u0e41\u0e25\u0e49\u0e27\u0e40\u0e1b\u0e34\u0e14\u0e43\u0e2b\u0e21\u0e48"
+    const-string p1, "K2735_KEY_OFF_WAIT_30_SECONDS_THEN_KEY_ON_AGAI"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4593,7 +4593,7 @@
 
     .line 211
     :pswitch_1
-    const-string p1, "\u0e01\u0e14 \"\u0e15\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07\""
+    const-string p1, "K2734_TAP_INSTALL"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4603,7 +4603,7 @@
 
     .line 210
     :pswitch_2
-    const-string p1, "\u0e01\u0e14 \"\u0e14\u0e32\u0e27\u0e19\u0e4c\u0e42\u0e2b\u0e25\u0e14\""
+    const-string p1, "K2733_TAP_DOWNLOAD"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4613,7 +4613,7 @@
 
     .line 209
     :pswitch_3
-    const-string p1, "\u0e01\u0e14 \"\u0e0b\u0e37\u0e49\u0e2d\""
+    const-string p1, "K2731_TAP_BUY"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4623,7 +4623,7 @@
 
     .line 208
     :pswitch_4
-    const-string p1, "\u0e01\u0e14 \"\u0e15\u0e23\u0e27\u0e08\u0e23\u0e16\""
+    const-string p1, "K2730_TAP_CHECK_BIKE"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4633,7 +4633,7 @@
 
     .line 207
     :pswitch_5
-    const-string p1, "\u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16"
+    const-string p1, "K2729_JOIN_THE_BIKE_S_WI_FI"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4643,7 +4643,7 @@
 
     .line 206
     :pswitch_6
-    const-string p1, "\u0e08\u0e2d\u0e14\u0e23\u0e16 \u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08"
+    const-string p1, "K2728_PARK_THE_BIKE_KEY_ON"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4661,7 +4661,7 @@
 
     if-ne p1, v0, :cond_1
 
-    const-string p1, "\u0e17\u0e35\u0e48\u0e08\u0e2d\u0e23\u0e16 \u0e40\u0e25\u0e37\u0e2d\u0e01\u0e2b\u0e31\u0e27\u0e02\u0e49\u0e2d 4 \"\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e43\u0e2b\u0e21\u0e48\""
+    const-string p1, "K2716_ON_THE_BIKE_SCREEN_CHOOSE_ITEM_4_NEW_SCR"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4670,7 +4670,7 @@
     return-object p1
 
     :cond_1
-    const-string p1, "\u0e14\u0e39\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e43\u0e2b\u0e21\u0e48\u0e17\u0e35\u0e48\u0e08\u0e2d\u0e23\u0e16"
+    const-string p1, "K2737_SEE_THE_NEW_SCREEN_ON_THE_BIKE"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4705,7 +4705,7 @@
     if-ne v0, v1, :cond_0
 
     .line 397
-    const-string v0, "\u0e25\u0e32\u0e22 \"\u0e21\u0e32\u0e15\u0e23\u0e10\u0e32\u0e19 \u0e1f\u0e49\u0e32\" \u0e02\u0e36\u0e49\u0e19\u0e08\u0e2d\u0e23\u0e16\u0e40\u0e2d\u0e07"
+    const-string v0, "K2717_THE_LOOK_STANDARD_BLUE_COMES_UP_ON_THE_B"
 
     :goto_0
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -4719,13 +4719,13 @@
 
     if-ne v0, v1, :cond_1
 
-    const-string v0, "\u0e17\u0e35\u0e48\u0e08\u0e2d\u0e23\u0e16 \u0e40\u0e25\u0e37\u0e2d\u0e01\u0e2b\u0e31\u0e27\u0e02\u0e49\u0e2d 4 \"\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e43\u0e2b\u0e21\u0e48\""
+    const-string v0, "K2716_ON_THE_BIKE_SCREEN_CHOOSE_ITEM_4_NEW_SCR"
 
     goto :goto_0
 
     .line 398
     :cond_1
-    const-string v0, "\u0e23\u0e16 V2: \u0e17\u0e35\u0e48\u0e08\u0e2d\u0e23\u0e16 \u0e40\u0e25\u0e37\u0e2d\u0e01\u0e2b\u0e31\u0e27\u0e02\u0e49\u0e2d 4 \"\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e43\u0e2b\u0e21\u0e48\"\n\u0e23\u0e16 V1: \u0e25\u0e32\u0e22\u0e02\u0e36\u0e49\u0e19\u0e08\u0e2d\u0e40\u0e2d\u0e07"
+    const-string v0, "K2810_V2_BIKE_ON_THE_BIKE_SCREEN_CHOOSE_ITEM_4"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4735,7 +4735,7 @@
     :goto_1
     iget-object v1, p0, Lth/screen368g/app/InstallGuide;->a:Lth/screen368g/app/MainActivity;
 
-    const-string v2, "\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08 \u0e23\u0e2d 30 \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35"
+    const-string v2, "K2811_KEY_OFF_WAIT_30_SECONDS"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4775,7 +4775,7 @@
 
     if-eqz v0, :cond_0
 
-    const-string v0, "\u2713 \u0e41\u0e2d\u0e1b\u0e40\u0e2b\u0e47\u0e19\u0e23\u0e16\u0e41\u0e25\u0e49\u0e27 (\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16\u0e2d\u0e22\u0e39\u0e48)"
+    const-string v0, "K2726_THE_APP_SEES_THE_BIKE_THE_PHONE_IS_ON_T"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4789,7 +4789,7 @@
 
     .line 186
     :cond_0
-    const-string v0, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e40\u0e2b\u0e47\u0e19 Wi-Fi \u0e23\u0e16 \u00b7 \u0e15\u0e48\u0e2d\u0e41\u0e25\u0e49\u0e27\u0e2b\u0e19\u0e49\u0e32\u0e19\u0e35\u0e49\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e40\u0e1b\u0e47\u0e19\u0e2a\u0e35\u0e40\u0e02\u0e35\u0e22\u0e27\u0e40\u0e2d\u0e07"
+    const-string v0, "K2727_THE_BIKE_S_WI_FI_IS_NOT_SEEN_YET_ONCE_JO"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4806,13 +4806,13 @@
     .locals 2
 
     .line 377
-    const-string v0, "\u0e17\u0e35\u0e48\u0e08\u0e2d\u0e23\u0e16"
+    const-string v0, "K2804_ON_THE_BIKE_S_SCREEN"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    const-string v1, "1. \u0e40\u0e02\u0e49\u0e32 \u0e15\u0e31\u0e49\u0e07\u0e04\u0e48\u0e32 \u203a \u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\n2. \u0e40\u0e1b\u0e34\u0e14\u0e2b\u0e19\u0e49\u0e32\u0e17\u0e35\u0e48\u0e21\u0e35 QR \u0e02\u0e2d\u0e07\u0e41\u0e2d\u0e1b\u0e17\u0e32\u0e07\u0e01\u0e32\u0e23 = Wi-Fi \u0e23\u0e16\u0e40\u0e1b\u0e34\u0e14\u0e41\u0e25\u0e49\u0e27\n\u0e2d\u0e2d\u0e01\u0e08\u0e32\u0e01\u0e2b\u0e19\u0e49\u0e32\u0e19\u0e31\u0e49\u0e19\u0e44\u0e14\u0e49 Wi-Fi \u0e22\u0e31\u0e07\u0e40\u0e1b\u0e34\u0e14\u0e2d\u0e22\u0e39\u0e48\u0e08\u0e19\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08"
+    const-string v1, "K2805_1_GO_TO_SETTINGS_INFO_2_OPEN_THE_PAGE_WI"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4821,13 +4821,13 @@
     invoke-direct {p0, v0, v1}, Lth/screen368g/app/InstallGuide;->card(Ljava/lang/String;Ljava/lang/String;)Landroid/widget/LinearLayout;
 
     .line 378
-    const-string v0, "\u0e17\u0e35\u0e48\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d"
+    const-string v0, "K2765_ON_THE_PHONE"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    const-string v1, "1. \u0e40\u0e1b\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07\u0e04\u0e48\u0e32 Wi-Fi \u0e02\u0e2d\u0e07\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\n2. \u0e40\u0e25\u0e37\u0e2d\u0e01\u0e0a\u0e37\u0e48\u0e2d\u0e17\u0e35\u0e48\u0e02\u0e36\u0e49\u0e19\u0e15\u0e49\u0e19\u0e14\u0e49\u0e27\u0e22 ZT_ (\u0e0a\u0e37\u0e48\u0e2d Wi-Fi \u0e02\u0e2d\u0e07\u0e23\u0e16\u0e04\u0e31\u0e19\u0e19\u0e35\u0e49)\n3. \u0e43\u0e2a\u0e48\u0e23\u0e2b\u0e31\u0e2a\u0e1c\u0e48\u0e32\u0e19 12345678 (\u0e23\u0e2b\u0e31\u0e2a\u0e40\u0e14\u0e34\u0e21\u0e02\u0e2d\u0e07\u0e23\u0e16)\n4. \u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e16\u0e32\u0e21\u0e27\u0e48\u0e32 \"Wi-Fi \u0e19\u0e35\u0e49\u0e44\u0e21\u0e48\u0e21\u0e35\u0e2d\u0e34\u0e19\u0e40\u0e17\u0e2d\u0e23\u0e4c\u0e40\u0e19\u0e47\u0e15\" \u0e43\u0e2b\u0e49\u0e40\u0e25\u0e37\u0e2d\u0e01 \"\u0e43\u0e0a\u0e49\u0e15\u0e48\u0e2d\" / \"\u0e40\u0e0a\u0e37\u0e48\u0e2d\u0e21\u0e15\u0e48\u0e2d\u0e15\u0e48\u0e2d\u0e44\u0e1b\"\n\u0e40\u0e1b\u0e34\u0e14\u0e40\u0e19\u0e47\u0e15\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e44\u0e27\u0e49\u0e44\u0e14\u0e49\u0e40\u0e25\u0e22 \u0e44\u0e21\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e1b\u0e34\u0e14"
+    const-string v1, "K2806_1_OPEN_THE_PHONE_S_WI_FI_SETTINGS_2_PICK"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4836,13 +4836,13 @@
     invoke-direct {p0, v0, v1}, Lth/screen368g/app/InstallGuide;->card(Ljava/lang/String;Ljava/lang/String;)Landroid/widget/LinearLayout;
 
     .line 379
-    const-string v0, "\u0e44\u0e21\u0e48\u0e40\u0e08\u0e2d Wi-Fi ZT_...?"
+    const-string v0, "K2807_NO_WI_FI_ZT_FOUND"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    const-string v1, "\u2022 \u0e17\u0e35\u0e48\u0e08\u0e2d\u0e23\u0e16\u0e15\u0e49\u0e2d\u0e07\u0e40\u0e02\u0e49\u0e32\u0e2b\u0e19\u0e49\u0e32 \u0e15\u0e31\u0e49\u0e07\u0e04\u0e48\u0e32 \u203a \u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25 \u0e01\u0e48\u0e2d\u0e19 Wi-Fi \u0e23\u0e16\u0e08\u0e36\u0e07\u0e40\u0e1b\u0e34\u0e14\n\u2022 \u0e1b\u0e34\u0e14\u0e41\u0e2d\u0e1b\u0e17\u0e32\u0e07\u0e01\u0e32\u0e23\u0e02\u0e2d\u0e07\u0e23\u0e16\u0e17\u0e35\u0e48\u0e40\u0e1b\u0e34\u0e14\u0e04\u0e49\u0e32\u0e07\u0e2d\u0e22\u0e39\u0e48 (\u0e23\u0e16\u0e23\u0e31\u0e1a\u0e44\u0e14\u0e49\u0e17\u0e35\u0e25\u0e30\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07)\n\u2022 \u0e1b\u0e34\u0e14-\u0e40\u0e1b\u0e34\u0e14 Wi-Fi \u0e17\u0e35\u0e48\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d 1 \u0e04\u0e23\u0e31\u0e49\u0e07 \u0e41\u0e25\u0e49\u0e27\u0e25\u0e2d\u0e07\u0e43\u0e2b\u0e21\u0e48"
+    const-string v1, "K2808_ON_THE_BIKE_OPEN_SETTINGS_INFO_FIRST_ON"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4876,7 +4876,7 @@
     :catch_0
     iget-object v0, p0, Lth/screen368g/app/InstallGuide;->a:Lth/screen368g/app/MainActivity;
 
-    const-string v1, "\u0e40\u0e1b\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07\u0e04\u0e48\u0e32 Wi-Fi \u0e08\u0e32\u0e01\u0e41\u0e2d\u0e1b\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49 \u00b7 \u0e40\u0e1b\u0e34\u0e14\u0e40\u0e2d\u0e07\u0e17\u0e35\u0e48 \u0e15\u0e31\u0e49\u0e07\u0e04\u0e48\u0e32 > Wi-Fi \u0e02\u0e2d\u0e07\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d"
+    const-string v1, "K2809_COULD_NOT_OPEN_THE_WI_FI_SETTINGS_FROM_T"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

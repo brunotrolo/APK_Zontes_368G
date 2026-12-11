@@ -66,37 +66,37 @@
 
     aput-object v1, v0, v2
 
-    const-string v1, "\u0e15\u0e32\u0e1e\u0e0d\u0e32\u0e19\u0e32\u0e04"
+    const-string v1, "K2048_NAGA_EYES"
 
     const/4 v3, 0x1
 
     aput-object v1, v0, v3
 
-    const-string v1, "\u0e15\u0e32\u0e40\u0e2b\u0e22\u0e35\u0e48\u0e22\u0e27"
+    const-string v1, "K2049_HAWK_EYES"
 
     const/4 v4, 0x2
 
     aput-object v1, v0, v4
 
-    const-string v1, "\u0e15\u0e32\u0e19\u0e01\u0e2e\u0e39\u0e01"
+    const-string v1, "K2536_OWL_EYES"
 
     const/4 v5, 0x3
 
     aput-object v1, v0, v5
 
-    const-string v1, "\u0e15\u0e32\u0e40\u0e2a\u0e37\u0e2d"
+    const-string v1, "K2537_TIGER_EYES"
 
     const/4 v6, 0x4
 
     aput-object v1, v0, v6
 
-    const-string v1, "\u0e15\u0e32\u0e41\u0e21\u0e27"
+    const-string v1, "K2538_CAT_EYES"
 
     const/4 v7, 0x5
 
     aput-object v1, v0, v7
 
-    const-string v1, "\u0e15\u0e32\u0e2b\u0e38\u0e48\u0e19\u0e22\u0e19\u0e15\u0e4c"
+    const-string v1, "K2539_ROBOT_EYES"
 
     const/4 v8, 0x6
 
@@ -104,13 +104,13 @@
 
     const/4 v1, 0x7
 
-    const-string v9, "\u0e15\u0e32\u0e01\u0e32\u0e23\u0e4c\u0e15\u0e39\u0e19"
+    const-string v9, "K2540_CARTOON_EYES"
 
     aput-object v9, v0, v1
 
     const/16 v1, 0x8
 
-    const-string v9, "\u0e41\u0e21\u0e27\u0e15\u0e32\u0e41\u0e1b\u0e4b\u0e27"
+    const-string v9, "K2541_BIG_EYED_CAT"
 
     aput-object v9, v0, v1
 
@@ -119,27 +119,27 @@
     .line 24
     new-array v0, v8, [Ljava/lang/String;
 
-    const-string v1, "\u0e2a\u0e49\u0e21"
+    const-string v1, "K2542_ORANGE"
 
     aput-object v1, v0, v2
 
-    const-string v1, "\u0e40\u0e17\u0e32"
+    const-string v1, "K2543_GREY"
 
     aput-object v1, v0, v3
 
-    const-string v1, "\u0e02\u0e32\u0e27"
+    const-string v1, "K2544_WHITE"
 
     aput-object v1, v0, v4
 
-    const-string v1, "\u0e14\u0e33"
+    const-string v1, "K2545_BLACK"
 
     aput-object v1, v0, v5
 
-    const-string v1, "\u0e27\u0e34\u0e40\u0e0a\u0e35\u0e22\u0e23\u0e21\u0e32\u0e28"
+    const-string v1, "K2546_SIAMESE"
 
     aput-object v1, v0, v6
 
-    const-string v1, "\u0e2a\u0e32\u0e21\u0e2a\u0e35"
+    const-string v1, "K2547_CALICO"
 
     aput-object v1, v0, v7
 

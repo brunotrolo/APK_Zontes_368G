@@ -329,12 +329,12 @@
 
     if-eqz v1, :cond_1
 
-    const-string v1, "\u0e22\u0e31\u0e07\u0e40\u0e1b\u0e34\u0e14\u0e2b\u0e19\u0e49\u0e32\u0e1b\u0e38\u0e48\u0e21\u0e23\u0e16\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\n\u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08\u0e23\u0e16 \u0e41\u0e25\u0e49\u0e27\u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16 (ZT_...) \u0e08\u0e32\u0e01\u0e15\u0e31\u0e49\u0e07\u0e04\u0e48\u0e32\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\n\n\u0e41\u0e15\u0e30\u0e17\u0e35\u0e48\u0e19\u0e35\u0e48\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e25\u0e2d\u0e07\u0e43\u0e2b\u0e21\u0e48"
+    const-string v1, "K3102_THE_BUTTONS_PAGE_CANNOT_BE_OPENED_YET_KE"
 
     goto :goto_0
 
     :cond_1
-    const-string v1, "\u0e22\u0e31\u0e07\u0e40\u0e1b\u0e34\u0e14\u0e2b\u0e19\u0e49\u0e32\u0e41\u0e15\u0e48\u0e07\u0e23\u0e39\u0e1b\u0e02\u0e2d\u0e07\u0e23\u0e16\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\n\u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08\u0e23\u0e16 \u0e41\u0e25\u0e49\u0e27\u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16 (ZT_...) \u0e08\u0e32\u0e01\u0e15\u0e31\u0e49\u0e07\u0e04\u0e48\u0e32\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\n\n\u0e41\u0e15\u0e30\u0e17\u0e35\u0e48\u0e19\u0e35\u0e48\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e25\u0e2d\u0e07\u0e43\u0e2b\u0e21\u0e48"
+    const-string v1, "K2934_THE_BIKE_S_PHOTO_PAGE_CANNOT_BE_OPENED_Y"
 
     :goto_0
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -437,12 +437,12 @@
 
     if-eqz v3, :cond_3
 
-    const-string v3, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e40\u0e1b\u0e34\u0e14\u0e2b\u0e19\u0e49\u0e32\u0e1b\u0e38\u0e48\u0e21\u0e23\u0e16\u0e08\u0e32\u0e01\u0e23\u0e16..."
+    const-string v3, "K3101_OPENING_THE_BUTTONS_PAGE_FROM_THE_BIKE"
 
     goto :goto_0
 
     :cond_3
-    const-string v3, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e40\u0e1b\u0e34\u0e14\u0e2b\u0e19\u0e49\u0e32\u0e41\u0e15\u0e48\u0e07\u0e23\u0e39\u0e1b\u0e08\u0e32\u0e01\u0e23\u0e16..."
+    const-string v3, "K2935_OPENING_THE_PHOTO_PAGE_FROM_THE_BIKE"
 
     :goto_0
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -661,7 +661,7 @@
     invoke-direct {v2, p0}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
     .line 63
-    const-string v4, "\u2039 \u0e01\u0e25\u0e31\u0e1a"
+    const-string v4, "K1582_BACK"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -729,12 +729,12 @@
 
     if-eqz v3, :cond_1
 
-    const-string v3, "\u0e1b\u0e38\u0e48\u0e21\u0e23\u0e16 (\u0e23\u0e16 V1)"
+    const-string v3, "K3100_BIKE_BUTTONS_V1_BIKE"
 
     goto :goto_1
 
     :cond_1
-    const-string v3, "\u0e23\u0e39\u0e1b\u0e02\u0e2d\u0e07\u0e09\u0e31\u0e19 (\u0e23\u0e16 V1)"
+    const-string v3, "K2933_MY_PHOTO_V1_BIKE"
 
     :goto_1
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -853,12 +853,12 @@
 
     if-eqz v2, :cond_2
 
-    const-string v2, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e40\u0e1b\u0e34\u0e14\u0e2b\u0e19\u0e49\u0e32\u0e1b\u0e38\u0e48\u0e21\u0e23\u0e16\u0e08\u0e32\u0e01\u0e23\u0e16..."
+    const-string v2, "K3101_OPENING_THE_BUTTONS_PAGE_FROM_THE_BIKE"
 
     goto :goto_2
 
     :cond_2
-    const-string v2, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e40\u0e1b\u0e34\u0e14\u0e2b\u0e19\u0e49\u0e32\u0e41\u0e15\u0e48\u0e07\u0e23\u0e39\u0e1b\u0e08\u0e32\u0e01\u0e23\u0e16..."
+    const-string v2, "K2935_OPENING_THE_PHOTO_PAGE_FROM_THE_BIKE"
 
     :goto_2
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;

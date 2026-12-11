@@ -81,7 +81,7 @@
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v6, "\u0e15\u0e48\u0e2d\u0e23\u0e16\u0e40\u0e2d\u0e07 \u00b7 \u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e02\u0e36\u0e49\u0e19\u0e08\u0e2d \u0e43\u0e19 "
+    const-string v6, "K1624_CONNECTED_BY_ITSELF_MAP_ON_THE_SCREEN_IN"
 
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -105,7 +105,7 @@
 
     move-result-object v0
 
-    const-string v1, " \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35"
+    const-string v1, "K0163_SECONDS"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -321,7 +321,7 @@
 
     invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v9, "\u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16\u0e40\u0e2d\u0e07 \u0e43\u0e19 "
+    const-string v9, "K1627_JOINED_THE_BIKE_WI_FI_BY_ITSELF_IN"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -345,7 +345,7 @@
 
     move-result-object v8
 
-    const-string v9, " \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35 \u00b7 \u0e23\u0e2d\u0e41\u0e15\u0e30\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e1b\u0e34\u0e14\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48"
+    const-string v9, "K1628_S_WAITING_FOR_A_TAP_TO_START_THE_MAP"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -419,7 +419,7 @@
 
     iget-object v0, p0, Lth/screen368g/app/LinkService$1;->this$0:Lth/screen368g/app/LinkService;
 
-    const-string v1, "\u0e44\u0e21\u0e48\u0e1e\u0e1a Wi-Fi \u0e23\u0e16 (\u0e0a\u0e38\u0e14\u0e08\u0e2d\u0e40\u0e1b\u0e34\u0e14 \"Wi-Fi \u0e23\u0e16\u0e40\u0e1b\u0e34\u0e14\u0e40\u0e2d\u0e07\u0e15\u0e2d\u0e19\u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08\" \u0e2b\u0e23\u0e37\u0e2d\u0e22\u0e31\u0e07)"
+    const-string v1, "K1629_BIKE_WI_FI_NOT_FOUND_IS_BIKE_WI_FI_ON_AT"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

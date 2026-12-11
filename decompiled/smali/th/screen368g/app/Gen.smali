@@ -186,7 +186,7 @@
     if-ne p0, v0, :cond_0
 
     .line 49
-    const-string p0, "\u0e23\u0e16 V1 (\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e40\u0e2d\u0e07)"
+    const-string p0, "K2990_V1_BIKE_YOUR_CHOICE"
 
     return-object p0
 
@@ -195,19 +195,19 @@
 
     if-ne p0, v1, :cond_1
 
-    const-string p0, "\u0e23\u0e16 V2 (\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e40\u0e2d\u0e07)"
+    const-string p0, "K2991_V2_BIKE_YOUR_CHOICE"
 
     return-object p0
 
     :cond_1
     if-ne p1, v0, :cond_2
 
-    const-string p0, "\u0e2d\u0e31\u0e15\u0e42\u0e19\u0e21\u0e31\u0e15\u0e34 \u00b7 \u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49: \u0e23\u0e16 V1"
+    const-string p0, "K2992_AUTOMATIC_NOW_V1_BIKE"
 
     return-object p0
 
     :cond_2
-    const-string p0, "\u0e2d\u0e31\u0e15\u0e42\u0e19\u0e21\u0e31\u0e15\u0e34 \u00b7 \u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49: \u0e23\u0e16 V2"
+    const-string p0, "K2993_AUTOMATIC_NOW_V2_BIKE"
 
     return-object p0
 .end method

@@ -618,7 +618,7 @@
     :catch_1
     new-instance p1, Ljava/io/IOException;
 
-    const-string p2, "\u0e2b\u0e32\u0e40\u0e0b\u0e34\u0e23\u0e4c\u0e1f\u0e40\u0e27\u0e2d\u0e23\u0e4c\u0e44\u0e21\u0e48\u0e40\u0e08\u0e2d - \u0e40\u0e1b\u0e34\u0e14\u0e40\u0e19\u0e47\u0e15\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d \u0e41\u0e25\u0e30 \u0e15\u0e31\u0e49\u0e07\u0e04\u0e48\u0e32 > \u0e41\u0e2d\u0e1b > 368G \u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d > \u0e01\u0e32\u0e23\u0e43\u0e0a\u0e49\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25: \u0e40\u0e1b\u0e34\u0e14 \"\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\""
+    const-string p2, "K1230_SERVER_NOT_FOUND_TURN_ON_MOBILE_DATA_AND"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -789,7 +789,7 @@
 
     invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    const-string p2, "\u0e01\u0e23\u0e30\u0e14\u0e32\u0e19\u0e01\u0e25\u0e32\u0e07\u0e15\u0e2d\u0e1a\u0e44\u0e21\u0e48\u0e16\u0e39\u0e01\u0e15\u0e49\u0e2d\u0e07 (Deploy \u0e40\u0e1b\u0e47\u0e19 Web app \u0e43\u0e2b\u0e49 Anyone \u0e2b\u0e23\u0e37\u0e2d\u0e22\u0e31\u0e07)"
+    const-string p2, "K0406_THE_HUB_GAVE_AN_INVALID_RESPONSE_IS_IT_D"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -880,7 +880,7 @@
 
     move-result-object p2
 
-    const-string p3, " [\u0e17\u0e32\u0e07 "
+    const-string p3, "K0040_VIA"
 
     invoke-static {p3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -916,7 +916,7 @@
     :cond_3
     new-instance p0, Ljava/io/IOException;
 
-    const-string p1, "\u0e44\u0e21\u0e48\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15"
+    const-string p1, "K2918_NO_INTERNET"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -930,7 +930,7 @@
     :cond_4
     new-instance p0, Ljava/io/IOException;
 
-    const-string p1, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e15\u0e31\u0e49\u0e07\u0e01\u0e23\u0e30\u0e14\u0e32\u0e19\u0e01\u0e25\u0e32\u0e07"
+    const-string p1, "K0960_HUB_NOT_SET_UP_YET"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1211,7 +1211,7 @@
     invoke-virtual {v2}, Ljava/net/HttpURLConnection;->disconnect()V
 
     .line 138
-    const-string v0, "\u0e01\u0e23\u0e30\u0e14\u0e32\u0e19\u0e01\u0e25\u0e32\u0e07\u0e15\u0e2d\u0e1a\u0e44\u0e21\u0e48\u0e16\u0e39\u0e01\u0e15\u0e49\u0e2d\u0e07"
+    const-string v0, "K0405_BAD_ANSWER_FROM_THE_HUB"
 
     if-nez v7, :cond_5
 
@@ -1385,7 +1385,7 @@
     :cond_a
     new-instance p0, Ljava/io/IOException;
 
-    const-string p1, "\u0e44\u0e21\u0e48\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15"
+    const-string p1, "K2918_NO_INTERNET"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1763,7 +1763,7 @@
 
     if-eqz p0, :cond_0
 
-    const-string p0, "Wi-Fi \u0e23\u0e16"
+    const-string p0, "K0307_BIKE_WI_FI"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1783,7 +1783,7 @@
 
     if-eqz p0, :cond_1
 
-    const-string p0, "\u0e40\u0e19\u0e47\u0e15\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d"
+    const-string p0, "K1319_MOBILE_DATA"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1812,7 +1812,7 @@
     .line 163
     :catch_0
     :cond_2
-    const-string p0, "\u0e2d\u0e37\u0e48\u0e19"
+    const-string p0, "K1262_OTHER"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

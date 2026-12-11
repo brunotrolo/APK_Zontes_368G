@@ -3898,7 +3898,7 @@
 
     move-result-object v7
 
-    const-string v8, " \u0e19\u0e32\u0e17\u0e35)"
+    const-string v8, "K0137_MIN"
 
     invoke-static {v8}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -6205,7 +6205,7 @@
 
     move-result-object v2
 
-    const-string v3, " \u0e01\u0e21."
+    const-string v3, "K0086_KM"
 
     goto :goto_2
 
@@ -6220,7 +6220,7 @@
 
     move-result-object v2
 
-    const-string v3, " \u0e21."
+    const-string v3, "K0151_M"
 
     :goto_2
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -6382,7 +6382,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v5, "\u0e40\u0e2b\u0e25\u0e37\u0e2d "
+    const-string v5, "K1399_REMAINING"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -6489,7 +6489,7 @@
 
     if-gez v1, :cond_c
 
-    const-string v1, "\u0e16\u0e36\u0e07\u0e08\u0e38\u0e14\u0e2b\u0e21\u0e32\u0e22\u0e41\u0e25\u0e49\u0e27"
+    const-string v1, "K0742_ARRIVED"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -6814,7 +6814,7 @@
     sub-float v3, v27, p1
 
     .line 846
-    const-string v4, "\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07: OSRM / FOSSGIS \u00b7 \u00a9 OpenStreetMap"
+    const-string v4, "K1392_ROUTE_OSRM_FOSSGIS_OPENSTREETMAP"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -6845,7 +6845,7 @@
     .line 847
     iget-object v1, v0, Lth/screen368g/app/MapRender;->tp:Landroid/graphics/Paint;
 
-    const-string v4, "\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07: OSRM / FOSSGIS \u00b7 \u00a9 OpenStreetMap"
+    const-string v4, "K1392_ROUTE_OSRM_FOSSGIS_OPENSTREETMAP"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -7068,7 +7068,7 @@
 
     move-result-object v1
 
-    const-string v4, " \u00b7 \u0e40\u0e15\u0e34\u0e21\u0e17\u0e35\u0e48\u0e19\u0e35\u0e48"
+    const-string v4, "K2130_FILL_UP_HERE"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -7779,7 +7779,7 @@
 
     move-result-object v2
 
-    const-string v3, " \u0e01\u0e21."
+    const-string v3, "K0086_KM"
 
     goto :goto_1
 
@@ -7794,7 +7794,7 @@
 
     move-result-object v2
 
-    const-string v3, " \u0e21."
+    const-string v3, "K0151_M"
 
     :goto_1
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -8126,7 +8126,7 @@
 
     invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v10, "\u0e41\u0e27\u0e30 "
+    const-string v10, "K2093_STOP"
 
     invoke-static {v10}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -8167,7 +8167,7 @@
 
     invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v6, "\u0e1b\u0e25\u0e32\u0e22\u0e17\u0e32\u0e07 "
+    const-string v6, "K2129_DESTINATION"
 
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -8273,7 +8273,7 @@
 
     invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v5, "\u0e16\u0e36\u0e07 "
+    const-string v5, "K1844_ARRIVE"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -8319,7 +8319,7 @@
 
     move-result-object v2
 
-    const-string v4, " \u0e19."
+    const-string v4, "K0133_STR"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -8457,7 +8457,7 @@
 
     if-gez v1, :cond_10
 
-    const-string v1, "\u0e16\u0e36\u0e07\u0e08\u0e38\u0e14\u0e2b\u0e21\u0e32\u0e22\u0e41\u0e25\u0e49\u0e27"
+    const-string v1, "K0742_ARRIVED"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -8707,7 +8707,7 @@
     if-eqz p1, :cond_19
 
     .line 1004
-    const-string v1, "\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07: OSRM / FOSSGIS \u00b7 \u00a9 OpenStreetMap"
+    const-string v1, "K1392_ROUTE_OSRM_FOSSGIS_OPENSTREETMAP"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -8724,7 +8724,7 @@
     .line 1005
     iget-object v1, v0, Lth/screen368g/app/MapRender;->tp:Landroid/graphics/Paint;
 
-    const-string v2, "\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07: OSRM / FOSSGIS \u00b7 \u00a9 OpenStreetMap"
+    const-string v2, "K1392_ROUTE_OSRM_FOSSGIS_OPENSTREETMAP"
 
     invoke-virtual {v1, v2}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
 
@@ -8781,7 +8781,7 @@
 
     move-result-object v1
 
-    const-string v2, " \u00b7 \u0e40\u0e15\u0e34\u0e21\u0e17\u0e35\u0e48\u0e19\u0e35\u0e48"
+    const-string v2, "K2130_FILL_UP_HERE"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -9182,7 +9182,7 @@
 
     move-result-object v1
 
-    const-string v2, " \u0e21."
+    const-string v2, "K0151_M"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -11367,7 +11367,7 @@
 
     invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v8, "\u0e41\u0e27\u0e30 "
+    const-string v8, "K2093_STOP"
 
     invoke-static {v8}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -11464,7 +11464,7 @@
 
     move-result-object p1
 
-    const-string p2, "\u0e1b\u0e25\u0e32\u0e22\u0e17\u0e32\u0e07 "
+    const-string p2, "K2129_DESTINATION"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -12691,7 +12691,7 @@
 
     if-eqz v0, :cond_1c
 
-    const-string v0, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e42\u0e2b\u0e25\u0e14\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e15\u0e23\u0e07\u0e19\u0e35\u0e49\u0e1c\u0e48\u0e32\u0e19\u0e40\u0e19\u0e47\u0e15\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d..."
+    const-string v0, "K0475_LOADING_THE_MAP_HERE_OVER_MOBILE_DATA"
 
     goto :goto_17
 
@@ -12700,12 +12700,12 @@
 
     if-eqz v0, :cond_1d
 
-    const-string v0, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e21\u0e35\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e15\u0e23\u0e07\u0e19\u0e35\u0e49 (\u0e44\u0e21\u0e48\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d)"
+    const-string v0, "K0947_NO_MAP_HERE_YET_NO_MOBILE_DATA"
 
     goto :goto_17
 
     :cond_1d
-    const-string v0, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e21\u0e35\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e15\u0e23\u0e07\u0e19\u0e35\u0e49 - \u0e14\u0e32\u0e27\u0e19\u0e4c\u0e42\u0e2b\u0e25\u0e14\u0e43\u0e19\u0e41\u0e2d\u0e1b"
+    const-string v0, "K0948_NO_MAP_HERE_YET_DOWNLOAD_IT_IN_THE_APP"
 
     :goto_17
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;

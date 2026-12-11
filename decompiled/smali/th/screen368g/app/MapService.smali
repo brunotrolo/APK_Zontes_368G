@@ -668,7 +668,7 @@
     .locals 1
 
     .line 41
-    const-string v0, "\u0e1b\u0e34\u0e14\u0e2d\u0e22\u0e39\u0e48"
+    const-string v0, "K0861_OFF"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1238,7 +1238,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "\u0e2a\u0e48\u0e07\u0e02\u0e49\u0e2d\u0e04\u0e27\u0e32\u0e21\u0e08\u0e32\u0e01\u0e08\u0e2d\u0e22\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49: "
+    const-string v1, "K1151_COULDN_T_SEND_THE_JOYSTICK_MESSAGE"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1491,7 +1491,7 @@
     if-nez p0, :cond_0
 
     .line 297
-    const-string p0, "\u0e44\u0e21\u0e48\u0e43\u0e0a\u0e49"
+    const-string p0, "K1562_DON_T_USE"
 
     :goto_0
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -1505,12 +1505,12 @@
 
     if-ne p0, v0, :cond_1
 
-    const-string p0, "\u0e25\u0e2d\u0e07\u0e1a\u0e19\u0e25\u0e32\u0e22\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e2d\u0e37\u0e48\u0e19"
+    const-string p0, "K1945_TRY_ON_OTHER_MAP_LOOKS"
 
     goto :goto_0
 
     :cond_1
-    const-string p0, "\u0e40\u0e09\u0e1e\u0e32\u0e30\u0e25\u0e32\u0e22\u0e15\u0e32"
+    const-string p0, "K1946_EYES_LOOK_ONLY"
 
     goto :goto_0
 .end method
@@ -1557,7 +1557,7 @@
     if-ne p0, v0, :cond_0
 
     .line 327
-    const-string p0, "\u0e17\u0e2d\u0e07\u0e2d\u0e33\u0e1e\u0e31\u0e19"
+    const-string p0, "K1947_AMBER_GOLD"
 
     :goto_0
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -1571,7 +1571,7 @@
 
     if-ne p0, v0, :cond_1
 
-    const-string p0, "\u0e40\u0e02\u0e35\u0e22\u0e27\u0e21\u0e23\u0e01\u0e15"
+    const-string p0, "K1948_EMERALD_GREEN"
 
     goto :goto_0
 
@@ -1580,12 +1580,12 @@
 
     if-ne p0, v0, :cond_2
 
-    const-string p0, "\u0e19\u0e49\u0e33\u0e15\u0e32\u0e25\u0e40\u0e02\u0e49\u0e21"
+    const-string p0, "K1949_DEEP_BROWN"
 
     goto :goto_0
 
     :cond_2
-    const-string p0, "\u0e1f\u0e49\u0e32\u0e17\u0e30\u0e40\u0e25"
+    const-string p0, "K1950_OCEAN_BLUE"
 
     goto :goto_0
 .end method
@@ -1922,7 +1922,7 @@
     if-eqz p1, :cond_0
 
     .line 577
-    const-string v0, "\u0e2a\u0e48\u0e07\u0e20\u0e32\u0e1e\u0e15\u0e32\u0e44\u0e14\u0e49 \u0e41\u0e15\u0e48\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e23\u0e16\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e21\u0e35\u0e0a\u0e48\u0e2d\u0e07\u0e20\u0e32\u0e1e - \u0e40\u0e25\u0e37\u0e2d\u0e01\u0e25\u0e32\u0e22\u0e15\u0e32 (\u0e2b\u0e23\u0e37\u0e2d\u0e25\u0e32\u0e22\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48) \u0e43\u0e19\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e23\u0e16"
+    const-string v0, "K1959_THE_EYES_ARE_SENT_BUT_THE_LOOK_ON_THE_BI"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1936,7 +1936,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "\u0e15\u0e32\u0e21\u0e35\u0e0a\u0e35\u0e27\u0e34\u0e15\u0e2d\u0e22\u0e39\u0e48\u0e1a\u0e19\u0e08\u0e2d\u0e23\u0e16 \u00b7 \u0e2d\u0e32\u0e23\u0e21\u0e13\u0e4c: "
+    const-string v1, "K1960_LIVING_EYES_ON_THE_BIKE_SCREEN_MOOD"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2005,7 +2005,7 @@
 
     move-result-object v2
 
-    const-string v5, "\n\u0e08\u0e2d\u0e23\u0e16\u0e27\u0e32\u0e14 "
+    const-string v5, "K0349_BIKE_SCREEN_DRAWS"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2025,7 +2025,7 @@
 
     move-result-object v2
 
-    const-string v6, " \u0e40\u0e1f\u0e23\u0e21/\u0e27\u0e34\u0e19\u0e32\u0e17\u0e35 \u00b7 \u0e23\u0e31\u0e1a\u0e20\u0e32\u0e1e\u0e15\u0e32\u0e44\u0e14\u0e49 ~"
+    const-string v6, "K1961_FRAMES_S_TAKES_ABOUT"
 
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2063,7 +2063,7 @@
 
     move-result-object v2
 
-    const-string v6, " \u0e20\u0e32\u0e1e/\u0e27\u0e34\u0e19\u0e32\u0e17\u0e35 \u00b7 \u0e01\u0e23\u0e30\u0e1e\u0e23\u0e34\u0e1a "
+    const-string v6, "K1962_EYE_PICTURES_S_A_BLINK_IS"
 
     .line 583
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -2078,7 +2078,7 @@
 
     move-result-object v0
 
-    const-string v2, " \u0e20\u0e32\u0e1e"
+    const-string v2, "K1963_PICTURES"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2164,7 +2164,7 @@
 
     move-result-object p2
 
-    const-string v0, "\n\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d: \u0e2a\u0e48\u0e07 "
+    const-string v0, "K1964_PHONE_SENDING"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2184,7 +2184,7 @@
 
     move-result-object p2
 
-    const-string v0, " \u0e21\u0e34\u0e25\u0e25\u0e34\u0e27\u0e34\u0e19\u0e32\u0e17\u0e35/\u0e20\u0e32\u0e1e"
+    const-string v0, "K1908_MS_PER_PICTURE"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2239,7 +2239,7 @@
 
     if-eqz v0, :cond_6
 
-    const-string v0, " (PNG 256 \u0e2a\u0e35)"
+    const-string v0, "K1942_PNG_256_COLOURS"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2292,7 +2292,7 @@
 
     move-result-object p1
 
-    const-string p2, "\n\u0e23\u0e16\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e41\u0e2a\u0e14\u0e07\u0e20\u0e32\u0e1e\u0e15\u0e32 - \u0e41\u0e04\u0e1b\u0e2b\u0e19\u0e49\u0e32\u0e19\u0e35\u0e49\u0e2a\u0e48\u0e07\u0e43\u0e2b\u0e49\u0e1c\u0e39\u0e49\u0e1e\u0e31\u0e12\u0e19\u0e32"
+    const-string p2, "K1965_THE_BIKE_DOES_NOT_SHOW_THE_EYES_YET_SEND"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2349,7 +2349,7 @@
     if-nez p0, :cond_0
 
     .line 303
-    const-string p0, "\u0e15\u0e32\u0e04\u0e19 (\u0e20\u0e32\u0e1e)"
+    const-string p0, "K1969_HUMAN_EYES_PICTURES"
 
     :goto_0
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -2363,7 +2363,7 @@
 
     if-ne p0, v0, :cond_1
 
-    const-string p0, "\u0e15\u0e32\u0e40\u0e2b\u0e22\u0e35\u0e48\u0e22\u0e27 (\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e2b\u0e19\u0e49\u0e32\u0e44\u0e14\u0e49)"
+    const-string p0, "K2039_HAWK_EYES_CHANGING_FACES"
 
     goto :goto_0
 
@@ -2383,7 +2383,7 @@
     goto :goto_0
 
     :cond_2
-    const-string p0, "\u0e15\u0e32\u0e1e\u0e0d\u0e32\u0e19\u0e32\u0e04 (\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e2b\u0e19\u0e49\u0e32\u0e44\u0e14\u0e49)"
+    const-string p0, "K1970_NAGA_EYES_CHANGING_FACES"
 
     goto :goto_0
 .end method
@@ -2407,7 +2407,7 @@
     if-nez v0, :cond_0
 
     .line 318
-    const-string p0, "\u0e44\u0e21\u0e48\u0e43\u0e0a\u0e49 \u00b7 \u0e41\u0e15\u0e30\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e1b\u0e34\u0e14\u0e15\u0e32\u0e1a\u0e19\u0e25\u0e32\u0e22\u0e15\u0e32"
+    const-string p0, "K2063_OFF_TAP_TO_SWITCH_THE_EYES_ON"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2421,7 +2421,7 @@
     if-nez v1, :cond_1
 
     .line 319
-    const-string v4, "\u0e15\u0e32\u0e04\u0e19 (\u0e20\u0e32\u0e1e)"
+    const-string v4, "K1969_HUMAN_EYES_PICTURES"
 
     :goto_0
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -2433,7 +2433,7 @@
     :cond_1
     if-ne v1, v3, :cond_2
 
-    const-string v4, "\u0e15\u0e32\u0e40\u0e2b\u0e22\u0e35\u0e48\u0e22\u0e27"
+    const-string v4, "K2049_HAWK_EYES"
 
     goto :goto_0
 
@@ -2449,7 +2449,7 @@
     goto :goto_0
 
     :cond_3
-    const-string v4, "\u0e15\u0e32\u0e1e\u0e0d\u0e32\u0e19\u0e32\u0e04"
+    const-string v4, "K2048_NAGA_EYES"
 
     goto :goto_0
 
@@ -2472,7 +2472,7 @@
 
     if-ne v2, v5, :cond_5
 
-    const-string v2, "\u0e2a\u0e35\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e15\u0e32\u0e21\u0e04\u0e27\u0e32\u0e21\u0e40\u0e23\u0e47\u0e27"
+    const-string v2, "K2064_COLOUR_BY_THE_SPEED"
 
     :goto_2
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -2484,7 +2484,7 @@
     :cond_5
     if-gez v2, :cond_6
 
-    const-string v2, "\u0e2a\u0e35\u0e15\u0e32\u0e21\u0e25\u0e32\u0e22"
+    const-string v2, "K2065_COLOUR_OF_THE_LOOK"
 
     goto :goto_2
 
@@ -2532,7 +2532,7 @@
 
     invoke-direct {v1, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    const-string v6, "\u0e17\u0e31\u0e01"
+    const-string v6, "K2066_GREETS"
 
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2578,7 +2578,7 @@
 
     invoke-direct {v0, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    const-string v1, "\u0e25\u0e2d\u0e07\u0e1a\u0e19\u0e25\u0e32\u0e22\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e2d\u0e37\u0e48\u0e19"
+    const-string v1, "K1945_TRY_ON_OTHER_MAP_LOOKS"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3423,7 +3423,7 @@
     if-nez v0, :cond_21
 
     .line 472
-    const-string v0, "\u0e40\u0e1b\u0e34\u0e14\u0e20\u0e32\u0e1e\u0e15\u0e32\u0e43\u0e19\u0e41\u0e2d\u0e1b\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49"
+    const-string v0, "K1958_CANNOT_OPEN_THE_EYE_PICTURES_IN_THE_APP"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3821,7 +3821,7 @@
     sget-wide v2, Lth/screen368g/app/Pumps;->chipM:D
 
     .line 1098
-    const-string v4, "\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19\u0e40\u0e2b\u0e25\u0e37\u0e2d ~"
+    const-string v4, "K0808_FUEL_LEFT"
 
     if-eqz p0, :cond_2
 
@@ -3872,7 +3872,7 @@
 
     move-result-object v0
 
-    const-string v1, " \u0e01\u0e21. \u00b7 "
+    const-string v1, "K0091_KM"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3917,7 +3917,7 @@
 
     move-result-object p0
 
-    const-string v0, " \u0e01\u0e21. \u00b7 \u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e40\u0e08\u0e2d\u0e1b\u0e31\u0e4a\u0e21\u0e43\u0e19 25 \u0e01\u0e21."
+    const-string v0, "K0094_KM_NO_FUEL_STATION_FOUND_WITHIN_25_KM"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4030,7 +4030,7 @@
     if-ne p1, v6, :cond_2
 
     .line 186
-    const-string p1, "\u0e15\u0e31\u0e49\u0e07\u0e44\u0e27\u0e49\u0e43\u0e2b\u0e49\u0e15\u0e48\u0e2d\u0e23\u0e16\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e40\u0e14\u0e35\u0e22\u0e27"
+    const-string p1, "K2567_SET_TO_CONNECT_ONLY"
 
     :goto_0
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -4042,7 +4042,7 @@
     :cond_2
     if-ne p1, v7, :cond_3
 
-    const-string p1, "\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e23\u0e16\u0e40\u0e1b\u0e47\u0e19\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e40\u0e14\u0e34\u0e21\u0e02\u0e2d\u0e07\u0e23\u0e16"
+    const-string p1, "K2568_THE_BIKE_SHOWS_ITS_STOCK_SCREEN"
 
     goto :goto_0
 
@@ -4051,7 +4051,7 @@
 
     if-ne p1, p2, :cond_4
 
-    const-string p1, "\u0e25\u0e32\u0e22\u0e1a\u0e19\u0e23\u0e16\u0e44\u0e21\u0e48\u0e21\u0e35\u0e0a\u0e48\u0e2d\u0e07\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48"
+    const-string p1, "K2569_THE_LOOK_ON_THE_BIKE_HAS_NO_MAP_WINDOW"
 
     goto :goto_0
 
@@ -4128,7 +4128,7 @@
     if-nez p0, :cond_0
 
     .line 222
-    const-string p0, "\u0e40\u0e0a\u0e37\u0e48\u0e2d\u0e21\u0e23\u0e16\u0e41\u0e25\u0e49\u0e27 \u00b7 \u0e01\u0e33\u0e25\u0e31\u0e07\u0e14\u0e39\u0e27\u0e48\u0e32\u0e25\u0e32\u0e22\u0e21\u0e35\u0e0a\u0e48\u0e2d\u0e07\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e44\u0e2b\u0e21"
+    const-string p0, "K2953_JOINED_THE_BIKE_CHECKING_WHETHER_THE_LOO"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4142,7 +4142,7 @@
     if-ne p0, v0, :cond_1
 
     .line 223
-    const-string p0, "\u0e40\u0e0a\u0e37\u0e48\u0e2d\u0e21\u0e23\u0e16\u0e41\u0e25\u0e49\u0e27 \u00b7 \u0e23\u0e2d\u0e2a\u0e31\u0e0d\u0e0d\u0e32\u0e13 GPS \u0e01\u0e48\u0e2d\u0e19\u0e2a\u0e48\u0e07\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48"
+    const-string p0, "K2954_JOINED_THE_BIKE_WAITING_FOR_GPS_BEFORE_S"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4151,7 +4151,7 @@
     return-object p0
 
     :cond_1
-    const-string p0, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e2a\u0e48\u0e07\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e02\u0e36\u0e49\u0e19\u0e08\u0e2d\u0e23\u0e16"
+    const-string p0, "K0454_SENDING_THE_MAP_TO_THE_BIKE_SCREEN"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4227,7 +4227,7 @@
     goto :goto_0
 
     :cond_1
-    const-string p1, "\u0e15\u0e34\u0e14\u0e15\u0e48\u0e2d\u0e23\u0e16\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49 - \u0e15\u0e48\u0e2d Wi-Fi \u0e02\u0e2d\u0e07\u0e23\u0e16\u0e2d\u0e22\u0e39\u0e48\u0e44\u0e2b\u0e21"
+    const-string p1, "K0712_CAN_T_REACH_THE_BIKE_ARE_YOU_ON_THE_BIKE"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4433,7 +4433,7 @@
 
     invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v0, "\u0e2a\u0e48\u0e07\u0e02\u0e49\u0e2d\u0e04\u0e27\u0e32\u0e21\u0e08\u0e32\u0e01\u0e08\u0e2d\u0e22\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49: "
+    const-string v0, "K1151_COULDN_T_SEND_THE_JOYSTICK_MESSAGE"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5104,7 +5104,7 @@
     if-ne p0, v0, :cond_0
 
     .line 329
-    const-string p0, "\u0e07\u0e48\u0e27\u0e07"
+    const-string p0, "K1951_SLEEPY"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5117,7 +5117,7 @@
 
     if-ne p0, v0, :cond_1
 
-    const-string p0, "\u0e22\u0e34\u0e49\u0e21"
+    const-string p0, "K1952_HAPPY"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5130,7 +5130,7 @@
 
     if-ne p0, v0, :cond_2
 
-    const-string p0, "\u0e15\u0e37\u0e48\u0e19\u0e40\u0e15\u0e49\u0e19"
+    const-string p0, "K1953_EXCITED"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5143,7 +5143,7 @@
 
     if-ne p0, v0, :cond_3
 
-    const-string p0, "\u0e14\u0e38"
+    const-string p0, "K1954_FIERCE"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5157,7 +5157,7 @@
     if-ne p0, v0, :cond_4
 
     .line 330
-    const-string p0, "\u0e01\u0e31\u0e07\u0e27\u0e25"
+    const-string p0, "K1955_WORRIED"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5170,7 +5170,7 @@
 
     if-ne p0, v0, :cond_5
 
-    const-string p0, "\u0e21\u0e2d\u0e07\u0e0b\u0e49\u0e32\u0e22"
+    const-string p0, "K1956_LOOKING_LEFT"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5183,7 +5183,7 @@
 
     if-ne p0, v0, :cond_6
 
-    const-string p0, "\u0e21\u0e2d\u0e07\u0e02\u0e27\u0e32"
+    const-string p0, "K1957_LOOKING_RIGHT"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5197,7 +5197,7 @@
     if-ne p0, v0, :cond_7
 
     .line 331
-    const-string p0, "\u0e15\u0e01\u0e43\u0e08"
+    const-string p0, "K1978_STARTLED"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5210,7 +5210,7 @@
 
     if-ne p0, v0, :cond_8
 
-    const-string p0, "\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22"
+    const-string p0, "K1979_HELLO"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5223,7 +5223,7 @@
 
     if-ne p0, v0, :cond_9
 
-    const-string p0, "\u0e04\u0e23\u0e1a 100 \u0e01\u0e21."
+    const-string p0, "K1980_100_KM_DONE"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5232,7 +5232,7 @@
     return-object p0
 
     :cond_9
-    const-string p0, "\u0e1b\u0e01\u0e15\u0e34"
+    const-string p0, "K1720_NORMAL"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5441,7 +5441,7 @@
     if-ne p0, v0, :cond_0
 
     .line 312
-    const-string p0, "\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e15\u0e32\u0e21\u0e04\u0e27\u0e32\u0e21\u0e40\u0e23\u0e47\u0e27"
+    const-string p0, "K2040_CHANGES_WITH_THE_SPEED"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5453,7 +5453,7 @@
     if-nez p0, :cond_1
 
     .line 313
-    const-string p0, "\u0e17\u0e2d\u0e07"
+    const-string p0, "K1971_GOLD"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5466,7 +5466,7 @@
 
     if-ne p0, v0, :cond_2
 
-    const-string p0, "\u0e21\u0e23\u0e01\u0e15"
+    const-string p0, "K1972_EMERALD"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5479,7 +5479,7 @@
 
     if-ne p0, v0, :cond_3
 
-    const-string p0, "\u0e1f\u0e49\u0e32\u0e19\u0e49\u0e33\u0e41\u0e02\u0e47\u0e07"
+    const-string p0, "K1973_ICE_BLUE"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5492,7 +5492,7 @@
 
     if-ne p0, v0, :cond_4
 
-    const-string p0, "\u0e17\u0e31\u0e1a\u0e17\u0e34\u0e21"
+    const-string p0, "K1974_RUBY"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5505,7 +5505,7 @@
 
     if-ne p0, v0, :cond_5
 
-    const-string p0, "\u0e21\u0e48\u0e27\u0e07"
+    const-string p0, "K1975_VIOLET"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5518,7 +5518,7 @@
 
     if-ne p0, v0, :cond_6
 
-    const-string p0, "\u0e40\u0e07\u0e34\u0e19"
+    const-string p0, "K1976_SILVER"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5527,7 +5527,7 @@
     return-object p0
 
     :cond_6
-    const-string p0, "\u0e15\u0e32\u0e21\u0e2a\u0e35\u0e02\u0e2d\u0e07\u0e25\u0e32\u0e22"
+    const-string p0, "K1977_AS_THE_LOOK_ON_THE_BIKE"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5653,7 +5653,7 @@
 
     move-result-object v3
 
-    const-string v8, "\u0e2a\u0e27\u0e31\u0e2a\u0e14\u0e35"
+    const-string v8, "K1981_HELLO"
 
     invoke-static {v8}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5973,7 +5973,7 @@
     .line 1140
     new-instance v3, Landroid/app/NotificationChannel;
 
-    const-string v4, "\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e1a\u0e19\u0e08\u0e2d\u0e23\u0e16"
+    const-string v4, "K1428_MAP_ON_THE_BIKE_SCREEN"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -6030,7 +6030,7 @@
 
     move-result-object v2
 
-    const-string v8, "\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e1a\u0e19\u0e08\u0e2d 368G"
+    const-string v8, "K1427_MAP_ON_THE_368G_SCREEN"
 
     .line 1145
     invoke-static {v8}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -6058,7 +6058,7 @@
 
     new-instance v0, Landroid/app/Notification$Action$Builder;
 
-    const-string v2, "\u0e2b\u0e22\u0e38\u0e14"
+    const-string v2, "K1215_STOP"
 
     .line 1149
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -6096,7 +6096,7 @@
     .line 1154
     new-instance p2, Landroid/app/Notification$Action$Builder;
 
-    const-string v0, "\u0e40\u0e1b\u0e34\u0e14\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48"
+    const-string v0, "K1346_TURN_MAP_ON"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -6257,7 +6257,7 @@
 
     check-cast v1, Landroid/app/NotificationManager;
 
-    const-string v2, "\u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e08\u0e38\u0e14\u0e08\u0e2d\u0e14\u0e23\u0e16\u0e41\u0e25\u0e49\u0e27 - \u0e14\u0e39\u0e44\u0e14\u0e49\u0e43\u0e19\u0e41\u0e2d\u0e1b"
+    const-string v2, "K0818_PARKED_BIKE_SAVED_SEE_IT_IN_THE_APP"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -6341,7 +6341,7 @@
 
     check-cast v1, Landroid/app/NotificationManager;
 
-    const-string v2, "\u0e15\u0e34\u0e14\u0e15\u0e48\u0e2d\u0e23\u0e16\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49 \u00b7 \u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e08\u0e30\u0e2b\u0e22\u0e38\u0e14\u0e40\u0e2d\u0e07\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e08\u0e2d\u0e14\u0e19\u0e34\u0e48\u0e07 10 \u0e19\u0e32\u0e17\u0e35"
+    const-string v2, "K1896_NO_ANSWER_FROM_THE_BIKE_THE_MAP_STOPS_BY"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -6662,7 +6662,7 @@
     goto :goto_0
 
     :cond_4
-    const-string v1, "\u0e15\u0e34\u0e14\u0e15\u0e48\u0e2d\u0e23\u0e16\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49 - \u0e15\u0e48\u0e2d Wi-Fi \u0e02\u0e2d\u0e07\u0e23\u0e16\u0e2d\u0e22\u0e39\u0e48\u0e44\u0e2b\u0e21"
+    const-string v1, "K0712_CAN_T_REACH_THE_BIKE_ARE_YOU_ON_THE_BIKE"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -6742,7 +6742,7 @@
 
     check-cast v3, Landroid/app/NotificationManager;
 
-    const-string v12, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e2a\u0e48\u0e07\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e02\u0e36\u0e49\u0e19\u0e08\u0e2d\u0e23\u0e16"
+    const-string v12, "K0454_SENDING_THE_MAP_TO_THE_BIKE_SCREEN"
 
     invoke-static {v12}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -6882,7 +6882,7 @@
 
     if-eqz v3, :cond_d
 
-    const-string v3, "\u0e2a\u0e48\u0e07\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e44\u0e14\u0e49 \u0e41\u0e15\u0e48\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e23\u0e16\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e43\u0e0a\u0e48\u0e41\u0e1a\u0e1a \"\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\" - \u0e40\u0e25\u0e37\u0e2d\u0e01\u0e41\u0e1a\u0e1a\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e43\u0e19\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e23\u0e16"
+    const-string v3, "K1189_MAP_IS_BEING_SENT_BUT_THE_BIKE_SCREEN_IS"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -6898,7 +6898,7 @@
 
     if-eqz v3, :cond_e
 
-    const-string v3, "\u0e2a\u0e48\u0e07\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e2d\u0e22\u0e39\u0e48 - \u0e41\u0e15\u0e48\u0e15\u0e23\u0e07\u0e19\u0e35\u0e49\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e21\u0e35\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e43\u0e19\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d"
+    const-string v3, "K1188_SENDING_THE_MAP_BUT_THERE_S_NO_MAP_FOR_T"
 
     :goto_3
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -6908,7 +6908,7 @@
     goto :goto_4
 
     :cond_e
-    const-string v3, "\u0e2a\u0e48\u0e07\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e02\u0e36\u0e49\u0e19\u0e08\u0e2d\u0e23\u0e16\u0e2d\u0e22\u0e39\u0e48"
+    const-string v3, "K1187_SENDING_THE_MAP_TO_THE_BIKE_SCREEN"
 
     goto :goto_3
 
@@ -6949,7 +6949,7 @@
 
     move-result-object v8
 
-    const-string v13, "\n\u0e08\u0e2d\u0e23\u0e16\u0e27\u0e32\u0e14 "
+    const-string v13, "K0349_BIKE_SCREEN_DRAWS"
 
     invoke-static {v13}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -6967,7 +6967,7 @@
 
     move-result-object v8
 
-    const-string v13, " \u0e40\u0e1f\u0e23\u0e21/\u0e27\u0e34\u0e19\u0e32\u0e17\u0e35 \u00b7 \u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e02\u0e36\u0e49\u0e19\u0e08\u0e2d "
+    const-string v13, "K0179_FPS_MAP_TO_SCREEN"
 
     invoke-static {v13}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -6985,7 +6985,7 @@
 
     move-result-object v8
 
-    const-string v13, " \u0e20\u0e32\u0e1e/\u0e27\u0e34\u0e19\u0e32\u0e17\u0e35"
+    const-string v13, "K0150_IMAGES_S"
 
     invoke-static {v13}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -7048,7 +7048,7 @@
 
     move-result-object v8
 
-    const-string v13, "\n\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d: \u0e27\u0e32\u0e14 "
+    const-string v13, "K1905_PHONE_DRAW"
 
     invoke-static {v13}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -7068,7 +7068,7 @@
 
     move-result-object v8
 
-    const-string v13, " \u00b7 \u0e1a\u0e35\u0e1a\u0e2d\u0e31\u0e14 "
+    const-string v13, "K1906_PACK"
 
     invoke-static {v13}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -7088,7 +7088,7 @@
 
     move-result-object v8
 
-    const-string v13, " \u00b7 \u0e2a\u0e48\u0e07 "
+    const-string v13, "K1907_SEND"
 
     invoke-static {v13}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -7108,7 +7108,7 @@
 
     move-result-object v8
 
-    const-string v13, " \u0e21\u0e34\u0e25\u0e25\u0e34\u0e27\u0e34\u0e19\u0e32\u0e17\u0e35/\u0e20\u0e32\u0e1e"
+    const-string v13, "K1908_MS_PER_PICTURE"
 
     invoke-static {v13}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -7173,7 +7173,7 @@
 
     if-eqz v8, :cond_13
 
-    const-string v8, " (PNG 256 \u0e2a\u0e35)"
+    const-string v8, "K1942_PNG_256_COLOURS"
 
     invoke-static {v8}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -7194,7 +7194,7 @@
 
     if-lt v8, v11, :cond_14
 
-    const-string v8, "\n\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e23\u0e49\u0e2d\u0e19\u0e21\u0e32\u0e01: \u0e2a\u0e48\u0e07\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48 1 \u0e20\u0e32\u0e1e/\u0e27\u0e34\u0e19\u0e32\u0e17\u0e35\u0e08\u0e19\u0e01\u0e27\u0e48\u0e32\u0e08\u0e30\u0e40\u0e22\u0e47\u0e19\u0e25\u0e07"
+    const-string v8, "K1910_THE_PHONE_IS_VERY_HOT_1_MAP_PICTURE_A_SE"
 
     :goto_8
     invoke-static {v8}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -7206,7 +7206,7 @@
     :cond_14
     if-ne v8, v7, :cond_15
 
-    const-string v8, "\n\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e2d\u0e38\u0e48\u0e19: \u0e25\u0e14\u0e08\u0e33\u0e19\u0e27\u0e19\u0e20\u0e32\u0e1e\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e25\u0e07\u0e40\u0e25\u0e47\u0e01\u0e19\u0e49\u0e2d\u0e22"
+    const-string v8, "K1911_THE_PHONE_IS_WARM_SLIGHTLY_FEWER_MAP_PIC"
 
     goto :goto_8
 
@@ -7532,7 +7532,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v3, "\u0e23\u0e16\u0e44\u0e21\u0e48\u0e23\u0e31\u0e1a\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48 ("
+    const-string v3, "K1031_THE_BIKE_ISN_T_ACCEPTING_THE_MAP"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -7546,7 +7546,7 @@
 
     move-result-object v1
 
-    const-string v2, ") - \u0e25\u0e07 v27 \u0e41\u0e25\u0e49\u0e27\u0e2b\u0e23\u0e37\u0e2d\u0e22\u0e31\u0e07"
+    const-string v2, "K0219_IS_V27_INSTALLED_YET"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -7784,7 +7784,7 @@
 
     if-nez v0, :cond_0
 
-    const-string v0, "\u0e23\u0e2d\u0e2a\u0e31\u0e0d\u0e0d\u0e32\u0e13 GPS..."
+    const-string v0, "K1055_WAITING_FOR_GPS"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -9229,7 +9229,7 @@
 
     if-eqz v16, :cond_38
 
-    const-string v6, "\u0e2a\u0e31\u0e0d\u0e0d\u0e32\u0e13 GPS \u0e2b\u0e32\u0e22"
+    const-string v6, "K1127_GPS_SIGNAL_LOST"
 
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -9833,7 +9833,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v2, "\u0e17\u0e33\u0e20\u0e32\u0e1e\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49 ("
+    const-string v2, "K1909_CANNOT_MAKE_THE_MAP_PICTURE"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -10100,7 +10100,7 @@
 
     .line 203
     :goto_0
-    const-string v3, "\u0e40\u0e0a\u0e37\u0e48\u0e2d\u0e21\u0e23\u0e16\u0e41\u0e25\u0e49\u0e27 \u00b7 \u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e2a\u0e48\u0e07\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48 ("
+    const-string v3, "K2570_CONNECTED_NO_MAP_SENT"
 
     if-eqz v2, :cond_1
 
@@ -10120,7 +10120,7 @@
 
     move-result-object v4
 
-    const-string v5, ") \u00b7 \u0e1b\u0e23\u0e30\u0e2b\u0e22\u0e31\u0e14\u0e41\u0e1a\u0e15\n\u0e08\u0e14\u0e17\u0e23\u0e34\u0e1b \u0e04\u0e48\u0e32\u0e23\u0e16 \u0e01\u0e32\u0e23\u0e4c\u0e14\u0e2a\u0e32\u0e22\u0e40\u0e02\u0e49\u0e32 / \u0e40\u0e1e\u0e25\u0e07 / \u0e25\u0e39\u0e01\u0e28\u0e23\u0e40\u0e25\u0e35\u0e49\u0e22\u0e27 \u0e22\u0e31\u0e07\u0e17\u0e33\u0e07\u0e32\u0e19 \u00b7 \u0e01\u0e14 \"\u0e40\u0e1b\u0e34\u0e14\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e02\u0e36\u0e49\u0e19\u0e08\u0e2d\" \u0e16\u0e49\u0e32\u0e08\u0e30\u0e43\u0e0a\u0e49\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48"
+    const-string v5, "K2571_SAVES_BATTERY_TRIP_LOG_BIKE_VALUES_CALL"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -10174,7 +10174,7 @@
     iput-object p1, p0, Lth/screen368g/app/MapService;->quietWhy:Ljava/lang/String;
 
     .line 206
-    const-string v5, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e2a\u0e48\u0e07\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e02\u0e36\u0e49\u0e19\u0e08\u0e2d\u0e23\u0e16"
+    const-string v5, "K0454_SENDING_THE_MAP_TO_THE_BIKE_SCREEN"
 
     if-eqz v2, :cond_3
 
@@ -11017,7 +11017,7 @@
     invoke-static {}, Lth/screen368g/app/HeatLog;->end()V
 
     .line 1164
-    const-string v0, "\u0e1b\u0e34\u0e14\u0e2d\u0e22\u0e39\u0e48"
+    const-string v0, "K0861_OFF"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -11672,7 +11672,7 @@
     .line 797
     sput-boolean p1, Lth/screen368g/app/MapService;->gpsOff:Z
 
-    const-string p1, "GPS \u0e02\u0e2d\u0e07\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e1b\u0e34\u0e14\u0e2d\u0e22\u0e39\u0e48 - \u0e40\u0e1b\u0e34\u0e14\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07\u0e43\u0e19\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d"
+    const-string p1, "K0275_THE_PHONE_S_GPS_IS_OFF_TURN_ON_LOCATION"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -12069,7 +12069,7 @@
 
     if-nez v1, :cond_3
 
-    const-string v1, "\u0e40\u0e0a\u0e37\u0e48\u0e2d\u0e21\u0e23\u0e16\u0e41\u0e25\u0e49\u0e27 \u00b7 \u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e2a\u0e48\u0e07\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48"
+    const-string v1, "K2572_CONNECTED_NO_MAP_SENT"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -12092,7 +12092,7 @@
     goto :goto_2
 
     :cond_4
-    const-string v1, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e2a\u0e48\u0e07\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e02\u0e36\u0e49\u0e19\u0e08\u0e2d\u0e23\u0e16"
+    const-string v1, "K0454_SENDING_THE_MAP_TO_THE_BIKE_SCREEN"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -12240,7 +12240,7 @@
     invoke-static {p0, v2}, Lth/screen368g/app/KitNews;->checkAsync(Landroid/content/Context;Ljava/lang/Runnable;)V
 
     .line 706
-    const-string p1, "\u0e23\u0e2d\u0e2a\u0e31\u0e0d\u0e0d\u0e32\u0e13 GPS..."
+    const-string p1, "K1055_WAITING_FOR_GPS"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -12365,7 +12365,7 @@
 
     .line 718
     :catch_1
-    const-string p1, "\u0e40\u0e1b\u0e34\u0e14 GPS \u0e44\u0e21\u0e48\u0e44\u0e14\u0e49 - \u0e2d\u0e19\u0e38\u0e0d\u0e32\u0e15\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07\u0e43\u0e2b\u0e49\u0e41\u0e2d\u0e1b\u0e01\u0e48\u0e2d\u0e19"
+    const-string p1, "K1331_CAN_T_TURN_ON_GPS_ALLOW_LOCATION_FOR_THE"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -12465,7 +12465,7 @@
     move-object v8, p0
 
     .line 690
-    const-string p1, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e2d\u0e19\u0e38\u0e0d\u0e32\u0e15\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07 (GPS)"
+    const-string p1, "K0974_LOCATION_GPS_PERMISSION_NOT_GRANTED"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

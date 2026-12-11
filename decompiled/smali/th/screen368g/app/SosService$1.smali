@@ -124,7 +124,7 @@
 
     move-result-object v0
 
-    const-string v1, "\n\u0e2a\u0e48\u0e07\u0e04\u0e23\u0e1a "
+    const-string v1, "K0369_ALL"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -144,7 +144,7 @@
 
     move-result-object v0
 
-    const-string v1, " \u0e04\u0e23\u0e31\u0e49\u0e07\u0e41\u0e25\u0e49\u0e27 \u00b7 \u0e01\u0e14 \"\u0e2b\u0e22\u0e38\u0e14 SOS\" \u0e40\u0e21\u0e37\u0e48\u0e2d\u0e1b\u0e25\u0e2d\u0e14\u0e20\u0e31\u0e22"
+    const-string v1, "K0118_SENDS_DONE_TAP_STOP_SOS_WHEN_YOU_RE_SAFE"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

@@ -30,31 +30,31 @@
 
     const/4 v1, 0x0
 
-    const-string v2, "\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48"
+    const-string v2, "K2455_MAP"
 
     aput-object v2, v0, v1
 
     const/4 v1, 0x1
 
-    const-string v2, "\u0e08\u0e2d\u0e23\u0e16"
+    const-string v2, "K2532_BIKE_SCREEN"
 
     aput-object v2, v0, v1
 
     const/4 v1, 0x2
 
-    const-string v2, "\u0e25\u0e32\u0e22 / \u0e2a\u0e35"
+    const-string v2, "K2533_LOOKS_COLOURS"
 
     aput-object v2, v0, v1
 
     const/4 v1, 0x3
 
-    const-string v2, "\u0e41\u0e2d\u0e1b"
+    const-string v2, "K2534_APP"
 
     aput-object v2, v0, v1
 
     const/4 v1, 0x4
 
-    const-string v2, "\u0e2d\u0e37\u0e48\u0e19 \u0e46"
+    const-string v2, "K1263_OTHER"
 
     aput-object v2, v0, v1
 
@@ -1023,7 +1023,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    const-string v1, "\u0e23\u0e32\u0e22\u0e07\u0e32\u0e19\u0e1b\u0e31\u0e0d\u0e2b\u0e32"
+    const-string v1, "K2504_PROBLEM_REPORT"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1039,7 +1039,7 @@
 
     move-result-object v0
 
-    const-string v2, "\u0e40\u0e23\u0e37\u0e48\u0e2d\u0e07: "
+    const-string v2, "K2505_SUBJECT"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1059,7 +1059,7 @@
 
     move-result-object v0
 
-    const-string v2, "\u0e41\u0e2d\u0e1b: "
+    const-string v2, "K2506_APP"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1081,7 +1081,7 @@
 
     move-result-object v0
 
-    const-string v2, "\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d: "
+    const-string v2, "K2507_PHONE"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1144,7 +1144,7 @@
 
     invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    const-string v5, "\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e08\u0e32\u0e01\u0e41\u0e2d\u0e1b"
+    const-string v5, "K2367_APP_DATA"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1201,7 +1201,7 @@
 
     invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    const-string v3, "\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e08\u0e32\u0e01\u0e23\u0e16"
+    const-string v3, "K2369_BIKE_DATA"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1258,7 +1258,7 @@
 
     invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    const-string v0, "\u0e21\u0e35\u0e23\u0e39\u0e1b 1 \u0e23\u0e39\u0e1b"
+    const-string v0, "K2508_1_PHOTO_ATTACHED"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

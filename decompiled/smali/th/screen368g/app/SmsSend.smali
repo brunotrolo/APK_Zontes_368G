@@ -120,7 +120,7 @@
 
     if-eq v8, v0, :cond_0
 
-    const-string v0, "\u0e2b\u0e22\u0e38\u0e14\u0e2a\u0e48\u0e07\u0e41\u0e25\u0e49\u0e27 (\u0e01\u0e14\u0e2b\u0e22\u0e38\u0e14 SOS)"
+    const-string v0, "K1764_SENDING_STOPPED_SOS_WAS_STOPPED"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -142,7 +142,7 @@
 
     if-eqz v0, :cond_1
 
-    const-string v0, "\u0e2a\u0e48\u0e07\u0e44\u0e21\u0e48\u0e2d\u0e2d\u0e01"
+    const-string v0, "K1200_FAILED_TO_SEND"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -471,7 +471,7 @@
 
     move-result-object v0
 
-    const-string v1, " (\u0e2d\u0e19\u0e38\u0e0d\u0e32\u0e15 \"\u0e42\u0e17\u0e23\u0e28\u0e31\u0e1e\u0e17\u0e4c\" \u0e43\u0e2b\u0e49\u0e41\u0e2d\u0e1b)"
+    const-string v1, "K0028_ALLOW_PHONE_FOR_THE_APP"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -628,7 +628,7 @@
     if-gez p1, :cond_2
 
     .line 67
-    const-string p0, "\u0e0b\u0e34\u0e21\u0e2b\u0e25\u0e31\u0e01"
+    const-string p0, "K0621_MAIN_SIM"
 
     :goto_0
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -638,7 +638,7 @@
     return-object p0
 
     :cond_2
-    const-string p0, "\u0e0b\u0e34\u0e21"
+    const-string p0, "K0620_SIM"
 
     goto :goto_0
 .end method
@@ -679,7 +679,7 @@
 
     move-result-object p0
 
-    const-string p2, ": \u0e44\u0e21\u0e48\u0e21\u0e35\u0e04\u0e33\u0e15\u0e2d\u0e1a\u0e08\u0e32\u0e01\u0e40\u0e04\u0e23\u0e37\u0e2d\u0e02\u0e48\u0e32\u0e22"
+    const-string p2, "K0266_NO_RESPONSE_FROM_NETWORK"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -936,7 +936,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "\u0e2a\u0e48\u0e07\u0e44\u0e21\u0e48\u0e2d\u0e2d\u0e01 (\u0e23\u0e2b\u0e31\u0e2a "
+    const-string v1, "K1201_FAILED_TO_SEND_CODE"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -964,7 +964,7 @@
 
     .line 146
     :cond_0
-    const-string p0, "\u0e44\u0e21\u0e48\u0e21\u0e35\u0e2a\u0e31\u0e0d\u0e0d\u0e32\u0e13"
+    const-string p0, "K1538_NO_SIGNAL"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -974,7 +974,7 @@
 
     .line 148
     :cond_1
-    const-string p0, "\u0e02\u0e49\u0e2d\u0e04\u0e27\u0e32\u0e21\u0e1c\u0e34\u0e14\u0e1e\u0e25\u0e32\u0e14"
+    const-string p0, "K0517_BAD_MESSAGE"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -984,7 +984,7 @@
 
     .line 147
     :cond_2
-    const-string p0, "\u0e42\u0e2b\u0e21\u0e14\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e1a\u0e34\u0e19 / \u0e1b\u0e34\u0e14\u0e2a\u0e31\u0e0d\u0e0d\u0e32\u0e13"
+    const-string p0, "K1449_AIRPLANE_MODE_RADIO_OFF"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -994,7 +994,7 @@
 
     .line 149
     :cond_3
-    const-string p0, "\u0e40\u0e04\u0e23\u0e37\u0e2d\u0e02\u0e48\u0e32\u0e22\u0e44\u0e21\u0e48\u0e22\u0e2d\u0e21\u0e2a\u0e48\u0e07 (\u0e40\u0e07\u0e34\u0e19\u0e43\u0e19\u0e0b\u0e34\u0e21\u0e2b\u0e21\u0e14 / \u0e0b\u0e34\u0e21\u0e44\u0e21\u0e48\u0e21\u0e35\u0e41\u0e1e\u0e47\u0e01\u0e40\u0e01\u0e08 SMS?)"
+    const-string p0, "K1291_NETWORK_REFUSED_TO_SEND_NO_CREDIT_NO_SMS"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1047,7 +1047,7 @@
 
     if-eq v8, v0, :cond_1
 
-    const-string p0, "\u0e2b\u0e22\u0e38\u0e14\u0e2a\u0e48\u0e07\u0e41\u0e25\u0e49\u0e27 (\u0e01\u0e14\u0e2b\u0e22\u0e38\u0e14 SOS)"
+    const-string p0, "K1764_SENDING_STOPPED_SOS_WAS_STOPPED"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1111,7 +1111,7 @@
     invoke-virtual {p0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
     .line 79
-    const-string p0, "\u0e23\u0e38\u0e48\u0e19 Google Play: \u0e01\u0e14\u0e2a\u0e48\u0e07\u0e40\u0e2d\u0e07\u0e43\u0e19\u0e41\u0e2d\u0e1b\u0e02\u0e49\u0e2d\u0e04\u0e27\u0e32\u0e21"
+    const-string p0, "K1688_GOOGLE_PLAY_VERSION_SEND_IT_YOURSELF_IN"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

@@ -687,7 +687,7 @@
 
     move-result-object v5
 
-    const-string v14, " \u0e19."
+    const-string v14, "K0133_STR"
 
     invoke-static {v14}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

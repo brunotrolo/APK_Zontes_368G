@@ -783,7 +783,7 @@
 
     .line 107
     :cond_3
-    const-string v1, "\u0e0b\u0e49\u0e32\u0e22"
+    const-string v1, "K2173_LEFT"
 
     const-string v2, "left"
 
@@ -801,7 +801,7 @@
 
     move-result v3
 
-    const-string v5, "\u0e02\u0e27\u0e32"
+    const-string v5, "K2174_RIGHT"
 
     const-string v6, "right"
 
@@ -1210,7 +1210,7 @@
     move-result-object p0
 
     .line 88
-    const-string v2, "\u0e01\u0e21."
+    const-string v2, "K0399_KM"
 
     invoke-virtual {p0, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -1482,13 +1482,13 @@
 
     :cond_4
     :goto_1
-    const-string p1, "\u0e21."
+    const-string p1, "K0886_M"
 
     goto :goto_3
 
     :cond_5
     :goto_2
-    const-string p1, "\u0e01\u0e21."
+    const-string p1, "K0399_KM"
 
     .line 95
     :cond_6

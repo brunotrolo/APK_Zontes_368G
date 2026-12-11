@@ -745,7 +745,7 @@
 
     move-result-object v6
 
-    const-string v7, " \u0e01\u0e21. \u0e08\u0e32\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07\u0e01\u0e48\u0e2d\u0e19 ("
+    const-string v7, "K0100_KM_SINCE_LAST_FILL"
 
     invoke-static {v7}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -774,7 +774,7 @@
 
     invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v7, "\u0e19\u0e49\u0e2d\u0e22\u0e01\u0e27\u0e48\u0e32\u0e04\u0e23\u0e31\u0e49\u0e07\u0e01\u0e48\u0e2d\u0e19 ("
+    const-string v7, "K0800_LESS_THAN_LAST_TIME"
 
     invoke-static {v7}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -794,7 +794,7 @@
 
     move-result-object v6
 
-    const-string v7, ") - \u0e15\u0e23\u0e27\u0e08\u0e15\u0e31\u0e27\u0e40\u0e25\u0e02\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07"
+    const-string v7, "K0216_CHECK_THE_NUMBER_AGAIN"
 
     invoke-static {v7}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -823,7 +823,7 @@
 
     invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v7, "\u0e04\u0e23\u0e31\u0e49\u0e07\u0e01\u0e48\u0e2d\u0e19 "
+    const-string v7, "K0525_LAST_TIME"
 
     invoke-static {v7}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -843,7 +843,7 @@
 
     move-result-object v6
 
-    const-string v7, " \u0e01\u0e21."
+    const-string v7, "K0086_KM"
 
     invoke-static {v7}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -860,7 +860,7 @@
     goto :goto_1
 
     :cond_3
-    const-string v6, "\u0e04\u0e23\u0e31\u0e49\u0e07\u0e41\u0e23\u0e01: \u0e15\u0e31\u0e27\u0e40\u0e25\u0e02\u0e40\u0e09\u0e25\u0e35\u0e48\u0e22\u0e08\u0e30\u0e40\u0e23\u0e34\u0e48\u0e21\u0e04\u0e34\u0e14\u0e08\u0e32\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07\u0e2b\u0e19\u0e49\u0e32"
+    const-string v6, "K0532_FIRST_FILL_AVERAGES_START_FROM_THE_NEXT"
 
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1015,7 +1015,7 @@
 
     move-result-object v0
 
-    const-string v2, " \u0e01\u0e21./\u0e25\u0e34\u0e15\u0e23"
+    const-string v2, "K0104_KM_L"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1038,7 +1038,7 @@
 
     if-nez v0, :cond_b
 
-    const-string v0, "\u0e04\u0e34\u0e14\u0e15\u0e2d\u0e19\u0e40\u0e15\u0e34\u0e21\u0e40\u0e15\u0e47\u0e21\u0e16\u0e31\u0e07\u0e04\u0e23\u0e31\u0e49\u0e07\u0e2b\u0e19\u0e49\u0e32"
+    const-string v0, "K0550_WORKED_OUT_AT_THE_NEXT_FULL_TANK"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1098,7 +1098,7 @@
 
     invoke-virtual {v0, v1}, Landroid/widget/EditText;->setText(Ljava/lang/CharSequence;)V
 
-    const-string v1, "\u0e40\u0e0a\u0e48\u0e19 \u0e1b\u0e15\u0e17. \u0e17\u0e38\u0e48\u0e07\u0e42\u0e1e\u0e18\u0e34\u0e4c"
+    const-string v1, "K1304_E_G_PTT_THUNG_PHO"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1138,7 +1138,7 @@
 
     invoke-direct {v2, p0}, Landroid/app/AlertDialog$Builder;-><init>(Landroid/content/Context;)V
 
-    const-string v3, "\u0e0a\u0e37\u0e48\u0e2d\u0e1b\u0e31\u0e4a\u0e21"
+    const-string v3, "K0603_STATION_NAME"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1152,7 +1152,7 @@
 
     move-result-object v1
 
-    const-string v2, "\u0e15\u0e01\u0e25\u0e07"
+    const-string v2, "K0664_OK"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1166,7 +1166,7 @@
 
     move-result-object v0
 
-    const-string v1, "\u0e22\u0e01\u0e40\u0e25\u0e34\u0e01"
+    const-string v1, "K0904_CANCEL"
 
     .line 368
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -1204,7 +1204,7 @@
     :cond_0
     iget-object v0, p0, Lth/screen368g/app/FuelAddActivity;->stationSub:Landroid/widget/TextView;
 
-    const-string v1, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e2b\u0e32\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07..."
+    const-string v1, "K0456_GETTING_LOCATION"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1356,7 +1356,7 @@
 
     move-result-object p1
 
-    const-string v0, "\u0e15\u0e01\u0e25\u0e07"
+    const-string v0, "K0664_OK"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1477,7 +1477,7 @@
 
     if-eqz p2, :cond_1
 
-    const-string p2, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e21\u0e35\u0e0a\u0e37\u0e48\u0e2d\u0e1b\u0e31\u0e4a\u0e21"
+    const-string p2, "K0928_NO_STATION_NAME_YET"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1496,7 +1496,7 @@
     .line 366
     iget-object p1, p0, Lth/screen368g/app/FuelAddActivity;->stationSub:Landroid/widget/TextView;
 
-    const-string p2, "\u0e1e\u0e34\u0e21\u0e1e\u0e4c\u0e40\u0e2d\u0e07"
+    const-string p2, "K0879_TYPED_IN"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1637,7 +1637,7 @@
     .line 397
     iget-object p1, v0, Lth/screen368g/app/FuelAddActivity;->stationSub:Landroid/widget/TextView;
 
-    const-string p2, "\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07 \u00b7 \u0e41\u0e15\u0e30\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e1e\u0e34\u0e21\u0e1e\u0e4c\u0e0a\u0e37\u0e48\u0e2d \u0e2b\u0e23\u0e37\u0e2d\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e14\u0e49\u0e32\u0e19\u0e25\u0e48\u0e32\u0e07"
+    const-string p2, "K1563_NO_POSITION_TAP_TO_TYPE_A_NAME_OR_PICK_B"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1828,7 +1828,7 @@
     .line 448
     iget-object p1, p0, Lth/screen368g/app/FuelAddActivity;->stationSub:Landroid/widget/TextView;
 
-    const-string p2, "\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e08\u0e32\u0e01\u0e17\u0e35\u0e48\u0e40\u0e04\u0e22\u0e40\u0e15\u0e34\u0e21 \u00b7 \u0e41\u0e15\u0e30\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19"
+    const-string p2, "K1378_PICKED_FROM_EARLIER_FILLS_TAP_TO_CHANGE"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2006,7 +2006,7 @@
 
     invoke-virtual {p1, v0}, Landroid/widget/EditText;->setSingleLine(Z)V
 
-    const-string v0, "\u0e0a\u0e37\u0e48\u0e2d\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19 \u0e40\u0e0a\u0e48\u0e19 Super 98"
+    const-string v0, "K0602_FUEL_NAME_E_G_SUPER_98"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2046,7 +2046,7 @@
 
     invoke-direct {v1, p0}, Landroid/app/AlertDialog$Builder;-><init>(Landroid/content/Context;)V
 
-    const-string v2, "\u0e0a\u0e19\u0e34\u0e14\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19\u0e2d\u0e37\u0e48\u0e19"
+    const-string v2, "K0592_OTHER_FUEL_TYPE"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2060,7 +2060,7 @@
 
     move-result-object v0
 
-    const-string v1, "\u0e15\u0e01\u0e25\u0e07"
+    const-string v1, "K0664_OK"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2074,7 +2074,7 @@
 
     move-result-object p1
 
-    const-string v0, "\u0e22\u0e01\u0e40\u0e25\u0e34\u0e01"
+    const-string v0, "K0904_CANCEL"
 
     .line 324
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -2135,7 +2135,7 @@
     if-lez v0, :cond_0
 
     .line 351
-    const-string p1, "\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e40\u0e27\u0e25\u0e32\u0e43\u0e19\u0e2d\u0e19\u0e32\u0e04\u0e15\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49 \u0e43\u0e0a\u0e49\u0e40\u0e27\u0e25\u0e32\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49\u0e41\u0e17\u0e19"
+    const-string p1, "K1889_A_TIME_IN_THE_FUTURE_CANNOT_BE_CHOSEN_NO"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2260,7 +2260,7 @@
 
     if-eqz p6, :cond_1
 
-    const-string p6, "\u0e1b\u0e31\u0e4a\u0e21\u0e43\u0e01\u0e25\u0e49\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07\u0e19\u0e35\u0e49"
+    const-string p6, "K0856_STATION_NEAR_THIS_SPOT"
 
     invoke-static {p6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2308,7 +2308,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "\u0e08\u0e32\u0e01 GPS \u00b7 \u0e2b\u0e48\u0e32\u0e07 "
+    const-string v1, "K0578_FROM_GPS"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2338,7 +2338,7 @@
 
     move-result-object p1
 
-    const-string p2, " \u0e21. \u00b7 \u0e41\u0e15\u0e30\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19"
+    const-string p2, "K0153_M_AWAY_TAP_TO_CHANGE"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2379,12 +2379,12 @@
 
     if-eqz p6, :cond_4
 
-    const-string p2, "\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e2d\u0e22\u0e39\u0e48\u0e43\u0e19\u0e1b\u0e31\u0e4a\u0e21 \u00b7 \u0e41\u0e15\u0e30\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e1e\u0e34\u0e21\u0e1e\u0e4c\u0e0a\u0e37\u0e48\u0e2d \u0e2b\u0e23\u0e37\u0e2d\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e14\u0e49\u0e32\u0e19\u0e25\u0e48\u0e32\u0e07"
+    const-string p2, "K1564_NOT_AT_A_STATION_TAP_TO_TYPE_A_NAME_OR_P"
 
     goto :goto_1
 
     :cond_4
-    const-string p2, "\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07\u0e25\u0e48\u0e32\u0e2a\u0e38\u0e14\u0e44\u0e21\u0e48\u0e2d\u0e22\u0e39\u0e48\u0e43\u0e19\u0e1b\u0e31\u0e4a\u0e21 \u00b7 \u0e41\u0e15\u0e30\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e1e\u0e34\u0e21\u0e1e\u0e4c\u0e0a\u0e37\u0e48\u0e2d \u0e2b\u0e23\u0e37\u0e2d\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e14\u0e49\u0e32\u0e19\u0e25\u0e48\u0e32\u0e07"
+    const-string p2, "K0698_LAST_POSITION_IS_NOT_AT_A_STATION_TAP_TO"
 
     :goto_1
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -2722,7 +2722,7 @@
     :cond_1
     if-eqz v0, :cond_2
 
-    const-string v1, "\u0e2d\u0e48\u0e32\u0e19\u0e08\u0e32\u0e01\u0e23\u0e16"
+    const-string v1, "K1265_FROM_THE_BIKE"
 
     :goto_1
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -2748,7 +2748,7 @@
 
     if-nez v1, :cond_3
 
-    const-string v1, "\u0e1b\u0e23\u0e30\u0e21\u0e32\u0e13"
+    const-string v1, "K0838_ESTIMATE"
 
     goto :goto_1
 
@@ -3189,7 +3189,7 @@
     :cond_3
     iget-object v0, p0, Lth/screen368g/app/FuelAddActivity;->typeRow:Landroid/widget/LinearLayout;
 
-    const-string v1, "+ \u0e2d\u0e37\u0e48\u0e19 \u0e46"
+    const-string v1, "K0237_OTHER"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3302,7 +3302,7 @@
     if-nez v0, :cond_1
 
     .line 494
-    const-string v0, "\u0e43\u0e2a\u0e48\u0e08\u0e33\u0e19\u0e27\u0e19\u0e25\u0e34\u0e15\u0e23 \u0e2b\u0e23\u0e37\u0e2d \u0e23\u0e32\u0e04\u0e32\u0e23\u0e27\u0e21\u0e01\u0e31\u0e1a\u0e1a\u0e32\u0e17/\u0e25\u0e34\u0e15\u0e23"
+    const-string v0, "K1480_ENTER_THE_LITRES_OR_THE_TOTAL_AND_BAHT_L"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3322,7 +3322,7 @@
 
     if-lez v5, :cond_2
 
-    const-string v0, "\u0e08\u0e33\u0e19\u0e27\u0e19\u0e25\u0e34\u0e15\u0e23\u0e21\u0e32\u0e01\u0e40\u0e01\u0e34\u0e19\u0e16\u0e31\u0e07 - \u0e15\u0e23\u0e27\u0e08\u0e15\u0e31\u0e27\u0e40\u0e25\u0e02\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07"
+    const-string v0, "K0582_MORE_LITRES_THAN_THE_TANK_HOLDS_CHECK_TH"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3403,7 +3403,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "\u0e43\u0e2a\u0e48\u0e08\u0e33\u0e19\u0e27\u0e19\u0e25\u0e34\u0e15\u0e23\u0e43\u0e19\u0e16\u0e31\u0e07\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49 (\u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19 "
+    const-string v1, "K1481_ENTER_THE_LITRES_IN_THE_TANK_NOW_UP_TO"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3447,7 +3447,7 @@
 
     const/4 v8, 0x0
 
-    const-string v9, "\u0e01\u0e25\u0e31\u0e1a\u0e44\u0e1b\u0e41\u0e01\u0e49"
+    const-string v9, "K0413_GO_BACK"
 
     if-lez v7, :cond_7
 
@@ -3480,7 +3480,7 @@
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v4, "\u0e40\u0e25\u0e02\u0e44\u0e21\u0e25\u0e4c\u0e21\u0e32\u0e01\u0e01\u0e27\u0e48\u0e32\u0e04\u0e23\u0e31\u0e49\u0e07\u0e01\u0e48\u0e2d\u0e19 ("
+    const-string v4, "K1915_THE_ODO_IS_MORE_THAN_THE_LAST_ONE"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3500,7 +3500,7 @@
 
     move-result-object v3
 
-    const-string v4, ") \u0e40\u0e01\u0e34\u0e19 2,000 \u0e01\u0e21.\n\u0e16\u0e39\u0e01\u0e15\u0e49\u0e2d\u0e07\u0e44\u0e2b\u0e21? \u0e15\u0e23\u0e27\u0e08\u0e08\u0e33\u0e19\u0e27\u0e19\u0e2b\u0e25\u0e31\u0e01\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07"
+    const-string v4, "K1916_BY_OVER_2_000_KM_IS_THAT_RIGHT_CHECK_TH"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3518,7 +3518,7 @@
 
     move-result-object v0
 
-    const-string v3, "\u0e16\u0e39\u0e01\u0e15\u0e49\u0e2d\u0e07 \u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01"
+    const-string v3, "K1917_RIGHT_SAVE"
 
     .line 501
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -3576,7 +3576,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v3, "\u0e40\u0e25\u0e02\u0e44\u0e21\u0e25\u0e4c\u0e19\u0e49\u0e2d\u0e22\u0e01\u0e27\u0e48\u0e32\u0e04\u0e23\u0e31\u0e49\u0e07\u0e01\u0e48\u0e2d\u0e19 ("
+    const-string v3, "K1373_ODOMETER_IS_LESS_THAN_LAST_TIME"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3596,7 +3596,7 @@
 
     move-result-object v2
 
-    const-string v3, ")\n\u0e16\u0e49\u0e32\u0e40\u0e1b\u0e47\u0e19\u0e01\u0e32\u0e23\u0e40\u0e15\u0e34\u0e21\u0e22\u0e49\u0e2d\u0e19\u0e2b\u0e25\u0e31\u0e07 \u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e44\u0e14\u0e49 \u0e16\u0e49\u0e32\u0e1e\u0e34\u0e21\u0e1e\u0e4c\u0e1c\u0e34\u0e14 \u0e01\u0e25\u0e31\u0e1a\u0e44\u0e1b\u0e41\u0e01\u0e49"
+    const-string v3, "K0232_IF_THIS_IS_AN_EARLIER_FILL_YOU_CAN_SAVE"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3614,7 +3614,7 @@
 
     move-result-object v1
 
-    const-string v2, "\u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e22\u0e49\u0e2d\u0e19\u0e2b\u0e25\u0e31\u0e07"
+    const-string v2, "K0819_SAVE_AS_EARLIER_FILL"
 
     .line 506
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -3650,7 +3650,7 @@
     .line 497
     :cond_9
     :goto_0
-    const-string v0, "\u0e23\u0e32\u0e04\u0e32\u0e2a\u0e39\u0e07\u0e40\u0e01\u0e34\u0e19\u0e44\u0e1b - \u0e15\u0e23\u0e27\u0e08\u0e15\u0e31\u0e27\u0e40\u0e25\u0e02\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07"
+    const-string v0, "K1890_THE_PRICE_IS_TOO_HIGH_CHECK_THE_NUMBERS"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3663,7 +3663,7 @@
     .line 493
     :cond_a
     :goto_1
-    const-string v0, "\u0e43\u0e2a\u0e48\u0e40\u0e25\u0e02\u0e44\u0e21\u0e25\u0e4c\u0e14\u0e49\u0e27\u0e22 (\u0e14\u0e39\u0e17\u0e35\u0e48\u0e08\u0e2d\u0e23\u0e16)"
+    const-string v0, "K1490_ENTER_THE_ODOMETER_SEE_THE_BIKE_SCREEN"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3848,7 +3848,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v3, "\u0e23\u0e2d\u0e1a\u0e19\u0e35\u0e49\u0e27\u0e34\u0e48\u0e07\u0e44\u0e14\u0e49 "
+    const-string v3, "K1048_THIS_TANK_WENT"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3868,7 +3868,7 @@
 
     move-result-object v1
 
-    const-string v3, " \u0e01\u0e21."
+    const-string v3, "K0086_KM"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3894,7 +3894,7 @@
 
     move-result-object v1
 
-    const-string v3, " \u0e01\u0e21./\u0e25\u0e34\u0e15\u0e23"
+    const-string v3, "K0104_KM_L"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3924,7 +3924,7 @@
 
     move-result-object p1
 
-    const-string v0, " \u0e1a\u0e32\u0e17/\u0e01\u0e21."
+    const-string v0, "K0144_BAHT_KM"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3955,7 +3955,7 @@
 
     if-nez p1, :cond_6
 
-    const-string p1, "\u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e41\u0e25\u0e49\u0e27 \u00b7 \u0e04\u0e23\u0e31\u0e49\u0e07\u0e19\u0e35\u0e49\u0e44\u0e21\u0e48\u0e40\u0e15\u0e47\u0e21\u0e16\u0e31\u0e07 \u0e08\u0e30\u0e04\u0e34\u0e14 \u0e01\u0e21./\u0e25\u0e34\u0e15\u0e23 \u0e23\u0e27\u0e21\u0e15\u0e2d\u0e19\u0e40\u0e15\u0e34\u0e21\u0e40\u0e15\u0e47\u0e21\u0e16\u0e31\u0e07\u0e04\u0e23\u0e31\u0e49\u0e07\u0e2b\u0e19\u0e49\u0e32"
+    const-string p1, "K0824_SAVED_A_PARTIAL_FILL_KM_L_IS_WORKED_OUT"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3965,7 +3965,7 @@
 
     .line 523
     :cond_6
-    const-string p1, "\u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e41\u0e25\u0e49\u0e27 (\u0e04\u0e23\u0e31\u0e49\u0e07\u0e41\u0e23\u0e01: \u0e15\u0e31\u0e27\u0e40\u0e25\u0e02\u0e40\u0e09\u0e25\u0e35\u0e48\u0e22\u0e08\u0e30\u0e40\u0e23\u0e34\u0e48\u0e21\u0e04\u0e34\u0e14\u0e08\u0e32\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07\u0e2b\u0e19\u0e49\u0e32)"
+    const-string p1, "K0823_SAVED_FIRST_ENTRY_AVERAGES_START_FROM_TH"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3981,7 +3981,7 @@
 
     move-result-object p1
 
-    const-string v0, "\u0e15\u0e01\u0e25\u0e07"
+    const-string v0, "K0664_OK"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4017,7 +4017,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "\u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49 ("
+    const-string v1, "K0829_COULDN_T_SAVE"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4916,12 +4916,12 @@
 
     if-eqz v4, :cond_a
 
-    const-string v4, "\u0e41\u0e01\u0e49\u0e44\u0e02\u0e01\u0e32\u0e23\u0e40\u0e15\u0e34\u0e21"
+    const-string v4, "K1402_EDIT_FILL_UP"
 
     goto :goto_5
 
     :cond_a
-    const-string v4, "\u0e40\u0e15\u0e34\u0e21\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19"
+    const-string v4, "K1310_FILL_UP"
 
     :goto_5
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -5056,7 +5056,7 @@
     invoke-virtual {v1, v4, v9}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 96
-    const-string v4, "\u0e40\u0e25\u0e02\u0e44\u0e21\u0e25\u0e4c (ODO)"
+    const-string v4, "K1370_ODOMETER_ODO"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5232,7 +5232,7 @@
     invoke-direct {v0}, Lth/screen368g/app/FuelAddActivity;->paintOdoBadge()V
 
     .line 115
-    const-string v4, "\u0e01\u0e23\u0e2d\u0e01 2 \u0e0a\u0e48\u0e2d\u0e07 \u0e41\u0e2d\u0e1b\u0e04\u0e34\u0e14\u0e0a\u0e48\u0e2d\u0e07\u0e17\u0e35\u0e48 3 \u0e43\u0e2b\u0e49"
+    const-string v4, "K0404_FILL_IN_2_BOXES_THE_APP_WORKS_OUT_THE_3R"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5250,7 +5250,7 @@
     invoke-direct {v4, v0}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
 
     .line 117
-    const-string v9, "\u0e25\u0e34\u0e15\u0e23"
+    const-string v9, "K1106_LITRES"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5285,7 +5285,7 @@
     iput-object v9, v0, Lth/screen368g/app/FuelAddActivity;->lit:Landroid/widget/EditText;
 
     .line 118
-    const-string v9, "\u0e1a\u0e32\u0e17/\u0e25\u0e34\u0e15\u0e23"
+    const-string v9, "K0833_BAHT_L"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5320,7 +5320,7 @@
     iput-object v9, v0, Lth/screen368g/app/FuelAddActivity;->ppl:Landroid/widget/EditText;
 
     .line 119
-    const-string v9, "\u0e23\u0e27\u0e21 (\u0e1a\u0e32\u0e17)"
+    const-string v9, "K1034_TOTAL_BAHT"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5435,7 +5435,7 @@
     .line 128
     :cond_10
     :goto_8
-    const-string v3, "\u0e40\u0e15\u0e34\u0e21\u0e41\u0e1a\u0e1a\u0e44\u0e2b\u0e19"
+    const-string v3, "K1312_HOW_DID_YOU_FILL"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5457,7 +5457,7 @@
     .line 130
     new-array v4, v4, [Ljava/lang/String;
 
-    const-string v9, "\u0e40\u0e15\u0e47\u0e21\u0e16\u0e31\u0e07"
+    const-string v9, "K1318_FULL_TANK"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5465,7 +5465,7 @@
 
     aput-object v9, v4, v6
 
-    const-string v9, "\u0e44\u0e21\u0e48\u0e40\u0e15\u0e47\u0e21\u0e16\u0e31\u0e07"
+    const-string v9, "K1551_PARTIAL"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5473,7 +5473,7 @@
 
     aput-object v9, v4, v2
 
-    const-string v9, "\u0e15\u0e31\u0e49\u0e07\u0e23\u0e30\u0e14\u0e31\u0e1a\u0e16\u0e31\u0e07"
+    const-string v9, "K0695_SET_TANK_LEVEL"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5572,7 +5572,7 @@
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v4, "\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49\u0e43\u0e19\u0e16\u0e31\u0e07\u0e21\u0e35\u0e1b\u0e23\u0e30\u0e21\u0e32\u0e13\u0e01\u0e35\u0e48\u0e25\u0e34\u0e15\u0e23 (\u0e16\u0e31\u0e07 "
+    const-string v4, "K0686_ABOUT_HOW_MANY_LITRES_ARE_IN_THE_TANK_NO"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5594,7 +5594,7 @@
 
     move-result-object v3
 
-    const-string v4, " \u0e25\u0e34\u0e15\u0e23)"
+    const-string v4, "K0160_L"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5705,7 +5705,7 @@
     invoke-virtual {v7, v3, v4}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 153
-    const-string v3, "\u0e0a\u0e19\u0e34\u0e14\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19"
+    const-string v3, "K0591_FUEL_TYPE"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5744,7 +5744,7 @@
     invoke-direct {v0}, Lth/screen368g/app/FuelAddActivity;->paintTypes()V
 
     .line 162
-    const-string v3, "\u0e1b\u0e31\u0e4a\u0e21"
+    const-string v3, "K0849_STATION"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5862,7 +5862,7 @@
 
     if-eqz v8, :cond_14
 
-    const-string v8, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e21\u0e35\u0e0a\u0e37\u0e48\u0e2d\u0e1b\u0e31\u0e4a\u0e21"
+    const-string v8, "K0928_NO_STATION_NAME_YET"
 
     invoke-static {v8}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5887,7 +5887,7 @@
     iput-object v8, v0, Lth/screen368g/app/FuelAddActivity;->stationName:Landroid/widget/TextView;
 
     .line 175
-    const-string v8, "\u0e41\u0e15\u0e30\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e1e\u0e34\u0e21\u0e1e\u0e4c\u0e0a\u0e37\u0e48\u0e2d"
+    const-string v8, "K1414_TAP_TO_TYPE_A_NAME"
 
     invoke-static {v8}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5990,7 +5990,7 @@
 
     .line 190
     :goto_c
-    const-string v3, "\u0e2b\u0e21\u0e32\u0e22\u0e40\u0e2b\u0e15\u0e38 (\u0e16\u0e49\u0e32\u0e21\u0e35)"
+    const-string v3, "K1212_NOTE_OPTIONAL"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -6111,7 +6111,7 @@
     invoke-virtual {v2, v3, v4, v5, v8}, Landroid/widget/LinearLayout;->setPadding(IIII)V
 
     .line 203
-    const-string v3, "\u0e04\u0e23\u0e31\u0e49\u0e07\u0e19\u0e35\u0e49\u0e44\u0e14\u0e49\u0e1b\u0e23\u0e30\u0e21\u0e32\u0e13"
+    const-string v3, "K0528_THIS_FILL_GIVES_ABOUT"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -6200,7 +6200,7 @@
     invoke-virtual {v2, v3}, Landroid/widget/LinearLayout;->setBackgroundColor(I)V
 
     .line 213
-    const-string v3, "\u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01"
+    const-string v3, "K0813_SAVE"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

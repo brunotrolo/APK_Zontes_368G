@@ -368,7 +368,7 @@
 
     if-nez v0, :cond_0
 
-    const-string v0, "\u0e21\u0e35\u0e08\u0e38\u0e14\u0e41\u0e27\u0e30\u0e04\u0e23\u0e1a 5 \u0e08\u0e38\u0e14\u0e41\u0e25\u0e49\u0e27 \u00b7 \u0e25\u0e1a\u0e08\u0e38\u0e14\u0e40\u0e14\u0e34\u0e21\u0e01\u0e48\u0e2d\u0e19"
+    const-string v0, "K2077_THERE_ARE_ALREADY_5_STOPS_REMOVE_ONE_FIR"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -799,7 +799,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "\u0e43\u0e01\u0e25\u0e49: "
+    const-string v1, "K2136_NEAR"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1077,7 +1077,7 @@
     .line 201
     iget-object v0, p0, Lth/screen368g/app/PinActivity;->where:Landroid/widget/TextView;
 
-    const-string v1, "\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07\u0e17\u0e35\u0e48\u0e1b\u0e31\u0e01"
+    const-string v1, "K2133_THE_PINNED_PLACE"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1248,7 +1248,7 @@
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v4, " \u00b7 \u0e2b\u0e48\u0e32\u0e07 "
+    const-string v4, "K2135_STR"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1282,7 +1282,7 @@
 
     move-result-object v0
 
-    const-string v3, " (\u0e40\u0e2a\u0e49\u0e19\u0e15\u0e23\u0e07)"
+    const-string v3, "K0030_FROM_HERE_STRAIGHT_LINE"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1675,7 +1675,7 @@
     invoke-virtual {v5, v11}, Landroid/widget/ImageView;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 84
-    const-string v11, "\u0e01\u0e25\u0e31\u0e1a"
+    const-string v11, "K0410_BACK"
 
     invoke-static {v11}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1711,7 +1711,7 @@
     invoke-virtual {v5, v4}, Landroid/widget/LinearLayout;->setOrientation(I)V
 
     .line 88
-    const-string v11, "\u0e1b\u0e31\u0e01\u0e2b\u0e21\u0e38\u0e14"
+    const-string v11, "K2131_DROP_A_PIN"
 
     invoke-static {v11}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1728,7 +1728,7 @@
     invoke-virtual {v5, v11}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
     .line 89
-    const-string v11, "\u0e40\u0e25\u0e37\u0e48\u0e2d\u0e19\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e43\u0e2b\u0e49\u0e2b\u0e21\u0e38\u0e14\u0e2d\u0e22\u0e39\u0e48\u0e15\u0e23\u0e07\u0e17\u0e35\u0e48\u0e08\u0e30\u0e44\u0e1b \u00b7 \u0e2a\u0e2d\u0e07\u0e19\u0e34\u0e49\u0e27\u0e0b\u0e39\u0e21"
+    const-string v11, "K2132_MOVE_THE_MAP_SO_THE_PIN_IS_ON_THE_PLACE"
 
     invoke-static {v11}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1988,7 +1988,7 @@
 
     if-eqz v5, :cond_4
 
-    const-string v5, "\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07\u0e17\u0e35\u0e48\u0e1b\u0e31\u0e01"
+    const-string v5, "K2133_THE_PINNED_PLACE"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2053,7 +2053,7 @@
 
     if-eqz v5, :cond_5
 
-    const-string v5, "\u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e40\u0e1b\u0e47\u0e19\u0e17\u0e35\u0e48\u0e42\u0e1b\u0e23\u0e14"
+    const-string v5, "K2090_SAVE_AS_A_FAVOURITE"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2079,7 +2079,7 @@
     :cond_5
     iget-boolean v5, v0, Lth/screen368g/app/PinActivity;->stopMode:Z
 
-    const-string v7, "\u0e40\u0e1e\u0e34\u0e48\u0e21\u0e40\u0e1b\u0e47\u0e19\u0e08\u0e38\u0e14\u0e41\u0e27\u0e30"
+    const-string v7, "K2071_ADD_AS_A_STOP"
 
     if-eqz v5, :cond_6
 
@@ -2111,12 +2111,12 @@
 
     if-nez v5, :cond_7
 
-    const-string v5, "\u0e19\u0e33\u0e17\u0e32\u0e07 (\u0e41\u0e17\u0e19\u0e40\u0e14\u0e34\u0e21)"
+    const-string v5, "K2134_GO_REPLACE_ROUTE"
 
     goto :goto_3
 
     :cond_7
-    const-string v5, "\u0e19\u0e33\u0e17\u0e32\u0e07\u0e44\u0e1b\u0e17\u0e35\u0e48\u0e19\u0e35\u0e48"
+    const-string v5, "K2073_GO_HERE"
 
     :goto_3
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;

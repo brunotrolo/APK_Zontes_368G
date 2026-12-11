@@ -29,3 +29,13 @@ O app original usa a verificação de licença do Google Play (`com.pairip.appli
 - Mesmo instalando (desinstalando o original ou renomeando o pacote), o APK modificado tende a ser bloqueado em execução pela verificação de licença.
 - Remover/contornar essa proteção não faz parte deste projeto.
 Caminho recomendado: enviar as traduções (`translations/tr4.json`, `translations/resources/`) ao desenvolvedor para inclusão na versão oficial.
+
+## Atualização: remoção das chaves internas em tailandês (estudo)
+Ver `docs/AUDITORIA_CHAVES_TAILANDES.md`: as 3.130 chaves internas de tradução
+(invisíveis ao usuário) foram trocadas de tailandês para IDs em inglês, com
+verificação total de que nenhuma ficou órfã. Permanecem em tailandês apenas
+86 strings de lógica (parsing de notificações/endereços, protocolo com a
+moto/hub) e símbolos/identificadores técnicos dentro das próprias tabelas —
+documentados um a um no relatório. A verificação de licença do Google Play
+não foi tocada; o build resultante (`release/*_v2_sem-chaves-thai_*.apk`) é
+para estudo estático do código, não para uso real.

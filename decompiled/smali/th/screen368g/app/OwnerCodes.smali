@@ -231,7 +231,7 @@
 
     .line 44
     :cond_1
-    const-string v1, "\u0e2d\u0e2d\u0e01\u0e23\u0e2b\u0e31\u0e2a\u0e25\u0e32\u0e22"
+    const-string v1, "K2602_MAKE_LOOK_CODES"
 
     invoke-static {p0, v1}, Lth/screen368g/app/OwnerCodes;->has(Ljava/lang/String;Ljava/lang/String;)Z
 

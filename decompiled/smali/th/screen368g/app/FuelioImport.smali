@@ -272,13 +272,13 @@
 
     .line 94
     :pswitch_2
-    const-string p0, "\u0e14\u0e35\u0e40\u0e0b\u0e25"
+    const-string p0, "K0652_DIESEL"
 
     return-object p0
 
     .line 89
     :pswitch_3
-    const-string p0, "\u0e41\u0e01\u0e4a\u0e2a\u0e42\u0e0b\u0e2e\u0e2d\u0e25\u0e4c 95"
+    const-string p0, "K1405_GASOHOL_95"
 
     return-object p0
 
@@ -296,13 +296,13 @@
 
     .line 90
     :pswitch_6
-    const-string p0, "\u0e41\u0e01\u0e4a\u0e2a\u0e42\u0e0b\u0e2e\u0e2d\u0e25\u0e4c 91"
+    const-string p0, "K1404_GASOHOL_91"
 
     return-object p0
 
     .line 93
     :pswitch_7
-    const-string p0, "\u0e40\u0e1a\u0e19\u0e0b\u0e34\u0e19 95"
+    const-string p0, "K1320_BENZINE_95"
 
     return-object p0
 

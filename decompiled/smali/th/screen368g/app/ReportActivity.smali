@@ -188,7 +188,7 @@
     .line 56
     iget-object v0, p0, Lth/screen368g/app/ReportActivity;->body:Landroid/widget/LinearLayout;
 
-    const-string v1, "\u0e1b\u0e31\u0e0d\u0e2b\u0e32\u0e40\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e2d\u0e30\u0e44\u0e23"
+    const-string v1, "K2362_WHAT_IS_THE_PROBLEM_ABOUT"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -255,7 +255,7 @@
 
     sub-int/2addr v1, v2
 
-    const-string v5, "\u0e41\u0e2d\u0e1b\u0e1b\u0e34\u0e14\u0e44\u0e1b\u0e40\u0e2d\u0e07"
+    const-string v5, "K2535_APP_CLOSED_BY_ITSELF"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -295,13 +295,13 @@
     invoke-interface {v1}, Ljava/lang/Runnable;->run()V
 
     .line 74
-    const-string v1, "\u0e40\u0e25\u0e48\u0e32\u0e2a\u0e31\u0e49\u0e19 \u0e46"
+    const-string v1, "K2363_DESCRIBE_BRIEFLY"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    const-string v3, "\u0e40\u0e01\u0e34\u0e14\u0e15\u0e2d\u0e19\u0e44\u0e2b\u0e19 \u0e17\u0e33\u0e2d\u0e30\u0e44\u0e23\u0e2d\u0e22\u0e39\u0e48"
+    const-string v3, "K2364_WHEN_DID_IT_HAPPEN_WHAT_WERE_YOU_DOING"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -347,7 +347,7 @@
     .line 78
     iget-object v1, p0, Lth/screen368g/app/ReportActivity;->words:Landroid/widget/EditText;
 
-    const-string v3, "\u0e40\u0e0a\u0e48\u0e19 \u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e44\u0e21\u0e48\u0e02\u0e36\u0e49\u0e19\u0e08\u0e2d\u0e23\u0e16\u0e15\u0e2d\u0e19\u0e02\u0e35\u0e48\u0e2d\u0e2d\u0e01\u0e08\u0e32\u0e01\u0e1a\u0e49\u0e32\u0e19"
+    const-string v3, "K2365_E_G_THE_MAP_DID_NOT_SHOW_ON_THE_BIKE_SCR"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -453,7 +453,7 @@
     .line 87
     iget-object v0, p0, Lth/screen368g/app/ReportActivity;->body:Landroid/widget/LinearLayout;
 
-    const-string v1, "\u0e41\u0e19\u0e1a\u0e44\u0e1b\u0e14\u0e49\u0e27\u0e22"
+    const-string v1, "K2366_ATTACHED"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -464,13 +464,13 @@
     move-result-object v0
 
     .line 88
-    const-string v1, "\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e08\u0e32\u0e01\u0e41\u0e2d\u0e1b"
+    const-string v1, "K2367_APP_DATA"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    const-string v9, "\u0e2a\u0e34\u0e48\u0e07\u0e17\u0e35\u0e48\u0e41\u0e2d\u0e1b\u0e08\u0e14\u0e44\u0e27\u0e49\u0e25\u0e48\u0e32\u0e2a\u0e38\u0e14 (100 \u0e1a\u0e23\u0e23\u0e17\u0e31\u0e14)"
+    const-string v9, "K2368_WHAT_THE_APP_LOGGED_MOST_RECENTLY_100_LI"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -505,7 +505,7 @@
     invoke-virtual {v0, v1}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
     .line 91
-    const-string v1, "\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e08\u0e32\u0e01\u0e23\u0e16"
+    const-string v1, "K2369_BIKE_DATA"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -534,7 +534,7 @@
     invoke-virtual {v0, v1}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
     .line 94
-    const-string v9, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e2d\u0e48\u0e32\u0e19\u0e08\u0e32\u0e01\u0e23\u0e16\u2026"
+    const-string v9, "K2370_READING_FROM_THE_BIKE"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -598,7 +598,7 @@
     invoke-virtual {v9, v2}, Landroid/widget/LinearLayout;->setOrientation(I)V
 
     .line 102
-    const-string v10, "\u0e23\u0e39\u0e1b (\u0e44\u0e21\u0e48\u0e43\u0e2a\u0e48\u0e01\u0e47\u0e44\u0e14\u0e49)"
+    const-string v10, "K2371_PHOTO_OPTIONAL"
 
     invoke-static {v10}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -613,7 +613,7 @@
     invoke-virtual {v9, v3}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
     .line 103
-    const-string v3, "\u0e40\u0e0a\u0e48\u0e19 \u0e20\u0e32\u0e1e\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d \u0e2b\u0e23\u0e37\u0e2d\u0e23\u0e39\u0e1b\u0e08\u0e2d\u0e23\u0e16"
+    const-string v3, "K2372_E_G_A_SCREENSHOT_OR_A_PHOTO_OF_THE_BIKE"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -640,7 +640,7 @@
     invoke-virtual {v1, v9, v3}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 106
-    const-string v3, "\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e23\u0e39\u0e1b"
+    const-string v3, "K2373_CHOOSE_PHOTO"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -660,7 +660,7 @@
     invoke-virtual {v0, v1}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
     .line 109
-    const-string v0, "\u0e44\u0e21\u0e48\u0e2a\u0e48\u0e07: \u0e0a\u0e37\u0e48\u0e2d / \u0e23\u0e2b\u0e31\u0e2a Wi-Fi \u00b7 \u0e2d\u0e35\u0e40\u0e21\u0e25 \u00b7 \u0e40\u0e1a\u0e2d\u0e23\u0e4c\u0e42\u0e17\u0e23 \u00b7 \u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07 (\u0e41\u0e2d\u0e1b\u0e25\u0e1a\u0e2d\u0e2d\u0e01\u0e43\u0e2b\u0e49\u0e01\u0e48\u0e2d\u0e19\u0e2a\u0e48\u0e07)"
+    const-string v0, "K2374_NOT_SENT_WI_FI_NAME_PASSWORD_EMAIL_PHONE"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -695,7 +695,7 @@
     invoke-virtual {v0, v3, v8, v9, v4}, Landroid/widget/TextView;->setPadding(IIII)V
 
     .line 112
-    const-string v0, "\u0e14\u0e39\u0e2a\u0e34\u0e48\u0e07\u0e17\u0e35\u0e48\u0e08\u0e30\u0e2a\u0e48\u0e07 \u203a"
+    const-string v0, "K2375_SEE_WHAT_WILL_BE_SENT"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -748,7 +748,7 @@
     if-eqz v0, :cond_3
 
     .line 117
-    const-string v0, "\u0e21\u0e35\u0e23\u0e32\u0e22\u0e07\u0e32\u0e19\u0e17\u0e35\u0e48\u0e22\u0e31\u0e07\u0e23\u0e2d\u0e40\u0e19\u0e47\u0e15\u0e2d\u0e22\u0e39\u0e48 1 \u0e09\u0e1a\u0e31\u0e1a: \u0e08\u0e30\u0e2a\u0e48\u0e07\u0e40\u0e2d\u0e07\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15"
+    const-string v0, "K2376_1_REPORT_IS_STILL_WAITING_FOR_INTERNET_I"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -809,7 +809,7 @@
     goto :goto_0
 
     :cond_0
-    const-string v1, "\u0e41\u0e2d\u0e1b\u0e1b\u0e34\u0e14\u0e44\u0e1b\u0e40\u0e2d\u0e07"
+    const-string v1, "K2535_APP_CLOSED_BY_ITSELF"
 
     :goto_0
     iput-object v1, v0, Lth/screen368g/app/Report$R;->topic:Ljava/lang/String;
@@ -1022,7 +1022,7 @@
 
     if-eqz v1, :cond_0
 
-    const-string p1, "\u0e40\u0e1b\u0e34\u0e14\u0e23\u0e39\u0e1b\u0e19\u0e35\u0e49\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49"
+    const-string p1, "K2391_CAN_T_OPEN_THIS_PHOTO"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1035,7 +1035,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v2, "\u0e43\u0e2a\u0e48\u0e23\u0e39\u0e1b\u0e41\u0e25\u0e49\u0e27 1 \u0e23\u0e39\u0e1b ("
+    const-string v2, "K2392_ADDED_1_PHOTO"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1244,7 +1244,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v3, "\u0e2d\u0e48\u0e32\u0e19\u0e08\u0e32\u0e01\u0e23\u0e16\u0e41\u0e25\u0e49\u0e27 "
+    const-string v3, "K2377_READ_FROM_THE_BIKE"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1258,7 +1258,7 @@
 
     move-result-object v2
 
-    const-string v3, " \u0e1a\u0e23\u0e23\u0e17\u0e31\u0e14 (\u0e23\u0e38\u0e48\u0e19\u0e0a\u0e38\u0e14\u0e08\u0e2d \u00b7 \u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e02\u0e2d\u0e07\u0e15\u0e31\u0e27\u0e42\u0e2b\u0e25\u0e14)"
+    const-string v3, "K2378_LINES_KIT_VERSION_LOADER_LOG"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1276,7 +1276,7 @@
 
     .line 130
     :cond_1
-    const-string v2, "\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49: \u0e44\u0e21\u0e48\u0e21\u0e35\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e08\u0e32\u0e01\u0e23\u0e16 (\u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16\u0e01\u0e48\u0e2d\u0e19\u0e16\u0e49\u0e32\u0e40\u0e1b\u0e47\u0e19\u0e1b\u0e31\u0e0d\u0e2b\u0e32\u0e17\u0e35\u0e48\u0e08\u0e2d\u0e23\u0e16)"
+    const-string v2, "K2379_NOT_CONNECTED_TO_THE_BIKE_WI_FI_NOW_NO_B"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1315,7 +1315,7 @@
     .line 174
     iget-object v0, p0, Lth/screen368g/app/ReportActivity;->sendBtn:Landroid/widget/TextView;
 
-    const-string v1, "\u0e2a\u0e48\u0e07\u0e43\u0e2b\u0e49\u0e23\u0e49\u0e32\u0e19"
+    const-string v1, "K2361_SEND_TO_SHOP"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1326,7 +1326,7 @@
     if-eqz p1, :cond_0
 
     .line 175
-    const-string p2, "\u0e2a\u0e48\u0e07\u0e41\u0e25\u0e49\u0e27 \u2713"
+    const-string p2, "K2385_SENT"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1336,7 +1336,7 @@
 
     invoke-direct {p2}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string p3, "\u0e40\u0e25\u0e02\u0e23\u0e32\u0e22\u0e07\u0e32\u0e19 "
+    const-string p3, "K2386_REPORT_NO"
 
     invoke-static {p3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1350,7 +1350,7 @@
 
     move-result-object p1
 
-    const-string p2, "\n\u0e1a\u0e2d\u0e01\u0e40\u0e25\u0e02\u0e19\u0e35\u0e49\u0e01\u0e31\u0e1a\u0e23\u0e49\u0e32\u0e19\u0e16\u0e49\u0e32\u0e04\u0e38\u0e22\u0e01\u0e31\u0e19\u0e17\u0e32\u0e07 LINE"
+    const-string p2, "K2387_GIVE_THIS_NUMBER_TO_THE_SHOP_IF_YOU_CHAT"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1364,7 +1364,7 @@
 
     move-result-object v2
 
-    const-string p1, "\u0e15\u0e01\u0e25\u0e07"
+    const-string p1, "K0664_OK"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1386,7 +1386,7 @@
     move-object v0, p0
 
     .line 176
-    const-string p1, "\u0e2a\u0e48\u0e07\u0e44\u0e21\u0e48\u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08: "
+    const-string p1, "K1199_SENDING_FAILED"
 
     if-eqz p2, :cond_1
 
@@ -1406,7 +1406,7 @@
 
     move-result-object p1
 
-    const-string p2, "\n\u0e01\u0e14 \"\u0e2a\u0e48\u0e07\u0e17\u0e32\u0e07 LINE\" \u0e41\u0e17\u0e19"
+    const-string p2, "K2548_TAP_SEND_VIA_LINE_INSTEAD"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1445,7 +1445,7 @@
 
     move-result-object p1
 
-    const-string p2, "\n\u0e40\u0e01\u0e47\u0e1a\u0e44\u0e27\u0e49 \u0e08\u0e30\u0e25\u0e2d\u0e07\u0e2a\u0e48\u0e07\u0e40\u0e2d\u0e07\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e40\u0e1b\u0e34\u0e14\u0e41\u0e2d\u0e1b \u00b7 \u0e2b\u0e23\u0e37\u0e2d\u0e01\u0e14 \"\u0e2a\u0e48\u0e07\u0e17\u0e32\u0e07 LINE\""
+    const-string p2, "K2388_SAVED_THE_APP_WILL_TRY_AGAIN_WHEN_YOU_OP"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1739,7 +1739,7 @@
 
     if-eqz v0, :cond_1
 
-    const-string v0, "\u0e23\u0e49\u0e32\u0e19\u0e1b\u0e34\u0e14\u0e01\u0e32\u0e23\u0e23\u0e31\u0e1a\u0e23\u0e32\u0e22\u0e07\u0e32\u0e19\u0e0a\u0e31\u0e48\u0e27\u0e04\u0e23\u0e32\u0e27 \u00b7 \u0e2a\u0e48\u0e07\u0e17\u0e32\u0e07 LINE \u0e41\u0e17\u0e19"
+    const-string v0, "K2380_THE_SHOP_HAS_PAUSED_REPORTS_FOR_NOW_SEND"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1782,7 +1782,7 @@
 
     if-eqz v1, :cond_2
 
-    const-string v0, "\u0e40\u0e25\u0e48\u0e32\u0e2a\u0e31\u0e49\u0e19 \u0e46 \u0e01\u0e48\u0e2d\u0e19\u0e27\u0e48\u0e32\u0e40\u0e01\u0e34\u0e14\u0e2d\u0e30\u0e44\u0e23"
+    const-string v0, "K2381_FIRST_DESCRIBE_BRIEFLY_WHAT_HAPPENED"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1804,19 +1804,19 @@
     invoke-static {p0, v0}, Lth/screen368g/app/Report;->keep(Landroid/content/Context;Lth/screen368g/app/Report$R;)V
 
     .line 163
-    const-string v0, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15"
+    const-string v0, "K2382_NO_INTERNET_YET"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
-    const-string v0, "\u0e40\u0e01\u0e47\u0e1a\u0e23\u0e32\u0e22\u0e07\u0e32\u0e19\u0e44\u0e27\u0e49\u0e43\u0e19\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e41\u0e25\u0e49\u0e27 \u00b7 \u0e41\u0e2d\u0e1b\u0e08\u0e30\u0e2a\u0e48\u0e07\u0e40\u0e2d\u0e07\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15 (\u0e40\u0e1b\u0e34\u0e14\u0e41\u0e2d\u0e1b\u0e15\u0e2d\u0e19\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15)"
+    const-string v0, "K2383_REPORT_SAVED_ON_YOUR_PHONE_THE_APP_WILL"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
-    const-string v0, "\u0e15\u0e01\u0e25\u0e07"
+    const-string v0, "K0664_OK"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1845,7 +1845,7 @@
     .line 167
     iget-object v2, v1, Lth/screen368g/app/ReportActivity;->sendBtn:Landroid/widget/TextView;
 
-    const-string v3, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e2a\u0e48\u0e07\u2026"
+    const-string v3, "K2384_SENDING"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2051,7 +2051,7 @@
     .line 195
     :catch_0
     :try_start_3
-    const-string v1, "\u0e2a\u0e48\u0e07\u0e17\u0e32\u0e07 LINE"
+    const-string v1, "K1164_SEND_VIA_LINE"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2075,7 +2075,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v2, "\u0e2a\u0e48\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49: "
+    const-string v2, "K2389_COULD_NOT_SEND"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2144,7 +2144,7 @@
     .line 214
     iget-object p3, p0, Lth/screen368g/app/ReportActivity;->picLine:Landroid/widget/TextView;
 
-    const-string v0, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e40\u0e1b\u0e34\u0e14\u0e23\u0e39\u0e1b\u2026"
+    const-string v0, "K2390_OPENING_PHOTO"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2205,13 +2205,13 @@
     iput-boolean p1, p0, Lth/screen368g/app/ReportActivity;->crash:Z
 
     .line 42
-    const-string p1, "\u0e2a\u0e48\u0e07\u0e23\u0e32\u0e22\u0e07\u0e32\u0e19\u0e1b\u0e31\u0e0d\u0e2b\u0e32"
+    const-string p1, "K2359_SEND_PROBLEM_REPORT"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
-    const-string v0, "\u0e2a\u0e48\u0e07\u0e16\u0e36\u0e07\u0e23\u0e49\u0e32\u0e19 \u0e0a\u0e48\u0e27\u0e22\u0e43\u0e2b\u0e49\u0e41\u0e01\u0e49\u0e44\u0e14\u0e49\u0e40\u0e23\u0e47\u0e27\u0e02\u0e36\u0e49\u0e19"
+    const-string v0, "K2360_SENT_TO_THE_SHOP_HELPS_GET_IT_FIXED_FAST"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2223,7 +2223,7 @@
     invoke-direct {p0}, Lth/screen368g/app/ReportActivity;->build()V
 
     .line 44
-    const-string p1, "\u0e2a\u0e48\u0e07\u0e17\u0e32\u0e07 LINE"
+    const-string p1, "K1164_SEND_VIA_LINE"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2251,7 +2251,7 @@
     invoke-virtual {v0, p1, v2}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 46
-    const-string p1, "\u0e2a\u0e48\u0e07\u0e43\u0e2b\u0e49\u0e23\u0e49\u0e32\u0e19"
+    const-string p1, "K2361_SEND_TO_SHOP"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

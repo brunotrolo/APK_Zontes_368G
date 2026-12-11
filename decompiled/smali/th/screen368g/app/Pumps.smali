@@ -93,7 +93,7 @@
     sput-object v0, Lth/screen368g/app/Pumps;->list:Ljava/util/List;
 
     .line 30
-    const-string v0, "\u0e1b\u0e31\u0e4a\u0e21: \u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e16\u0e32\u0e21"
+    const-string v0, "K0852_FUEL_STATIONS_NOT_REQUESTED_YET"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -782,7 +782,7 @@
     :cond_6
     new-instance v3, Ljava/io/IOException;
 
-    const-string v4, "\u0e04\u0e33\u0e15\u0e2d\u0e1a\u0e2d\u0e48\u0e32\u0e19\u0e44\u0e21\u0e48\u0e2d\u0e2d\u0e01"
+    const-string v4, "K0548_UNREADABLE_RESPONSE"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -854,7 +854,7 @@
     :cond_a
     new-instance p0, Ljava/io/IOException;
 
-    const-string p1, "\u0e44\u0e21\u0e48\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d"
+    const-string p1, "K1542_NO_MOBILE_DATA"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1095,7 +1095,7 @@
 
     move-result-object p1
 
-    const-string p2, " \u0e21."
+    const-string p2, "K0151_M"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1114,7 +1114,7 @@
     :cond_2
     sget-object v3, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    const-string v4, "%s%.1f \u0e01\u0e21."
+    const-string v4, "K0209_S_1F_KM"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1140,7 +1140,7 @@
 
     invoke-direct {p2}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string p3, "\u0e1b\u0e31\u0e4a\u0e21 "
+    const-string p3, "K0850_FUEL_STATION"
 
     invoke-static {p3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1269,7 +1269,7 @@
 
     invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "\u0e1b\u0e31\u0e4a\u0e21: \u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e40\u0e01\u0e48\u0e32\u0e43\u0e19\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d "
+    const-string v1, "K0851_FUEL_STATIONS_CACHED_ON_PHONE"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1287,7 +1287,7 @@
 
     move-result-object p0
 
-    const-string v0, " \u0e41\u0e2b\u0e48\u0e07"
+    const-string v0, "K0199_PLACES"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2199,7 +2199,7 @@
     move-object/from16 v1, p0
 
     .line 40
-    const-string v2, "\u0e1b\u0e31\u0e4a\u0e21: \u0e42\u0e2b\u0e25\u0e14\u0e44\u0e21\u0e48\u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08 ("
+    const-string v2, "K0854_FUEL_STATIONS_LOAD_FAILED"
 
     const-string v3, ")"
 
@@ -2320,7 +2320,7 @@
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 50
-    const-string v16, " \u0e41\u0e2b\u0e48\u0e07"
+    const-string v16, "K0199_PLACES"
 
     if-nez v8, :cond_7
 
@@ -2329,7 +2329,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "\u0e1b\u0e31\u0e4a\u0e21: \u0e44\u0e21\u0e48\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d ("
+    const-string v1, "K0855_FUEL_STATIONS_NO_MOBILE_DATA"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2347,7 +2347,7 @@
 
     if-eqz v1, :cond_6
 
-    const-string v1, "\u0e44\u0e21\u0e48\u0e21\u0e35\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e40\u0e01\u0e48\u0e32"
+    const-string v1, "K1534_NO_CACHED_DATA"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2360,7 +2360,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v5, "\u0e43\u0e0a\u0e49\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e40\u0e01\u0e48\u0e32 "
+    const-string v5, "K1466_CACHED"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2519,7 +2519,7 @@
     .catchall {:try_start_4 .. :try_end_4} :catchall_0
 
     .line 61
-    const-string v19, "\u0e04\u0e33\u0e15\u0e2d\u0e1a\u0e2d\u0e48\u0e32\u0e19\u0e44\u0e21\u0e48\u0e2d\u0e2d\u0e01"
+    const-string v19, "K0548_UNREADABLE_RESPONSE"
 
     if-eqz v15, :cond_a
 
@@ -2581,7 +2581,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v9, "\u0e1b\u0e31\u0e4a\u0e21: \u0e40\u0e08\u0e2d "
+    const-string v9, "K0853_FUEL_STATIONS_FOUND"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2599,7 +2599,7 @@
 
     move-result-object v0
 
-    const-string v9, " \u0e41\u0e2b\u0e48\u0e07\u0e23\u0e2d\u0e1a\u0e15\u0e31\u0e27 ("
+    const-string v9, "K0200_NEARBY"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2686,7 +2686,7 @@
 
     move-result-object v0
 
-    const-string v9, " \u00b7 \u0e25\u0e2d\u0e07\u0e41\u0e25\u0e49\u0e27 "
+    const-string v9, "K0067_TRIED"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2714,7 +2714,7 @@
 
     move-result-object v0
 
-    const-string v14, " \u0e40\u0e0b\u0e34\u0e23\u0e4c\u0e1f\u0e40\u0e27\u0e2d\u0e23\u0e4c"
+    const-string v14, "K0173_SERVERS"
 
     invoke-static {v14}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2794,7 +2794,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v4, " \u00b7 \u0e43\u0e0a\u0e49\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e40\u0e01\u0e48\u0e32 "
+    const-string v4, "K0079_CACHED"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

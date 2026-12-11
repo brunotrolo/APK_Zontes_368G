@@ -38,13 +38,13 @@
 
     const/4 v1, 0x0
 
-    const-string v2, "\u0e41\u0e01\u0e4a\u0e2a\u0e42\u0e0b\u0e2e\u0e2d\u0e25\u0e4c 95"
+    const-string v2, "K1405_GASOHOL_95"
 
     aput-object v2, v0, v1
 
     const/4 v1, 0x1
 
-    const-string v2, "\u0e41\u0e01\u0e4a\u0e2a\u0e42\u0e0b\u0e2e\u0e2d\u0e25\u0e4c 91"
+    const-string v2, "K1404_GASOHOL_91"
 
     aput-object v2, v0, v1
 
@@ -56,7 +56,7 @@
 
     const/4 v1, 0x3
 
-    const-string v2, "\u0e40\u0e1a\u0e19\u0e0b\u0e34\u0e19 95"
+    const-string v2, "K1320_BENZINE_95"
 
     aput-object v2, v0, v1
 
@@ -884,7 +884,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "\u0e2a\u0e48\u0e07\u0e25\u0e07 Google Sheet \u0e41\u0e25\u0e49\u0e27 "
+    const-string v1, "K1171_SENT_TO_GOOGLE_SHEET"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -898,7 +898,7 @@
 
     move-result-object v0
 
-    const-string v1, " \u0e23\u0e32\u0e22\u0e01\u0e32\u0e23"
+    const-string v1, "K0155_ENTRIES"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -946,7 +946,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v2, "\u0e22\u0e31\u0e07\u0e2a\u0e48\u0e07\u0e25\u0e07 Google Sheet \u0e44\u0e21\u0e48\u0e44\u0e14\u0e49 ("
+    const-string v2, "K0920_COULDN_T_SEND_TO_GOOGLE_SHEET_YET"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -964,7 +964,7 @@
 
     move-result-object v0
 
-    const-string v1, ") - \u0e08\u0e30\u0e25\u0e2d\u0e07\u0e43\u0e2b\u0e21\u0e48\u0e04\u0e23\u0e31\u0e49\u0e07\u0e2b\u0e19\u0e49\u0e32"
+    const-string v1, "K0215_WILL_RETRY_NEXT_TIME"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1514,7 +1514,7 @@
     :try_start_3
     new-instance p0, Ljava/io/IOException;
 
-    const-string v1, "\u0e2d\u0e48\u0e32\u0e19\u0e44\u0e1f\u0e25\u0e4c\u0e2a\u0e21\u0e38\u0e14\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19\u0e43\u0e19\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49 \u0e08\u0e36\u0e07\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e17\u0e31\u0e1a (\u0e01\u0e31\u0e19\u0e1b\u0e23\u0e30\u0e27\u0e31\u0e15\u0e34\u0e40\u0e14\u0e34\u0e21\u0e2b\u0e32\u0e22) \u00b7 \u0e01\u0e39\u0e49\u0e08\u0e32\u0e01\u0e44\u0e1f\u0e25\u0e4c\u0e2a\u0e33\u0e23\u0e2d\u0e07\u0e25\u0e48\u0e32\u0e2a\u0e38\u0e14 \u0e2b\u0e23\u0e37\u0e2d\u0e15\u0e34\u0e14\u0e15\u0e48\u0e2d\u0e1c\u0e39\u0e49\u0e02\u0e32\u0e22"
+    const-string v1, "K1883_THE_FUEL_LOG_FILE_ON_THIS_PHONE_CANNOT_B"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

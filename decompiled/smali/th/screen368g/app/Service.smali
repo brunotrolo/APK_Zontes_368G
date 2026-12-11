@@ -281,7 +281,7 @@
     .line 222
     new-instance v7, Landroid/app/NotificationChannel;
 
-    const-string v8, "\u0e40\u0e15\u0e37\u0e2d\u0e19\u0e40\u0e0a\u0e47\u0e04\u0e23\u0e30\u0e22\u0e30"
+    const-string v8, "K1316_SERVICE_REMINDER"
 
     invoke-static {v8}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -355,7 +355,7 @@
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v8, "\u0e43\u0e01\u0e25\u0e49\u0e16\u0e36\u0e07\u0e40\u0e0a\u0e47\u0e04\u0e23\u0e30\u0e22\u0e30 "
+    const-string v8, "K1463_SERVICE_DUE_SOON"
 
     .line 228
     invoke-static {v8}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -376,7 +376,7 @@
 
     move-result-object v3
 
-    const-string v4, " \u0e01\u0e21."
+    const-string v4, "K0086_KM"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -401,7 +401,7 @@
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v4, "\u0e2d\u0e35\u0e01\u0e1b\u0e23\u0e30\u0e21\u0e32\u0e13 "
+    const-string v4, "K1261_ABOUT"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -421,7 +421,7 @@
 
     move-result-object v1
 
-    const-string v3, " \u0e01\u0e21. \u00b7 \u0e41\u0e15\u0e30\u0e14\u0e39\u0e23\u0e32\u0e22\u0e01\u0e32\u0e23\u0e17\u0e35\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e17\u0e33"
+    const-string v3, "K0097_KM_TO_GO_TAP_TO_SEE_WHAT_IT_NEEDS"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -438,7 +438,7 @@
     goto :goto_0
 
     :cond_3
-    const-string v1, "\u0e16\u0e36\u0e07\u0e23\u0e2d\u0e1a\u0e41\u0e25\u0e49\u0e27 \u00b7 \u0e41\u0e15\u0e30\u0e14\u0e39\u0e23\u0e32\u0e22\u0e01\u0e32\u0e23\u0e17\u0e35\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e17\u0e33"
+    const-string v1, "K0744_DUE_NOW_TAP_TO_SEE_WHAT_IT_NEEDS"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -713,13 +713,13 @@
 
     new-array v2, v1, [Ljava/lang/String;
 
-    const-string v3, "\u0e2a\u0e32\u0e22\u0e1e\u0e32\u0e19"
+    const-string v3, "K1128_DRIVE_BELT"
 
     const/4 v4, 0x0
 
     aput-object v3, v2, v4
 
-    const-string v3, "\u0e17\u0e38\u0e01 28,000 \u0e01\u0e21."
+    const-string v3, "K0783_EVERY_28_000_KM"
 
     const/4 v5, 0x1
 
@@ -729,11 +729,11 @@
 
     new-array v2, v1, [Ljava/lang/String;
 
-    const-string v3, "\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19\u0e40\u0e1a\u0e23\u0e01 DOT 4"
+    const-string v3, "K0806_BRAKE_FLUID_DOT_4"
 
     aput-object v3, v2, v4
 
-    const-string v3, "\u0e17\u0e38\u0e01 2 \u0e1b\u0e35"
+    const-string v3, "K0782_EVERY_2_YEARS"
 
     aput-object v3, v2, v5
 
@@ -741,11 +741,11 @@
 
     new-array v2, v1, [Ljava/lang/String;
 
-    const-string v3, "\u0e19\u0e49\u0e33\u0e2b\u0e25\u0e48\u0e2d\u0e40\u0e22\u0e47\u0e19"
+    const-string v3, "K0810_COOLANT"
 
     aput-object v3, v2, v4
 
-    const-string v3, "\u0e17\u0e38\u0e01 3 \u0e1b\u0e35 \u0e2b\u0e23\u0e37\u0e2d 30,000 \u0e01\u0e21."
+    const-string v3, "K0784_EVERY_3_YEARS_OR_30_000_KM"
 
     aput-object v3, v2, v5
 
@@ -861,7 +861,7 @@
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
     .line 40
-    const-string v1, "\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07 10W40 + \u0e41\u0e2b\u0e27\u0e19\u0e23\u0e2d\u0e07\u0e42\u0e1a\u0e25\u0e17\u0e4c\u0e16\u0e48\u0e32\u0e22"
+    const-string v1, "K0805_ENGINE_OIL_10W40_DRAIN_BOLT_WASHER"
 
     invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
@@ -875,11 +875,11 @@
     if-nez v1, :cond_1
 
     :cond_0
-    const-string v1, "\u0e44\u0e2a\u0e49\u0e01\u0e23\u0e2d\u0e07\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07"
+    const-string v1, "K1570_OIL_FILTER"
 
     invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    const-string v1, "\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19\u0e40\u0e1f\u0e37\u0e2d\u0e07\u0e17\u0e49\u0e32\u0e22 80W90 + \u0e42\u0e2d\u0e23\u0e34\u0e07/\u0e41\u0e2b\u0e27\u0e19\u0e23\u0e2d\u0e07"
+    const-string v1, "K0807_FINAL_DRIVE_OIL_80W90_O_RING_WASHER"
 
     invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
@@ -889,11 +889,11 @@
 
     if-nez v1, :cond_2
 
-    const-string v1, "\u0e44\u0e2a\u0e49\u0e01\u0e23\u0e2d\u0e07\u0e2d\u0e32\u0e01\u0e32\u0e28"
+    const-string v1, "K1571_AIR_FILTER"
 
     invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    const-string v1, "\u0e44\u0e2a\u0e49\u0e01\u0e23\u0e2d\u0e07\u0e2d\u0e32\u0e01\u0e32\u0e28 CVT"
+    const-string v1, "K1572_CVT_AIR_FILTER"
 
     invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
@@ -903,7 +903,7 @@
 
     if-nez v1, :cond_3
 
-    const-string v1, "\u0e2b\u0e31\u0e27\u0e40\u0e17\u0e35\u0e22\u0e19 LMAR8A-9"
+    const-string v1, "K1229_SPARK_PLUG_LMAR8A_9"
 
     invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
@@ -913,7 +913,7 @@
 
     if-nez v1, :cond_4
 
-    const-string v1, "\u0e2a\u0e32\u0e22\u0e1e\u0e32\u0e19"
+    const-string v1, "K1128_DRIVE_BELT"
 
     invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
@@ -925,7 +925,7 @@
 
     if-nez p0, :cond_5
 
-    const-string p0, "\u0e42\u0e2d\u0e23\u0e34\u0e07\u0e1d\u0e32\u0e04\u0e23\u0e2d\u0e1a\u0e1d\u0e32\u0e2a\u0e39\u0e1a + \u0e15\u0e31\u0e49\u0e07\u0e27\u0e32\u0e25\u0e4c\u0e27"
+    const-string p0, "K1462_VALVE_COVER_O_RING_VALVE_CLEARANCE"
 
     invoke-interface {v0, p0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
@@ -1600,7 +1600,7 @@
     :try_start_3
     new-instance p0, Ljava/io/IOException;
 
-    const-string v1, "\u0e2d\u0e48\u0e32\u0e19\u0e44\u0e1f\u0e25\u0e4c\u0e2a\u0e21\u0e38\u0e14\u0e40\u0e0a\u0e47\u0e01\u0e23\u0e30\u0e22\u0e30\u0e43\u0e19\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49 \u0e08\u0e36\u0e07\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e17\u0e31\u0e1a (\u0e01\u0e31\u0e19\u0e1b\u0e23\u0e30\u0e27\u0e31\u0e15\u0e34\u0e40\u0e14\u0e34\u0e21\u0e2b\u0e32\u0e22) \u00b7 \u0e01\u0e39\u0e49\u0e08\u0e32\u0e01\u0e44\u0e1f\u0e25\u0e4c\u0e2a\u0e33\u0e23\u0e2d\u0e07\u0e25\u0e48\u0e32\u0e2a\u0e38\u0e14 \u0e2b\u0e23\u0e37\u0e2d\u0e15\u0e34\u0e14\u0e15\u0e48\u0e2d\u0e1c\u0e39\u0e49\u0e02\u0e32\u0e22"
+    const-string v1, "K1884_THE_SERVICE_LOG_FILE_ON_THIS_PHONE_CANNO"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

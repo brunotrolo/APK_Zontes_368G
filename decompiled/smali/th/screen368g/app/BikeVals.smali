@@ -2320,7 +2320,7 @@
 
     invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string p1, "\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e27\u0e32\u0e19 "
+    const-string p1, "K1356_YESTERDAY"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

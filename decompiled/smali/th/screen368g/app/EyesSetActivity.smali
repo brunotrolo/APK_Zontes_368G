@@ -191,7 +191,7 @@
     move-result-object v0
 
     .line 178
-    const-string v1, "\u0e04\u0e27\u0e32\u0e21\u0e40\u0e23\u0e47\u0e27\u0e40\u0e17\u0e48\u0e32\u0e44\u0e23 \u0e43\u0e2b\u0e49\u0e15\u0e32\u0e40\u0e1b\u0e47\u0e19\u0e2a\u0e35\u0e2d\u0e30\u0e44\u0e23"
+    const-string v1, "K2052_WHICH_COLOUR_AT_WHICH_SPEED"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -255,12 +255,12 @@
     if-nez v3, :cond_0
 
     .line 185
-    const-string v10, "\u0e15\u0e48\u0e33\u0e01\u0e27\u0e48\u0e32"
+    const-string v10, "K2053_UNDER"
 
     goto :goto_1
 
     :cond_0
-    const-string v10, "\u0e16\u0e36\u0e07"
+    const-string v10, "K2054_TO"
 
     :goto_1
     invoke-static {v10}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -370,7 +370,7 @@
 
     invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v10, "\u0e40\u0e01\u0e34\u0e19"
+    const-string v10, "K2055_OVER"
 
     invoke-static {v10}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -526,7 +526,7 @@
 
     .line 207
     :cond_2
-    const-string v3, "\u0e01\u0e14 \u2212 / + \u0e17\u0e35\u0e25\u0e30 5 \u0e01\u0e21./\u0e0a\u0e21. (\u0e15\u0e31\u0e27\u0e40\u0e25\u0e02\u0e2b\u0e48\u0e32\u0e07\u0e01\u0e31\u0e19\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e19\u0e49\u0e2d\u0e22 10) \u00b7 \u0e41\u0e15\u0e30\u0e0a\u0e37\u0e48\u0e2d\u0e2a\u0e35\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e2a\u0e35\u0e02\u0e2d\u0e07\u0e0a\u0e48\u0e27\u0e07\u0e19\u0e31\u0e49\u0e19"
+    const-string v3, "K2069_MOVES_5_KM_H_SPEEDS_STAY_AT_LEAST_10_AP"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -555,7 +555,7 @@
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v4, "\u0e04\u0e37\u0e19\u0e04\u0e48\u0e32\u0e40\u0e14\u0e34\u0e21"
+    const-string v4, "K2057_BACK_TO_THE_APP_S_VALUES"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -842,7 +842,7 @@
     invoke-virtual {v5, v7}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
     .line 118
-    const-string v5, "\u0e40\u0e1b\u0e34\u0e14\u0e43\u0e0a\u0e49"
+    const-string v5, "K1658_SWITCH_ON"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -892,12 +892,12 @@
     if-nez v1, :cond_1
 
     .line 121
-    const-string v1, "\u0e44\u0e21\u0e48\u0e43\u0e0a\u0e49: \u0e0a\u0e48\u0e2d\u0e07\u0e15\u0e32\u0e02\u0e2d\u0e07\u0e25\u0e32\u0e22\u0e08\u0e30\u0e41\u0e2a\u0e14\u0e07\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e41\u0e17\u0e19"
+    const-string v1, "K2046_OFF_THE_EYE_WINDOW_OF_THE_LOOK_SHOWS_THE"
 
     goto :goto_0
 
     :cond_1
-    const-string v1, "\u0e15\u0e32\u0e08\u0e30\u0e02\u0e36\u0e49\u0e19\u0e41\u0e17\u0e19\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e1a\u0e19\u0e25\u0e32\u0e22\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e17\u0e38\u0e01\u0e25\u0e32\u0e22 (\u0e44\u0e27\u0e49\u0e25\u0e2d\u0e07\u0e14\u0e39\u0e01\u0e48\u0e2d\u0e19\u0e21\u0e35\u0e25\u0e32\u0e22\u0e15\u0e32)"
+    const-string v1, "K2047_THE_EYES_COME_UP_IN_PLACE_OF_THE_MAP_ON"
 
     :goto_0
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -919,7 +919,7 @@
     fill-array-data v5, :array_0
 
     .line 125
-    const-string v11, "\u0e41\u0e1a\u0e1a\u0e15\u0e32"
+    const-string v11, "K1982_KIND_OF_EYES"
 
     invoke-static {v11}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -950,7 +950,7 @@
 
     if-nez v1, :cond_3
 
-    const-string v16, "\u0e15\u0e32\u0e04\u0e19 (\u0e20\u0e32\u0e1e)"
+    const-string v16, "K1969_HUMAN_EYES_PICTURES"
 
     goto :goto_2
 
@@ -1016,7 +1016,7 @@
     if-nez v3, :cond_6
 
     .line 130
-    const-string v5, "\u0e15\u0e32\u0e04\u0e19 (\u0e20\u0e32\u0e1e) \u0e43\u0e0a\u0e49\u0e01\u0e31\u0e1a\u0e25\u0e32\u0e22\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48 \u00b7 \u0e1a\u0e19\u0e25\u0e32\u0e22\u0e15\u0e32\u0e1e\u0e0d\u0e32\u0e19\u0e32\u0e04 / \u0e15\u0e32\u0e40\u0e2b\u0e22\u0e35\u0e48\u0e22\u0e27 \u0e23\u0e16\u0e22\u0e31\u0e07\u0e43\u0e0a\u0e49\u0e15\u0e32\u0e02\u0e2d\u0e07\u0e25\u0e32\u0e22\u0e19\u0e31\u0e49\u0e19"
+    const-string v5, "K2068_THE_PICTURE_EYES_ARE_FOR_MAP_LOOKS_ON_TH"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1028,7 +1028,7 @@
     if-ne v3, v1, :cond_7
 
     .line 131
-    const-string v5, "\u0e41\u0e21\u0e27\u0e15\u0e32\u0e41\u0e1b\u0e4b\u0e27: \u0e2a\u0e35\u0e14\u0e49\u0e32\u0e19\u0e25\u0e48\u0e32\u0e07 = \u0e2a\u0e35\u0e02\u0e19\u0e41\u0e21\u0e27 \u00b7 \u0e25\u0e32\u0e22\u0e15\u0e32\u0e40\u0e2b\u0e22\u0e35\u0e48\u0e22\u0e27\u0e43\u0e0a\u0e49\u0e15\u0e32\u0e40\u0e2b\u0e22\u0e35\u0e48\u0e22\u0e27\u0e40\u0e2a\u0e21\u0e2d"
+    const-string v5, "K2470_BIG_EYED_CAT_THE_COLOUR_BELOW_THE_CAT_S"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1038,7 +1038,7 @@
 
     .line 132
     :cond_7
-    const-string v5, "\u0e25\u0e32\u0e22\u0e15\u0e32\u0e40\u0e2b\u0e22\u0e35\u0e48\u0e22\u0e27\u0e43\u0e0a\u0e49\u0e15\u0e32\u0e40\u0e2b\u0e22\u0e35\u0e48\u0e22\u0e27\u0e40\u0e2a\u0e21\u0e2d \u00b7 \u0e25\u0e32\u0e22\u0e15\u0e32\u0e1e\u0e0d\u0e32\u0e19\u0e32\u0e04\u0e41\u0e25\u0e30\u0e25\u0e32\u0e22\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e43\u0e0a\u0e49\u0e41\u0e1a\u0e1a\u0e17\u0e35\u0e48\u0e40\u0e25\u0e37\u0e2d\u0e01"
+    const-string v5, "K2471_HAWK_EYE_LOOKS_ALWAYS_USE_HAWK_EYES_NAGA"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1053,7 +1053,7 @@
     invoke-virtual {v11, v5}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
     .line 134
-    const-string v5, "\u0e2a\u0e35\u0e15\u0e32"
+    const-string v5, "K1967_EYE_COLOUR"
 
     if-nez v3, :cond_a
 
@@ -1153,7 +1153,7 @@
     if-nez v3, :cond_b
 
     .line 144
-    const-string v1, "\u0e2a\u0e35\u0e15\u0e32\u0e1e\u0e0d\u0e32\u0e19\u0e32\u0e04 / \u0e15\u0e32\u0e40\u0e2b\u0e22\u0e35\u0e48\u0e22\u0e27"
+    const-string v1, "K2041_COLOUR_OF_THE_NAGA_HAWK_EYES"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1332,7 +1332,7 @@
 
     .line 155
     :cond_12
-    const-string v1, "\u0e0a\u0e37\u0e48\u0e2d\u0e17\u0e35\u0e48\u0e43\u0e2b\u0e49\u0e15\u0e32\u0e17\u0e31\u0e01"
+    const-string v1, "K1984_NAME_THE_EYES_GREET"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1357,7 +1357,7 @@
     .line 158
     iget-object v2, v0, Lth/screen368g/app/EyesSetActivity;->nameBox:Landroid/widget/EditText;
 
-    const-string v4, "\u0e40\u0e0a\u0e48\u0e19 \u0e1e\u0e35\u0e48\u0e15\u0e49\u0e19 (\u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19 16 \u0e15\u0e31\u0e27)"
+    const-string v4, "K1988_E_G_TON_16_CHARACTERS_AT_MOST"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1489,7 +1489,7 @@
     invoke-virtual {v1, v3, v2}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 170
-    const-string v2, "\u0e15\u0e2d\u0e19\u0e40\u0e23\u0e34\u0e48\u0e21 \u0e15\u0e32\u0e08\u0e30\u0e02\u0e36\u0e49\u0e19 \"\u0e2a\u0e27\u0e31\u0e2a\u0e14\u0e35\" \u0e15\u0e32\u0e21\u0e14\u0e49\u0e27\u0e22\u0e0a\u0e37\u0e48\u0e2d\u0e19\u0e35\u0e49 \u00b7 \u0e40\u0e27\u0e49\u0e19\u0e27\u0e48\u0e32\u0e07 = \u0e44\u0e21\u0e48\u0e17\u0e31\u0e01"
+    const-string v2, "K2051_AT_THE_START_THE_EYES_SAY_HELLO_AND_THIS"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1793,7 +1793,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v2, "\u0e20\u0e32\u0e1e\u0e15\u0e31\u0e27\u0e2d\u0e22\u0e48\u0e32\u0e07 \u00b7 \u0e1a\u0e19\u0e23\u0e16\u0e15\u0e32\u0e08\u0e30\u0e01\u0e23\u0e30\u0e1e\u0e23\u0e34\u0e1a\u0e41\u0e25\u0e30\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e2d\u0e32\u0e23\u0e21\u0e13\u0e4c\u0e15\u0e32\u0e21\u0e01\u0e32\u0e23\u0e02\u0e35\u0e48"
+    const-string v2, "K2061_EXAMPLE_ON_THE_BIKE_THE_EYES_BLINK_AND_C"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1816,7 +1816,7 @@
 
     invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    const-string p2, "\u0e2a\u0e35\u0e08\u0e23\u0e34\u0e07\u0e15\u0e32\u0e21\u0e2a\u0e35\u0e02\u0e2d\u0e07\u0e25\u0e32\u0e22\u0e1a\u0e19\u0e23\u0e16 (\u0e20\u0e32\u0e1e\u0e19\u0e35\u0e49\u0e43\u0e0a\u0e49\u0e2a\u0e35\u0e17\u0e2d\u0e07)"
+    const-string p2, "K2062_THE_REAL_COLOUR_IS_THE_ONE_OF_THE_LOOK_O"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2390,7 +2390,7 @@
 
     invoke-direct {v1, p0}, Landroid/app/AlertDialog$Builder;-><init>(Landroid/content/Context;)V
 
-    const-string v3, "\u0e2a\u0e35\u0e02\u0e2d\u0e07\u0e0a\u0e48\u0e27\u0e07\u0e19\u0e35\u0e49"
+    const-string v3, "K2058_COLOUR_OF_THIS_BAND"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2750,7 +2750,7 @@
     move-result-object v0
 
     .line 230
-    const-string v1, "\u0e25\u0e2d\u0e07\u0e14\u0e39\u0e01\u0e48\u0e2d\u0e19\u0e02\u0e35\u0e48"
+    const-string v1, "K2059_TRY_IT_BEFORE_THE_RIDE"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2877,7 +2877,7 @@
 
     if-nez v0, :cond_1
 
-    const-string v0, "\u0e20\u0e32\u0e1e\u0e14\u0e49\u0e32\u0e19\u0e1a\u0e19\u0e40\u0e1b\u0e47\u0e19\u0e15\u0e32\u0e04\u0e19 \u00b7 \u0e2a\u0e35\u0e19\u0e35\u0e49\u0e04\u0e37\u0e2d\u0e2a\u0e35\u0e02\u0e2d\u0e07\u0e15\u0e32\u0e1a\u0e19\u0e25\u0e32\u0e22\u0e15\u0e32\u0e1e\u0e0d\u0e32\u0e19\u0e32\u0e04 / \u0e15\u0e32\u0e40\u0e2b\u0e22\u0e35\u0e48\u0e22\u0e27"
+    const-string v0, "K2070_THE_PICTURE_ON_TOP_SHOWS_THE_PICTURE_EYE"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2912,7 +2912,7 @@
 
     if-gez v1, :cond_1
 
-    const-string v1, "\u0e40\u0e25\u0e37\u0e48\u0e2d\u0e19\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e14\u0e39\u0e27\u0e48\u0e32\u0e17\u0e35\u0e48\u0e04\u0e27\u0e32\u0e21\u0e40\u0e23\u0e47\u0e27\u0e19\u0e35\u0e49\u0e15\u0e32\u0e40\u0e1b\u0e47\u0e19\u0e2a\u0e35\u0e2d\u0e30\u0e44\u0e23"
+    const-string v1, "K2060_SLIDE_TO_SEE_THE_COLOUR_OF_THE_EYES_AT_A"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2953,7 +2953,7 @@
 
     move-result-object v1
 
-    const-string v2, "\u0e01\u0e21./\u0e0a\u0e21."
+    const-string v2, "K2067_KM_H"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3132,7 +3132,7 @@
     invoke-virtual {v4, v5}, Landroid/widget/ImageView;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 62
-    const-string v5, "\u0e01\u0e25\u0e31\u0e1a"
+    const-string v5, "K0410_BACK"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3168,7 +3168,7 @@
     invoke-virtual {v4, v1}, Landroid/widget/LinearLayout;->setOrientation(I)V
 
     .line 66
-    const-string v5, "\u0e15\u0e32\u0e1a\u0e19\u0e08\u0e2d\u0e23\u0e16"
+    const-string v5, "K2044_EYES_ON_THE_BIKE_SCREEN"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3185,7 +3185,7 @@
     invoke-virtual {v4, v5}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
     .line 67
-    const-string v5, "\u0e15\u0e32\u0e17\u0e35\u0e48\u0e41\u0e2d\u0e1b\u0e27\u0e32\u0e14\u0e02\u0e36\u0e49\u0e19\u0e08\u0e2d\u0e23\u0e16\u0e15\u0e2d\u0e19\u0e40\u0e1b\u0e34\u0e14\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48 \u00b7 \u0e2a\u0e33\u0e2b\u0e23\u0e31\u0e1a\u0e25\u0e32\u0e22\u0e15\u0e32"
+    const-string v5, "K2045_THE_EYES_THE_APP_DRAWS_ON_THE_BIKE_SCREE"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

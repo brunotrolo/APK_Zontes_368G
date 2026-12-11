@@ -545,12 +545,12 @@
 
     if-eqz v1, :cond_1
 
-    const-string v1, "\u0e25\u0e32\u0e22\u0e19\u0e35\u0e49\u0e43\u0e0a\u0e49\u0e2d\u0e22\u0e39\u0e48\u0e41\u0e25\u0e49\u0e27"
+    const-string v1, "K2663_THIS_LOOK_IS_IN_USE_ALREADY"
 
     goto :goto_0
 
     :cond_1
-    const-string v1, "\u0e08\u0e2d\u0e14\u0e23\u0e16\u0e19\u0e34\u0e48\u0e07\u0e01\u0e48\u0e2d\u0e19 \u00b7 \u0e08\u0e2d\u0e23\u0e16\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e43\u0e19 1-2 \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35 \u0e44\u0e21\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08\n(\u0e16\u0e49\u0e32\u0e23\u0e16\u0e27\u0e34\u0e48\u0e07\u0e2d\u0e22\u0e39\u0e48 \u0e25\u0e32\u0e22\u0e08\u0e30\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e40\u0e2d\u0e07\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e23\u0e16\u0e08\u0e2d\u0e14)"
+    const-string v1, "K2664_STOP_THE_BIKE_FIRST_THE_SCREEN_CHANGES_I"
 
     :goto_0
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -593,7 +593,7 @@
     invoke-direct {v5, p0}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
 
     .line 387
-    const-string v6, "\u0e22\u0e01\u0e40\u0e25\u0e34\u0e01"
+    const-string v6, "K0904_CANCEL"
 
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -632,7 +632,7 @@
     iput v9, v6, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
 
     .line 390
-    const-string v9, "\u0e43\u0e0a\u0e49\u0e25\u0e32\u0e22\u0e19\u0e35\u0e49\u0e1a\u0e19\u0e08\u0e2d\u0e23\u0e16"
+    const-string v9, "K2665_USE_THIS_LOOK_ON_THE_BIKE"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -681,7 +681,7 @@
     iput v2, v4, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
 
     .line 399
-    const-string v2, "\u0e25\u0e1a\u0e23\u0e39\u0e1b\u0e19\u0e35\u0e49\u0e2d\u0e2d\u0e01\u0e08\u0e32\u0e01\u0e23\u0e16"
+    const-string v2, "K2927_REMOVE_THIS_PHOTO_FROM_THE_BIKE"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -941,7 +941,7 @@
 
     .line 271
     :cond_0
-    const-string v1, "\u0e17\u0e31\u0e49\u0e07\u0e2b\u0e21\u0e14"
+    const-string v1, "K2661_ALL"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1323,7 +1323,7 @@
 
     move-result-object v3
 
-    const-string v10, " \u00b7 \u0e43\u0e0a\u0e49\u0e2d\u0e22\u0e39\u0e48 \u2713"
+    const-string v10, "K2662_IN_USE"
 
     invoke-static {v10}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1488,13 +1488,13 @@
 
     if-ne v0, p1, :cond_0
 
-    const-string p1, "\u0e23\u0e16\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e22\u0e37\u0e19\u0e22\u0e31\u0e19\u0e27\u0e48\u0e32\u0e25\u0e32\u0e22\u0e02\u0e36\u0e49\u0e19\u0e08\u0e2d \u00b7 \u0e14\u0e39\u0e17\u0e35\u0e48\u0e08\u0e2d\u0e23\u0e16 \u0e41\u0e25\u0e49\u0e27\u0e01\u0e14 \"\u0e42\u0e2b\u0e25\u0e14\u0e43\u0e2b\u0e21\u0e48\""
+    const-string p1, "K2667_THE_BIKE_HAS_NOT_CONFIRMED_THE_LOOK_IS_O"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
-    const-string v0, "\u0e42\u0e2b\u0e25\u0e14\u0e43\u0e2b\u0e21\u0e48"
+    const-string v0, "K1704_DOWNLOAD_AGAIN"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1824,7 +1824,7 @@
 
     invoke-direct {p3}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v0, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e2a\u0e48\u0e07\u0e44\u0e1b\u0e17\u0e35\u0e48\u0e23\u0e16: "
+    const-string v0, "K2666_SENDING_TO_THE_BIKE"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1920,7 +1920,7 @@
 
     move-result-object v0
 
-    const-string v1, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e25\u0e1a\u0e23\u0e39\u0e1b\u0e2d\u0e2d\u0e01\u0e08\u0e32\u0e01\u0e23\u0e16..."
+    const-string v1, "K2932_REMOVING_THE_PHOTO_FROM_THE_BIKE"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1967,7 +1967,7 @@
     invoke-virtual {p1}, Landroid/app/Dialog;->dismiss()V
 
     .line 401
-    const-string p1, "\u0e25\u0e1a\u0e23\u0e39\u0e1b\u0e19\u0e35\u0e49\u0e2d\u0e2d\u0e01\u0e08\u0e32\u0e01\u0e23\u0e16?"
+    const-string p1, "K2928_REMOVE_THIS_PHOTO_FROM_THE_BIKE"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1994,12 +1994,12 @@
 
     if-eqz p3, :cond_0
 
-    const-string p3, "\u0e23\u0e39\u0e1b\u0e19\u0e35\u0e49\u0e43\u0e0a\u0e49\u0e2d\u0e22\u0e39\u0e48\u0e1a\u0e19\u0e08\u0e2d\u0e23\u0e16: \u0e25\u0e1a\u0e41\u0e25\u0e49\u0e27\u0e08\u0e2d\u0e23\u0e16\u0e01\u0e25\u0e31\u0e1a\u0e44\u0e1b\u0e43\u0e0a\u0e49\u0e25\u0e32\u0e22\u0e17\u0e35\u0e48\u0e23\u0e39\u0e1b\u0e19\u0e35\u0e49\u0e17\u0e33\u0e21\u0e32\n\u0e23\u0e39\u0e1b\u0e43\u0e19\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e22\u0e31\u0e07\u0e2d\u0e22\u0e39\u0e48"
+    const-string p3, "K2929_THIS_PHOTO_IS_ON_THE_BIKE_S_SCREEN_NOW_A"
 
     goto :goto_0
 
     :cond_0
-    const-string p3, "\u0e23\u0e39\u0e1b\u0e08\u0e30\u0e2b\u0e32\u0e22\u0e08\u0e32\u0e01\u0e23\u0e16 \u00b7 \u0e23\u0e39\u0e1b\u0e43\u0e19\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e22\u0e31\u0e07\u0e2d\u0e22\u0e39\u0e48"
+    const-string p3, "K2930_THE_PHOTO_GOES_FROM_THE_BIKE_THE_PHOTO_I"
 
     :goto_0
     invoke-static {p3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -2014,7 +2014,7 @@
 
     move-result-object v2
 
-    const-string p1, "\u0e25\u0e1a\u0e23\u0e39\u0e1b\u0e19\u0e35\u0e49"
+    const-string p1, "K2931_REMOVE_THIS_PHOTO"
 
     .line 403
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -2051,13 +2051,13 @@
 
     invoke-virtual {p1}, Landroid/widget/LinearLayout;->removeAllViews()V
 
-    const-string p1, "\u0e15\u0e34\u0e14\u0e15\u0e48\u0e2d\u0e23\u0e16\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e23\u0e30\u0e2b\u0e27\u0e48\u0e32\u0e07\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19 \u00b7 \u0e14\u0e39\u0e17\u0e35\u0e48\u0e08\u0e2d\u0e23\u0e16 \u0e41\u0e25\u0e49\u0e27\u0e01\u0e14 \"\u0e42\u0e2b\u0e25\u0e14\u0e43\u0e2b\u0e21\u0e48\""
+    const-string p1, "K2650_LOST_THE_BIKE_WHILE_CHANGING_LOOK_AT_THE"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
-    const-string v0, "\u0e42\u0e2b\u0e25\u0e14\u0e43\u0e2b\u0e21\u0e48"
+    const-string v0, "K1704_DOWNLOAD_AGAIN"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2387,7 +2387,7 @@
 
     invoke-direct {p0, p2}, Lth/screen368g/app/V1LooksActivity;->show(Lth/screen368g/app/V1Looks$Page;)V
 
-    const-string p2, "\u0e23\u0e16\u0e44\u0e21\u0e48\u0e21\u0e35\u0e25\u0e32\u0e22\u0e43\u0e19\u0e0a\u0e38\u0e14 \u0e25\u0e2d\u0e07\u0e15\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07\u0e0a\u0e38\u0e14\u0e25\u0e32\u0e22\u0e23\u0e16 V1 \u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07"
+    const-string p2, "K2648_THE_BIKE_S_KIT_HAS_NO_LOOKS_INSTALL_THE"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2433,7 +2433,7 @@
 
     invoke-virtual {p2}, Landroid/widget/LinearLayout;->removeAllViews()V
 
-    const-string p2, "\u0e25\u0e2d\u0e07\u0e43\u0e2b\u0e21\u0e48"
+    const-string p2, "K2649_TRY_AGAIN"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2476,7 +2476,7 @@
 
     .line 173
     :cond_0
-    const-string p1, "\u0e23\u0e16\u0e04\u0e31\u0e19\u0e19\u0e35\u0e49\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e21\u0e35\u0e0a\u0e38\u0e14\u0e25\u0e32\u0e22\u0e02\u0e2d\u0e07\u0e23\u0e16 V1 (\u0e0a\u0e38\u0e14\u0e23\u0e27\u0e21 P3 \u0e02\u0e36\u0e49\u0e19\u0e44\u0e1b)\n\u0e23\u0e16 V2 \u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e25\u0e32\u0e22\u0e17\u0e35\u0e48\u0e41\u0e17\u0e47\u0e1a \u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d / \u0e04\u0e25\u0e31\u0e07\u0e2a\u0e35 \u0e40\u0e2b\u0e21\u0e37\u0e2d\u0e19\u0e40\u0e14\u0e34\u0e21"
+    const-string p1, "K2646_THIS_BIKE_HAS_NO_V1_LOOK_KIT_YET_ALL_IN"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2501,7 +2501,7 @@
     goto :goto_0
 
     :cond_1
-    const-string p1, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e40\u0e08\u0e2d\u0e23\u0e16\n\u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08\u0e23\u0e16 \u0e41\u0e25\u0e49\u0e27\u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16 (ZT_...) \u0e08\u0e32\u0e01\u0e15\u0e31\u0e49\u0e07\u0e04\u0e48\u0e32\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d \u0e41\u0e25\u0e49\u0e27\u0e01\u0e14 \"\u0e25\u0e2d\u0e07\u0e43\u0e2b\u0e21\u0e48\""
+    const-string p1, "K2647_BIKE_NOT_FOUND_YET_TURN_THE_KEY_ON_CONNE"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2606,7 +2606,7 @@
     .locals 2
 
     .line 237
-    const-string v0, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e40\u0e1b\u0e34\u0e14\u0e43\u0e0a\u0e49\u0e25\u0e32\u0e22\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07..."
+    const-string v0, "K2653_SWITCHING_THE_LOOK_ON_AGAIN"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2641,7 +2641,7 @@
     .locals 2
 
     .line 258
-    const-string v0, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e01\u0e25\u0e31\u0e1a\u0e44\u0e1b\u0e43\u0e0a\u0e49\u0e2a\u0e35\u0e08\u0e2d\u0e40\u0e14\u0e34\u0e21..."
+    const-string v0, "K2659_GOING_BACK_TO_THE_BIKE_S_OWN_COLOURS"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2658,20 +2658,20 @@
     .locals 6
 
     .line 256
-    const-string p1, "\u0e01\u0e25\u0e31\u0e1a\u0e44\u0e1b\u0e43\u0e0a\u0e49\u0e2a\u0e35\u0e08\u0e2d\u0e40\u0e14\u0e34\u0e21?"
+    const-string p1, "K2656_BACK_TO_THE_BIKE_S_OWN_COLOURS"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    const-string p1, "\u0e25\u0e32\u0e22\u0e08\u0e30\u0e2b\u0e32\u0e22\u0e08\u0e32\u0e01\u0e08\u0e2d\u0e23\u0e16\u0e2b\u0e25\u0e31\u0e07\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08 \u0e23\u0e2d 30 \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35 \u0e41\u0e25\u0e49\u0e27\u0e40\u0e1b\u0e34\u0e14 \u00b7 \u0e40\u0e25\u0e37\u0e2d\u0e01\u0e25\u0e32\u0e22\u0e01\u0e25\u0e31\u0e1a\u0e21\u0e32\u0e43\u0e0a\u0e49\u0e44\u0e14\u0e49\u0e17\u0e38\u0e01\u0e40\u0e21\u0e37\u0e48\u0e2d"
+    const-string p1, "K2657_THE_LOOK_LEAVES_THE_BIKE_SCREEN_AFTER_KE"
 
     .line 257
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
-    const-string p1, "\u0e01\u0e25\u0e31\u0e1a\u0e44\u0e1b\u0e43\u0e0a\u0e49\u0e2a\u0e35\u0e08\u0e2d\u0e40\u0e14\u0e34\u0e21"
+    const-string p1, "K2658_BACK_TO_OWN_COLOURS"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2723,7 +2723,7 @@
     invoke-virtual {v1}, Landroid/widget/LinearLayout;->removeAllViews()V
 
     .line 167
-    const-string v1, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e2d\u0e48\u0e32\u0e19\u0e23\u0e32\u0e22\u0e01\u0e32\u0e23\u0e25\u0e32\u0e22\u0e08\u0e32\u0e01\u0e23\u0e16..."
+    const-string v1, "K2645_READING_THE_LOOKS_FROM_THE_BIKE"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3421,13 +3421,13 @@
 
     if-eqz v0, :cond_4
 
-    const-string v0, "\u0e23\u0e30\u0e1a\u0e1a\u0e1b\u0e34\u0e14\u0e25\u0e32\u0e22\u0e44\u0e27\u0e49\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e04\u0e27\u0e32\u0e21\u0e1b\u0e25\u0e2d\u0e14\u0e20\u0e31\u0e22 (\u0e08\u0e2d\u0e14\u0e31\u0e1a \u0e2b\u0e23\u0e37\u0e2d\u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08\u0e41\u0e25\u0e49\u0e27\u0e14\u0e31\u0e1a\u0e40\u0e23\u0e47\u0e27\u0e2b\u0e25\u0e32\u0e22\u0e04\u0e23\u0e31\u0e49\u0e07) \u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49\u0e43\u0e0a\u0e49\u0e2a\u0e35\u0e08\u0e2d\u0e40\u0e14\u0e34\u0e21\n\u0e16\u0e49\u0e32\u0e08\u0e30\u0e25\u0e2d\u0e07\u0e43\u0e2b\u0e21\u0e48: \u0e41\u0e15\u0e30 \"\u0e40\u0e1b\u0e34\u0e14\u0e43\u0e0a\u0e49\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07\" \u0e41\u0e25\u0e49\u0e27\u0e1b\u0e34\u0e14-\u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08 \u00b7 \u0e16\u0e49\u0e32\u0e40\u0e1b\u0e47\u0e19\u0e2d\u0e35\u0e01 \u0e41\u0e08\u0e49\u0e07\u0e23\u0e49\u0e32\u0e19"
+    const-string v0, "K2651_THE_LOOK_WAS_SWITCHED_OFF_FOR_SAFETY_THE"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    const-string v4, "\u0e40\u0e1b\u0e34\u0e14\u0e43\u0e0a\u0e49\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07"
+    const-string v4, "K2652_SWITCH_ON_AGAIN"
 
     .line 237
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -3447,7 +3447,7 @@
 
     if-eqz v0, :cond_5
 
-    const-string v0, "\u0e23\u0e30\u0e1a\u0e1a\u0e1b\u0e34\u0e14\u0e2a\u0e35\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e44\u0e27\u0e49\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e04\u0e27\u0e32\u0e21\u0e1b\u0e25\u0e2d\u0e14\u0e20\u0e31\u0e22 (\u0e25\u0e32\u0e22\u0e01\u0e47\u0e44\u0e21\u0e48\u0e02\u0e36\u0e49\u0e19\u0e14\u0e49\u0e27\u0e22) \u00b7 \u0e41\u0e08\u0e49\u0e07\u0e23\u0e49\u0e32\u0e19"
+    const-string v0, "K2654_THE_SCREEN_COLOURS_WERE_SWITCHED_OFF_FOR"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3568,7 +3568,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v3, "\u0e0a\u0e38\u0e14\u0e25\u0e32\u0e22\u0e43\u0e19\u0e23\u0e16\u0e40\u0e1b\u0e47\u0e19 "
+    const-string v3, "K3096_THE_LOOK_KIT_ON_THE_BIKE_IS"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3584,7 +3584,7 @@
 
     move-result-object v0
 
-    const-string v3, " \u00b7 \u0e25\u0e32\u0e22\u0e08\u0e32\u0e01\u0e04\u0e25\u0e31\u0e07\u0e2a\u0e35 \u0e41\u0e25\u0e30\u0e04\u0e48\u0e32\u0e23\u0e16\u0e43\u0e19\u0e41\u0e2d\u0e1b \u0e15\u0e49\u0e2d\u0e07\u0e43\u0e0a\u0e49\u0e0a\u0e38\u0e14 P14 \u0e02\u0e36\u0e49\u0e19\u0e44\u0e1b (\u0e2d\u0e31\u0e1b\u0e40\u0e14\u0e15\u0e0a\u0e38\u0e14: \u0e41\u0e16\u0e27 \"\u0e21\u0e35\u0e0a\u0e38\u0e14\u0e43\u0e2b\u0e21\u0e48\" \u0e43\u0e19\u0e2b\u0e19\u0e49\u0e32\u0e41\u0e23\u0e01 \u0e2b\u0e23\u0e37\u0e2d\u0e41\u0e08\u0e49\u0e07\u0e23\u0e49\u0e32\u0e19)"
+    const-string v3, "K3129_LOOKS_FROM_COLOUR_SETS_AND_BIKE_VALUES"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3696,7 +3696,7 @@
 
     iget-object v0, p0, Lth/screen368g/app/V1LooksActivity;->toolBox:Landroid/widget/LinearLayout;
 
-    const-string v3, "+ \u0e40\u0e1e\u0e34\u0e48\u0e21\u0e23\u0e39\u0e1b\u0e08\u0e32\u0e01\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d (\u0e23\u0e39\u0e1b\u0e02\u0e2d\u0e07\u0e09\u0e31\u0e19)"
+    const-string v3, "K2926_ADD_A_PHOTO_FROM_THE_PHONE_MY_PHOTO"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3724,7 +3724,7 @@
 
     iget-object v0, p0, Lth/screen368g/app/V1LooksActivity;->toolBox:Landroid/widget/LinearLayout;
 
-    const-string v3, "\u0e1b\u0e38\u0e48\u0e21\u0e23\u0e16 \u00b7 \u0e15\u0e31\u0e49\u0e07\u0e1b\u0e38\u0e48\u0e21\u0e2a\u0e25\u0e31\u0e1a\u0e2b\u0e19\u0e49\u0e32\u0e02\u0e2d\u0e07\u0e25\u0e32\u0e22"
+    const-string v3, "K3098_BIKE_BUTTONS_SET_THE_BUTTON_THAT_SWITCHE"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3751,7 +3751,7 @@
     invoke-virtual {v0}, Landroid/widget/LinearLayout;->removeAllViews()V
 
     .line 256
-    const-string v0, "\u0e01\u0e25\u0e31\u0e1a\u0e44\u0e1b\u0e43\u0e0a\u0e49\u0e2a\u0e35\u0e08\u0e2d\u0e40\u0e14\u0e34\u0e21 (\u0e44\u0e21\u0e48\u0e21\u0e35\u0e25\u0e32\u0e22)"
+    const-string v0, "K2655_BACK_TO_THE_BIKE_S_OWN_COLOURS_NO_LOOK"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3807,7 +3807,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v3, "iPhone \u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e25\u0e32\u0e22\u0e44\u0e14\u0e49\u0e17\u0e35\u0e48\u0e2b\u0e19\u0e49\u0e32\u0e40\u0e27\u0e47\u0e1a 192.168.3.1:8090 \u0e40\u0e2b\u0e21\u0e37\u0e2d\u0e19\u0e40\u0e14\u0e34\u0e21"
+    const-string v3, "K2660_IPHONE_CHANGE_LOOKS_ON_THE_PAGE_192_168"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4069,7 +4069,7 @@
 
     move-result-object p1
 
-    const-string v0, "\u0e25\u0e32\u0e22\u0e1a\u0e19\u0e08\u0e2d\u0e23\u0e16 V1 \u00b7 \u0e41\u0e15\u0e30\u0e25\u0e32\u0e22 = \u0e14\u0e39\u0e20\u0e32\u0e1e\u0e43\u0e2b\u0e0d\u0e48 \u00b7 \u0e08\u0e2d\u0e14\u0e23\u0e16\u0e19\u0e34\u0e48\u0e07\u0e01\u0e48\u0e2d\u0e19\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19"
+    const-string v0, "K3122_LOOKS_ON_THE_V1_BIKE_S_SCREEN_TAP_A_LOOK"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4084,7 +4084,7 @@
 
     move-result-object v4
 
-    const-string p1, "\u0e25\u0e32\u0e22\u0e02\u0e2d\u0e07\u0e23\u0e16 V1 \u0e40\u0e01\u0e47\u0e1a\u0e43\u0e19\u0e42\u0e17\u0e23\u0e28\u0e31\u0e1e\u0e17\u0e4c \u0e2a\u0e48\u0e07\u0e40\u0e02\u0e49\u0e32\u0e23\u0e16\u0e17\u0e35\u0e25\u0e30\u0e25\u0e32\u0e22"
+    const-string p1, "K3123_LOOKS_FOR_A_V1_BIKE_KEPT_ON_THE_PHONE_SE"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4244,7 +4244,7 @@
     .line 74
     iget-object p1, v2, Lth/screen368g/app/V1LooksActivity;->kitBox:Landroid/widget/LinearLayout;
 
-    const-string v0, "\u0e43\u0e0a\u0e49\u0e01\u0e31\u0e1a iPhone (\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e2d\u0e35\u0e01\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07) \u203a"
+    const-string v0, "K3099_USE_WITH_AN_IPHONE_A_SECOND_PHONE"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4336,7 +4336,7 @@
     .line 82
     iget-object p1, v2, Lth/screen368g/app/V1LooksActivity;->kitBox:Landroid/widget/LinearLayout;
 
-    const-string v0, "\u21bb \u0e40\u0e0a\u0e47\u0e01\u0e0a\u0e38\u0e14\u0e43\u0e2b\u0e21\u0e48\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49 \u203a"
+    const-string v0, "K2936_CHECK_FOR_A_NEW_KIT_NOW"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

@@ -323,7 +323,7 @@
     .line 102
     sget-object p2, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    const-string v0, "\u0e14\u0e39\u0e17\u0e23\u0e34\u0e1b\u0e40\u0e01\u0e48\u0e32\u0e01\u0e27\u0e48\u0e32 (\u0e2d\u0e35\u0e01 %d \u0e17\u0e23\u0e34\u0e1b)"
+    const-string v0, "K2590_SHOW_OLDER_TRIPS_D_MORE"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -539,7 +539,7 @@
     if-eqz v1, :cond_0
 
     .line 63
-    const-string v1, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e21\u0e35\u0e17\u0e23\u0e34\u0e1b\n\u0e01\u0e14 \"\u0e40\u0e23\u0e34\u0e48\u0e21\u0e08\u0e14\" \u0e2b\u0e23\u0e37\u0e2d\u0e40\u0e1b\u0e34\u0e14\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e44\u0e27\u0e49\u0e15\u0e2d\u0e19\u0e02\u0e35\u0e48 \u0e41\u0e25\u0e49\u0e27\u0e41\u0e0a\u0e23\u0e4c\u0e40\u0e1b\u0e47\u0e19\u0e20\u0e32\u0e1e\u0e44\u0e14\u0e49"
+    const-string v1, "K2241_NO_TRIPS_YET_TAP_START_RECORDING_OR_KEEP"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -877,7 +877,7 @@
     .line 275
     const-string v15, ""
 
-    const-string v16, " \u0e27\u0e31\u0e19"
+    const-string v16, "K1989_DAYS"
 
     if-gt v8, v5, :cond_6
 
@@ -889,7 +889,7 @@
 
     if-nez v18, :cond_4
 
-    const-string v10, "\u0e27\u0e31\u0e19\u0e19\u0e35\u0e49 \u00b7 "
+    const-string v10, "K2017_TODAY"
 
     :goto_3
     invoke-static {v10}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -907,7 +907,7 @@
 
     if-nez v10, :cond_5
 
-    const-string v10, "\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e27\u0e32\u0e19 \u00b7 "
+    const-string v10, "K2018_YESTERDAY"
 
     goto :goto_3
 
@@ -1041,7 +1041,7 @@
 
     if-nez v7, :cond_a
 
-    const-string v7, "\u0e17\u0e23\u0e34\u0e1b\u0e2b\u0e25\u0e32\u0e22\u0e27\u0e31\u0e19\u0e17\u0e35\u0e48\u0e40\u0e1b\u0e34\u0e14\u0e2d\u0e22\u0e39\u0e48"
+    const-string v7, "K2242_MULTI_DAY_TRIP_IN_PROGRESS"
 
     invoke-static {v7}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1072,7 +1072,7 @@
     .line 284
     sget-object v11, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    const-string v12, "%.1f \u0e01\u0e21."
+    const-string v12, "K0206_1F_KM"
 
     invoke-static {v12}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1158,7 +1158,7 @@
 
     sget-object v8, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    const-string v11, "\u0e02\u0e35\u0e48 %d \u0e0a\u0e48\u0e27\u0e07"
+    const-string v11, "K2243_D_RIDES"
 
     invoke-static {v11}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1190,7 +1190,7 @@
     if-eqz v9, :cond_d
 
     .line 288
-    const-string v8, "\u25cf \u0e01\u0e33\u0e25\u0e31\u0e07\u0e08\u0e14"
+    const-string v8, "K2244_RECORDING"
 
     invoke-static {v8}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1277,7 +1277,7 @@
 
     move-result-object v8
 
-    const-string v9, " \u0e42\u0e04\u0e49\u0e07"
+    const-string v9, "K2356_BENDS"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1305,7 +1305,7 @@
 
     if-ne v11, v8, :cond_11
 
-    const-string v8, "\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07\u0e41\u0e1a\u0e1a\u0e22\u0e48\u0e2d"
+    const-string v8, "K2595_SIMPLIFIED_PATH"
 
     invoke-static {v8}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1532,7 +1532,7 @@
 
     if-nez v1, :cond_2
 
-    const-string v2, "\u0e41\u0e15\u0e30\u0e27\u0e07\u0e01\u0e25\u0e21\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e25\u0e37\u0e2d\u0e01"
+    const-string v2, "K2357_TAP_A_CIRCLE_TO_SELECT"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1543,7 +1543,7 @@
     :cond_2
     sget-object v4, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    const-string v5, "\u0e40\u0e25\u0e37\u0e2d\u0e01 %d \u0e17\u0e23\u0e34\u0e1b \u00b7 \u0e23\u0e27\u0e21 %.1f \u0e01\u0e21."
+    const-string v5, "K2023_D_TRIPS_TICKED_1F_KM_IN_ALL"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1791,7 +1791,7 @@
 
     if-nez v0, :cond_0
 
-    const-string p1, "\u0e17\u0e23\u0e34\u0e1b\u0e19\u0e35\u0e49\u0e04\u0e37\u0e2d\u0e17\u0e23\u0e34\u0e1b\u0e2b\u0e25\u0e32\u0e22\u0e27\u0e31\u0e19\u0e17\u0e35\u0e48\u0e40\u0e1b\u0e34\u0e14\u0e2d\u0e22\u0e39\u0e48\n\u0e01\u0e14 \"\u0e08\u0e1a\u0e17\u0e23\u0e34\u0e1b\" \u0e01\u0e48\u0e2d\u0e19 \u0e08\u0e36\u0e07\u0e41\u0e22\u0e01\u0e44\u0e14\u0e49"
+    const-string p1, "K2033_THIS_IS_THE_MULTI_DAY_TRIP_THAT_IS_ON_PR"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1823,7 +1823,7 @@
 
     if-nez p1, :cond_0
 
-    const-string p1, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e08\u0e14\u0e17\u0e23\u0e34\u0e1b\u0e19\u0e35\u0e49\u0e2d\u0e22\u0e39\u0e48 \u00b7 \u0e01\u0e14 \"\u0e2b\u0e22\u0e38\u0e14\u0e08\u0e14\" \u0e01\u0e48\u0e2d\u0e19 \u0e41\u0e25\u0e49\u0e27\u0e04\u0e48\u0e2d\u0e22\u0e25\u0e1a"
+    const-string p1, "K2036_THIS_TRIP_IS_BEING_RECORDED_PRESS_STOP_F"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1844,7 +1844,7 @@
     .locals 8
 
     .line 388
-    const-string v0, "\u0e25\u0e1a\u0e17\u0e23\u0e34\u0e1b\u0e19\u0e35\u0e49"
+    const-string v0, "K2034_DELETE_THIS_TRIP"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1852,7 +1852,7 @@
 
     sget-object v0, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    const-string v1, "%s \u00b7 %.1f \u0e01\u0e21.\n\n\u0e25\u0e1a\u0e2d\u0e2d\u0e01\u0e08\u0e32\u0e01\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d \u0e40\u0e2d\u0e32\u0e04\u0e37\u0e19\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49"
+    const-string v1, "K2035_S_1F_KM_DELETED_FROM_THE_PHONE_FOR_GOOD"
 
     .line 389
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -1887,7 +1887,7 @@
 
     move-result-object v3
 
-    const-string v0, "\u0e25\u0e1a"
+    const-string v0, "K1080_DELETE"
 
     .line 390
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -2051,7 +2051,7 @@
     invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
 
     .line 377
-    const-string v2, "\u0e14\u0e39\u0e23\u0e32\u0e22\u0e25\u0e30\u0e40\u0e2d\u0e35\u0e22\u0e14 \u00b7 \u0e27\u0e34\u0e40\u0e04\u0e23\u0e32\u0e30\u0e2b\u0e4c\u0e42\u0e04\u0e49\u0e07"
+    const-string v2, "K2358_VIEW_DETAILS_BEND_ANALYSIS"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2066,7 +2066,7 @@
     invoke-interface {v1, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     .line 378
-    const-string v2, "\u0e41\u0e0a\u0e23\u0e4c\u0e20\u0e32\u0e1e\u0e17\u0e23\u0e34\u0e1b\u0e19\u0e35\u0e49"
+    const-string v2, "K2031_SHARE_THE_PICTURE_OF_THIS_TRIP"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2092,7 +2092,7 @@
     .line 380
     sget-object v2, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    const-string v4, "\u0e41\u0e22\u0e01\u0e17\u0e23\u0e34\u0e1b\u0e17\u0e35\u0e48\u0e23\u0e27\u0e21\u0e44\u0e27\u0e49 (\u0e01\u0e25\u0e31\u0e1a\u0e40\u0e1b\u0e47\u0e19 %d \u0e17\u0e23\u0e34\u0e1b)"
+    const-string v4, "K2032_SPLIT_THE_JOINED_TRIP_BACK_TO_D_TRIPS"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2125,7 +2125,7 @@
 
     .line 387
     :cond_0
-    const-string v2, "\u0e25\u0e1a\u0e17\u0e23\u0e34\u0e1b\u0e19\u0e35\u0e49"
+    const-string v2, "K2034_DELETE_THIS_TRIP"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2163,7 +2163,7 @@
 
     sget-object v2, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    const-string v4, "%.1f \u0e01\u0e21."
+    const-string v4, "K0206_1F_KM"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2229,7 +2229,7 @@
 
     if-ge v1, v2, :cond_0
 
-    const-string v0, "\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e19\u0e49\u0e2d\u0e22 2 \u0e17\u0e23\u0e34\u0e1b \u0e41\u0e25\u0e49\u0e27\u0e01\u0e14 \"\u0e23\u0e27\u0e21\u0e17\u0e23\u0e34\u0e1b\"\n\u0e40\u0e0a\u0e48\u0e19 \u0e27\u0e31\u0e19\u0e19\u0e35\u0e49\u0e01\u0e31\u0e1a\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e27\u0e32\u0e19"
+    const-string v0, "K2246_PICK_AT_LEAST_2_TRIPS_THEN_TAP_JOIN_TRIP"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2274,7 +2274,7 @@
 
     .line 360
     :cond_1
-    const-string v1, "\u0e23\u0e27\u0e21\u0e40\u0e1b\u0e47\u0e19\u0e17\u0e23\u0e34\u0e1b\u0e40\u0e14\u0e35\u0e22\u0e27"
+    const-string v1, "K2028_JOIN_INTO_ONE_TRIP"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2282,7 +2282,7 @@
 
     sget-object v1, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    const-string v4, "\u0e23\u0e27\u0e21 %d \u0e17\u0e23\u0e34\u0e1b\u0e17\u0e35\u0e48\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e40\u0e1b\u0e47\u0e19\u0e17\u0e23\u0e34\u0e1b\u0e40\u0e14\u0e35\u0e22\u0e27 (%.1f \u0e01\u0e21.)\n\n\u0e20\u0e32\u0e1e\u0e41\u0e0a\u0e23\u0e4c\u0e08\u0e30\u0e21\u0e35\u0e22\u0e2d\u0e14\u0e23\u0e27\u0e21 \u0e41\u0e25\u0e30\u0e23\u0e30\u0e22\u0e30\u0e02\u0e2d\u0e07\u0e41\u0e15\u0e48\u0e25\u0e30\u0e27\u0e31\u0e19\n\u0e41\u0e22\u0e01\u0e04\u0e37\u0e19\u0e44\u0e14\u0e49\u0e20\u0e32\u0e22\u0e2b\u0e25\u0e31\u0e07: \u0e41\u0e15\u0e30\u0e04\u0e49\u0e32\u0e07\u0e17\u0e35\u0e48\u0e17\u0e23\u0e34\u0e1b"
+    const-string v4, "K2029_JOIN_THE_D_TICKED_TRIPS_INTO_ONE_1F_KM_T"
 
     .line 361
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -2309,7 +2309,7 @@
 
     move-result-object v6
 
-    const-string v1, "\u0e23\u0e27\u0e21"
+    const-string v1, "K2030_JOIN"
 
     .line 362
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -2571,7 +2571,7 @@
 
     if-eqz v1, :cond_0
 
-    const-string v0, "\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e17\u0e23\u0e34\u0e1b\u0e17\u0e35\u0e48\u0e08\u0e30\u0e41\u0e0a\u0e23\u0e4c\u0e01\u0e48\u0e2d\u0e19 (\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e2b\u0e25\u0e32\u0e22\u0e17\u0e23\u0e34\u0e1b = \u0e20\u0e32\u0e1e\u0e40\u0e14\u0e35\u0e22\u0e27\u0e23\u0e27\u0e21\u0e01\u0e31\u0e19)"
+    const-string v0, "K2247_PICK_THE_TRIPS_TO_SHARE_FIRST_SEVERAL_TR"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3019,7 +3019,7 @@
 
     new-array v14, v3, [Ljava/lang/String;
 
-    const-string v6, "\u0e04\u0e23\u0e31\u0e49\u0e07"
+    const-string v6, "K2352_TIMES"
 
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3029,7 +3029,7 @@
 
     aput-object v6, v14, v20
 
-    const-string v6, "\u0e01\u0e21."
+    const-string v6, "K0399_KM"
 
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3037,7 +3037,7 @@
 
     aput-object v6, v14, v11
 
-    const-string v6, "\u0e0a\u0e21. \u0e02\u0e35\u0e48"
+    const-string v6, "K2353_H_RIDDEN"
 
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3311,7 +3311,7 @@
 
     .line 231
     :cond_c
-    const-string v1, "\u0e27\u0e31\u0e19\u0e17\u0e35\u0e48\u0e02\u0e35\u0e48 (\u0e2a\u0e35\u0e40\u0e02\u0e49\u0e21 = \u0e02\u0e35\u0e48\u0e44\u0e01\u0e25)"
+    const-string v1, "K2354_RIDING_DAYS_DARKER_LONGER_RIDE"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3338,7 +3338,7 @@
     .line 235
     sget-object v4, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    const-string v5, "\u0e02\u0e35\u0e48\u0e1b\u0e23\u0e30\u0e2b\u0e22\u0e31\u0e14\u0e2a\u0e38\u0e14\u0e40\u0e14\u0e37\u0e2d\u0e19\u0e19\u0e35\u0e49: \u0e0a\u0e48\u0e27\u0e07 %s \u0e01\u0e21./\u0e0a\u0e21. (~%.1f \u0e01\u0e21./\u0e25.)"
+    const-string v5, "K2355_MOST_ECONOMICAL_THIS_MONTH_S_KM_H_1F_KM"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3603,7 +3603,7 @@
 
     invoke-direct {v12}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v13, "\u0e17\u0e31\u0e49\u0e07\u0e1b\u0e35 "
+    const-string v13, "K2591_YEAR"
 
     invoke-static {v13}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3794,7 +3794,7 @@
 
     new-array v12, v4, [Ljava/lang/String;
 
-    const-string v13, "\u0e04\u0e23\u0e31\u0e49\u0e07"
+    const-string v13, "K2352_TIMES"
 
     invoke-static {v13}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3802,7 +3802,7 @@
 
     aput-object v13, v12, v7
 
-    const-string v13, "\u0e01\u0e21."
+    const-string v13, "K0399_KM"
 
     invoke-static {v13}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3810,7 +3810,7 @@
 
     aput-object v13, v12, v2
 
-    const-string v13, "\u0e0a\u0e21. \u0e02\u0e35\u0e48"
+    const-string v13, "K2353_H_RIDDEN"
 
     invoke-static {v13}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4117,7 +4117,7 @@
     invoke-virtual {v10, v1}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
     .line 165
-    const-string v1, "\u0e40\u0e14\u0e37\u0e2d\u0e19 1-12 (\u0e2a\u0e35\u0e40\u0e02\u0e49\u0e21 = \u0e02\u0e35\u0e48\u0e44\u0e01\u0e25 \u00b7 \u0e41\u0e15\u0e30 = \u0e14\u0e39\u0e40\u0e14\u0e37\u0e2d\u0e19\u0e19\u0e31\u0e49\u0e19)"
+    const-string v1, "K2592_MONTHS_1_12_DARKER_MORE_KM_TAP_SEE_THAT"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4137,7 +4137,7 @@
     .line 167
     sget-object v1, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    const-string v2, "\u0e40\u0e14\u0e37\u0e2d\u0e19\u0e17\u0e35\u0e48\u0e02\u0e35\u0e48\u0e21\u0e32\u0e01\u0e2a\u0e38\u0e14: %s %,.0f \u0e01\u0e21. \u00b7 \u0e17\u0e23\u0e34\u0e1b\u0e44\u0e01\u0e25\u0e2a\u0e38\u0e14 %,.0f \u0e01\u0e21."
+    const-string v2, "K2593_MOST_KM_IN_S_0F_KM_LONGEST_TRIP_0F_KM"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4203,7 +4203,7 @@
     :cond_b
     sget-object v1, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    const-string v2, "\u0e40\u0e01\u0e47\u0e1a %d \u0e17\u0e23\u0e34\u0e1b\u0e25\u0e48\u0e32\u0e2a\u0e38\u0e14 (\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49\u0e21\u0e35 %d) \u00b7 \u0e17\u0e23\u0e34\u0e1b\u0e17\u0e35\u0e48\u0e40\u0e01\u0e48\u0e32\u0e01\u0e27\u0e48\u0e32 %d \u0e17\u0e23\u0e34\u0e1b\u0e25\u0e48\u0e32\u0e2a\u0e38\u0e14 \u0e40\u0e01\u0e47\u0e1a\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07\u0e41\u0e1a\u0e1a\u0e22\u0e48\u0e2d"
+    const-string v2, "K2594_THE_NEWEST_D_TRIPS_ARE_KEPT_D_NOW_TRIPS"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4269,13 +4269,13 @@
     sput-object p1, Lth/screen368g/app/AppLog;->where:Ljava/lang/String;
 
     .line 41
-    const-string p1, "\u0e17\u0e23\u0e34\u0e1b\u0e17\u0e35\u0e48\u0e1c\u0e48\u0e32\u0e19\u0e21\u0e32"
+    const-string p1, "K2024_PAST_TRIPS"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
-    const-string v0, "\u0e41\u0e15\u0e30 = \u0e14\u0e39\u0e23\u0e32\u0e22\u0e25\u0e30\u0e40\u0e2d\u0e35\u0e22\u0e14 \u00b7 \u0e41\u0e15\u0e30\u0e27\u0e07\u0e01\u0e25\u0e21 = \u0e40\u0e25\u0e37\u0e2d\u0e01 \u00b7 \u0e41\u0e15\u0e30\u0e04\u0e49\u0e32\u0e07 = \u0e41\u0e0a\u0e23\u0e4c / \u0e41\u0e22\u0e01 / \u0e25\u0e1a"
+    const-string v0, "K2351_TAP_DETAILS_TAP_CIRCLE_SELECT_LONG_PRESS"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4319,7 +4319,7 @@
     invoke-virtual {p1, v0, v1}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 45
-    const-string p1, "\u0e23\u0e27\u0e21\u0e17\u0e23\u0e34\u0e1b"
+    const-string p1, "K2025_JOIN_TRIPS"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

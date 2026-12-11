@@ -219,7 +219,7 @@
 
     if-gez p4, :cond_4
 
-    const-string p1, "\u0e43\u0e01\u0e25\u0e49\u0e21\u0e32\u0e01"
+    const-string p1, "K1464_VERY_CLOSE"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -232,7 +232,7 @@
 
     invoke-direct {p4}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v0, "\u0e2d\u0e35\u0e01 "
+    const-string v0, "K1260_IN"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

@@ -336,7 +336,7 @@
 
     move-result-object p0
 
-    const-string p1, " \u0e01\u0e21."
+    const-string p1, "K0086_KM"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -360,7 +360,7 @@
     .line 226
     sget-object v0, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    const-string v3, "%.1f \u0e01\u0e21."
+    const-string v3, "K0206_1F_KM"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -404,7 +404,7 @@
 
     move-result-object p0
 
-    const-string p1, " \u0e21."
+    const-string p1, "K0151_M"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1563,7 +1563,7 @@
     cmp-long v2, p0, v0
 
     .line 233
-    const-string v3, " \u0e19\u0e32\u0e17\u0e35"
+    const-string v3, "K0134_MIN"
 
     if-ltz v2, :cond_0
 
@@ -1577,7 +1577,7 @@
 
     move-result-object v2
 
-    const-string v4, " \u0e0a\u0e21. "
+    const-string v4, "K0125_HR"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

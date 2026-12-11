@@ -142,7 +142,7 @@
     .line 175
     :cond_0
     :try_start_0
-    const-string v1, "\u0e16\u0e32\u0e21\u0e2b\u0e25\u0e31\u0e07\u0e40\u0e15\u0e34\u0e21\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19"
+    const-string v1, "K2345_ASK_AFTER_REFUELLING"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -209,7 +209,7 @@
 
     sget-object v3, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    const-string v5, "\u0e02\u0e35\u0e14\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19 %d \u2192 %d"
+    const-string v5, "K2346_FUEL_BARS_D_D"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -248,7 +248,7 @@
     :cond_3
     sget-object p2, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    const-string p6, " \u00b7 \u0e40\u0e25\u0e02\u0e44\u0e21\u0e25\u0e4c %,.0f \u0e01\u0e21."
+    const-string p6, "K2347_ODOMETER_0F_KM"
 
     invoke-static {p6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -271,7 +271,7 @@
 
     move-result-object p1
 
-    const-string p2, "\n\u0e41\u0e15\u0e30\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e08\u0e14\u0e25\u0e07\u0e2a\u0e21\u0e38\u0e14 (\u0e43\u0e2a\u0e48\u0e41\u0e04\u0e48\u0e25\u0e34\u0e15\u0e23\u0e01\u0e31\u0e1a\u0e23\u0e32\u0e04\u0e32)"
+    const-string p2, "K2348_TAP_TO_LOG_IT_JUST_ENTER_LITRES_AND_PRIC"
 
     .line 180
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -298,7 +298,7 @@
 
     move-result-object p0
 
-    const-string p3, "\u0e40\u0e1e\u0e34\u0e48\u0e07\u0e40\u0e15\u0e34\u0e21\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19\u0e43\u0e0a\u0e48\u0e44\u0e2b\u0e21"
+    const-string p3, "K2349_JUST_REFUELLED"
 
     invoke-static {p3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -335,7 +335,7 @@
 
     new-instance p1, Landroid/app/Notification$Action$Builder;
 
-    const-string p3, "\u0e08\u0e14\u0e40\u0e25\u0e22"
+    const-string p3, "K2350_LOG_IT"
 
     .line 184
     invoke-static {p3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -473,7 +473,7 @@
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v4, "\u0e40\u0e15\u0e37\u0e2d\u0e19\u0e08\u0e32\u0e01\u0e04\u0e48\u0e32\u0e23\u0e16"
+    const-string v4, "K2343_BIKE_VALUE_ALERTS"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -485,7 +485,7 @@
 
     if-eqz v0, :cond_2
 
-    const-string v4, " (\u0e21\u0e35\u0e40\u0e2a\u0e35\u0e22\u0e07)"
+    const-string v4, "K2344_WITH_SOUND"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1315,7 +1315,7 @@
     .line 107
     new-instance v5, Ljava/lang/StringBuilder;
 
-    const-string v6, "\u0e15\u0e2d\u0e19\u0e22\u0e32\u0e07\u0e40\u0e22\u0e47\u0e19: "
+    const-string v6, "K2333_TYRE_COLD"
 
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1375,7 +1375,7 @@
 
     move-result-object v4
 
-    const-string v6, " \u0e27\u0e31\u0e19)\n\u0e2d\u0e32\u0e08\u0e23\u0e31\u0e48\u0e27\u0e0b\u0e36\u0e21 \u0e25\u0e2d\u0e07\u0e40\u0e15\u0e34\u0e21\u0e25\u0e21\u0e41\u0e25\u0e49\u0e27\u0e14\u0e39\u0e2d\u0e35\u0e01\u0e27\u0e31\u0e19"
+    const-string v6, "K2334_DAY_S_POSSIBLE_SLOW_LEAK_TRY_ADDING_AIR"
 
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1390,7 +1390,7 @@
     if-nez v3, :cond_16
 
     .line 110
-    const-string v6, "\u0e25\u0e21\u0e22\u0e32\u0e07\u0e2b\u0e19\u0e49\u0e32\u0e25\u0e14\u0e25\u0e07\u0e15\u0e48\u0e2d\u0e40\u0e19\u0e37\u0e48\u0e2d\u0e07"
+    const-string v6, "K2335_FRONT_TYRE_PRESSURE_KEEPS_DROPPING"
 
     :goto_f
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -1400,7 +1400,7 @@
     goto :goto_10
 
     :cond_16
-    const-string v6, "\u0e25\u0e21\u0e22\u0e32\u0e07\u0e2b\u0e25\u0e31\u0e07\u0e25\u0e14\u0e25\u0e07\u0e15\u0e48\u0e2d\u0e40\u0e19\u0e37\u0e48\u0e2d\u0e07"
+    const-string v6, "K2336_REAR_TYRE_PRESSURE_KEEPS_DROPPING"
 
     goto :goto_f
 
@@ -1455,7 +1455,7 @@
     if-eqz v1, :cond_19
 
     .line 116
-    const-string v1, "\u0e41\u0e1a\u0e15\u0e2d\u0e48\u0e2d\u0e19\u0e15\u0e2d\u0e19\u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08"
+    const-string v1, "K2337_WEAK_BATTERY_AT_KEY_ON"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1463,7 +1463,7 @@
 
     sget-object v2, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    const-string v5, "%.1f V (\u0e15\u0e48\u0e33\u0e01\u0e27\u0e48\u0e32 %.1f V \u0e17\u0e35\u0e48\u0e15\u0e31\u0e49\u0e07\u0e44\u0e27\u0e49) \u00b7 \u0e16\u0e49\u0e32\u0e2a\u0e15\u0e32\u0e23\u0e4c\u0e15\u0e22\u0e32\u0e01 \u0e43\u0e2b\u0e49\u0e23\u0e49\u0e32\u0e19\u0e15\u0e23\u0e27\u0e08\u0e41\u0e1a\u0e15"
+    const-string v5, "K2338_1F_V_BELOW_YOUR_1F_V_SETTING_IF_IT_S_HA"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1559,7 +1559,7 @@
     sput-wide p2, Lth/screen368g/app/BikeWatch;->wtTold:J
 
     .line 124
-    const-string v1, "\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e23\u0e49\u0e2d\u0e19\u0e01\u0e27\u0e48\u0e32\u0e1b\u0e01\u0e15\u0e34"
+    const-string v1, "K2339_ENGINE_HOTTER_THAN_NORMAL"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1567,7 +1567,7 @@
 
     sget-object v2, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    const-string v3, "\u0e19\u0e49\u0e33\u0e2b\u0e25\u0e48\u0e2d\u0e40\u0e22\u0e47\u0e19 %.0f \u00b0C \u0e19\u0e32\u0e19\u0e01\u0e27\u0e48\u0e32 2 \u0e19\u0e32\u0e17\u0e35 \u00b7 \u0e16\u0e49\u0e32\u0e08\u0e2d\u0e14\u0e44\u0e14\u0e49 \u0e43\u0e2b\u0e49\u0e1e\u0e31\u0e01\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07"
+    const-string v3, "K2340_COOLANT_0F_C_FOR_OVER_2_MINUTES_IF_YOU_C"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1643,7 +1643,7 @@
     sput-wide p2, Lth/screen368g/app/BikeWatch;->coldTold:J
 
     .line 130
-    const-string v1, "\u0e22\u0e32\u0e07\u0e22\u0e31\u0e07\u0e40\u0e22\u0e47\u0e19 \u0e23\u0e30\u0e27\u0e31\u0e07\u0e42\u0e04\u0e49\u0e07\u0e41\u0e23\u0e01"
+    const-string v1, "K2341_TYRES_STILL_COLD_TAKE_CARE_ON_THE_FIRST"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1651,7 +1651,7 @@
 
     sget-object v2, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    const-string v3, "\u0e2b\u0e19\u0e49\u0e32 %.0f \u00b0C \u00b7 \u0e2b\u0e25\u0e31\u0e07 %.0f \u00b0C \u00b7 \u0e2b\u0e32\u0e22\u0e40\u0e2d\u0e07\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e22\u0e32\u0e07\u0e2d\u0e38\u0e48\u0e19"
+    const-string v3, "K2342_FRONT_0F_C_REAR_0F_C_CLEARS_ITSELF_ONCE"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

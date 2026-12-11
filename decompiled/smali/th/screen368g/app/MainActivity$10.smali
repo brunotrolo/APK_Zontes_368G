@@ -86,7 +86,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e2a\u0e34\u0e17\u0e18\u0e34\u0e4c (Android \u0e2b\u0e32\u0e1a\u0e25\u0e39\u0e17\u0e39\u0e18\u0e02\u0e2d\u0e07\u0e23\u0e16\u0e44\u0e21\u0e48\u0e40\u0e08\u0e2d \u0e2b\u0e23\u0e37\u0e2d\u0e01\u0e14\u0e44\u0e21\u0e48\u0e2d\u0e19\u0e38\u0e0d\u0e32\u0e15)\n\u0e41\u0e2d\u0e1b\u0e22\u0e31\u0e07\u0e15\u0e48\u0e2d\u0e23\u0e16\u0e40\u0e2d\u0e07\u0e44\u0e14\u0e49 \u0e41\u0e15\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e41\u0e15\u0e30\u0e41\u0e08\u0e49\u0e07\u0e40\u0e15\u0e37\u0e2d\u0e19 1 \u0e04\u0e23\u0e31\u0e49\u0e07\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e1b\u0e34\u0e14\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48"
+    const-string v1, "K1669_PERMISSION_NOT_GIVEN_ANDROID_DID_NOT_FIN"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -206,7 +206,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v2, "\u0e40\u0e1b\u0e34\u0e14\u0e2b\u0e19\u0e49\u0e32\u0e15\u0e48\u0e32\u0e07\u0e02\u0e2d\u0e07 Android \u0e44\u0e21\u0e48\u0e44\u0e14\u0e49 ("
+    const-string v2, "K1668_COULD_NOT_OPEN_ANDROID_S_WINDOW"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

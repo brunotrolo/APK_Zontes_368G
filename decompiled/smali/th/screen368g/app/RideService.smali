@@ -162,7 +162,7 @@
     .line 177
     new-instance v2, Landroid/app/NotificationChannel;
 
-    const-string v3, "\u0e08\u0e14\u0e17\u0e23\u0e34\u0e1b"
+    const-string v3, "K0568_RECORD_A_RIDE"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -221,7 +221,7 @@
 
     sget-object v5, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    const-string v6, "%.1f \u0e01\u0e21. \u00b7 %s"
+    const-string v6, "K0207_1F_KM_S"
 
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -254,7 +254,7 @@
     goto :goto_0
 
     :cond_1
-    const-string v3, "\u0e23\u0e2d\u0e2a\u0e31\u0e0d\u0e0d\u0e32\u0e13 GPS"
+    const-string v3, "K1054_WAITING_FOR_GPS"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -270,7 +270,7 @@
 
     if-eqz v4, :cond_2
 
-    const-string v4, " \u00b7 \u0e2b\u0e22\u0e38\u0e14\u0e40\u0e2d\u0e07\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e2b\u0e48\u0e32\u0e07\u0e23\u0e16 10 \u0e19\u0e32\u0e17\u0e35"
+    const-string v4, "K0069_STOPS_BY_ITSELF_AFTER_10_MIN_AWAY_FROM"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -302,7 +302,7 @@
 
     move-result-object v1
 
-    const-string v4, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e08\u0e14\u0e17\u0e23\u0e34\u0e1b"
+    const-string v4, "K0430_RECORDING_RIDE"
 
     .line 185
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -337,7 +337,7 @@
 
     new-instance v1, Landroid/app/Notification$Action$Builder;
 
-    const-string v3, "\u0e2b\u0e22\u0e38\u0e14\u0e08\u0e14"
+    const-string v3, "K1221_STOP_RECORDING"
 
     .line 190
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;

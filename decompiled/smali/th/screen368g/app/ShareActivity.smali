@@ -306,7 +306,7 @@
     .line 136
     iget-object v8, p0, Lth/screen368g/app/ShareActivity;->opts:Landroid/widget/LinearLayout;
 
-    const-string v9, "\u0e27\u0e32\u0e07\u0e41\u0e1a\u0e1a"
+    const-string v9, "K2308_LAYOUT"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -319,7 +319,7 @@
     .line 137
     new-array v9, v6, [Ljava/lang/String;
 
-    const-string v10, "\u0e23\u0e39\u0e1b\u0e40\u0e15\u0e47\u0e21"
+    const-string v10, "K2309_FULL_PHOTO"
 
     invoke-static {v10}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -327,7 +327,7 @@
 
     aput-object v10, v9, v3
 
-    const-string v10, "\u0e23\u0e39\u0e1b\u0e1a\u0e19 \u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e25\u0e48\u0e32\u0e07"
+    const-string v10, "K2310_PHOTO_ON_TOP"
 
     invoke-static {v10}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -335,7 +335,7 @@
 
     aput-object v10, v9, v4
 
-    const-string v10, "\u0e2b\u0e25\u0e32\u0e22\u0e23\u0e39\u0e1b"
+    const-string v10, "K2311_SEVERAL_PHOTOS"
 
     invoke-static {v10}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -374,7 +374,7 @@
 
     if-ge v9, v5, :cond_3
 
-    const-string v9, "\u0e41\u0e15\u0e30 \"+ \u0e23\u0e39\u0e1b\u0e08\u0e32\u0e01\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07\" \u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e1e\u0e34\u0e48\u0e21\u0e23\u0e39\u0e1b (\u0e44\u0e14\u0e49\u0e16\u0e36\u0e07 4 \u0e23\u0e39\u0e1b)"
+    const-string v9, "K2312_TAP_FROM_PHONE_TO_ADD_PHOTOS_UP_TO_4"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -395,13 +395,13 @@
     if-nez v9, :cond_4
 
     .line 140
-    const-string v9, "\u0e04\u0e27\u0e32\u0e21\u0e21\u0e37\u0e14\u0e02\u0e2d\u0e07\u0e23\u0e39\u0e1b"
+    const-string v9, "K2313_DARKEN_THE_PHOTO"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v9
 
-    const-string v10, "\u0e43\u0e2b\u0e49\u0e15\u0e31\u0e27\u0e40\u0e25\u0e02\u0e2d\u0e48\u0e32\u0e19\u0e0a\u0e31\u0e14"
+    const-string v10, "K2314_SO_THE_NUMBERS_ARE_EASY_TO_READ"
 
     invoke-static {v10}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -471,7 +471,7 @@
     :cond_4
     iget-object v8, p0, Lth/screen368g/app/ShareActivity;->opts:Landroid/widget/LinearLayout;
 
-    const-string v9, "\u0e0a\u0e37\u0e48\u0e2d\u0e17\u0e23\u0e34\u0e1b"
+    const-string v9, "K2315_TRIP_NAME"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -487,7 +487,7 @@
     invoke-direct {v9, p0}, Landroid/widget/EditText;-><init>(Landroid/content/Context;)V
 
     .line 155
-    const-string v10, "\u0e0a\u0e37\u0e48\u0e2d\u0e17\u0e23\u0e34\u0e1b (\u0e44\u0e21\u0e48\u0e43\u0e2a\u0e48 = \u0e2a\u0e23\u0e38\u0e1b\u0e17\u0e23\u0e34\u0e1b)"
+    const-string v10, "K0600_RIDE_NAME_BLANK_RIDE_SUMMARY"
 
     invoke-static {v10}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -589,7 +589,7 @@
     .line 172
     iget-object v8, p0, Lth/screen368g/app/ShareActivity;->opts:Landroid/widget/LinearLayout;
 
-    const-string v9, "\u0e41\u0e1a\u0e1a"
+    const-string v9, "K2316_STYLE"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -608,7 +608,7 @@
 
     if-nez v0, :cond_5
 
-    const-string v0, "\u0e23\u0e39\u0e1b\u0e40\u0e15\u0e47\u0e21: \u0e15\u0e31\u0e27\u0e2b\u0e19\u0e31\u0e07\u0e2a\u0e37\u0e2d\u0e2a\u0e35\u0e02\u0e32\u0e27\u0e1a\u0e19\u0e23\u0e39\u0e1b \u00b7 \u0e2a\u0e35\u0e14\u0e49\u0e32\u0e19\u0e25\u0e48\u0e32\u0e07\u0e43\u0e0a\u0e49\u0e01\u0e31\u0e1a\u0e41\u0e1a\u0e1a\u0e2d\u0e37\u0e48\u0e19"
+    const-string v0, "K2317_FULL_PHOTO_WHITE_TEXT_ON_THE_PHOTO_THE_C"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -624,7 +624,7 @@
     :cond_5
     new-array v0, v6, [Ljava/lang/String;
 
-    const-string v9, "\u0e2a\u0e35\u0e40\u0e02\u0e49\u0e21"
+    const-string v9, "K2318_DARK"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -632,7 +632,7 @@
 
     aput-object v9, v0, v3
 
-    const-string v9, "\u0e2a\u0e35\u0e2a\u0e27\u0e48\u0e32\u0e07"
+    const-string v9, "K2319_LIGHT"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -640,7 +640,7 @@
 
     aput-object v9, v0, v4
 
-    const-string v9, "\u0e0b\u0e31\u0e19\u0e40\u0e0b\u0e47\u0e15"
+    const-string v9, "K2320_SUNSET"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -665,7 +665,7 @@
     .line 175
     new-array v0, v5, [Ljava/lang/String;
 
-    const-string v9, "\u0e42\u0e1e\u0e2a\u0e15\u0e4c 4:5"
+    const-string v9, "K2321_POST_4_5"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -673,7 +673,7 @@
 
     aput-object v9, v0, v3
 
-    const-string v9, "\u0e2a\u0e15\u0e2d\u0e23\u0e35\u0e48 9:16"
+    const-string v9, "K2322_STORY_9_16"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -698,7 +698,7 @@
     .line 177
     iget-object v0, p0, Lth/screen368g/app/ShareActivity;->opts:Landroid/widget/LinearLayout;
 
-    const-string v8, "\u0e41\u0e2a\u0e14\u0e07\u0e1a\u0e19\u0e20\u0e32\u0e1e"
+    const-string v8, "K2323_SHOW_ON_THE_PICTURE"
 
     invoke-static {v8}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -722,7 +722,7 @@
     .line 179
     new-array v9, v1, [Ljava/lang/String;
 
-    const-string v10, "\u0e23\u0e30\u0e22\u0e30\u0e17\u0e32\u0e07"
+    const-string v10, "K1060_DISTANCE"
 
     invoke-static {v10}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -730,7 +730,7 @@
 
     aput-object v10, v9, v3
 
-    const-string v10, "\u0e40\u0e27\u0e25\u0e32\u0e02\u0e35\u0e48"
+    const-string v10, "K1390_RIDING_TIME"
 
     invoke-static {v10}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -738,7 +738,7 @@
 
     aput-object v10, v9, v4
 
-    const-string v10, "\u0e04\u0e27\u0e32\u0e21\u0e40\u0e23\u0e47\u0e27\u0e40\u0e09\u0e25\u0e35\u0e48\u0e22"
+    const-string v10, "K0537_AVERAGE_SPEED"
 
     invoke-static {v10}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -746,7 +746,7 @@
 
     aput-object v10, v9, v5
 
-    const-string v5, "\u0e04\u0e27\u0e32\u0e21\u0e40\u0e23\u0e47\u0e27\u0e2a\u0e39\u0e07\u0e2a\u0e38\u0e14"
+    const-string v5, "K0536_TOP_SPEED"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -754,7 +754,7 @@
 
     aput-object v5, v9, v6
 
-    const-string v5, "\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07 (\u0e0b\u0e48\u0e2d\u0e19\u0e08\u0e38\u0e14\u0e40\u0e23\u0e34\u0e48\u0e21/\u0e08\u0e1a)"
+    const-string v5, "K1391_ROUTE_HIDE_START_END_POINTS"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -764,7 +764,7 @@
 
     aput-object v5, v9, v6
 
-    const-string v5, "\u0e27\u0e31\u0e19\u0e17\u0e35\u0e48"
+    const-string v5, "K1116_DATE"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -778,7 +778,7 @@
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v6, "\u0e0a\u0e37\u0e48\u0e2d\u0e1c\u0e39\u0e49\u0e02\u0e31\u0e1a"
+    const-string v6, "K0604_RIDER_NAME"
 
     .line 180
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -801,7 +801,7 @@
 
     if-eqz v6, :cond_6
 
-    const-string v6, " (\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e15\u0e31\u0e49\u0e07\u0e0a\u0e37\u0e48\u0e2d)"
+    const-string v6, "K0023_NOT_SET_YET"
 
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -825,7 +825,7 @@
 
     aput-object v5, v9, v6
 
-    const-string v5, "\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19\u0e17\u0e35\u0e48\u0e43\u0e0a\u0e49 (\u0e25\u0e34\u0e15\u0e23)"
+    const-string v5, "K0803_FUEL_USED_L"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -835,7 +835,7 @@
 
     aput-object v5, v9, v6
 
-    const-string v5, "\u0e04\u0e48\u0e32\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19 (\u0e1a\u0e32\u0e17)"
+    const-string v5, "K0558_FUEL_COST_BAHT"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -843,7 +843,7 @@
 
     aput-object v5, v9, v2
 
-    const-string v2, "\u0e23\u0e30\u0e22\u0e30\u0e02\u0e2d\u0e07\u0e41\u0e15\u0e48\u0e25\u0e30\u0e27\u0e31\u0e19"
+    const-string v2, "K2037_DISTANCE_OF_EACH_DAY"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -853,7 +853,7 @@
 
     aput-object v2, v9, v5
 
-    const-string v2, "\u0e08\u0e38\u0e14\u0e17\u0e35\u0e48\u0e19\u0e2d\u0e19\u0e04\u0e49\u0e32\u0e07"
+    const-string v2, "K2038_WHERE_THE_NIGHTS_WERE_SPENT"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1024,7 +1024,7 @@
     invoke-virtual {v0, v1}, Landroid/widget/LinearLayout;->setOrientation(I)V
 
     .line 221
-    const-string v2, "\u0e15\u0e31\u0e27\u0e40\u0e25\u0e02\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19"
+    const-string v2, "K0691_FUEL_NUMBERS"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1041,7 +1041,7 @@
     invoke-virtual {v0, v2}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
     .line 222
-    const-string v2, "\u0e01\u0e21./\u0e25\u0e34\u0e15\u0e23 \u0e40\u0e0a\u0e48\u0e19 30"
+    const-string v2, "K0402_KM_L_E_G_30"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1055,7 +1055,7 @@
 
     move-result-object v2
 
-    const-string v3, "\u0e1a\u0e32\u0e17/\u0e25\u0e34\u0e15\u0e23 \u0e40\u0e0a\u0e48\u0e19 38.5"
+    const-string v3, "K0834_BAHT_L_E_G_38_5"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1096,7 +1096,7 @@
     iput v6, v5, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
 
     .line 227
-    const-string v6, "\u0e15\u0e01\u0e25\u0e07"
+    const-string v6, "K0664_OK"
 
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1349,7 +1349,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v2, "\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19\u0e04\u0e34\u0e14\u0e08\u0e32\u0e01 "
+    const-string v2, "K0802_FUEL_BASED_ON"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1387,7 +1387,7 @@
 
     move-result-object v2
 
-    const-string v6, " \u0e01\u0e21./\u0e25\u0e34\u0e15\u0e23"
+    const-string v6, "K0104_KM_L"
 
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1401,7 +1401,7 @@
 
     if-eqz v6, :cond_1
 
-    const-string v6, " (\u0e2a\u0e21\u0e38\u0e14\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19)"
+    const-string v6, "K0025_FUEL_LOG"
 
     :goto_0
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -1415,7 +1415,7 @@
 
     if-eqz v6, :cond_2
 
-    const-string v6, " (\u0e08\u0e32\u0e01\u0e23\u0e16)"
+    const-string v6, "K0015_FROM_THE_BIKE"
 
     goto :goto_0
 
@@ -1434,7 +1434,7 @@
     goto :goto_2
 
     :cond_3
-    const-string v2, "- (\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e23\u0e39\u0e49 \u0e01\u0e21./\u0e25\u0e34\u0e15\u0e23)"
+    const-string v2, "K0238_KM_L_NOT_KNOWN_YET"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1472,7 +1472,7 @@
 
     move-result-object v2
 
-    const-string v3, " \u0e1a\u0e32\u0e17/\u0e25\u0e34\u0e15\u0e23"
+    const-string v3, "K0145_BAHT_L"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1491,7 +1491,7 @@
 
     move-result-object v1
 
-    const-string v2, "\n\u0e41\u0e15\u0e30\u0e17\u0e35\u0e48\u0e19\u0e35\u0e48\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e41\u0e01\u0e49\u0e15\u0e31\u0e27\u0e40\u0e25\u0e02"
+    const-string v2, "K0379_TAP_HERE_TO_EDIT_THE_NUMBERS"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1831,7 +1831,7 @@
 
     if-lez p2, :cond_4
 
-    const-string v1, "\u0e40\u0e1b\u0e34\u0e14\u0e1a\u0e32\u0e07\u0e23\u0e39\u0e1b\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49"
+    const-string v1, "K2330_SOME_PHOTOS_COULD_NOT_BE_OPENED"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1865,7 +1865,7 @@
 
     if-eqz p3, :cond_6
 
-    const-string p2, "\u0e43\u0e2a\u0e48\u0e44\u0e14\u0e49\u0e16\u0e36\u0e07 4 \u0e23\u0e39\u0e1b"
+    const-string p2, "K2331_UP_TO_4_PHOTOS"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2820,7 +2820,7 @@
     if-nez p1, :cond_0
 
     .line 43
-    const-string p1, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e21\u0e35\u0e17\u0e23\u0e34\u0e1b\u0e43\u0e2b\u0e49\u0e41\u0e0a\u0e23\u0e4c"
+    const-string p1, "K0933_NO_RIDE_TO_SHARE_YET"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2965,7 +2965,7 @@
     invoke-virtual {p0, p1, v0}, Lth/screen368g/app/ShareActivity;->requestPermissions([Ljava/lang/String;I)V
 
     .line 450
-    const-string p1, "\u0e2d\u0e19\u0e38\u0e0d\u0e32\u0e15\u0e43\u0e2b\u0e49\u0e41\u0e2d\u0e1b\u0e40\u0e01\u0e47\u0e1a\u0e44\u0e1f\u0e25\u0e4c \u0e41\u0e25\u0e49\u0e27\u0e01\u0e14\u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07"
+    const-string p1, "K1235_ALLOW_THE_APP_TO_SAVE_FILES_THEN_TAP_SAV"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2990,7 +2990,7 @@
     invoke-static {p0, v0, p1, v1}, Lth/screen368g/app/Cam;->savePhoto(Landroid/content/Context;Ljava/lang/String;[B[Lth/screen368g/app/Cam$Out;)V
 
     .line 454
-    const-string p1, "\u2713 \u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e20\u0e32\u0e1e\u0e17\u0e23\u0e34\u0e1b\u0e41\u0e25\u0e49\u0e27\n\u0e2d\u0e22\u0e39\u0e48\u0e43\u0e19\u0e41\u0e01\u0e25\u0e40\u0e25\u0e2d\u0e23\u0e35 \u0e2d\u0e31\u0e25\u0e1a\u0e31\u0e49\u0e21 368G"
+    const-string p1, "K1593_RIDE_IMAGE_SAVED_IN_GALLERY_ALBUM_368G"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3143,7 +3143,7 @@
     invoke-virtual {v0, p1}, Landroid/content/Intent;->setClipData(Landroid/content/ClipData;)V
 
     .line 469
-    const-string p1, "\u0e41\u0e0a\u0e23\u0e4c\u0e20\u0e32\u0e1e\u0e17\u0e23\u0e34\u0e1b"
+    const-string p1, "K1408_SHARE_RIDE_IMAGE"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3189,7 +3189,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "\u0e17\u0e33\u0e20\u0e32\u0e1e\u0e17\u0e23\u0e34\u0e1b\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49: "
+    const-string v1, "K0772_COULDN_T_MAKE_RIDE_IMAGE"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3304,7 +3304,7 @@
     if-lez p1, :cond_0
 
     .line 288
-    const-string v1, "\u0e43\u0e0a\u0e49\u0e40\u0e1b\u0e47\u0e19\u0e23\u0e39\u0e1b\u0e2b\u0e25\u0e31\u0e01"
+    const-string v1, "K2327_MAKE_IT_THE_MAIN_PHOTO"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3314,7 +3314,7 @@
 
     .line 289
     :cond_0
-    const-string v1, "\u0e40\u0e2d\u0e32\u0e23\u0e39\u0e1b\u0e19\u0e35\u0e49\u0e2d\u0e2d\u0e01"
+    const-string v1, "K2328_REMOVE_THIS_PHOTO"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3353,7 +3353,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v4, "\u0e23\u0e39\u0e1b\u0e17\u0e35\u0e48 "
+    const-string v4, "K2325_PHOTO"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3418,7 +3418,7 @@
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    const-string v2, "\u0e23\u0e39\u0e1b\u0e08\u0e32\u0e01\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07"
+    const-string v2, "K2324_FROM_PHONE"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3621,7 +3621,7 @@
 
     invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v9, "\u0e23\u0e39\u0e1b\u0e17\u0e35\u0e48 "
+    const-string v9, "K2325_PHOTO"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3669,7 +3669,7 @@
 
     .line 277
     :cond_5
-    const-string v1, "\u0e44\u0e21\u0e48\u0e43\u0e2a\u0e48\u0e23\u0e39\u0e1b"
+    const-string v1, "K2326_NO_PHOTO"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3760,7 +3760,7 @@
 
     if-eqz v0, :cond_0
 
-    const-string v0, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e40\u0e1b\u0e34\u0e14\u0e23\u0e39\u0e1b \u0e23\u0e2d\u0e2a\u0e31\u0e01\u0e04\u0e23\u0e39\u0e48"
+    const-string v0, "K2332_OPENING_THE_PHOTOS_ONE_MOMENT"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3784,7 +3784,7 @@
 
     if-lt v0, v1, :cond_1
 
-    const-string v0, "\u0e43\u0e2a\u0e48\u0e44\u0e14\u0e49\u0e16\u0e36\u0e07 4 \u0e23\u0e39\u0e1b \u00b7 \u0e41\u0e15\u0e30\u0e23\u0e39\u0e1b\u0e17\u0e35\u0e48\u0e21\u0e35\u0e41\u0e25\u0e49\u0e27\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e2d\u0e32\u0e2d\u0e2d\u0e01\u0e01\u0e48\u0e2d\u0e19"
+    const-string v0, "K2329_UP_TO_4_PHOTOS_TAP_A_PHOTO_TO_REMOVE_IT"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4404,7 +4404,7 @@
     invoke-direct {p0}, Lth/screen368g/app/ShareActivity;->fuelFigures()V
 
     .line 65
-    const-string p1, "\u0e41\u0e0a\u0e23\u0e4c\u0e20\u0e32\u0e1e\u0e17\u0e23\u0e34\u0e1b"
+    const-string p1, "K1408_SHARE_RIDE_IMAGE"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4417,7 +4417,7 @@
     .line 66
     iget-object p1, p0, Lth/screen368g/app/ShareActivity;->bottom:Landroid/widget/LinearLayout;
 
-    const-string v0, "\u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e25\u0e07\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07"
+    const-string v0, "K0820_SAVE_TO_DEVICE"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4462,7 +4462,7 @@
     .line 69
     iget-object v1, p0, Lth/screen368g/app/ShareActivity;->bottom:Landroid/widget/LinearLayout;
 
-    const-string v3, "\u0e41\u0e0a\u0e23\u0e4c"
+    const-string v3, "K1407_SHARE"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4596,7 +4596,7 @@
     invoke-direct {p0}, Lth/screen368g/app/ShareActivity;->touch()V
 
     .line 82
-    const-string p1, "\u0e25\u0e32\u0e01\u0e23\u0e39\u0e1b\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e25\u0e37\u0e48\u0e2d\u0e19 \u00b7 \u0e43\u0e0a\u0e49\u0e2a\u0e2d\u0e07\u0e19\u0e34\u0e49\u0e27\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e0b\u0e39\u0e21"
+    const-string p1, "K2307_DRAG_THE_PHOTO_TO_MOVE_IT_PINCH_TO_ZOOM"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

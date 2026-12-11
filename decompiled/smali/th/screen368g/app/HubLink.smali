@@ -229,7 +229,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "\u0e0a\u0e27\u0e19\u0e23\u0e48\u0e27\u0e21\u0e17\u0e23\u0e34\u0e1b 368G \u0e23\u0e2b\u0e31\u0e2a "
+    const-string v1, "K0593_JOIN_MY_368G_TRIP_CODE"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -263,7 +263,7 @@
 
     move-result-object p0
 
-    const-string p1, "\n(\u0e41\u0e2d\u0e1b 368G \u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d > \u0e2b\u0e19\u0e49\u0e32\u0e2b\u0e25\u0e31\u0e01 > \u0e17\u0e23\u0e34\u0e1b\u0e01\u0e31\u0e1a\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e19 > \u0e40\u0e02\u0e49\u0e32\u0e23\u0e48\u0e27\u0e21 \u0e41\u0e25\u0e49\u0e27\u0e27\u0e32\u0e07\u0e02\u0e49\u0e2d\u0e04\u0e27\u0e32\u0e21\u0e19\u0e35\u0e49)"
+    const-string p1, "K2528_IN_THE_368G_SCREEN_APP_HOME_TRIP_WITH_F"
 
     .line 65
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;

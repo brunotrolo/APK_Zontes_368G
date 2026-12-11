@@ -616,7 +616,7 @@
 
     move-result-object v2
 
-    const-string v3, " \u0e21."
+    const-string v3, "K0151_M"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -659,7 +659,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v3, "\u0e01\u0e21. "
+    const-string v3, "K2238_KM"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

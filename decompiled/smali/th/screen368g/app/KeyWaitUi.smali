@@ -259,7 +259,7 @@
     .line 102
     iget v13, v2, Lth/screen368g/app/KeyWait;->state:I
 
-    const-string v16, "\u0e1b\u0e34\u0e14"
+    const-string v16, "K0857_CLOSE"
 
     const/4 v14, 0x1
 
@@ -267,7 +267,7 @@
 
     const/4 v14, 0x2
 
-    const-string v17, "\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08\u0e41\u0e25\u0e49\u0e27 \u00b7 \u0e40\u0e23\u0e34\u0e48\u0e21\u0e19\u0e31\u0e1a"
+    const-string v17, "K2721_KEY_IS_OFF_START_COUNTING"
 
     move/from16 v18, v11
 
@@ -295,7 +295,7 @@
     iput-object v8, v3, Lth/screen368g/app/KeyWaitUi$Ring;->mid:Ljava/lang/String;
 
     .line 124
-    const-string v8, "\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08\u0e23\u0e16\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49"
+    const-string v8, "K2723_TURN_THE_KEY_OFF_NOW"
 
     invoke-static {v8}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -306,7 +306,7 @@
     if-eqz v18, :cond_0
 
     .line 125
-    const-string v4, "\u0e41\u0e2d\u0e1b\u0e40\u0e23\u0e34\u0e48\u0e21\u0e19\u0e31\u0e1a 30 \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35\u0e40\u0e2d\u0e07 \u0e40\u0e21\u0e37\u0e48\u0e2d Wi-Fi \u0e23\u0e16\u0e2b\u0e32\u0e22\u0e44\u0e1b\n\u0e2b\u0e23\u0e37\u0e2d\u0e01\u0e14\u0e1b\u0e38\u0e48\u0e21\u0e14\u0e49\u0e32\u0e19\u0e25\u0e48\u0e32\u0e07\u0e2b\u0e25\u0e31\u0e07\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08"
+    const-string v4, "K2724_THE_APP_STARTS_THE_30_SECONDS_BY_ITSELF"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -316,7 +316,7 @@
 
     .line 126
     :cond_0
-    const-string v4, "\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08\u0e41\u0e25\u0e49\u0e27\u0e01\u0e14\u0e1b\u0e38\u0e48\u0e21\u0e14\u0e49\u0e32\u0e19\u0e25\u0e48\u0e32\u0e07 \u0e41\u0e2d\u0e1b\u0e08\u0e30\u0e19\u0e31\u0e1a 30 \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35\u0e43\u0e2b\u0e49\n\u0e40\u0e1b\u0e34\u0e14\u0e40\u0e23\u0e47\u0e27\u0e44\u0e1b \u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e43\u0e2b\u0e21\u0e48\u0e2d\u0e32\u0e08\u0e44\u0e21\u0e48\u0e02\u0e36\u0e49\u0e19"
+    const-string v4, "K2725_KEY_OFF_THEN_TAP_THE_BUTTON_BELOW_THE_AP"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -375,7 +375,7 @@
     iput-object v7, v3, Lth/screen368g/app/KeyWaitUi$Ring;->mid:Ljava/lang/String;
 
     .line 118
-    const-string v7, "\u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08\u0e44\u0e14\u0e49\u0e41\u0e25\u0e49\u0e27 \u2713"
+    const-string v7, "K2722_YOU_CAN_KEY_ON_NOW"
 
     invoke-static {v7}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -437,7 +437,7 @@
     invoke-virtual {v5, v4}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     .line 120
-    const-string v4, "\u0e15\u0e01\u0e25\u0e07"
+    const-string v4, "K0664_OK"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -470,7 +470,7 @@
     iput-object v8, v3, Lth/screen368g/app/KeyWaitUi$Ring;->mid:Ljava/lang/String;
 
     .line 111
-    const-string v8, "\u0e01\u0e38\u0e0d\u0e41\u0e08\u0e23\u0e16\u0e22\u0e31\u0e07\u0e40\u0e1b\u0e34\u0e14\u0e2d\u0e22\u0e39\u0e48"
+    const-string v8, "K2720_THE_KEY_IS_STILL_ON"
 
     invoke-static {v8}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -479,7 +479,7 @@
     invoke-virtual {v4, v8}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     .line 112
-    const-string v4, "\u0e41\u0e2d\u0e1b\u0e22\u0e31\u0e07\u0e40\u0e2b\u0e47\u0e19 Wi-Fi \u0e23\u0e16 = \u0e01\u0e38\u0e0d\u0e41\u0e08\u0e22\u0e31\u0e07\u0e40\u0e1b\u0e34\u0e14\u0e2d\u0e22\u0e39\u0e48 \u0e2b\u0e23\u0e37\u0e2d\u0e40\u0e1b\u0e34\u0e14\u0e40\u0e23\u0e47\u0e27\u0e44\u0e1b \u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e43\u0e2b\u0e21\u0e48\u0e2d\u0e32\u0e08\u0e44\u0e21\u0e48\u0e02\u0e36\u0e49\u0e19\n\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08\u0e23\u0e16 \u0e41\u0e2d\u0e1b\u0e08\u0e30\u0e40\u0e23\u0e34\u0e48\u0e21\u0e19\u0e31\u0e1a 30 \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35\u0e43\u0e2b\u0e21\u0e48"
+    const-string v4, "K2847_THE_APP_STILL_SEES_THE_BIKE_S_WI_FI_THE"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -530,7 +530,7 @@
     iput v7, v3, Lth/screen368g/app/KeyWaitUi$Ring;->color:I
 
     .line 105
-    const-string v7, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08"
+    const-string v7, "K2719_DO_NOT_KEY_ON_YET"
 
     invoke-static {v7}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -539,7 +539,7 @@
     invoke-virtual {v4, v7}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     .line 106
-    const-string v4, "\u0e01\u0e38\u0e0d\u0e41\u0e08\u0e23\u0e16\u0e15\u0e49\u0e2d\u0e07\u0e1b\u0e34\u0e14\u0e2d\u0e22\u0e39\u0e48 (\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e1b\u0e34\u0e14 \u0e43\u0e2b\u0e49\u0e1b\u0e34\u0e14\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49)\n\u0e23\u0e2d\u0e43\u0e2b\u0e49\u0e08\u0e2d\u0e23\u0e16\u0e14\u0e31\u0e1a\u0e2a\u0e19\u0e34\u0e17 \u00b7 \u0e04\u0e23\u0e1a 30 \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35\u0e41\u0e25\u0e49\u0e27\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e08\u0e30\u0e2a\u0e31\u0e48\u0e19"
+    const-string v4, "K2846_THE_KEY_MUST_BE_OFF_IF_IT_IS_NOT_TURN_IT"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

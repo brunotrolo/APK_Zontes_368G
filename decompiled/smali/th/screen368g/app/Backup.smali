@@ -802,7 +802,7 @@
     :cond_b
     new-instance p0, Ljava/io/IOException;
 
-    const-string p1, "\u0e2d\u0e48\u0e32\u0e19\u0e44\u0e1f\u0e25\u0e4c\u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e43\u0e19\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49 \u0e08\u0e36\u0e07\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e17\u0e33\u0e44\u0e1f\u0e25\u0e4c\u0e2a\u0e33\u0e23\u0e2d\u0e07 (\u0e44\u0e1f\u0e25\u0e4c\u0e08\u0e30\u0e27\u0e48\u0e32\u0e07) \u00b7 \u0e01\u0e39\u0e49\u0e08\u0e32\u0e01\u0e44\u0e1f\u0e25\u0e4c\u0e2a\u0e33\u0e23\u0e2d\u0e07\u0e40\u0e01\u0e48\u0e32\u0e01\u0e48\u0e2d\u0e19"
+    const-string p1, "K1899_THE_LOG_FILES_ON_THIS_PHONE_CANNOT_BE_RE"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1160,7 +1160,7 @@
 
     const-string v7, "live"
 
-    const-string v8, " \u0e23\u0e32\u0e22\u0e01\u0e32\u0e23"
+    const-string v8, "K0155_ENTRIES"
 
     const-string v9, "smooth"
 
@@ -2765,7 +2765,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v2, "\u0e01\u0e39\u0e49\u0e04\u0e37\u0e19\u0e41\u0e25\u0e49\u0e27: \u0e40\u0e1e\u0e34\u0e48\u0e21\u0e23\u0e32\u0e22\u0e01\u0e32\u0e23\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19 "
+    const-string v2, "K0483_RESTORED_FUEL_ENTRIES_ADDED"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2793,7 +2793,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v3, " \u00b7 \u0e40\u0e0a\u0e47\u0e04\u0e23\u0e30\u0e22\u0e30 "
+    const-string v3, "K0071_SERVICE"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2836,7 +2836,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v3, " \u00b7 \u0e23\u0e2b\u0e31\u0e2a\u0e0a\u0e38\u0e14\u0e2a\u0e35 "
+    const-string v3, "K0063_COLOUR_SET_CODES"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2864,7 +2864,7 @@
 
     move-result-object v1
 
-    const-string v2, " (\u0e17\u0e35\u0e48\u0e21\u0e35\u0e2d\u0e22\u0e39\u0e48\u0e41\u0e25\u0e49\u0e27\u0e44\u0e21\u0e48\u0e16\u0e39\u0e01\u0e41\u0e15\u0e30) \u0e41\u0e25\u0e30\u0e15\u0e31\u0e49\u0e07\u0e04\u0e48\u0e32"
+    const-string v2, "K0021_EXISTING_ONES_UNTOUCHED_AND_SETTINGS"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2890,7 +2890,7 @@
 
     move-result-object v3
 
-    const-string v4, "\u0e02\u0e49\u0e32\u0e21\u0e23\u0e32\u0e22\u0e01\u0e32\u0e23\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19\u0e17\u0e35\u0e48\u0e15\u0e31\u0e27\u0e40\u0e25\u0e02\u0e1c\u0e34\u0e14\u0e1b\u0e01\u0e15\u0e34 "
+    const-string v4, "K1891_FUEL_ENTRIES_WITH_IMPOSSIBLE_NUMBERS_LEF"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2937,7 +2937,7 @@
 
     move-result-object v3
 
-    const-string v4, "\u0e40\u0e1a\u0e2d\u0e23\u0e4c SOS "
+    const-string v4, "K1912_SOS_NUMBERS"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2951,7 +2951,7 @@
 
     move-result-object v3
 
-    const-string v4, " \u0e40\u0e1a\u0e2d\u0e23\u0e4c \u00b7 \u0e40\u0e1b\u0e34\u0e14\u0e2b\u0e19\u0e49\u0e32 SOS \u0e15\u0e23\u0e27\u0e08\u0e01\u0e32\u0e23\u0e15\u0e31\u0e49\u0e07\u0e04\u0e48\u0e32\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07"
+    const-string v4, "K1930_OPEN_THE_SOS_PAGE_AND_CHECK_THE_SETTING"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2986,7 +2986,7 @@
 
     move-result-object v3
 
-    const-string v4, "\u0e44\u0e1f\u0e25\u0e4c\u0e19\u0e35\u0e49\u0e44\u0e21\u0e48\u0e21\u0e35\u0e40\u0e1a\u0e2d\u0e23\u0e4c SOS (\u0e17\u0e33\u0e08\u0e32\u0e01\u0e41\u0e2d\u0e1b\u0e23\u0e38\u0e48\u0e19\u0e40\u0e01\u0e48\u0e32) \u00b7 \u0e15\u0e31\u0e49\u0e07\u0e40\u0e1a\u0e2d\u0e23\u0e4c\u0e0d\u0e32\u0e15\u0e34\u0e43\u0e19\u0e2b\u0e19\u0e49\u0e32 SOS \u0e43\u0e2b\u0e21\u0e48"
+    const-string v4, "K1914_THIS_FILE_HAS_NO_SOS_NUMBERS_MADE_BY_AN"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3021,7 +3021,7 @@
 
     move-result-object v2
 
-    const-string v3, "\u0e17\u0e35\u0e48\u0e42\u0e1b\u0e23\u0e14 / \u0e15\u0e31\u0e49\u0e07\u0e04\u0e48\u0e32 / \u0e17\u0e23\u0e34\u0e1b "
+    const-string v3, "K2530_FAVOURITES_SETTINGS_TRIPS"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3035,7 +3035,7 @@
 
     move-result-object v0
 
-    const-string v2, " \u0e2d\u0e22\u0e48\u0e32\u0e07"
+    const-string v2, "K2531_ITEMS"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3063,7 +3063,7 @@
     .line 106
     :cond_41
     :goto_1b
-    const-string v0, "\u0e44\u0e1f\u0e25\u0e4c\u0e2a\u0e33\u0e23\u0e2d\u0e07\u0e44\u0e21\u0e48\u0e16\u0e39\u0e01\u0e15\u0e49\u0e2d\u0e07 (\u0e23\u0e32\u0e22\u0e01\u0e32\u0e23\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19)"
+    const-string v0, "K1512_INVALID_BACKUP_FILE_FUEL_ENTRIES"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3074,7 +3074,7 @@
     .line 104
     :cond_42
     :goto_1c
-    const-string v0, "\u0e44\u0e1f\u0e25\u0e4c\u0e44\u0e21\u0e48\u0e43\u0e0a\u0e48\u0e44\u0e1f\u0e25\u0e4c\u0e2a\u0e33\u0e23\u0e2d\u0e07\u0e02\u0e2d\u0e07\u0e41\u0e2d\u0e1b\u0e19\u0e35\u0e49"
+    const-string v0, "K1519_THIS_ISN_T_A_BACKUP_FILE_FROM_THIS_APP"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3086,7 +3086,7 @@
 
     .line 226
     :catch_0
-    const-string v0, "\u0e2d\u0e48\u0e32\u0e19\u0e44\u0e1f\u0e25\u0e4c\u0e2a\u0e33\u0e23\u0e2d\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49 (\u0e44\u0e21\u0e48\u0e43\u0e0a\u0e48\u0e44\u0e1f\u0e25\u0e4c\u0e02\u0e2d\u0e07\u0e41\u0e2d\u0e1b\u0e19\u0e35\u0e49 \u0e2b\u0e23\u0e37\u0e2d\u0e40\u0e2a\u0e35\u0e22\u0e2b\u0e32\u0e22)"
+    const-string v0, "K1272_CAN_T_READ_THE_BACKUP_FILE_NOT_FROM_THIS"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3097,7 +3097,7 @@
     .line 100
     :cond_43
     :goto_1d
-    const-string v0, "\u0e44\u0e1f\u0e25\u0e4c\u0e44\u0e21\u0e48\u0e43\u0e0a\u0e48\u0e44\u0e1f\u0e25\u0e4c\u0e2a\u0e33\u0e23\u0e2d\u0e07\u0e02\u0e2d\u0e07\u0e41\u0e2d\u0e1b\u0e19\u0e35\u0e49 (\u0e02\u0e19\u0e32\u0e14\u0e44\u0e21\u0e48\u0e16\u0e39\u0e01)"
+    const-string v0, "K1520_THIS_ISN_T_A_BACKUP_FILE_FROM_THIS_APP_W"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

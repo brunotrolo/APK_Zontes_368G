@@ -9,7 +9,7 @@
     new-array v0, v0, [[Ljava/lang/String;
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e08\u0e1a\u0e17\u0e23\u0e34\u0e1b\u0e2b\u0e25\u0e32\u0e22\u0e27\u0e31\u0e19"
+    const-string v2, "K2000_END_THE_MULTI_DAY_TRIP"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "End the multi-day trip"
@@ -25,7 +25,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e23\u0e34\u0e48\u0e21\u0e17\u0e23\u0e34\u0e1b\u0e2b\u0e25\u0e32\u0e22\u0e27\u0e31\u0e19 (\u0e19\u0e2d\u0e19\u0e04\u0e49\u0e32\u0e07\u0e01\u0e47\u0e19\u0e31\u0e1a\u0e40\u0e1b\u0e47\u0e19\u0e17\u0e23\u0e34\u0e1b\u0e40\u0e14\u0e35\u0e22\u0e27)"
+    const-string v2, "K2001_START_A_MULTI_DAY_TRIP_NIGHTS_AWAY_STILL"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Start a multi-day trip (nights away still count as one trip)"
@@ -41,7 +41,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e17\u0e23\u0e34\u0e1b\u0e17\u0e35\u0e48\u0e1c\u0e48\u0e32\u0e19\u0e21\u0e32 (\u0e23\u0e27\u0e21\u0e17\u0e23\u0e34\u0e1b / \u0e41\u0e0a\u0e23\u0e4c / \u0e25\u0e1a)"
+    const-string v2, "K2002_PAST_TRIPS_JOIN_SHARE_DELETE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Past trips (join / share / delete)"
@@ -57,7 +57,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u2022 \u0e2b\u0e22\u0e38\u0e14\u0e1e\u0e31\u0e01\u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19 2 \u0e0a\u0e31\u0e48\u0e27\u0e42\u0e21\u0e07 \u0e19\u0e31\u0e1a\u0e40\u0e1b\u0e47\u0e19\u0e17\u0e23\u0e34\u0e1b\u0e40\u0e14\u0e35\u0e22\u0e27\u0e01\u0e31\u0e19 \u00b7 \u0e40\u0e01\u0e47\u0e1a 500 \u0e17\u0e23\u0e34\u0e1b\u0e25\u0e48\u0e32\u0e2a\u0e38\u0e14\u0e44\u0e27\u0e49\u0e43\u0e19\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d (\u0e17\u0e23\u0e34\u0e1b\u0e17\u0e35\u0e48\u0e40\u0e01\u0e48\u0e32\u0e01\u0e27\u0e48\u0e32 30 \u0e17\u0e23\u0e34\u0e1b\u0e25\u0e48\u0e32\u0e2a\u0e38\u0e14 \u0e40\u0e01\u0e47\u0e1a\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07\u0e41\u0e1a\u0e1a\u0e22\u0e48\u0e2d)\n"
+    const-string v2, "K2003_A_STOP_OF_UP_TO_2_HOURS_COUNTS_AS_THE_S"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "\u2022 A stop of up to 2 hours counts as the same trip \u00b7 the newest 500 trips are kept on the phone (those older than the newest 30 keep a simplified path)\n"
@@ -73,7 +73,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u2022 \u0e17\u0e23\u0e34\u0e1b\u0e2b\u0e25\u0e32\u0e22\u0e27\u0e31\u0e19: \u0e01\u0e14 \"\u0e17\u0e23\u0e34\u0e1b\u0e2b\u0e25\u0e32\u0e22\u0e27\u0e31\u0e19\" \u0e01\u0e48\u0e2d\u0e19\u0e2d\u0e2d\u0e01\u0e40\u0e14\u0e34\u0e19\u0e17\u0e32\u0e07 \u0e14\u0e31\u0e1a\u0e23\u0e16\u0e2b\u0e23\u0e37\u0e2d\u0e19\u0e2d\u0e19\u0e04\u0e49\u0e32\u0e07\u0e01\u0e47\u0e22\u0e31\u0e07\u0e40\u0e1b\u0e47\u0e19\u0e17\u0e23\u0e34\u0e1b\u0e40\u0e14\u0e34\u0e21 \u0e08\u0e19\u0e01\u0e14 \"\u0e08\u0e1a\u0e17\u0e23\u0e34\u0e1b\" (\u0e25\u0e37\u0e21\u0e01\u0e14: \u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e02\u0e35\u0e48\u0e04\u0e23\u0e1a 3 \u0e27\u0e31\u0e19 \u0e41\u0e2d\u0e1b\u0e08\u0e1a\u0e43\u0e2b\u0e49\u0e40\u0e2d\u0e07)\n"
+    const-string v2, "K2004_MULTI_DAY_TRIP_PRESS_MULTI_DAY_BEFORE_Y"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "\u2022 Multi-day trip: press \"Multi-day\" before you leave. Key off or a night away, it stays the same trip until you press \"End trip\" (forgotten: after 3 days without a ride the app ends it)\n"
@@ -89,7 +89,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u2022 \u0e25\u0e37\u0e21\u0e01\u0e14\u0e17\u0e23\u0e34\u0e1b\u0e2b\u0e25\u0e32\u0e22\u0e27\u0e31\u0e19: \u0e40\u0e02\u0e49\u0e32 \"\u0e17\u0e23\u0e34\u0e1b\u0e17\u0e35\u0e48\u0e1c\u0e48\u0e32\u0e19\u0e21\u0e32\" \u0e15\u0e34\u0e4a\u0e01\u0e27\u0e31\u0e19\u0e17\u0e35\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e01\u0e32\u0e23 \u0e41\u0e25\u0e49\u0e27\u0e01\u0e14 \"\u0e23\u0e27\u0e21\u0e17\u0e23\u0e34\u0e1b\""
+    const-string v2, "K2005_FORGOT_TO_PRESS_IT_OPEN_PAST_TRIPS_TICK"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "\u2022 Forgot to press it: open \"Past trips\", tick the days you want and press \"Join trips\""
@@ -105,7 +105,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e17\u0e23\u0e34\u0e1b\u0e19\u0e35\u0e49\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e21\u0e35\u0e01\u0e32\u0e23\u0e02\u0e35\u0e48"
+    const-string v2, "K2006_THIS_TRIP_HAS_NO_RIDE_YET"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "This trip has no ride yet"
@@ -121,7 +121,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e23\u0e27\u0e21 %.1f \u0e01\u0e21. \u00b7 %d \u0e27\u0e31\u0e19"
+    const-string v2, "K2007_1F_KM_IN_ALL_D_DAYS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "%.1f km in all \u00b7 %d days"
@@ -137,7 +137,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\n\n\u0e01\u0e32\u0e23\u0e02\u0e35\u0e48\u0e04\u0e23\u0e31\u0e49\u0e07\u0e15\u0e48\u0e2d\u0e44\u0e1b\u0e08\u0e30\u0e40\u0e1b\u0e47\u0e19\u0e17\u0e23\u0e34\u0e1b\u0e43\u0e2b\u0e21\u0e48\n\u0e17\u0e23\u0e34\u0e1b\u0e19\u0e35\u0e49\u0e22\u0e31\u0e07\u0e2d\u0e22\u0e39\u0e48\u0e43\u0e19 \"\u0e17\u0e23\u0e34\u0e1b\u0e17\u0e35\u0e48\u0e1c\u0e48\u0e32\u0e19\u0e21\u0e32\" \u0e41\u0e0a\u0e23\u0e4c\u0e20\u0e32\u0e1e\u0e44\u0e14\u0e49\u0e17\u0e38\u0e01\u0e40\u0e21\u0e37\u0e48\u0e2d"
+    const-string v2, "K2008_THE_NEXT_RIDE_WILL_BE_A_NEW_TRIP_THIS_TR"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "\n\nThe next ride will be a new trip\nThis trip stays in \"Past trips\": share its picture any time"
@@ -153,7 +153,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e15\u0e31\u0e49\u0e07\u0e41\u0e15\u0e48\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49 \u0e17\u0e38\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07\u0e17\u0e35\u0e48\u0e02\u0e35\u0e48\u0e08\u0e30\u0e19\u0e31\u0e1a\u0e23\u0e27\u0e21\u0e40\u0e1b\u0e47\u0e19\u0e17\u0e23\u0e34\u0e1b\u0e40\u0e14\u0e35\u0e22\u0e27 \u0e41\u0e21\u0e49\u0e14\u0e31\u0e1a\u0e23\u0e16\u0e2b\u0e23\u0e37\u0e2d\u0e19\u0e2d\u0e19\u0e04\u0e49\u0e32\u0e07\u0e04\u0e37\u0e19 \u0e08\u0e19\u0e01\u0e27\u0e48\u0e32\u0e08\u0e30\u0e01\u0e14 \"\u0e08\u0e1a\u0e17\u0e23\u0e34\u0e1b\"\n\n"
+    const-string v2, "K2009_FROM_NOW_ON_EVERY_RIDE_COUNTS_INTO_ONE_T"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "From now on every ride counts into one trip, also after key off or a night away, until you press \"End trip\"\n\n"
@@ -169,7 +169,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u2022 \u0e25\u0e37\u0e21\u0e01\u0e14\u0e08\u0e1a: \u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e02\u0e35\u0e48\u0e04\u0e23\u0e1a 3 \u0e27\u0e31\u0e19 \u0e41\u0e2d\u0e1b\u0e08\u0e1a\u0e17\u0e23\u0e34\u0e1b\u0e43\u0e2b\u0e49\u0e40\u0e2d\u0e07\n\u2022 \u0e41\u0e2d\u0e1b\u0e22\u0e31\u0e07\u0e15\u0e49\u0e2d\u0e07\u0e08\u0e14\u0e17\u0e23\u0e34\u0e1b\u0e17\u0e38\u0e01\u0e27\u0e31\u0e19\u0e40\u0e2b\u0e21\u0e37\u0e2d\u0e19\u0e40\u0e14\u0e34\u0e21 (\u0e40\u0e1b\u0e34\u0e14\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48 \u0e01\u0e14 \"\u0e40\u0e23\u0e34\u0e48\u0e21\u0e08\u0e14\" \u0e2b\u0e23\u0e37\u0e2d\u0e40\u0e1b\u0e34\u0e14\u0e08\u0e14\u0e2d\u0e31\u0e15\u0e42\u0e19\u0e21\u0e31\u0e15\u0e34)"
+    const-string v2, "K2010_FORGOT_TO_END_IT_AFTER_3_DAYS_WITHOUT_A"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "\u2022 Forgot to end it: after 3 days without a ride the app ends the trip\n\u2022 The app still has to record every day as before (the map on, \"Record\", or automatic recording)"
@@ -185,7 +185,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\n\u2022 \u0e01\u0e32\u0e23\u0e02\u0e35\u0e48\u0e17\u0e35\u0e48\u0e01\u0e33\u0e25\u0e31\u0e07\u0e08\u0e14\u0e2d\u0e22\u0e39\u0e48\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49\u0e19\u0e31\u0e1a\u0e23\u0e27\u0e21\u0e14\u0e49\u0e27\u0e22"
+    const-string v2, "K2011_THE_RIDE_BEING_RECORDED_NOW_IS_PART_OF"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "\n\u2022 The ride being recorded now is part of it"
@@ -201,7 +201,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\n\n\u0e40\u0e1e\u0e34\u0e48\u0e07\u0e02\u0e35\u0e48\u0e21\u0e32 %.1f \u0e01\u0e21. (\u0e08\u0e1a\u0e40\u0e21\u0e37\u0e48\u0e2d %d \u0e19\u0e32\u0e17\u0e35\u0e01\u0e48\u0e2d\u0e19)\n\u0e08\u0e30\u0e23\u0e27\u0e21\u0e40\u0e02\u0e49\u0e32\u0e17\u0e23\u0e34\u0e1b\u0e19\u0e35\u0e49\u0e14\u0e49\u0e27\u0e22\u0e44\u0e2b\u0e21"
+    const-string v2, "K2012_YOU_JUST_RODE_1F_KM_ENDED_D_MINUTES_AGO"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "\n\nYou just rode %.1f km (ended %d minutes ago)\nShould it be part of this trip?"
@@ -217,7 +217,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e23\u0e34\u0e48\u0e21\u0e17\u0e23\u0e34\u0e1b\u0e2b\u0e25\u0e32\u0e22\u0e27\u0e31\u0e19"
+    const-string v2, "K2013_START_A_MULTI_DAY_TRIP"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Start a multi-day trip"
@@ -233,7 +233,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e23\u0e34\u0e48\u0e21 \u00b7 \u0e23\u0e27\u0e21\u0e14\u0e49\u0e27\u0e22"
+    const-string v2, "K2014_START_WITH_IT"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Start \u00b7 with it"
@@ -249,7 +249,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e23\u0e34\u0e48\u0e21 \u00b7 \u0e44\u0e21\u0e48\u0e23\u0e27\u0e21"
+    const-string v2, "K2015_START_WITHOUT_IT"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Start \u00b7 without it"
@@ -265,7 +265,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e23\u0e34\u0e48\u0e21\u0e17\u0e23\u0e34\u0e1b\u0e2b\u0e25\u0e32\u0e22\u0e27\u0e31\u0e19\u0e41\u0e25\u0e49\u0e27 \u00b7 \u0e01\u0e25\u0e31\u0e1a\u0e16\u0e36\u0e07\u0e1a\u0e49\u0e32\u0e19\u0e41\u0e25\u0e49\u0e27\u0e01\u0e14 \"\u0e08\u0e1a\u0e17\u0e23\u0e34\u0e1b\""
+    const-string v2, "K2016_MULTI_DAY_TRIP_STARTED_PRESS_END_TRIP_WH"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Multi-day trip started \u00b7 press \"End trip\" when you are home"
@@ -281,7 +281,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e27\u0e31\u0e19\u0e19\u0e35\u0e49 \u00b7 "
+    const-string v2, "K2017_TODAY"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Today \u00b7 "
@@ -297,7 +297,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e27\u0e32\u0e19 \u00b7 "
+    const-string v2, "K2018_YESTERDAY"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Yesterday \u00b7 "
@@ -313,7 +313,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u00b7 \u0e17\u0e23\u0e34\u0e1b\u0e2b\u0e25\u0e32\u0e22\u0e27\u0e31\u0e19\u0e17\u0e35\u0e48\u0e40\u0e1b\u0e34\u0e14\u0e2d\u0e22\u0e39\u0e48"
+    const-string v2, "K2019_THE_MULTI_DAY_TRIP_THAT_IS_ON"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " \u00b7 the multi-day trip that is on"
@@ -329,7 +329,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u00b7 \u0e02\u0e35\u0e48 %d \u0e0a\u0e48\u0e27\u0e07"
+    const-string v2, "K2020_D_RIDES"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " \u00b7 %d rides"
@@ -345,7 +345,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u00b7 \u25cf \u0e01\u0e33\u0e25\u0e31\u0e07\u0e08\u0e14"
+    const-string v2, "K2021_RECORDING"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " \u00b7 \u25cf recording"
@@ -361,7 +361,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e15\u0e34\u0e4a\u0e01\u0e17\u0e23\u0e34\u0e1b\u0e17\u0e35\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e01\u0e32\u0e23 \u0e41\u0e25\u0e49\u0e27\u0e01\u0e14 \"\u0e23\u0e27\u0e21\u0e17\u0e23\u0e34\u0e1b\" \u0e2b\u0e23\u0e37\u0e2d \"\u0e41\u0e0a\u0e23\u0e4c\u0e20\u0e32\u0e1e\"\n\u0e41\u0e15\u0e30\u0e04\u0e49\u0e32\u0e07\u0e17\u0e35\u0e48\u0e17\u0e23\u0e34\u0e1b = \u0e41\u0e22\u0e01\u0e17\u0e23\u0e34\u0e1b\u0e17\u0e35\u0e48\u0e23\u0e27\u0e21\u0e44\u0e27\u0e49 / \u0e25\u0e1a"
+    const-string v2, "K2022_TICK_THE_TRIPS_YOU_WANT_THEN_PRESS_JOIN"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Tick the trips you want, then press \"Join trips\" or \"Share picture\"\nHold a trip = split joined trips / delete"
@@ -377,7 +377,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e25\u0e37\u0e2d\u0e01 %d \u0e17\u0e23\u0e34\u0e1b \u00b7 \u0e23\u0e27\u0e21 %.1f \u0e01\u0e21."
+    const-string v2, "K2023_D_TRIPS_TICKED_1F_KM_IN_ALL"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "%d trips ticked \u00b7 %.1f km in all"
@@ -393,7 +393,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e17\u0e23\u0e34\u0e1b\u0e17\u0e35\u0e48\u0e1c\u0e48\u0e32\u0e19\u0e21\u0e32"
+    const-string v2, "K2024_PAST_TRIPS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Past trips"
@@ -409,7 +409,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e23\u0e27\u0e21\u0e17\u0e23\u0e34\u0e1b"
+    const-string v2, "K2025_JOIN_TRIPS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Join trips"
@@ -425,7 +425,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e15\u0e34\u0e4a\u0e01\u0e17\u0e23\u0e34\u0e1b\u0e17\u0e35\u0e48\u0e08\u0e30\u0e41\u0e0a\u0e23\u0e4c\u0e01\u0e48\u0e2d\u0e19 (\u0e15\u0e34\u0e4a\u0e01\u0e2b\u0e25\u0e32\u0e22\u0e17\u0e23\u0e34\u0e1b = \u0e20\u0e32\u0e1e\u0e40\u0e14\u0e35\u0e22\u0e27\u0e23\u0e27\u0e21\u0e01\u0e31\u0e19)"
+    const-string v2, "K2026_TICK_THE_TRIP_TO_SHARE_FIRST_SEVERAL_TIC"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Tick the trip to share first (several ticked = one picture of all)"
@@ -441,7 +441,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e15\u0e34\u0e4a\u0e01\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e19\u0e49\u0e2d\u0e22 2 \u0e17\u0e23\u0e34\u0e1b \u0e41\u0e25\u0e49\u0e27\u0e01\u0e14 \"\u0e23\u0e27\u0e21\u0e17\u0e23\u0e34\u0e1b\"\n\u0e40\u0e0a\u0e48\u0e19 \u0e15\u0e34\u0e4a\u0e01\u0e27\u0e31\u0e19\u0e19\u0e35\u0e49\u0e01\u0e31\u0e1a\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e27\u0e32\u0e19"
+    const-string v2, "K2027_TICK_AT_LEAST_2_TRIPS_THEN_PRESS_JOIN_TR"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Tick at least 2 trips, then press \"Join trips\"\ne.g. today and yesterday"
@@ -457,7 +457,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e23\u0e27\u0e21\u0e40\u0e1b\u0e47\u0e19\u0e17\u0e23\u0e34\u0e1b\u0e40\u0e14\u0e35\u0e22\u0e27"
+    const-string v2, "K2028_JOIN_INTO_ONE_TRIP"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Join into one trip"
@@ -473,7 +473,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e23\u0e27\u0e21 %d \u0e17\u0e23\u0e34\u0e1b\u0e17\u0e35\u0e48\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e40\u0e1b\u0e47\u0e19\u0e17\u0e23\u0e34\u0e1b\u0e40\u0e14\u0e35\u0e22\u0e27 (%.1f \u0e01\u0e21.)\n\n\u0e20\u0e32\u0e1e\u0e41\u0e0a\u0e23\u0e4c\u0e08\u0e30\u0e21\u0e35\u0e22\u0e2d\u0e14\u0e23\u0e27\u0e21 \u0e41\u0e25\u0e30\u0e23\u0e30\u0e22\u0e30\u0e02\u0e2d\u0e07\u0e41\u0e15\u0e48\u0e25\u0e30\u0e27\u0e31\u0e19\n\u0e41\u0e22\u0e01\u0e04\u0e37\u0e19\u0e44\u0e14\u0e49\u0e20\u0e32\u0e22\u0e2b\u0e25\u0e31\u0e07: \u0e41\u0e15\u0e30\u0e04\u0e49\u0e32\u0e07\u0e17\u0e35\u0e48\u0e17\u0e23\u0e34\u0e1b"
+    const-string v2, "K2029_JOIN_THE_D_TICKED_TRIPS_INTO_ONE_1F_KM_T"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Join the %d ticked trips into one (%.1f km)\n\nThe picture shows the sum and the distance of each day\nYou can split it later: hold the trip"
@@ -489,7 +489,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e23\u0e27\u0e21"
+    const-string v2, "K2030_JOIN"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Join"
@@ -505,7 +505,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e41\u0e0a\u0e23\u0e4c\u0e20\u0e32\u0e1e\u0e17\u0e23\u0e34\u0e1b\u0e19\u0e35\u0e49"
+    const-string v2, "K2031_SHARE_THE_PICTURE_OF_THIS_TRIP"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Share the picture of this trip"
@@ -521,7 +521,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e41\u0e22\u0e01\u0e17\u0e23\u0e34\u0e1b\u0e17\u0e35\u0e48\u0e23\u0e27\u0e21\u0e44\u0e27\u0e49 (\u0e01\u0e25\u0e31\u0e1a\u0e40\u0e1b\u0e47\u0e19 %d \u0e17\u0e23\u0e34\u0e1b)"
+    const-string v2, "K2032_SPLIT_THE_JOINED_TRIP_BACK_TO_D_TRIPS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Split the joined trip (back to %d trips)"
@@ -537,7 +537,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e17\u0e23\u0e34\u0e1b\u0e19\u0e35\u0e49\u0e04\u0e37\u0e2d\u0e17\u0e23\u0e34\u0e1b\u0e2b\u0e25\u0e32\u0e22\u0e27\u0e31\u0e19\u0e17\u0e35\u0e48\u0e40\u0e1b\u0e34\u0e14\u0e2d\u0e22\u0e39\u0e48\n\u0e01\u0e14 \"\u0e08\u0e1a\u0e17\u0e23\u0e34\u0e1b\" \u0e01\u0e48\u0e2d\u0e19 \u0e08\u0e36\u0e07\u0e41\u0e22\u0e01\u0e44\u0e14\u0e49"
+    const-string v2, "K2033_THIS_IS_THE_MULTI_DAY_TRIP_THAT_IS_ON_PR"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "This is the multi-day trip that is on\nPress \"End trip\" first, then it can be split"
@@ -553,7 +553,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e25\u0e1a\u0e17\u0e23\u0e34\u0e1b\u0e19\u0e35\u0e49"
+    const-string v2, "K2034_DELETE_THIS_TRIP"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Delete this trip"
@@ -569,7 +569,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "%s \u00b7 %.1f \u0e01\u0e21.\n\n\u0e25\u0e1a\u0e2d\u0e2d\u0e01\u0e08\u0e32\u0e01\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d \u0e40\u0e2d\u0e32\u0e04\u0e37\u0e19\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49"
+    const-string v2, "K2035_S_1F_KM_DELETED_FROM_THE_PHONE_FOR_GOOD"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "%s \u00b7 %.1f km\n\nDeleted from the phone for good"
@@ -585,7 +585,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e08\u0e14\u0e17\u0e23\u0e34\u0e1b\u0e19\u0e35\u0e49\u0e2d\u0e22\u0e39\u0e48 \u00b7 \u0e01\u0e14 \"\u0e2b\u0e22\u0e38\u0e14\u0e08\u0e14\" \u0e01\u0e48\u0e2d\u0e19 \u0e41\u0e25\u0e49\u0e27\u0e04\u0e48\u0e2d\u0e22\u0e25\u0e1a"
+    const-string v2, "K2036_THIS_TRIP_IS_BEING_RECORDED_PRESS_STOP_F"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "This trip is being recorded \u00b7 press \"Stop\" first, then delete"
@@ -601,7 +601,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e23\u0e30\u0e22\u0e30\u0e02\u0e2d\u0e07\u0e41\u0e15\u0e48\u0e25\u0e30\u0e27\u0e31\u0e19"
+    const-string v2, "K2037_DISTANCE_OF_EACH_DAY"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Distance of each day"
@@ -617,7 +617,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e08\u0e38\u0e14\u0e17\u0e35\u0e48\u0e19\u0e2d\u0e19\u0e04\u0e49\u0e32\u0e07"
+    const-string v2, "K2038_WHERE_THE_NIGHTS_WERE_SPENT"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Where the nights were spent"
@@ -633,7 +633,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e15\u0e32\u0e40\u0e2b\u0e22\u0e35\u0e48\u0e22\u0e27 (\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e2b\u0e19\u0e49\u0e32\u0e44\u0e14\u0e49)"
+    const-string v2, "K2039_HAWK_EYES_CHANGING_FACES"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Hawk eyes (changing faces)"
@@ -649,7 +649,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e15\u0e32\u0e21\u0e04\u0e27\u0e32\u0e21\u0e40\u0e23\u0e47\u0e27"
+    const-string v2, "K2040_CHANGES_WITH_THE_SPEED"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Changes with the speed"
@@ -665,7 +665,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e2a\u0e35\u0e15\u0e32\u0e1e\u0e0d\u0e32\u0e19\u0e32\u0e04 / \u0e15\u0e32\u0e40\u0e2b\u0e22\u0e35\u0e48\u0e22\u0e27"
+    const-string v2, "K2041_COLOUR_OF_THE_NAGA_HAWK_EYES"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Colour of the naga / hawk eyes"
@@ -681,7 +681,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e25\u0e32\u0e22\u0e15\u0e32\u0e1e\u0e0d\u0e32\u0e19\u0e32\u0e04\u0e43\u0e0a\u0e49\u0e44\u0e14\u0e49\u0e17\u0e31\u0e49\u0e07\u0e15\u0e32\u0e1e\u0e0d\u0e32\u0e19\u0e32\u0e04\u0e41\u0e25\u0e30\u0e15\u0e32\u0e40\u0e2b\u0e22\u0e35\u0e48\u0e22\u0e27"
+    const-string v2, "K2042_THE_NAGA_LOOK_TAKES_THE_NAGA_EYES_AND_TH"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "the naga look takes the naga eyes and the hawk eyes"
@@ -697,7 +697,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e25\u0e32\u0e22\u0e15\u0e32\u0e40\u0e2b\u0e22\u0e35\u0e48\u0e22\u0e27\u0e43\u0e0a\u0e49\u0e15\u0e32\u0e40\u0e2b\u0e22\u0e35\u0e48\u0e22\u0e27\u0e40\u0e2d\u0e07 \u00b7 \u0e25\u0e32\u0e22\u0e15\u0e32\u0e1e\u0e0d\u0e32\u0e19\u0e32\u0e04\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e44\u0e14\u0e49"
+    const-string v2, "K2043_THE_HAWK_LOOK_TAKES_THE_HAWK_EYES_BY_ITS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "the hawk look takes the hawk eyes by itself \u00b7 on the naga look you choose"
@@ -713,7 +713,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e15\u0e32\u0e1a\u0e19\u0e08\u0e2d\u0e23\u0e16"
+    const-string v2, "K2044_EYES_ON_THE_BIKE_SCREEN"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Eyes on the bike screen"
@@ -729,7 +729,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e15\u0e32\u0e17\u0e35\u0e48\u0e41\u0e2d\u0e1b\u0e27\u0e32\u0e14\u0e02\u0e36\u0e49\u0e19\u0e08\u0e2d\u0e23\u0e16\u0e15\u0e2d\u0e19\u0e40\u0e1b\u0e34\u0e14\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48 \u00b7 \u0e2a\u0e33\u0e2b\u0e23\u0e31\u0e1a\u0e25\u0e32\u0e22\u0e15\u0e32"
+    const-string v2, "K2045_THE_EYES_THE_APP_DRAWS_ON_THE_BIKE_SCREE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "The eyes the app draws on the bike screen while the map is on \u00b7 for the eyes looks"
@@ -745,7 +745,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e44\u0e21\u0e48\u0e43\u0e0a\u0e49: \u0e0a\u0e48\u0e2d\u0e07\u0e15\u0e32\u0e02\u0e2d\u0e07\u0e25\u0e32\u0e22\u0e08\u0e30\u0e41\u0e2a\u0e14\u0e07\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e41\u0e17\u0e19"
+    const-string v2, "K2046_OFF_THE_EYE_WINDOW_OF_THE_LOOK_SHOWS_THE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Off: the eye window of the look shows the map"
@@ -761,7 +761,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e15\u0e32\u0e08\u0e30\u0e02\u0e36\u0e49\u0e19\u0e41\u0e17\u0e19\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e1a\u0e19\u0e25\u0e32\u0e22\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e17\u0e38\u0e01\u0e25\u0e32\u0e22 (\u0e44\u0e27\u0e49\u0e25\u0e2d\u0e07\u0e14\u0e39\u0e01\u0e48\u0e2d\u0e19\u0e21\u0e35\u0e25\u0e32\u0e22\u0e15\u0e32)"
+    const-string v2, "K2047_THE_EYES_COME_UP_IN_PLACE_OF_THE_MAP_ON"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "The eyes come up in place of the map on every map look (to try them before you have an eyes look)"
@@ -777,7 +777,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e15\u0e32\u0e1e\u0e0d\u0e32\u0e19\u0e32\u0e04"
+    const-string v2, "K2048_NAGA_EYES"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Naga eyes"
@@ -793,7 +793,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e15\u0e32\u0e40\u0e2b\u0e22\u0e35\u0e48\u0e22\u0e27"
+    const-string v2, "K2049_HAWK_EYES"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Hawk eyes"
@@ -809,7 +809,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e25\u0e32\u0e22\u0e15\u0e32\u0e40\u0e2b\u0e22\u0e35\u0e48\u0e22\u0e27\u0e43\u0e0a\u0e49\u0e15\u0e32\u0e40\u0e2b\u0e22\u0e35\u0e48\u0e22\u0e27\u0e40\u0e2a\u0e21\u0e2d \u00b7 \u0e25\u0e32\u0e22\u0e15\u0e32\u0e1e\u0e0d\u0e32\u0e19\u0e32\u0e04\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e44\u0e14\u0e49"
+    const-string v2, "K2050_THE_HAWK_LOOK_ALWAYS_TAKES_THE_HAWK_EYES"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "The hawk look always takes the hawk eyes \u00b7 the naga look lets you choose"
@@ -825,7 +825,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e15\u0e2d\u0e19\u0e40\u0e23\u0e34\u0e48\u0e21 \u0e15\u0e32\u0e08\u0e30\u0e02\u0e36\u0e49\u0e19 \"\u0e2a\u0e27\u0e31\u0e2a\u0e14\u0e35\" \u0e15\u0e32\u0e21\u0e14\u0e49\u0e27\u0e22\u0e0a\u0e37\u0e48\u0e2d\u0e19\u0e35\u0e49 \u00b7 \u0e40\u0e27\u0e49\u0e19\u0e27\u0e48\u0e32\u0e07 = \u0e44\u0e21\u0e48\u0e17\u0e31\u0e01"
+    const-string v2, "K2051_AT_THE_START_THE_EYES_SAY_HELLO_AND_THIS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "At the start the eyes say \"Hello\" and this name \u00b7 empty = no greeting"
@@ -841,7 +841,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e04\u0e27\u0e32\u0e21\u0e40\u0e23\u0e47\u0e27\u0e40\u0e17\u0e48\u0e32\u0e44\u0e23 \u0e43\u0e2b\u0e49\u0e15\u0e32\u0e40\u0e1b\u0e47\u0e19\u0e2a\u0e35\u0e2d\u0e30\u0e44\u0e23"
+    const-string v2, "K2052_WHICH_COLOUR_AT_WHICH_SPEED"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Which colour at which speed"
@@ -857,7 +857,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e15\u0e48\u0e33\u0e01\u0e27\u0e48\u0e32"
+    const-string v2, "K2053_UNDER"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Under"
@@ -873,7 +873,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e16\u0e36\u0e07"
+    const-string v2, "K2054_TO"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "to"
@@ -889,7 +889,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e01\u0e34\u0e19"
+    const-string v2, "K2055_OVER"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Over"
@@ -905,7 +905,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e01\u0e14 \u2212 / + \u0e17\u0e35\u0e25\u0e30 5 \u0e01\u0e21./\u0e0a\u0e21. \u00b7 \u0e41\u0e15\u0e30\u0e0a\u0e37\u0e48\u0e2d\u0e2a\u0e35\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e2a\u0e35\u0e02\u0e2d\u0e07\u0e0a\u0e48\u0e27\u0e07\u0e19\u0e31\u0e49\u0e19"
+    const-string v2, "K2056_MOVES_5_KM_H_TAP_A_COLOUR_NAME_TO_CHANG"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "\u2212 / + moves 5 km/h \u00b7 tap a colour name to change the colour of that band"
@@ -921,7 +921,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e04\u0e37\u0e19\u0e04\u0e48\u0e32\u0e40\u0e14\u0e34\u0e21"
+    const-string v2, "K2057_BACK_TO_THE_APP_S_VALUES"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Back to the app\'s values"
@@ -937,7 +937,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e2a\u0e35\u0e02\u0e2d\u0e07\u0e0a\u0e48\u0e27\u0e07\u0e19\u0e35\u0e49"
+    const-string v2, "K2058_COLOUR_OF_THIS_BAND"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Colour of this band"
@@ -953,7 +953,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e25\u0e2d\u0e07\u0e14\u0e39\u0e01\u0e48\u0e2d\u0e19\u0e02\u0e35\u0e48"
+    const-string v2, "K2059_TRY_IT_BEFORE_THE_RIDE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Try it before the ride"
@@ -969,7 +969,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e25\u0e37\u0e48\u0e2d\u0e19\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e14\u0e39\u0e27\u0e48\u0e32\u0e17\u0e35\u0e48\u0e04\u0e27\u0e32\u0e21\u0e40\u0e23\u0e47\u0e27\u0e19\u0e35\u0e49\u0e15\u0e32\u0e40\u0e1b\u0e47\u0e19\u0e2a\u0e35\u0e2d\u0e30\u0e44\u0e23"
+    const-string v2, "K2060_SLIDE_TO_SEE_THE_COLOUR_OF_THE_EYES_AT_A"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Slide to see the colour of the eyes at a speed"
@@ -985,7 +985,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e20\u0e32\u0e1e\u0e15\u0e31\u0e27\u0e2d\u0e22\u0e48\u0e32\u0e07 \u00b7 \u0e1a\u0e19\u0e23\u0e16\u0e15\u0e32\u0e08\u0e30\u0e01\u0e23\u0e30\u0e1e\u0e23\u0e34\u0e1a\u0e41\u0e25\u0e30\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e2d\u0e32\u0e23\u0e21\u0e13\u0e4c\u0e15\u0e32\u0e21\u0e01\u0e32\u0e23\u0e02\u0e35\u0e48"
+    const-string v2, "K2061_EXAMPLE_ON_THE_BIKE_THE_EYES_BLINK_AND_C"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Example \u00b7 on the bike the eyes blink and change mood with the ride"
@@ -1001,7 +1001,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e2a\u0e35\u0e08\u0e23\u0e34\u0e07\u0e15\u0e32\u0e21\u0e2a\u0e35\u0e02\u0e2d\u0e07\u0e25\u0e32\u0e22\u0e1a\u0e19\u0e23\u0e16 (\u0e20\u0e32\u0e1e\u0e19\u0e35\u0e49\u0e43\u0e0a\u0e49\u0e2a\u0e35\u0e17\u0e2d\u0e07)"
+    const-string v2, "K2062_THE_REAL_COLOUR_IS_THE_ONE_OF_THE_LOOK_O"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "The real colour is the one of the look on the bike (gold here)"
@@ -1017,7 +1017,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e44\u0e21\u0e48\u0e43\u0e0a\u0e49 \u00b7 \u0e41\u0e15\u0e30\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e1b\u0e34\u0e14\u0e15\u0e32\u0e1a\u0e19\u0e25\u0e32\u0e22\u0e15\u0e32"
+    const-string v2, "K2063_OFF_TAP_TO_SWITCH_THE_EYES_ON"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Off \u00b7 tap to switch the eyes on"
@@ -1033,7 +1033,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e2a\u0e35\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e15\u0e32\u0e21\u0e04\u0e27\u0e32\u0e21\u0e40\u0e23\u0e47\u0e27"
+    const-string v2, "K2064_COLOUR_BY_THE_SPEED"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "colour by the speed"
@@ -1049,7 +1049,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e2a\u0e35\u0e15\u0e32\u0e21\u0e25\u0e32\u0e22"
+    const-string v2, "K2065_COLOUR_OF_THE_LOOK"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "colour of the look"
@@ -1065,7 +1065,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e17\u0e31\u0e01"
+    const-string v2, "K2066_GREETS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "greets"
@@ -1081,7 +1081,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e01\u0e21./\u0e0a\u0e21."
+    const-string v2, "K2067_KM_H"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "km/h"
@@ -1097,7 +1097,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e15\u0e32\u0e04\u0e19 (\u0e20\u0e32\u0e1e) \u0e43\u0e0a\u0e49\u0e01\u0e31\u0e1a\u0e25\u0e32\u0e22\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48 \u00b7 \u0e1a\u0e19\u0e25\u0e32\u0e22\u0e15\u0e32\u0e1e\u0e0d\u0e32\u0e19\u0e32\u0e04 / \u0e15\u0e32\u0e40\u0e2b\u0e22\u0e35\u0e48\u0e22\u0e27 \u0e23\u0e16\u0e22\u0e31\u0e07\u0e43\u0e0a\u0e49\u0e15\u0e32\u0e02\u0e2d\u0e07\u0e25\u0e32\u0e22\u0e19\u0e31\u0e49\u0e19"
+    const-string v2, "K2068_THE_PICTURE_EYES_ARE_FOR_MAP_LOOKS_ON_TH"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "The picture eyes are for map looks \u00b7 on the naga / hawk look the bike still shows the eyes of that look"
@@ -1113,7 +1113,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e01\u0e14 \u2212 / + \u0e17\u0e35\u0e25\u0e30 5 \u0e01\u0e21./\u0e0a\u0e21. (\u0e15\u0e31\u0e27\u0e40\u0e25\u0e02\u0e2b\u0e48\u0e32\u0e07\u0e01\u0e31\u0e19\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e19\u0e49\u0e2d\u0e22 10) \u00b7 \u0e41\u0e15\u0e30\u0e0a\u0e37\u0e48\u0e2d\u0e2a\u0e35\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e2a\u0e35\u0e02\u0e2d\u0e07\u0e0a\u0e48\u0e27\u0e07\u0e19\u0e31\u0e49\u0e19"
+    const-string v2, "K2069_MOVES_5_KM_H_SPEEDS_STAY_AT_LEAST_10_AP"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "\u2212 / + moves 5 km/h (speeds stay at least 10 apart) \u00b7 tap a colour name to change the colour of that band"
@@ -1129,7 +1129,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e20\u0e32\u0e1e\u0e14\u0e49\u0e32\u0e19\u0e1a\u0e19\u0e40\u0e1b\u0e47\u0e19\u0e15\u0e32\u0e04\u0e19 \u00b7 \u0e2a\u0e35\u0e19\u0e35\u0e49\u0e04\u0e37\u0e2d\u0e2a\u0e35\u0e02\u0e2d\u0e07\u0e15\u0e32\u0e1a\u0e19\u0e25\u0e32\u0e22\u0e15\u0e32\u0e1e\u0e0d\u0e32\u0e19\u0e32\u0e04 / \u0e15\u0e32\u0e40\u0e2b\u0e22\u0e35\u0e48\u0e22\u0e27"
+    const-string v2, "K2070_THE_PICTURE_ON_TOP_SHOWS_THE_PICTURE_EYE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "The picture on top shows the picture eyes \u00b7 this colour is for the eyes on the naga / hawk look"
@@ -1145,7 +1145,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e1e\u0e34\u0e48\u0e21\u0e40\u0e1b\u0e47\u0e19\u0e08\u0e38\u0e14\u0e41\u0e27\u0e30"
+    const-string v2, "K2071_ADD_AS_A_STOP"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Add as a stop"
@@ -1161,7 +1161,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e19\u0e33\u0e17\u0e32\u0e07\u0e44\u0e1b\u0e17\u0e35\u0e48\u0e19\u0e35\u0e48 (\u0e41\u0e17\u0e19\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07\u0e40\u0e14\u0e34\u0e21)"
+    const-string v2, "K2072_GO_HERE_INSTEAD_OF_THE_CURRENT_ROUTE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Go here (instead of the current route)"
@@ -1177,7 +1177,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e19\u0e33\u0e17\u0e32\u0e07\u0e44\u0e1b\u0e17\u0e35\u0e48\u0e19\u0e35\u0e48"
+    const-string v2, "K2073_GO_HERE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Go here"
@@ -1193,7 +1193,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e1e\u0e34\u0e48\u0e21\u0e40\u0e1b\u0e47\u0e19\u0e08\u0e38\u0e14\u0e41\u0e27\u0e30 (\u0e41\u0e27\u0e30\u0e01\u0e48\u0e2d\u0e19\u0e16\u0e36\u0e07\u0e1b\u0e25\u0e32\u0e22\u0e17\u0e32\u0e07)"
+    const-string v2, "K2074_ADD_AS_A_STOP_BEFORE_THE_DESTINATION"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Add as a stop (before the destination)"
@@ -1209,7 +1209,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u2b50 \u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e40\u0e1b\u0e47\u0e19\u0e17\u0e35\u0e48\u0e42\u0e1b\u0e23\u0e14"
+    const-string v2, "K2075_SAVE_AS_A_FAVOURITE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "\u2b50 Save as a favourite"
@@ -1225,7 +1225,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\ud83d\udccd \u0e1b\u0e31\u0e01\u0e2b\u0e21\u0e38\u0e14\u0e41\u0e01\u0e49\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07"
+    const-string v2, "K2076_FIX_THE_PLACE_WITH_A_PIN"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "\ud83d\udccd Fix the place with a pin"
@@ -1241,7 +1241,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e21\u0e35\u0e08\u0e38\u0e14\u0e41\u0e27\u0e30\u0e04\u0e23\u0e1a 5 \u0e08\u0e38\u0e14\u0e41\u0e25\u0e49\u0e27 \u00b7 \u0e25\u0e1a\u0e08\u0e38\u0e14\u0e40\u0e14\u0e34\u0e21\u0e01\u0e48\u0e2d\u0e19"
+    const-string v2, "K2077_THERE_ARE_ALREADY_5_STOPS_REMOVE_ONE_FIR"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "There are already 5 stops \u00b7 remove one first"
@@ -1257,7 +1257,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u00b7 \u0e16\u0e36\u0e07\u0e01\u0e48\u0e2d\u0e19\u0e21\u0e37\u0e14 \u2713"
+    const-string v2, "K2078_ARRIVES_BEFORE_DARK"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " \u00b7 arrives before dark \u2713"
@@ -1273,7 +1273,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u00b7 \u0e16\u0e36\u0e07\u0e2b\u0e25\u0e31\u0e07\u0e21\u0e37\u0e14 ~"
+    const-string v2, "K2079_ARRIVES_AFTER_DARK"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " \u00b7 arrives after dark ~"
@@ -1289,7 +1289,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e23\u0e47\u0e27\u0e2a\u0e38\u0e14"
+    const-string v2, "K2080_FASTEST"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Fastest"
@@ -1305,7 +1305,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e2a\u0e31\u0e49\u0e19\u0e2a\u0e38\u0e14"
+    const-string v2, "K2081_SHORTEST"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Shortest"
@@ -1321,7 +1321,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e17\u0e32\u0e07\u0e40\u0e25\u0e37\u0e2d\u0e01"
+    const-string v2, "K2082_ALTERNATIVE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Alternative"
@@ -1337,7 +1337,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u00b7 \u0e42\u0e04\u0e49\u0e07\u0e2b\u0e31\u0e01\u0e28\u0e2d\u0e01 "
+    const-string v2, "K2083_HAIRPIN_BENDS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " \u00b7 hairpin bends "
@@ -1353,7 +1353,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u0e08\u0e38\u0e14"
+    const-string v2, "K2084_STR"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " "
@@ -1369,7 +1369,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07 \u00b7 \u0e44\u0e1b "
+    const-string v2, "K2085_CHOOSE_A_ROUTE_TO"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Choose a route \u00b7 to "
@@ -1385,7 +1385,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e1a\u0e49\u0e32\u0e19"
+    const-string v2, "K2086_HOME"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Home"
@@ -1401,7 +1401,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e17\u0e35\u0e48\u0e1e\u0e31\u0e01"
+    const-string v2, "K2087_STAY"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Stay"
@@ -1417,7 +1417,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e23\u0e49\u0e32\u0e19"
+    const-string v2, "K2088_SHOP"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Shop"
@@ -1433,7 +1433,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e41\u0e01\u0e49\u0e17\u0e35\u0e48\u0e42\u0e1b\u0e23\u0e14"
+    const-string v2, "K2089_EDIT_FAVOURITE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Edit favourite"
@@ -1449,7 +1449,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e40\u0e1b\u0e47\u0e19\u0e17\u0e35\u0e48\u0e42\u0e1b\u0e23\u0e14"
+    const-string v2, "K2090_SAVE_AS_A_FAVOURITE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Save as a favourite"
@@ -1465,7 +1465,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e17\u0e35\u0e48\u0e42\u0e1b\u0e23\u0e14\u0e04\u0e23\u0e1a 12 \u0e17\u0e35\u0e48\u0e41\u0e25\u0e49\u0e27 \u00b7 \u0e25\u0e1a\u0e2d\u0e31\u0e19\u0e40\u0e01\u0e48\u0e32\u0e01\u0e48\u0e2d\u0e19 (\u0e41\u0e15\u0e30\u0e04\u0e49\u0e32\u0e07)"
+    const-string v2, "K2091_12_FAVOURITES_ALREADY_REMOVE_AN_OLD_ONE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "12 favourites already \u00b7 remove an old one first (long tap)"
@@ -1481,7 +1481,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e17\u0e35\u0e48\u0e41\u0e0a\u0e23\u0e4c\u0e21\u0e32\u0e08\u0e32\u0e01 Google Maps \u0e44\u0e21\u0e48\u0e21\u0e35\u0e1e\u0e34\u0e01\u0e31\u0e14 (\u0e25\u0e34\u0e07\u0e01\u0e4c\u0e02\u0e2d\u0e07 Google \u0e40\u0e1b\u0e34\u0e14\u0e19\u0e2d\u0e01\u0e41\u0e2d\u0e1b\u0e40\u0e02\u0e32\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49) \u00b7 \u0e04\u0e49\u0e19\u0e14\u0e49\u0e27\u0e22\u0e0a\u0e37\u0e48\u0e2d\u0e43\u0e2b\u0e49\u0e41\u0e17\u0e19 \u00b7 \u0e44\u0e21\u0e48\u0e21\u0e35\u0e17\u0e35\u0e48\u0e43\u0e0a\u0e48 = \u0e1b\u0e31\u0e01\u0e2b\u0e21\u0e38\u0e14\u0e40\u0e2d\u0e07"
+    const-string v2, "K2092_WHAT_GOOGLE_MAPS_SHARED_HAS_NO_POSITION"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "What Google Maps shared has no position (Google\'s link does not open outside its app) \u00b7 searching the name instead \u00b7 none is right = drop a pin yourself"
@@ -1497,7 +1497,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e41\u0e27\u0e30 "
+    const-string v2, "K2093_STOP"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Stop "
@@ -1513,7 +1513,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " (\u0e2d\u0e35\u0e01 "
+    const-string v2, "K2094_STR"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " ( "
@@ -1529,7 +1529,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u0e08\u0e38\u0e14)"
+    const-string v2, "K2095_MORE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " more)"
@@ -1545,7 +1545,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07"
+    const-string v2, "K2096_ROUTE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Route"
@@ -1561,7 +1561,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e08\u0e38\u0e14\u0e41\u0e27\u0e30 \u0e41\u0e25\u0e30\u0e20\u0e32\u0e1e\u0e23\u0e27\u0e21\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07"
+    const-string v2, "K2097_STOPS_AND_ROUTE_OVERVIEW"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Stops and route overview"
@@ -1577,7 +1577,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "+ \u0e40\u0e1e\u0e34\u0e48\u0e21\u0e08\u0e38\u0e14\u0e41\u0e27\u0e30"
+    const-string v2, "K2098_ADD_A_STOP"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "+ Add a stop"
@@ -1593,7 +1593,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e0a\u0e48\u0e27\u0e22\u0e02\u0e35\u0e48\u0e17\u0e32\u0e07\u0e44\u0e01\u0e25"
+    const-string v2, "K2099_LONG_RIDE_HELPERS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Long-ride helpers"
@@ -1609,7 +1609,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e15\u0e37\u0e2d\u0e19\u0e40\u0e15\u0e34\u0e21\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19"
+    const-string v2, "K2100_FILL_UP_WARNING"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Fill-up warning"
@@ -1625,7 +1625,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e15\u0e37\u0e2d\u0e19\u0e1e\u0e31\u0e01"
+    const-string v2, "K2101_REST_REMINDER"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Rest reminder"
@@ -1641,7 +1641,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e1e\u0e23\u0e30\u0e2d\u0e32\u0e17\u0e34\u0e15\u0e22\u0e4c\u0e15\u0e01"
+    const-string v2, "K2102_SUNSET"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Sunset"
@@ -1657,7 +1657,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e16\u0e36\u0e07\u0e1b\u0e25\u0e32\u0e22\u0e17\u0e32\u0e07\u0e44\u0e21\u0e48\u0e17\u0e31\u0e19\u0e01\u0e48\u0e2d\u0e19\u0e21\u0e37\u0e14 / \u0e01\u0e48\u0e2d\u0e19\u0e21\u0e37\u0e14 30 \u0e19\u0e32\u0e17\u0e35 (\u0e44\u0e21\u0e48\u0e43\u0e0a\u0e49\u0e40\u0e19\u0e47\u0e15)"
+    const-string v2, "K2103_NOT_THERE_BEFORE_DARK_30_MINUTES_BEFORE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Not there before dark / 30 minutes before dark (no internet needed)"
@@ -1673,7 +1673,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e15\u0e37\u0e2d\u0e19\u0e42\u0e04\u0e49\u0e07\u0e2b\u0e31\u0e01\u0e28\u0e2d\u0e01"
+    const-string v2, "K2104_HAIRPIN_BEND_WARNING"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Hairpin bend warning"
@@ -1689,7 +1689,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e09\u0e1e\u0e32\u0e30\u0e15\u0e2d\u0e19\u0e19\u0e33\u0e17\u0e32\u0e07 \u00b7 \u0e40\u0e15\u0e37\u0e2d\u0e19\u0e01\u0e48\u0e2d\u0e19\u0e16\u0e36\u0e07 ~300 \u0e21. \u00b7 \u0e1a\u0e32\u0e07\u0e42\u0e04\u0e49\u0e07\u0e2d\u0e32\u0e08\u0e44\u0e21\u0e48\u0e40\u0e15\u0e37\u0e2d\u0e19"
+    const-string v2, "K2105_WHILE_NAVIGATING_ONLY_ABOUT_300_M_BEFORE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "While navigating only \u00b7 about 300 m before \u00b7 some bends may be missed"
@@ -1705,7 +1705,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e15\u0e37\u0e2d\u0e19\u0e17\u0e32\u0e07\u0e0a\u0e31\u0e19"
+    const-string v2, "K2106_STEEP_ROAD_WARNING"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Steep road warning"
@@ -1721,7 +1721,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e0a\u0e31\u0e19\u0e40\u0e01\u0e34\u0e19 ~8% \u0e22\u0e32\u0e27\u0e40\u0e01\u0e34\u0e19 1 \u0e01\u0e21. \u00b7 \u0e15\u0e49\u0e2d\u0e07\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15\u0e15\u0e2d\u0e19\u0e2b\u0e32\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07"
+    const-string v2, "K2107_STEEPER_THAN_8_FOR_OVER_1_KM_NEEDS_INTER"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Steeper than ~8% for over 1 km \u00b7 needs internet when the route is made"
@@ -1737,7 +1737,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e2d\u0e33\u0e40\u0e20\u0e2d / \u0e08\u0e31\u0e07\u0e2b\u0e27\u0e31\u0e14 + \u0e04\u0e27\u0e32\u0e21\u0e2a\u0e39\u0e07"
+    const-string v2, "K2108_DISTRICT_PROVINCE_HEIGHT"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "District / province + height"
@@ -1753,7 +1753,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e43\u0e15\u0e49\u0e40\u0e02\u0e47\u0e21\u0e17\u0e34\u0e28 \u0e1a\u0e19\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e40\u0e15\u0e47\u0e21\u0e08\u0e2d \u00b7 \u0e0a\u0e37\u0e48\u0e2d\u0e43\u0e0a\u0e49\u0e40\u0e19\u0e47\u0e15 (\u0e2a\u0e48\u0e07\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07\u0e1b\u0e31\u0e14\u0e40\u0e1b\u0e47\u0e19 ~1 \u0e01\u0e21.)"
+    const-string v2, "K2109_UNDER_THE_COMPASS_ON_THE_FULL_SCREEN_MAP"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Under the compass on the full-screen map \u00b7 names need internet (the position is sent rounded to ~1 km)"
@@ -1769,7 +1769,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07\u0e01\u0e48\u0e2d\u0e19\u0e2d\u0e2d\u0e01"
+    const-string v2, "K2110_CHOOSE_THE_ROUTE_BEFORE_LEAVING"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Choose the route before leaving"
@@ -1785,7 +1785,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e43\u0e2b\u0e49\u0e40\u0e25\u0e37\u0e2d\u0e01 2-3 \u0e40\u0e2a\u0e49\u0e19 \u00b7 \u0e1b\u0e34\u0e14 = \u0e43\u0e0a\u0e49\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e35\u0e48\u0e40\u0e23\u0e47\u0e27\u0e2a\u0e38\u0e14\u0e40\u0e25\u0e22\u0e40\u0e2b\u0e21\u0e37\u0e2d\u0e19\u0e40\u0e14\u0e34\u0e21"
+    const-string v2, "K2111_PICK_FROM_2_3_ROUTES_OFF_THE_FASTEST_AT"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Pick from 2-3 routes \u00b7 off = the fastest at once, as before"
@@ -1801,7 +1801,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e25\u0e2d\u0e07\u0e14\u0e39\u0e1b\u0e49\u0e32\u0e22\u0e1a\u0e19\u0e08\u0e2d\u0e23\u0e16"
+    const-string v2, "K2112_TRY_THE_NOTES_ON_THE_BIKE_SCREEN"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Try the notes on the bike screen"
@@ -1817,7 +1817,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e15\u0e49\u0e2d\u0e07\u0e40\u0e1b\u0e34\u0e14\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e02\u0e36\u0e49\u0e19\u0e08\u0e2d\u0e23\u0e16\u0e2d\u0e22\u0e39\u0e48"
+    const-string v2, "K2113_THE_MAP_MUST_BE_ON_THE_BIKE_SCREEN"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "The map must be on the bike screen"
@@ -1833,7 +1833,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e1b\u0e31\u0e4a\u0e21\u0e16\u0e31\u0e14\u0e44\u0e1b\u0e44\u0e01\u0e25\u0e01\u0e27\u0e48\u0e32\u0e17\u0e35\u0e48\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19\u0e27\u0e34\u0e48\u0e07\u0e44\u0e14\u0e49 \u00b7 \u0e40\u0e1c\u0e37\u0e48\u0e2d\u0e44\u0e27\u0e49 "
+    const-string v2, "K2114_THE_NEXT_STATION_IS_FURTHER_THAN_THE_FUE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "The next station is further than the fuel lasts \u00b7 keep "
@@ -1849,7 +1849,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u0e01\u0e21. (\u0e41\u0e15\u0e30\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19)"
+    const-string v2, "K2115_KM_TAP_TO_CHANGE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " km (tap to change)"
@@ -1865,7 +1865,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e1b\u0e34\u0e14\u0e2d\u0e22\u0e39\u0e48 (\u0e41\u0e15\u0e30\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19)"
+    const-string v2, "K2116_OFF_TAP_TO_CHANGE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Off (tap to change)"
@@ -1881,7 +1881,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e02\u0e35\u0e48\u0e15\u0e48\u0e2d\u0e40\u0e19\u0e37\u0e48\u0e2d\u0e07\u0e04\u0e23\u0e1a "
+    const-string v2, "K2117_AFTER_RIDING_WITHOUT_A_BREAK_FOR"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "After riding without a break for "
@@ -1897,7 +1897,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u00b7 \u0e08\u0e2d\u0e14 10 \u0e19\u0e32\u0e17\u0e35 = \u0e19\u0e31\u0e1a\u0e43\u0e2b\u0e21\u0e48"
+    const-string v2, "K2118_A_10_MINUTE_STOP_STARTS_AGAIN"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " \u00b7 a 10-minute stop starts again"
@@ -1913,7 +1913,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e1c\u0e37\u0e48\u0e2d\u0e44\u0e27\u0e49 "
+    const-string v2, "K2119_KEEP"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Keep "
@@ -1929,7 +1929,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e17\u0e38\u0e01 1 \u0e0a\u0e21. 30 \u0e19\u0e32\u0e17\u0e35"
+    const-string v2, "K2120_EVERY_1_H_30_MIN"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Every 1 h 30 min"
@@ -1945,7 +1945,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e17\u0e38\u0e01 2 \u0e0a\u0e21."
+    const-string v2, "K2121_EVERY_2_H"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Every 2 h"
@@ -1961,7 +1961,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e17\u0e38\u0e01 3 \u0e0a\u0e21."
+    const-string v2, "K2122_EVERY_3_H"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Every 3 h"
@@ -1977,7 +1977,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e16\u0e36\u0e07\u0e08\u0e38\u0e14\u0e41\u0e27\u0e30"
+    const-string v2, "K2123_STOP_REACHED"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Stop reached"
@@ -1993,7 +1993,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e42\u0e04\u0e49\u0e07\u0e2b\u0e31\u0e01\u0e28\u0e2d\u0e01"
+    const-string v2, "K2124_HAIRPIN_BEND"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Hairpin bend"
@@ -2009,7 +2009,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e17\u0e32\u0e07\u0e0a\u0e31\u0e19"
+    const-string v2, "K2125_STEEP_ROAD"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Steep road"
@@ -2025,7 +2025,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e1e\u0e31\u0e01"
+    const-string v2, "K2126_REST"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Rest"
@@ -2041,7 +2041,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e25\u0e2d\u0e07\u0e14\u0e39\u0e1b\u0e49\u0e32\u0e22\u0e1a\u0e19\u0e08\u0e2d\u0e23\u0e16 (10 \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35)"
+    const-string v2, "K2127_TRY_A_NOTE_ON_THE_BIKE_SCREEN_10_SECONDS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Try a note on the bike screen (10 seconds)"
@@ -2057,7 +2057,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e1b\u0e49\u0e32\u0e22\u0e08\u0e30\u0e02\u0e36\u0e49\u0e19\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e40\u0e1b\u0e34\u0e14\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e02\u0e36\u0e49\u0e19\u0e08\u0e2d\u0e23\u0e16 \u00b7 \u0e40\u0e1b\u0e34\u0e14\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e41\u0e25\u0e49\u0e27\u0e25\u0e2d\u0e07\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07"
+    const-string v2, "K2128_THE_NOTE_SHOWS_WHILE_THE_MAP_IS_ON_THE_B"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "The note shows while the map is on the bike screen \u00b7 start the map and try again"
@@ -2073,7 +2073,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e1b\u0e25\u0e32\u0e22\u0e17\u0e32\u0e07 "
+    const-string v2, "K2129_DESTINATION"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Destination "
@@ -2089,7 +2089,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u00b7 \u0e40\u0e15\u0e34\u0e21\u0e17\u0e35\u0e48\u0e19\u0e35\u0e48"
+    const-string v2, "K2130_FILL_UP_HERE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " \u00b7 fill up here"
@@ -2105,7 +2105,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e1b\u0e31\u0e01\u0e2b\u0e21\u0e38\u0e14"
+    const-string v2, "K2131_DROP_A_PIN"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Drop a pin"
@@ -2121,7 +2121,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e25\u0e37\u0e48\u0e2d\u0e19\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e43\u0e2b\u0e49\u0e2b\u0e21\u0e38\u0e14\u0e2d\u0e22\u0e39\u0e48\u0e15\u0e23\u0e07\u0e17\u0e35\u0e48\u0e08\u0e30\u0e44\u0e1b \u00b7 \u0e2a\u0e2d\u0e07\u0e19\u0e34\u0e49\u0e27\u0e0b\u0e39\u0e21"
+    const-string v2, "K2132_MOVE_THE_MAP_SO_THE_PIN_IS_ON_THE_PLACE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Move the map so the pin is on the place \u00b7 two fingers to zoom"
@@ -2137,7 +2137,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07\u0e17\u0e35\u0e48\u0e1b\u0e31\u0e01"
+    const-string v2, "K2133_THE_PINNED_PLACE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "The pinned place"
@@ -2153,7 +2153,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e19\u0e33\u0e17\u0e32\u0e07 (\u0e41\u0e17\u0e19\u0e40\u0e14\u0e34\u0e21)"
+    const-string v2, "K2134_GO_REPLACE_ROUTE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Go (replace route)"
@@ -2169,7 +2169,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u00b7 \u0e2b\u0e48\u0e32\u0e07 "
+    const-string v2, "K2135_STR"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " \u00b7 "
@@ -2185,7 +2185,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e43\u0e01\u0e25\u0e49: "
+    const-string v2, "K2136_NEAR"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Near: "
@@ -2201,7 +2201,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e1e\u0e34\u0e48\u0e21\u0e08\u0e38\u0e14\u0e41\u0e27\u0e30"
+    const-string v2, "K2137_ADD_A_STOP"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Add a stop"
@@ -2217,7 +2217,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e44\u0e1b\u0e17\u0e35\u0e48\u0e44\u0e2b\u0e19?"
+    const-string v2, "K2138_WHERE_TO"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Where to?"
@@ -2233,7 +2233,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e41\u0e27\u0e30\u0e01\u0e48\u0e2d\u0e19\u0e16\u0e36\u0e07 "
+    const-string v2, "K2139_A_STOP_BEFORE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "A stop before "
@@ -2249,7 +2249,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e17\u0e35\u0e48\u0e42\u0e1b\u0e23\u0e14"
+    const-string v2, "K2140_FAVOURITES"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Favourites"
@@ -2265,7 +2265,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e1e\u0e34\u0e48\u0e21"
+    const-string v2, "K2141_ADD"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Add"
@@ -2281,7 +2281,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e41\u0e15\u0e30 = \u0e44\u0e1b\u0e17\u0e35\u0e48\u0e19\u0e31\u0e48\u0e19 \u00b7 \u0e41\u0e15\u0e30\u0e04\u0e49\u0e32\u0e07 = \u0e41\u0e01\u0e49\u0e0a\u0e37\u0e48\u0e2d / \u0e25\u0e1a \u00b7 \u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e44\u0e14\u0e49\u0e08\u0e32\u0e01\u0e1c\u0e25\u0e04\u0e49\u0e19\u0e2b\u0e32 \u0e2b\u0e19\u0e49\u0e32\u0e1b\u0e31\u0e01\u0e2b\u0e21\u0e38\u0e14 \u0e41\u0e25\u0e30\u0e15\u0e2d\u0e19\u0e41\u0e0a\u0e23\u0e4c\u0e08\u0e32\u0e01 Google Maps"
+    const-string v2, "K2142_TAP_GO_THERE_LONG_TAP_RENAME_REMOVE_SAVE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Tap = go there \u00b7 long tap = rename / remove \u00b7 save from search results, the pin page or a place shared from Google Maps"
@@ -2297,7 +2297,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e1b\u0e31\u0e4a\u0e21\u0e02\u0e49\u0e32\u0e07\u0e2b\u0e19\u0e49\u0e32 (\u0e15\u0e32\u0e21\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07)"
+    const-string v2, "K2143_STATIONS_AHEAD_ON_THE_ROUTE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Stations ahead (on the route)"
@@ -2313,7 +2313,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e1b\u0e31\u0e4a\u0e21\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19"
+    const-string v2, "K2144_FUEL_STATION"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Fuel station"
@@ -2329,7 +2329,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e2d\u0e22\u0e39\u0e48\u0e1a\u0e19\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07"
+    const-string v2, "K2145_ON_THE_ROUTE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "On the route"
@@ -2345,7 +2345,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e2d\u0e2d\u0e01\u0e08\u0e32\u0e01\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07 ~"
+    const-string v2, "K2146_OFF_THE_ROUTE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Off the route ~"
@@ -2361,7 +2361,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e44\u0e1b\u0e25\u0e48\u0e32\u0e2a\u0e38\u0e14"
+    const-string v2, "K2147_RECENT_PLACES"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Recent places"
@@ -2377,7 +2377,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e1b\u0e31\u0e01\u0e2b\u0e21\u0e38\u0e14\u0e40\u0e2d\u0e07"
+    const-string v2, "K2148_DROP_A_PIN_YOURSELF"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Drop a pin yourself"
@@ -2393,7 +2393,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e25\u0e37\u0e48\u0e2d\u0e19\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e43\u0e2b\u0e49\u0e2b\u0e21\u0e38\u0e14\u0e2d\u0e22\u0e39\u0e48\u0e15\u0e23\u0e07\u0e17\u0e35\u0e48\u0e08\u0e30\u0e44\u0e1b"
+    const-string v2, "K2149_MOVE_THE_MAP_SO_THE_PIN_IS_ON_THE_PLACE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Move the map so the pin is on the place"
@@ -2409,7 +2409,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e41\u0e01\u0e49\u0e0a\u0e37\u0e48\u0e2d / \u0e44\u0e2d\u0e04\u0e2d\u0e19"
+    const-string v2, "K2150_RENAME_ICON"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Rename / icon"
@@ -2425,7 +2425,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e25\u0e1a\u0e17\u0e35\u0e48\u0e42\u0e1b\u0e23\u0e14\u0e19\u0e35\u0e49"
+    const-string v2, "K2151_REMOVE_THIS_FAVOURITE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Remove this favourite"
@@ -2441,7 +2441,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e25\u0e1a \""
+    const-string v2, "K2152_REMOVE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Remove \""
@@ -2457,7 +2457,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\" \u0e2d\u0e2d\u0e01\u0e08\u0e32\u0e01\u0e17\u0e35\u0e48\u0e42\u0e1b\u0e23\u0e14?"
+    const-string v2, "K2153_FROM_THE_FAVOURITES"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "\" from the favourites?"
@@ -2473,7 +2473,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e1e\u0e34\u0e48\u0e21\u0e17\u0e35\u0e48\u0e42\u0e1b\u0e23\u0e14"
+    const-string v2, "K2154_ADD_A_FAVOURITE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Add a favourite"
@@ -2489,7 +2489,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e15\u0e23\u0e07\u0e19\u0e35\u0e49 (\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49)"
+    const-string v2, "K2155_HERE_WHERE_I_AM_NOW"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Here (where I am now)"
@@ -2505,7 +2505,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e04\u0e49\u0e19\u0e2b\u0e32\u0e0a\u0e37\u0e48\u0e2d (\u0e41\u0e25\u0e49\u0e27\u0e40\u0e25\u0e37\u0e2d\u0e01 \u2b50 \u0e08\u0e32\u0e01\u0e1c\u0e25\u0e04\u0e49\u0e19\u0e2b\u0e32)"
+    const-string v2, "K2156_SEARCH_A_NAME_THEN_CHOOSE_ON_A_RESULT"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Search a name (then choose \u2b50 on a result)"
@@ -2521,7 +2521,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e23\u0e39\u0e49\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49 \u00b7 \u0e40\u0e1b\u0e34\u0e14 GPS \u0e41\u0e25\u0e49\u0e27\u0e25\u0e2d\u0e07\u0e43\u0e2b\u0e21\u0e48"
+    const-string v2, "K2157_THE_POSITION_IS_NOT_KNOWN_YET_TURN_GPS_O"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "The position is not known yet \u00b7 turn GPS on and try again"
@@ -2537,7 +2537,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e2d\u0e48\u0e32\u0e19\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07\u0e08\u0e32\u0e01\u0e25\u0e34\u0e07\u0e01\u0e4c..."
+    const-string v2, "K2158_READING_THE_PLACE_FROM_THE_LINK"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Reading the place from the link..."
@@ -2553,7 +2553,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e2d\u0e48\u0e32\u0e19\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07\u0e08\u0e32\u0e01\u0e25\u0e34\u0e07\u0e01\u0e4c\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49 \u00b7 \u0e25\u0e2d\u0e07\u0e1e\u0e34\u0e21\u0e1e\u0e4c\u0e0a\u0e37\u0e48\u0e2d \u0e2b\u0e23\u0e37\u0e2d\u0e1b\u0e31\u0e01\u0e2b\u0e21\u0e38\u0e14\u0e40\u0e2d\u0e07"
+    const-string v2, "K2159_CANNOT_READ_A_PLACE_FROM_THE_LINK_TYPE_T"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Cannot read a place from the link \u00b7 type the name or drop a pin"
@@ -2569,7 +2569,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e04\u0e49\u0e19\u0e2b\u0e32"
+    const-string v2, "K2160_SEARCHING"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Searching"
@@ -2585,7 +2585,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " (\u0e25\u0e2d\u0e07\u0e0a\u0e37\u0e48\u0e2d\u0e41\u0e1a\u0e1a\u0e2a\u0e31\u0e49\u0e19\u0e14\u0e49\u0e27\u0e22: "
+    const-string v2, "K2161_ALSO_TRYING_THE_SHORT_NAME"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " (also trying the short name: "
@@ -2601,7 +2601,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, ") \u00b7 \u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e15\u0e49\u0e2d\u0e07\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15"
+    const-string v2, "K2162_THE_PHONE_NEEDS_INTERNET"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, ") \u00b7 the phone needs internet"
@@ -2617,7 +2617,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\" \u00b7 \u0e25\u0e2d\u0e07\u0e0a\u0e37\u0e48\u0e2d\u0e2a\u0e31\u0e49\u0e19\u0e25\u0e07 \u0e2b\u0e23\u0e37\u0e2d\u0e1b\u0e31\u0e01\u0e2b\u0e21\u0e38\u0e14\u0e40\u0e2d\u0e07"
+    const-string v2, "K2163_TRY_A_SHORTER_NAME_OR_DROP_A_PIN"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "\" \u00b7 try a shorter name or drop a pin"
@@ -2633,7 +2633,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e08\u0e2d "
+    const-string v2, "K2164_FOUND"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Found "
@@ -2649,7 +2649,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u0e17\u0e35\u0e48"
+    const-string v2, "K2165_PLACES"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " places"
@@ -2665,7 +2665,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u00b7 \u0e43\u0e01\u0e25\u0e49\u0e15\u0e31\u0e27\u0e01\u0e48\u0e2d\u0e19"
+    const-string v2, "K2166_NEAREST_FIRST"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " \u00b7 nearest first"
@@ -2681,7 +2681,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u00b7 \u0e41\u0e15\u0e30\u0e2d\u0e31\u0e19\u0e17\u0e35\u0e48\u0e43\u0e0a\u0e48"
+    const-string v2, "K2167_TAP_THE_RIGHT_ONE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " \u00b7 tap the right one"
@@ -2697,7 +2697,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e44\u0e21\u0e48\u0e21\u0e35\u0e17\u0e35\u0e48\u0e43\u0e0a\u0e48 \u2192 \u0e1b\u0e31\u0e01\u0e2b\u0e21\u0e38\u0e14\u0e40\u0e2d\u0e07"
+    const-string v2, "K2168_NONE_IS_RIGHT_DROP_A_PIN"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "None is right \u2192 drop a pin"
@@ -2713,7 +2713,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e23\u0e34\u0e48\u0e21\u0e17\u0e35\u0e48\u0e1c\u0e25\u0e41\u0e23\u0e01 \u0e40\u0e25\u0e37\u0e48\u0e2d\u0e19\u0e43\u0e2b\u0e49\u0e15\u0e23\u0e07\u0e41\u0e25\u0e49\u0e27\u0e01\u0e14\u0e19\u0e33\u0e17\u0e32\u0e07"
+    const-string v2, "K2169_STARTS_AT_THE_FIRST_RESULT_MOVE_IT_TO_TH"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Starts at the first result: move it to the place and tap go"
@@ -2729,7 +2729,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e44\u0e1b\u0e15\u0e48\u0e2d: \u0e41\u0e27\u0e30 "
+    const-string v2, "K2170_NEXT_STOP"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Next: stop "
@@ -2745,7 +2745,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e44\u0e1b\u0e15\u0e48\u0e2d: \u0e1b\u0e25\u0e32\u0e22\u0e17\u0e32\u0e07 \u00b7 "
+    const-string v2, "K2171_NEXT_DESTINATION"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Next: destination \u00b7 "
@@ -2761,7 +2761,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e16\u0e36\u0e07\u0e08\u0e38\u0e14\u0e41\u0e27\u0e30 "
+    const-string v2, "K2172_STOP"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Stop "
@@ -2777,7 +2777,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e0b\u0e49\u0e32\u0e22"
+    const-string v2, "K2173_LEFT"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " left"
@@ -2793,7 +2793,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e02\u0e27\u0e32"
+    const-string v2, "K2174_RIGHT"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " right"
@@ -2809,7 +2809,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u0e42\u0e04\u0e49\u0e07\u0e15\u0e34\u0e14\u0e01\u0e31\u0e19 \u00b7 \u0e25\u0e14\u0e04\u0e27\u0e32\u0e21\u0e40\u0e23\u0e47\u0e27"
+    const-string v2, "K2175_BENDS_IN_A_ROW_SLOW_DOWN"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " bends in a row \u00b7 slow down"
@@ -2825,7 +2825,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e25\u0e14\u0e04\u0e27\u0e32\u0e21\u0e40\u0e23\u0e47\u0e27"
+    const-string v2, "K2176_SLOW_DOWN"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Slow down"
@@ -2841,7 +2841,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e25\u0e07\u0e40\u0e02\u0e32\u0e0a\u0e31\u0e19 "
+    const-string v2, "K2177_STEEP_DOWNHILL"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Steep downhill "
@@ -2857,7 +2857,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e02\u0e36\u0e49\u0e19\u0e40\u0e02\u0e32\u0e0a\u0e31\u0e19 "
+    const-string v2, "K2178_STEEP_UPHILL"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Steep uphill "
@@ -2873,7 +2873,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u0e02\u0e49\u0e32\u0e07\u0e2b\u0e19\u0e49\u0e32"
+    const-string v2, "K2179_AHEAD"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " ahead"
@@ -2889,7 +2889,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e0a\u0e31\u0e19 ~"
+    const-string v2, "K2180_ABOUT"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "About "
@@ -2905,7 +2905,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "% \u0e22\u0e32\u0e27 "
+    const-string v2, "K2181_FOR"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "% for "
@@ -2921,7 +2921,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u00b7 \u0e43\u0e0a\u0e49\u0e40\u0e1a\u0e23\u0e01\u0e40\u0e1b\u0e47\u0e19\u0e08\u0e31\u0e07\u0e2b\u0e27\u0e30"
+    const-string v2, "K2182_BRAKE_IN_STEPS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " \u00b7 brake in steps"
@@ -2937,7 +2937,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e1b\u0e31\u0e4a\u0e21\u0e16\u0e31\u0e14\u0e44\u0e1b\u0e2d\u0e35\u0e01 "
+    const-string v2, "K2183_NEXT_STATION_IN"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Next station in "
@@ -2953,7 +2953,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e44\u0e21\u0e48\u0e21\u0e35\u0e1b\u0e31\u0e4a\u0e21\u0e2d\u0e35\u0e01 "
+    const-string v2, "K2184_NO_STATION_FOR"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "No station for "
@@ -2969,7 +2969,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u0e16\u0e36\u0e07\u0e1b\u0e25\u0e32\u0e22\u0e17\u0e32\u0e07"
+    const-string v2, "K2185_TO_THE_DESTINATION"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " to the destination"
@@ -2985,7 +2985,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e15\u0e34\u0e21\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19\u0e1b\u0e31\u0e4a\u0e21\u0e19\u0e35\u0e49"
+    const-string v2, "K2186_FILL_UP_AT_THIS_STATION"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Fill up at this station"
@@ -3001,7 +3001,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u00b7 \u0e19\u0e49\u0e33\u0e21\u0e31\u0e19\u0e27\u0e34\u0e48\u0e07\u0e44\u0e14\u0e49\u0e2d\u0e35\u0e01 "
+    const-string v2, "K2187_FUEL_FOR"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " \u00b7 fuel for "
@@ -3017,7 +3017,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e1b\u0e31\u0e4a\u0e21\u0e16\u0e31\u0e14\u0e44\u0e1b\u0e2d\u0e35\u0e01 ~"
+    const-string v2, "K2188_NEXT_STATION_IN"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Next station in ~"
@@ -3033,7 +3033,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u0e21\u0e37\u0e14 ("
+    const-string v2, "K2189_TO_DARK"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " to dark ("
@@ -3049,7 +3049,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u00b7 \u0e40\u0e1b\u0e34\u0e14\u0e44\u0e1f\u0e2b\u0e19\u0e49\u0e32"
+    const-string v2, "K2190_HEADLIGHT_ON"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " \u00b7 headlight on"
@@ -3065,7 +3065,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e1b\u0e34\u0e14\u0e44\u0e1f\u0e2b\u0e19\u0e49\u0e32 \u00b7 \u0e02\u0e35\u0e48\u0e23\u0e30\u0e27\u0e31\u0e07"
+    const-string v2, "K2191_HEADLIGHT_ON_RIDE_WITH_CARE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Headlight on \u00b7 ride with care"
@@ -3081,7 +3081,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e02\u0e35\u0e48\u0e21\u0e32 "
+    const-string v2, "K2192_RIDDEN"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Ridden "
@@ -3097,7 +3097,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u0e41\u0e25\u0e49\u0e27 \u0e1e\u0e31\u0e01\u0e2b\u0e19\u0e48\u0e2d\u0e22"
+    const-string v2, "K2193_TIME_FOR_A_REST"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " \u00b7 time for a rest"
@@ -3113,7 +3113,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e08\u0e2d\u0e14\u0e1e\u0e31\u0e01\u0e43\u0e19\u0e17\u0e35\u0e48\u0e1b\u0e25\u0e2d\u0e14\u0e20\u0e31\u0e22"
+    const-string v2, "K2194_STOP_IN_A_SAFE_PLACE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Stop in a safe place"
@@ -3129,7 +3129,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e16\u0e36\u0e07\u0e08\u0e38\u0e14\u0e41\u0e27\u0e30 1 \u0e41\u0e25\u0e49\u0e27"
+    const-string v2, "K2195_STOP_1_REACHED"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Stop 1 reached"
@@ -3145,7 +3145,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e44\u0e1b\u0e15\u0e48\u0e2d: \u0e1b\u0e25\u0e32\u0e22\u0e17\u0e32\u0e07"
+    const-string v2, "K2196_NEXT_DESTINATION"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Next: destination"
@@ -3161,7 +3161,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e42\u0e04\u0e49\u0e07\u0e2b\u0e31\u0e01\u0e28\u0e2d\u0e01\u0e0b\u0e49\u0e32\u0e22 300 \u0e21."
+    const-string v2, "K2197_HAIRPIN_BEND_LEFT_300_M"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Hairpin bend left 300 m"
@@ -3177,7 +3177,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "3 \u0e42\u0e04\u0e49\u0e07\u0e15\u0e34\u0e14\u0e01\u0e31\u0e19 \u00b7 \u0e25\u0e14\u0e04\u0e27\u0e32\u0e21\u0e40\u0e23\u0e47\u0e27"
+    const-string v2, "K2198_3_BENDS_IN_A_ROW_SLOW_DOWN"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "3 bends in a row \u00b7 slow down"
@@ -3193,7 +3193,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e25\u0e07\u0e40\u0e02\u0e32\u0e0a\u0e31\u0e19 500 \u0e21. \u0e02\u0e49\u0e32\u0e07\u0e2b\u0e19\u0e49\u0e32"
+    const-string v2, "K2199_STEEP_DOWNHILL_500_M_AHEAD"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Steep downhill 500 m ahead"
@@ -3209,7 +3209,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e0a\u0e31\u0e19 ~9% \u0e22\u0e32\u0e27 2.4 \u0e01\u0e21. \u00b7 \u0e43\u0e0a\u0e49\u0e40\u0e1a\u0e23\u0e01\u0e40\u0e1b\u0e47\u0e19\u0e08\u0e31\u0e07\u0e2b\u0e27\u0e30"
+    const-string v2, "K2200_ABOUT_9_FOR_2_4_KM_BRAKE_IN_STEPS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "About 9% for 2.4 km \u00b7 brake in steps"
@@ -3225,7 +3225,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e1b\u0e31\u0e4a\u0e21\u0e16\u0e31\u0e14\u0e44\u0e1b\u0e2d\u0e35\u0e01 72 \u0e01\u0e21. \u00b7 \u0e19\u0e49\u0e33\u0e21\u0e31\u0e19\u0e27\u0e34\u0e48\u0e07\u0e44\u0e14\u0e49\u0e2d\u0e35\u0e01 58 \u0e01\u0e21."
+    const-string v2, "K2201_NEXT_STATION_IN_72_KM_FUEL_FOR_58_KM"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Next station in 72 km \u00b7 fuel for 58 km"
@@ -3241,7 +3241,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e2d\u0e35\u0e01 45 \u0e19\u0e32\u0e17\u0e35 \u0e21\u0e37\u0e14 (17:52)"
+    const-string v2, "K2202_45_MINUTES_TO_DARK_17_52"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "45 minutes to dark (17:52)"
@@ -3257,7 +3257,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e02\u0e35\u0e48\u0e21\u0e32 2 \u0e0a\u0e21. 0 \u0e19\u0e32\u0e17\u0e35 \u0e41\u0e25\u0e49\u0e27 \u0e1e\u0e31\u0e01\u0e2b\u0e19\u0e48\u0e2d\u0e22"
+    const-string v2, "K2203_RIDDEN_2_H_0_MIN_TIME_FOR_A_REST"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Ridden 2 h 0 min \u00b7 time for a rest"
@@ -3273,7 +3273,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e08\u0e32\u0e01\u0e23\u0e32\u0e22\u0e01\u0e32\u0e23\u0e1b\u0e31\u0e4a\u0e21\u0e43\u0e19\u0e41\u0e2d\u0e1b"
+    const-string v2, "K2204_FROM_THE_APP_S_LIST_OF_STATIONS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "From the app\'s list of stations"
@@ -3289,7 +3289,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e04\u0e27\u0e32\u0e21\u0e2a\u0e39\u0e07 (\u0e15\u0e49\u0e2d\u0e07\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15\u0e15\u0e2d\u0e19\u0e2b\u0e32\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07)"
+    const-string v2, "K2205_NO_HEIGHT_DATA_YET_NEEDS_INTERNET_WHEN_T"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "No height data yet (needs internet when the route is made)"
@@ -3305,7 +3305,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e23\u0e32\u0e22\u0e01\u0e32\u0e23\u0e1b\u0e31\u0e4a\u0e21\u0e15\u0e32\u0e21\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07 ("
+    const-string v2, "K2206_NO_STATIONS_ALONG_THE_ROUTE_YET"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "No stations along the route yet ("
@@ -3321,7 +3321,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e15\u0e31\u0e49\u0e07\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07 \u00b7 \u0e01\u0e14 \"\u0e44\u0e1b\u0e17\u0e35\u0e48...\" \u0e43\u0e19\u0e2b\u0e19\u0e49\u0e32\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48"
+    const-string v2, "K2207_NO_ROUTE_YET_TAP_GO_TO_ON_THE_MAP_PAGE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "No route yet \u00b7 tap \"Go to...\" on the map page"
@@ -3337,7 +3337,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e08\u0e38\u0e14\u0e41\u0e27\u0e30"
+    const-string v2, "K2208_STOPS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Stops"
@@ -3353,7 +3353,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e15\u0e23\u0e07\u0e19\u0e35\u0e49"
+    const-string v2, "K2209_HERE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Here"
@@ -3369,7 +3369,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e1c\u0e48\u0e32\u0e19\u0e41\u0e25\u0e49\u0e27"
+    const-string v2, "K2210_PASSED"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Passed"
@@ -3385,7 +3385,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e25\u0e1a\u0e08\u0e38\u0e14\u0e41\u0e27\u0e30 "
+    const-string v2, "K2211_REMOVE_STOP"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Remove stop "
@@ -3401,7 +3401,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e02\u0e49\u0e32\u0e21\u0e08\u0e38\u0e14\u0e16\u0e31\u0e14\u0e44\u0e1b"
+    const-string v2, "K2212_SKIP_THE_NEXT_STOP"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Skip the next stop"
@@ -3417,7 +3417,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u25b2 \u25bc = \u0e2a\u0e25\u0e31\u0e1a\u0e25\u0e33\u0e14\u0e31\u0e1a \u00b7 \u00d7 = \u0e25\u0e1a \u00b7 \u0e16\u0e36\u0e07\u0e08\u0e38\u0e14\u0e41\u0e27\u0e30 (\u0e43\u0e01\u0e25\u0e49\u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19 60 \u0e21.) \u0e41\u0e2d\u0e1b\u0e15\u0e34\u0e4a\u0e01\u0e43\u0e2b\u0e49\u0e40\u0e2d\u0e07 \u00b7 \u0e2a\u0e39\u0e07\u0e2a\u0e38\u0e14 5 \u0e08\u0e38\u0e14"
+    const-string v2, "K2213_CHANGE_THE_ORDER_REMOVE_A_STOP_REACHED"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "\u25b2 \u25bc = change the order \u00b7 \u00d7 = remove \u00b7 a stop reached (within 60 m) is ticked by the app \u00b7 5 stops at most"
@@ -3433,7 +3433,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e20\u0e32\u0e1e\u0e23\u0e27\u0e21\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07"
+    const-string v2, "K2214_ROUTE_OVERVIEW"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Route overview"
@@ -3449,7 +3449,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e16\u0e36\u0e07 ~"
+    const-string v2, "K2215_ARRIVE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Arrive ~"
@@ -3465,7 +3465,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e2a\u0e39\u0e07\u0e2a\u0e38\u0e14 "
+    const-string v2, "K2216_HIGHEST"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Highest "
@@ -3481,7 +3481,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u0e21. (\u0e01\u0e21. "
+    const-string v2, "K2217_M_KM"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " m (km "
@@ -3497,7 +3497,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, ") \u00b7 \u0e15\u0e48\u0e33\u0e2a\u0e38\u0e14 "
+    const-string v2, "K2218_LOWEST"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, ") \u00b7 lowest "
@@ -3513,7 +3513,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u0e21. \u00b7 \u0e2a\u0e35\u0e2a\u0e49\u0e21 = \u0e0a\u0e48\u0e27\u0e07\u0e0a\u0e31\u0e19"
+    const-string v2, "K2219_M_ORANGE_STEEP"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " m \u00b7 orange = steep"
@@ -3529,7 +3529,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e42\u0e2b\u0e25\u0e14\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e04\u0e27\u0e32\u0e21\u0e2a\u0e39\u0e07..."
+    const-string v2, "K2220_LOADING_THE_HEIGHT_DATA"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Loading the height data..."
@@ -3545,7 +3545,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e42\u0e2b\u0e25\u0e14\u0e23\u0e32\u0e22\u0e01\u0e32\u0e23\u0e1b\u0e31\u0e4a\u0e21\u0e15\u0e32\u0e21\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07..."
+    const-string v2, "K2221_LOADING_THE_STATIONS_ALONG_THE_ROUTE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Loading the stations along the route..."
@@ -3561,7 +3561,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e1b\u0e31\u0e4a\u0e21: OpenStreetMap (Overpass)"
+    const-string v2, "K2222_STATIONS_OPENSTREETMAP_OVERPASS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Stations: OpenStreetMap (Overpass)"
@@ -3577,7 +3577,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e17\u0e31\u0e49\u0e07\u0e2b\u0e21\u0e14\u0e40\u0e1b\u0e47\u0e19\u0e04\u0e48\u0e32\u0e1b\u0e23\u0e30\u0e21\u0e32\u0e13 (\u0e1b\u0e31\u0e4a\u0e21\u0e1a\u0e32\u0e07\u0e41\u0e2b\u0e48\u0e07\u0e2d\u0e32\u0e08\u0e44\u0e21\u0e48\u0e21\u0e35\u0e43\u0e19\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48 \u00b7 \u0e42\u0e04\u0e49\u0e07\u0e1a\u0e32\u0e07\u0e42\u0e04\u0e49\u0e07\u0e2d\u0e32\u0e08\u0e44\u0e21\u0e48\u0e40\u0e15\u0e37\u0e2d\u0e19) \u0e2b\u0e49\u0e32\u0e21\u0e1e\u0e36\u0e48\u0e07\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e40\u0e14\u0e35\u0e22\u0e27"
+    const-string v2, "K2223_ALL_OF_THIS_IS_APPROXIMATE_SOME_STATIONS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "All of this is approximate (some stations may be missing from the map \u00b7 some bends may not be warned): never rely on it alone"
@@ -3593,7 +3593,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19\u0e27\u0e34\u0e48\u0e07\u0e44\u0e14\u0e49\u0e2d\u0e35\u0e01 "
+    const-string v2, "K2224_FUEL_FOR"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Fuel for "
@@ -3609,7 +3609,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e01\u0e48\u0e2d\u0e19\u0e0a\u0e48\u0e27\u0e07\u0e44\u0e21\u0e48\u0e21\u0e35\u0e1b\u0e31\u0e4a\u0e21"
+    const-string v2, "K2225_BEFORE_A_STRETCH_WITHOUT_STATIONS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Before a stretch without stations"
@@ -3625,7 +3625,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u26a0 \u0e0a\u0e48\u0e27\u0e07\u0e44\u0e21\u0e48\u0e21\u0e35\u0e1b\u0e31\u0e4a\u0e21 "
+    const-string v2, "K2226_NO_STATION_FOR"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "\u26a0 No station for "
@@ -3641,7 +3641,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " (\u0e01\u0e21. "
+    const-string v2, "K2227_KM"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " (km "
@@ -3657,7 +3657,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, ") \u00b7 \u0e04\u0e27\u0e23\u0e40\u0e15\u0e34\u0e21\u0e17\u0e35\u0e48 \u0e01\u0e21. "
+    const-string v2, "K2228_FILL_UP_AT_KM"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, ") \u00b7 fill up at km "
@@ -3673,7 +3673,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e42\u0e04\u0e49\u0e07\u0e2b\u0e31\u0e01\u0e28\u0e2d\u0e01 "
+    const-string v2, "K2229_HAIRPIN_BENDS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Hairpin bends: "
@@ -3689,7 +3689,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e0a\u0e48\u0e27\u0e07 \u0e01\u0e21. "
+    const-string v2, "K2230_KM"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "km "
@@ -3705,7 +3705,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e25\u0e07\u0e40\u0e02\u0e32\u0e0a\u0e31\u0e19 ~"
+    const-string v2, "K2231_STEEP_DOWNHILL"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Steep downhill ~"
@@ -3721,7 +3721,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e02\u0e36\u0e49\u0e19\u0e40\u0e02\u0e32\u0e0a\u0e31\u0e19 ~"
+    const-string v2, "K2232_STEEP_UPHILL"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Steep uphill ~"
@@ -3737,7 +3737,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e04\u0e23\u0e1a "
+    const-string v2, "K2233_STR"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " "
@@ -3753,7 +3753,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u0e1b\u0e23\u0e30\u0e21\u0e32\u0e13\u0e17\u0e35\u0e48\u0e19\u0e35\u0e48"
+    const-string v2, "K2234_OF_RIDING_ABOUT_HERE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " of riding about here"
@@ -3769,7 +3769,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e1e\u0e31\u0e01\u0e17\u0e35\u0e48\u0e1b\u0e31\u0e4a\u0e21 / \u0e23\u0e49\u0e32\u0e19\u0e01\u0e32\u0e41\u0e1f\u0e43\u0e01\u0e25\u0e49 \u0e46"
+    const-string v2, "K2235_REST_AT_A_STATION_CAF_NEARBY"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Rest at a station / caf\u00e9 nearby"
@@ -3785,7 +3785,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u00b7 \u0e1e\u0e23\u0e30\u0e2d\u0e32\u0e17\u0e34\u0e15\u0e22\u0e4c\u0e15\u0e01 "
+    const-string v2, "K2236_SUNSET"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " \u00b7 sunset "
@@ -3801,7 +3801,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u00b7 \u0e2b\u0e25\u0e31\u0e07\u0e1e\u0e23\u0e30\u0e2d\u0e32\u0e17\u0e34\u0e15\u0e22\u0e4c\u0e15\u0e01 ("
+    const-string v2, "K2237_AFTER_SUNSET"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " \u00b7 after sunset ("
@@ -3817,7 +3817,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e01\u0e21. "
+    const-string v2, "K2238_KM"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "km "
@@ -3833,7 +3833,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e04\u0e27\u0e32\u0e21\u0e2a\u0e39\u0e07: Terrain Tiles (Mapzen / AWS Open Data \u00b7 SRTM \u0e41\u0e25\u0e30\u0e2d\u0e37\u0e48\u0e19 \u0e46)"
+    const-string v2, "K2239_HEIGHT_TERRAIN_TILES_MAPZEN_AWS_OPEN_DAT"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Height: Terrain Tiles (Mapzen / AWS Open Data \u00b7 SRTM and others)"
@@ -3849,7 +3849,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e41\u0e15\u0e30 = \u0e40\u0e25\u0e37\u0e2d\u0e01 \u00b7 \u0e41\u0e15\u0e30\u0e04\u0e49\u0e32\u0e07 = \u0e41\u0e0a\u0e23\u0e4c / \u0e41\u0e22\u0e01 / \u0e25\u0e1a"
+    const-string v2, "K2240_TAP_PICK_HOLD_SHARE_SPLIT_DELETE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Tap = pick \u00b7 hold = share / split / delete"
@@ -3865,7 +3865,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e21\u0e35\u0e17\u0e23\u0e34\u0e1b\n\u0e01\u0e14 \"\u0e40\u0e23\u0e34\u0e48\u0e21\u0e08\u0e14\" \u0e2b\u0e23\u0e37\u0e2d\u0e40\u0e1b\u0e34\u0e14\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e44\u0e27\u0e49\u0e15\u0e2d\u0e19\u0e02\u0e35\u0e48 \u0e41\u0e25\u0e49\u0e27\u0e41\u0e0a\u0e23\u0e4c\u0e40\u0e1b\u0e47\u0e19\u0e20\u0e32\u0e1e\u0e44\u0e14\u0e49"
+    const-string v2, "K2241_NO_TRIPS_YET_TAP_START_RECORDING_OR_KEEP"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "No trips yet\nTap \"Start recording\" or keep the map open while riding, then share it as a picture"
@@ -3881,7 +3881,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e17\u0e23\u0e34\u0e1b\u0e2b\u0e25\u0e32\u0e22\u0e27\u0e31\u0e19\u0e17\u0e35\u0e48\u0e40\u0e1b\u0e34\u0e14\u0e2d\u0e22\u0e39\u0e48"
+    const-string v2, "K2242_MULTI_DAY_TRIP_IN_PROGRESS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Multi-day trip in progress"
@@ -3897,7 +3897,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e02\u0e35\u0e48 %d \u0e0a\u0e48\u0e27\u0e07"
+    const-string v2, "K2243_D_RIDES"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "%d rides"
@@ -3913,7 +3913,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u25cf \u0e01\u0e33\u0e25\u0e31\u0e07\u0e08\u0e14"
+    const-string v2, "K2244_RECORDING"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "\u25cf recording"
@@ -3929,7 +3929,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e41\u0e15\u0e30\u0e17\u0e23\u0e34\u0e1b\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e25\u0e37\u0e2d\u0e01"
+    const-string v2, "K2245_TAP_TRIPS_TO_PICK_THEM"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Tap trips to pick them"
@@ -3945,7 +3945,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e19\u0e49\u0e2d\u0e22 2 \u0e17\u0e23\u0e34\u0e1b \u0e41\u0e25\u0e49\u0e27\u0e01\u0e14 \"\u0e23\u0e27\u0e21\u0e17\u0e23\u0e34\u0e1b\"\n\u0e40\u0e0a\u0e48\u0e19 \u0e27\u0e31\u0e19\u0e19\u0e35\u0e49\u0e01\u0e31\u0e1a\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e27\u0e32\u0e19"
+    const-string v2, "K2246_PICK_AT_LEAST_2_TRIPS_THEN_TAP_JOIN_TRIP"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Pick at least 2 trips, then tap \"Join trips\"\ne.g. today and yesterday"
@@ -3961,7 +3961,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e17\u0e23\u0e34\u0e1b\u0e17\u0e35\u0e48\u0e08\u0e30\u0e41\u0e0a\u0e23\u0e4c\u0e01\u0e48\u0e2d\u0e19 (\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e2b\u0e25\u0e32\u0e22\u0e17\u0e23\u0e34\u0e1b = \u0e20\u0e32\u0e1e\u0e40\u0e14\u0e35\u0e22\u0e27\u0e23\u0e27\u0e21\u0e01\u0e31\u0e19)"
+    const-string v2, "K2247_PICK_THE_TRIPS_TO_SHARE_FIRST_SEVERAL_TR"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Pick the trips to share first (several trips = one picture)"
@@ -3977,7 +3977,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e01\u0e32\u0e23\u0e02\u0e35\u0e48\u0e17\u0e35\u0e48\u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e44\u0e27\u0e49"
+    const-string v2, "K2248_LOGGED_RIDES"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Logged rides"
@@ -3993,7 +3993,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e01\u0e32\u0e23\u0e02\u0e35\u0e48"
+    const-string v2, "K2249_RIDES"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "rides"
@@ -4009,7 +4009,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e23\u0e49\u0e2d\u0e19\u0e2a\u0e38\u0e14"
+    const-string v2, "K2250_HOTTEST"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "hottest"
@@ -4025,7 +4025,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e1b\u0e01\u0e15\u0e34\u0e02\u0e2d\u0e07\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e19\u0e35\u0e49"
+    const-string v2, "K2251_USUAL_FOR_THIS_PHONE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "usual for this phone"
@@ -4041,7 +4041,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e02\u0e35\u0e22\u0e27 \u0e1b\u0e01\u0e15\u0e34 \u00b7 \u0e2d\u0e33\u0e1e\u0e31\u0e19 \u0e2d\u0e38\u0e48\u0e19 (%.0f\u00b0+) \u00b7 \u0e41\u0e14\u0e07 \u0e23\u0e49\u0e2d\u0e19 (%.0f\u00b0+)"
+    const-string v2, "K2252_GREEN_NORMAL_AMBER_WARM_0F_RED_HOT_0F"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Green normal \u00b7 amber warm (%.0f\u00b0+) \u00b7 red hot (%.0f\u00b0+)"
@@ -4057,7 +4057,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e3f/\u0e25\u0e34\u0e15\u0e23"
+    const-string v2, "K2253_LITRE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "\u0e3f/litre"
@@ -4073,7 +4073,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e01\u0e21. \u0e08\u0e32\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07\u0e01\u0e48\u0e2d\u0e19"
+    const-string v2, "K2254_KM_SINCE_LAST_FILL"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "km since last fill"
@@ -4089,7 +4089,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e15\u0e48\u0e33\u0e01\u0e27\u0e48\u0e32\u0e04\u0e48\u0e32\u0e40\u0e09\u0e25\u0e35\u0e48\u0e22"
+    const-string v2, "K2255_BELOW_YOUR_AVERAGE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "below your average"
@@ -4105,7 +4105,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e09\u0e25\u0e35\u0e48\u0e22\u0e02\u0e2d\u0e07\u0e04\u0e38\u0e13 "
+    const-string v2, "K2256_YOUR_AVERAGE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Your average "
@@ -4121,7 +4121,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e44\u0e21\u0e48\u0e40\u0e15\u0e47\u0e21\u0e16\u0e31\u0e07: \u0e01\u0e21./\u0e25\u0e34\u0e15\u0e23 \u0e04\u0e34\u0e14\u0e23\u0e27\u0e21\u0e01\u0e31\u0e1a\u0e04\u0e23\u0e31\u0e49\u0e07\u0e16\u0e31\u0e14\u0e44\u0e1b\u0e17\u0e35\u0e48\u0e40\u0e15\u0e34\u0e21\u0e40\u0e15\u0e47\u0e21\u0e16\u0e31\u0e07"
+    const-string v2, "K2257_NOT_A_FULL_TANK_KM_L_IS_WORKED_OUT_WITH"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Not a full tank: km/L is worked out with the next full fill"
@@ -4137,7 +4137,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e25\u0e02\u0e44\u0e21\u0e25\u0e4c "
+    const-string v2, "K2258_ODOMETER"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Odometer "
@@ -4153,7 +4153,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e25\u0e1a\u0e23\u0e32\u0e22\u0e01\u0e32\u0e23\u0e19\u0e35\u0e49"
+    const-string v2, "K2259_DELETE_THIS_ENTRY"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Delete this entry"
@@ -4169,7 +4169,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e25\u0e1a\u0e41\u0e25\u0e49\u0e27\u0e40\u0e2d\u0e32\u0e04\u0e37\u0e19\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49"
+    const-string v2, "K2260_THIS_CAN_T_BE_UNDONE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "This can\'t be undone"
@@ -4185,7 +4185,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e17\u0e31\u0e48\u0e27\u0e44\u0e1b"
+    const-string v2, "K2261_GENERAL"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "General"
@@ -4201,7 +4201,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e23\u0e16\u0e41\u0e25\u0e30\u0e01\u0e32\u0e23\u0e40\u0e0a\u0e37\u0e48\u0e2d\u0e21\u0e15\u0e48\u0e2d"
+    const-string v2, "K2262_BIKE_CONNECTION"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Bike & connection"
@@ -4217,7 +4217,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e41\u0e25\u0e30\u0e2a\u0e33\u0e23\u0e2d\u0e07"
+    const-string v2, "K2263_DATA_BACKUP"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Data & backup"
@@ -4233,7 +4233,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e08\u0e49\u0e32\u0e02\u0e2d\u0e07"
+    const-string v2, "K2264_OWNER"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Owner"
@@ -4249,7 +4249,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e02\u0e31\u0e49\u0e19\u0e2a\u0e39\u0e07"
+    const-string v2, "K2265_ADVANCED"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Advanced"
@@ -4265,7 +4265,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e20\u0e32\u0e1e\u0e17\u0e35\u0e48\u0e2a\u0e48\u0e07\u0e40\u0e02\u0e49\u0e32\u0e23\u0e16"
+    const-string v2, "K2266_PICTURES_SENT_TO_THE_BIKE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Pictures sent to the bike"
@@ -4281,7 +4281,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e15\u0e23\u0e27\u0e08\u0e14\u0e39"
+    const-string v2, "K2267_CHECK"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Check"
@@ -4297,7 +4297,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e25\u0e37\u0e48\u0e19"
+    const-string v2, "K2268_SMOOTH_MAP"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Smooth map"
@@ -4313,7 +4313,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e15\u0e32"
+    const-string v2, "K2269_EYES"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Eyes"
@@ -4329,7 +4329,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e23\u0e16\u0e02\u0e2d\u0e07\u0e09\u0e31\u0e19 \u00b7 \u0e40\u0e0a\u0e37\u0e48\u0e2d\u0e21\u0e41\u0e25\u0e49\u0e27"
+    const-string v2, "K2270_MY_BIKE_CONNECTED"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "My bike \u00b7 connected"
@@ -4345,7 +4345,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e23\u0e16\u0e02\u0e2d\u0e07\u0e09\u0e31\u0e19 \u00b7 \u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e40\u0e0a\u0e37\u0e48\u0e2d\u0e21"
+    const-string v2, "K2271_MY_BIKE_NOT_CONNECTED"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "My bike \u00b7 not connected"
@@ -4361,7 +4361,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e23\u0e16 "
+    const-string v2, "K2272_BIKE_SCREEN"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Bike screen "
@@ -4377,7 +4377,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e41\u0e2d\u0e1b "
+    const-string v2, "K2273_APP"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "App "
@@ -4393,7 +4393,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e15\u0e48\u0e2d\u0e40\u0e2d\u0e07\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08: "
+    const-string v2, "K2274_AUTO_CONNECT_ON_KEY_ON"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Auto-connect on key-on: "
@@ -4409,7 +4409,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e25\u0e37\u0e48\u0e19: "
+    const-string v2, "K2275_SMOOTH"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Smooth: "
@@ -4425,7 +4425,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "256 \u0e2a\u0e35: "
+    const-string v2, "K2276_256_COLOURS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "256 colours: "
@@ -4441,7 +4441,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e15\u0e32\u0e21 Google: "
+    const-string v2, "K2277_FOLLOW_GOOGLE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Follow Google: "
@@ -4457,7 +4457,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u00b7 \u0e25\u0e48\u0e32\u0e2a\u0e38\u0e14"
+    const-string v2, "K2278_UP_TO_DATE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " \u00b7 up to date"
@@ -4473,7 +4473,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e43\u0e2b\u0e21\u0e48"
+    const-string v2, "K2279_NEW"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "New"
@@ -4489,7 +4489,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e2a\u0e33\u0e23\u0e2d\u0e07\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25 \u00b7 \u0e01\u0e39\u0e49\u0e04\u0e37\u0e19\u0e08\u0e32\u0e01\u0e44\u0e1f\u0e25\u0e4c"
+    const-string v2, "K2280_BACK_UP_RESTORE_FROM_A_FILE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Back up \u00b7 restore from a file"
@@ -4505,7 +4505,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e15\u0e34\u0e14\u0e15\u0e48\u0e2d\u0e1c\u0e39\u0e49\u0e1e\u0e31\u0e12\u0e19\u0e32 \u00b7 \u0e40\u0e01\u0e35\u0e48\u0e22\u0e27\u0e01\u0e31\u0e1a\u0e41\u0e2d\u0e1b "
+    const-string v2, "K2281_CONTACT_THE_DEVELOPER_ABOUT_THE_APP"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Contact the developer \u00b7 about the app "
@@ -4521,7 +4521,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e15\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07\u0e23\u0e16\u0e04\u0e31\u0e19\u0e43\u0e2b\u0e21\u0e48 \u00b7 \u0e23\u0e16\u0e17\u0e35\u0e48\u0e25\u0e07\u0e17\u0e30\u0e40\u0e1a\u0e35\u0e22\u0e19"
+    const-string v2, "K2282_INSTALL_A_NEW_BIKE_REGISTERED_BIKES"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Install a new bike \u00b7 registered bikes"
@@ -4537,7 +4537,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u00b7 \u0e04\u0e33\u0e02\u0e2d "
+    const-string v2, "K2283_REQUESTS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " \u00b7 requests "
@@ -4553,7 +4553,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u00b7 \u0e23\u0e16\u0e23\u0e2d "
+    const-string v2, "K2284_BIKES_WAITING"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " \u00b7 bikes waiting "
@@ -4569,7 +4569,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e1b\u0e34\u0e14 "
+    const-string v2, "K2285_ON"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "On: "
@@ -4585,7 +4585,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u00b7 \u0e19\u0e49\u0e33\u0e21\u0e31\u0e19\u0e40\u0e1c\u0e37\u0e48\u0e2d "
+    const-string v2, "K2286_FUEL_MARGIN"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " \u00b7 fuel margin "
@@ -4601,7 +4601,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u00b7 \u0e1e\u0e31\u0e01\u0e17\u0e38\u0e01 "
+    const-string v2, "K2287_BREAK_EVERY"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " \u00b7 break every "
@@ -4617,7 +4617,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e1b\u0e49\u0e32\u0e22\u0e40\u0e15\u0e37\u0e2d\u0e19\u0e1a\u0e19\u0e08\u0e2d\u0e23\u0e16"
+    const-string v2, "K2288_NOTES_ON_THE_BIKE_SCREEN"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Notes on the bike screen"
@@ -4633,7 +4633,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e02\u0e36\u0e49\u0e19\u0e17\u0e35\u0e25\u0e30\u0e1b\u0e49\u0e32\u0e22 \u0e1b\u0e49\u0e32\u0e22\u0e25\u0e30 10 \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35 \u00b7 \u0e0a\u0e48\u0e2d\u0e07\u0e02\u0e27\u0e32\u0e43\u0e15\u0e49\u0e1b\u0e49\u0e32\u0e22\u0e1b\u0e31\u0e4a\u0e21 \u00b7 \u0e15\u0e2d\u0e19\u0e40\u0e1b\u0e34\u0e14\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e02\u0e36\u0e49\u0e19\u0e08\u0e2d\u0e23\u0e16"
+    const-string v2, "K2289_ONE_NOTE_AT_A_TIME_10_SECONDS_EACH_RIGHT"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "One note at a time, 10 seconds each \u00b7 right side under the fuel station label \u00b7 while the map is on the bike screen"
@@ -4649,7 +4649,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e1c\u0e37\u0e48\u0e2d\u0e44\u0e27\u0e49 (\u0e01\u0e21.)"
+    const-string v2, "K2290_MARGIN_KM"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "margin (km)"
@@ -4665,7 +4665,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e1b\u0e31\u0e4a\u0e21\u0e16\u0e31\u0e14\u0e44\u0e1b\u0e44\u0e01\u0e25\u0e01\u0e27\u0e48\u0e32\u0e17\u0e35\u0e48\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19\u0e27\u0e34\u0e48\u0e07\u0e44\u0e14\u0e49 (\u0e25\u0e1a\u0e17\u0e35\u0e48\u0e40\u0e1c\u0e37\u0e48\u0e2d\u0e44\u0e27\u0e49)"
+    const-string v2, "K2291_THE_NEXT_STATION_IS_FURTHER_THAN_THE_FUE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "The next station is further than the fuel can go (minus the margin)"
@@ -4681,7 +4681,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e02\u0e35\u0e48\u0e15\u0e48\u0e2d\u0e40\u0e19\u0e37\u0e48\u0e2d\u0e07\u0e04\u0e23\u0e1a"
+    const-string v2, "K2292_AFTER_RIDING_FOR"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "after riding for"
@@ -4697,7 +4697,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "1.5 \u0e0a\u0e21."
+    const-string v2, "K2293_1_5_H"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "1.5 h"
@@ -4713,7 +4713,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "2 \u0e0a\u0e21."
+    const-string v2, "K2294_2_H"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "2 h"
@@ -4729,7 +4729,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "3 \u0e0a\u0e21."
+    const-string v2, "K2295_3_H"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "3 h"
@@ -4745,7 +4745,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e08\u0e2d\u0e14\u0e1e\u0e31\u0e01 10 \u0e19\u0e32\u0e17\u0e35 = \u0e40\u0e23\u0e34\u0e48\u0e21\u0e19\u0e31\u0e1a\u0e43\u0e2b\u0e21\u0e48"
+    const-string v2, "K2296_A_10_MINUTE_STOP_STARTS_THE_COUNT_AGAIN"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "A 10-minute stop starts the count again"
@@ -4761,7 +4761,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e43\u0e01\u0e25\u0e49\u0e21\u0e37\u0e14"
+    const-string v2, "K2297_BEFORE_DARK"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Before dark"
@@ -4777,7 +4777,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e1a\u0e19\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e40\u0e15\u0e47\u0e21\u0e08\u0e2d (\u0e43\u0e15\u0e49\u0e40\u0e02\u0e47\u0e21\u0e17\u0e34\u0e28)"
+    const-string v2, "K2298_ON_THE_FULL_SCREEN_MAP_UNDER_THE_COMPASS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "On the full-screen map (under the compass)"
@@ -4793,7 +4793,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e2d\u0e33\u0e40\u0e20\u0e2d / \u0e08\u0e31\u0e07\u0e2b\u0e27\u0e31\u0e14"
+    const-string v2, "K2299_DISTRICT_PROVINCE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "District / province"
@@ -4809,7 +4809,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e43\u0e0a\u0e49\u0e40\u0e19\u0e47\u0e15 \u00b7 \u0e2a\u0e48\u0e07\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07\u0e1b\u0e31\u0e14\u0e40\u0e1b\u0e47\u0e19 ~1 \u0e01\u0e21."
+    const-string v2, "K2300_USES_THE_INTERNET_SENDS_THE_POSITION_ROU"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Uses the internet \u00b7 sends the position rounded to ~1 km"
@@ -4825,7 +4825,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e04\u0e27\u0e32\u0e21\u0e2a\u0e39\u0e07 (\u0e21. \u0e08\u0e32\u0e01\u0e23\u0e30\u0e14\u0e31\u0e1a\u0e19\u0e49\u0e33\u0e17\u0e30\u0e40\u0e25)"
+    const-string v2, "K2301_HEIGHT_M_ABOVE_SEA_LEVEL"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Height (m above sea level)"
@@ -4841,7 +4841,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e08\u0e32\u0e01\u0e41\u0e1c\u0e48\u0e19\u0e04\u0e27\u0e32\u0e21\u0e2a\u0e39\u0e07 (\u0e42\u0e2b\u0e25\u0e14\u0e17\u0e32\u0e07\u0e40\u0e19\u0e47\u0e15\u0e04\u0e23\u0e31\u0e49\u0e07\u0e04\u0e23\u0e32\u0e27) \u0e2b\u0e23\u0e37\u0e2d GPS"
+    const-string v2, "K2302_FROM_HEIGHT_TILES_DOWNLOADED_NOW_AND_THE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "From height tiles (downloaded now and then) or GPS"
@@ -4857,7 +4857,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e09\u0e1e\u0e32\u0e30\u0e25\u0e32\u0e22\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e40\u0e15\u0e47\u0e21\u0e08\u0e2d \u00b7 \u0e1b\u0e34\u0e14\u0e17\u0e31\u0e49\u0e07\u0e04\u0e39\u0e48 = \u0e44\u0e21\u0e48\u0e21\u0e35\u0e1b\u0e49\u0e32\u0e22"
+    const-string v2, "K2303_FULL_SCREEN_MAP_LOOK_ONLY_BOTH_OFF_NO_LA"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Full-screen map look only \u00b7 both off = no label"
@@ -4873,7 +4873,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e15\u0e49\u0e2d\u0e07\u0e40\u0e1b\u0e34\u0e14\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e02\u0e36\u0e49\u0e19\u0e08\u0e2d\u0e23\u0e16\u0e2d\u0e22\u0e39\u0e48 \u00b7 \u0e41\u0e15\u0e30\u0e41\u0e25\u0e49\u0e27\u0e1b\u0e49\u0e32\u0e22\u0e02\u0e36\u0e49\u0e19\u0e08\u0e2d\u0e23\u0e16 10 \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35"
+    const-string v2, "K2304_THE_MAP_MUST_BE_ON_THE_BIKE_SCREEN_TAP_T"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "The map must be on the bike screen \u00b7 tap to show the note for 10 seconds"
@@ -4889,7 +4889,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e04\u0e37\u0e19\u0e04\u0e48\u0e32\u0e40\u0e14\u0e34\u0e21\u0e17\u0e31\u0e49\u0e07\u0e2b\u0e21\u0e14"
+    const-string v2, "K2305_RESET_ALL"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Reset all"
@@ -4905,7 +4905,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e04\u0e37\u0e19\u0e04\u0e48\u0e32\u0e40\u0e14\u0e34\u0e21\u0e02\u0e2d\u0e07\u0e0a\u0e48\u0e27\u0e22\u0e02\u0e35\u0e48\u0e17\u0e32\u0e07\u0e44\u0e01\u0e25\u0e17\u0e31\u0e49\u0e07\u0e2b\u0e21\u0e14?"
+    const-string v2, "K2306_RESET_ALL_LONG_RIDE_HELP_SETTINGS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Reset all long-ride help settings?"
@@ -4921,7 +4921,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e25\u0e32\u0e01\u0e23\u0e39\u0e1b\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e25\u0e37\u0e48\u0e2d\u0e19 \u00b7 \u0e43\u0e0a\u0e49\u0e2a\u0e2d\u0e07\u0e19\u0e34\u0e49\u0e27\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e0b\u0e39\u0e21"
+    const-string v2, "K2307_DRAG_THE_PHOTO_TO_MOVE_IT_PINCH_TO_ZOOM"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Drag the photo to move it \u00b7 pinch to zoom"
@@ -4937,7 +4937,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e27\u0e32\u0e07\u0e41\u0e1a\u0e1a"
+    const-string v2, "K2308_LAYOUT"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Layout"
@@ -4953,7 +4953,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e23\u0e39\u0e1b\u0e40\u0e15\u0e47\u0e21"
+    const-string v2, "K2309_FULL_PHOTO"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Full photo"
@@ -4969,7 +4969,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e23\u0e39\u0e1b\u0e1a\u0e19 \u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e25\u0e48\u0e32\u0e07"
+    const-string v2, "K2310_PHOTO_ON_TOP"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Photo on top"
@@ -4985,7 +4985,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e2b\u0e25\u0e32\u0e22\u0e23\u0e39\u0e1b"
+    const-string v2, "K2311_SEVERAL_PHOTOS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Several photos"
@@ -5001,7 +5001,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e41\u0e15\u0e30 \"+ \u0e23\u0e39\u0e1b\u0e08\u0e32\u0e01\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07\" \u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e1e\u0e34\u0e48\u0e21\u0e23\u0e39\u0e1b (\u0e44\u0e14\u0e49\u0e16\u0e36\u0e07 4 \u0e23\u0e39\u0e1b)"
+    const-string v2, "K2312_TAP_FROM_PHONE_TO_ADD_PHOTOS_UP_TO_4"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Tap \"+ From phone\" to add photos (up to 4)"
@@ -5017,7 +5017,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e04\u0e27\u0e32\u0e21\u0e21\u0e37\u0e14\u0e02\u0e2d\u0e07\u0e23\u0e39\u0e1b"
+    const-string v2, "K2313_DARKEN_THE_PHOTO"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Darken the photo"
@@ -5033,7 +5033,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e43\u0e2b\u0e49\u0e15\u0e31\u0e27\u0e40\u0e25\u0e02\u0e2d\u0e48\u0e32\u0e19\u0e0a\u0e31\u0e14"
+    const-string v2, "K2314_SO_THE_NUMBERS_ARE_EASY_TO_READ"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "so the numbers are easy to read"
@@ -5049,7 +5049,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e0a\u0e37\u0e48\u0e2d\u0e17\u0e23\u0e34\u0e1b"
+    const-string v2, "K2315_TRIP_NAME"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Trip name"
@@ -5065,7 +5065,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e41\u0e1a\u0e1a"
+    const-string v2, "K2316_STYLE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Style"
@@ -5081,7 +5081,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e23\u0e39\u0e1b\u0e40\u0e15\u0e47\u0e21: \u0e15\u0e31\u0e27\u0e2b\u0e19\u0e31\u0e07\u0e2a\u0e37\u0e2d\u0e2a\u0e35\u0e02\u0e32\u0e27\u0e1a\u0e19\u0e23\u0e39\u0e1b \u00b7 \u0e2a\u0e35\u0e14\u0e49\u0e32\u0e19\u0e25\u0e48\u0e32\u0e07\u0e43\u0e0a\u0e49\u0e01\u0e31\u0e1a\u0e41\u0e1a\u0e1a\u0e2d\u0e37\u0e48\u0e19"
+    const-string v2, "K2317_FULL_PHOTO_WHITE_TEXT_ON_THE_PHOTO_THE_C"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Full photo: white text on the photo \u00b7 the colours below are for the other layouts"
@@ -5097,7 +5097,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e2a\u0e35\u0e40\u0e02\u0e49\u0e21"
+    const-string v2, "K2318_DARK"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Dark"
@@ -5113,7 +5113,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e2a\u0e35\u0e2a\u0e27\u0e48\u0e32\u0e07"
+    const-string v2, "K2319_LIGHT"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Light"
@@ -5129,7 +5129,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e0b\u0e31\u0e19\u0e40\u0e0b\u0e47\u0e15"
+    const-string v2, "K2320_SUNSET"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Sunset"
@@ -5145,7 +5145,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e42\u0e1e\u0e2a\u0e15\u0e4c 4:5"
+    const-string v2, "K2321_POST_4_5"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Post 4:5"
@@ -5161,7 +5161,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e2a\u0e15\u0e2d\u0e23\u0e35\u0e48 9:16"
+    const-string v2, "K2322_STORY_9_16"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Story 9:16"
@@ -5177,7 +5177,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e41\u0e2a\u0e14\u0e07\u0e1a\u0e19\u0e20\u0e32\u0e1e"
+    const-string v2, "K2323_SHOW_ON_THE_PICTURE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Show on the picture"
@@ -5193,7 +5193,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e23\u0e39\u0e1b\u0e08\u0e32\u0e01\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07"
+    const-string v2, "K2324_FROM_PHONE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "From phone"
@@ -5209,7 +5209,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e23\u0e39\u0e1b\u0e17\u0e35\u0e48 "
+    const-string v2, "K2325_PHOTO"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Photo "
@@ -5225,7 +5225,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e44\u0e21\u0e48\u0e43\u0e2a\u0e48\u0e23\u0e39\u0e1b"
+    const-string v2, "K2326_NO_PHOTO"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "No photo"
@@ -5241,7 +5241,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e43\u0e0a\u0e49\u0e40\u0e1b\u0e47\u0e19\u0e23\u0e39\u0e1b\u0e2b\u0e25\u0e31\u0e01"
+    const-string v2, "K2327_MAKE_IT_THE_MAIN_PHOTO"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Make it the main photo"
@@ -5257,7 +5257,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e2d\u0e32\u0e23\u0e39\u0e1b\u0e19\u0e35\u0e49\u0e2d\u0e2d\u0e01"
+    const-string v2, "K2328_REMOVE_THIS_PHOTO"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Remove this photo"
@@ -5273,7 +5273,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e43\u0e2a\u0e48\u0e44\u0e14\u0e49\u0e16\u0e36\u0e07 4 \u0e23\u0e39\u0e1b \u00b7 \u0e41\u0e15\u0e30\u0e23\u0e39\u0e1b\u0e17\u0e35\u0e48\u0e21\u0e35\u0e41\u0e25\u0e49\u0e27\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e2d\u0e32\u0e2d\u0e2d\u0e01\u0e01\u0e48\u0e2d\u0e19"
+    const-string v2, "K2329_UP_TO_4_PHOTOS_TAP_A_PHOTO_TO_REMOVE_IT"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Up to 4 photos \u00b7 tap a photo to remove it first"
@@ -5289,7 +5289,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e1b\u0e34\u0e14\u0e1a\u0e32\u0e07\u0e23\u0e39\u0e1b\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49"
+    const-string v2, "K2330_SOME_PHOTOS_COULD_NOT_BE_OPENED"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Some photos could not be opened"
@@ -5305,7 +5305,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e43\u0e2a\u0e48\u0e44\u0e14\u0e49\u0e16\u0e36\u0e07 4 \u0e23\u0e39\u0e1b"
+    const-string v2, "K2331_UP_TO_4_PHOTOS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Up to 4 photos"
@@ -5321,7 +5321,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e40\u0e1b\u0e34\u0e14\u0e23\u0e39\u0e1b \u0e23\u0e2d\u0e2a\u0e31\u0e01\u0e04\u0e23\u0e39\u0e48"
+    const-string v2, "K2332_OPENING_THE_PHOTOS_ONE_MOMENT"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Opening the photos, one moment"
@@ -5337,7 +5337,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e15\u0e2d\u0e19\u0e22\u0e32\u0e07\u0e40\u0e22\u0e47\u0e19: "
+    const-string v2, "K2333_TYRE_COLD"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Tyre cold: "
@@ -5353,7 +5353,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u0e27\u0e31\u0e19)\n\u0e2d\u0e32\u0e08\u0e23\u0e31\u0e48\u0e27\u0e0b\u0e36\u0e21 \u0e25\u0e2d\u0e07\u0e40\u0e15\u0e34\u0e21\u0e25\u0e21\u0e41\u0e25\u0e49\u0e27\u0e14\u0e39\u0e2d\u0e35\u0e01\u0e27\u0e31\u0e19"
+    const-string v2, "K2334_DAY_S_POSSIBLE_SLOW_LEAK_TRY_ADDING_AIR"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " day(s))\nPossible slow leak. Try adding air and check again in a day"
@@ -5369,7 +5369,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e25\u0e21\u0e22\u0e32\u0e07\u0e2b\u0e19\u0e49\u0e32\u0e25\u0e14\u0e25\u0e07\u0e15\u0e48\u0e2d\u0e40\u0e19\u0e37\u0e48\u0e2d\u0e07"
+    const-string v2, "K2335_FRONT_TYRE_PRESSURE_KEEPS_DROPPING"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Front tyre pressure keeps dropping"
@@ -5385,7 +5385,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e25\u0e21\u0e22\u0e32\u0e07\u0e2b\u0e25\u0e31\u0e07\u0e25\u0e14\u0e25\u0e07\u0e15\u0e48\u0e2d\u0e40\u0e19\u0e37\u0e48\u0e2d\u0e07"
+    const-string v2, "K2336_REAR_TYRE_PRESSURE_KEEPS_DROPPING"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Rear tyre pressure keeps dropping"
@@ -5401,7 +5401,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e41\u0e1a\u0e15\u0e2d\u0e48\u0e2d\u0e19\u0e15\u0e2d\u0e19\u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08"
+    const-string v2, "K2337_WEAK_BATTERY_AT_KEY_ON"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Weak battery at key-on"
@@ -5417,7 +5417,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "%.1f V (\u0e15\u0e48\u0e33\u0e01\u0e27\u0e48\u0e32 %.1f V \u0e17\u0e35\u0e48\u0e15\u0e31\u0e49\u0e07\u0e44\u0e27\u0e49) \u00b7 \u0e16\u0e49\u0e32\u0e2a\u0e15\u0e32\u0e23\u0e4c\u0e15\u0e22\u0e32\u0e01 \u0e43\u0e2b\u0e49\u0e23\u0e49\u0e32\u0e19\u0e15\u0e23\u0e27\u0e08\u0e41\u0e1a\u0e15"
+    const-string v2, "K2338_1F_V_BELOW_YOUR_1F_V_SETTING_IF_IT_S_HA"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "%.1f V (below your %.1f V setting) \u00b7 If it\'s hard to start, have the shop check the battery"
@@ -5433,7 +5433,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e23\u0e49\u0e2d\u0e19\u0e01\u0e27\u0e48\u0e32\u0e1b\u0e01\u0e15\u0e34"
+    const-string v2, "K2339_ENGINE_HOTTER_THAN_NORMAL"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Engine hotter than normal"
@@ -5449,7 +5449,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e19\u0e49\u0e33\u0e2b\u0e25\u0e48\u0e2d\u0e40\u0e22\u0e47\u0e19 %.0f \u00b0C \u0e19\u0e32\u0e19\u0e01\u0e27\u0e48\u0e32 2 \u0e19\u0e32\u0e17\u0e35 \u00b7 \u0e16\u0e49\u0e32\u0e08\u0e2d\u0e14\u0e44\u0e14\u0e49 \u0e43\u0e2b\u0e49\u0e1e\u0e31\u0e01\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07"
+    const-string v2, "K2340_COOLANT_0F_C_FOR_OVER_2_MINUTES_IF_YOU_C"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Coolant %.0f \u00b0C for over 2 minutes \u00b7 If you can stop, let the engine rest"
@@ -5465,7 +5465,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e22\u0e32\u0e07\u0e22\u0e31\u0e07\u0e40\u0e22\u0e47\u0e19 \u0e23\u0e30\u0e27\u0e31\u0e07\u0e42\u0e04\u0e49\u0e07\u0e41\u0e23\u0e01"
+    const-string v2, "K2341_TYRES_STILL_COLD_TAKE_CARE_ON_THE_FIRST"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Tyres still cold, take care on the first bend"
@@ -5481,7 +5481,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e2b\u0e19\u0e49\u0e32 %.0f \u00b0C \u00b7 \u0e2b\u0e25\u0e31\u0e07 %.0f \u00b0C \u00b7 \u0e2b\u0e32\u0e22\u0e40\u0e2d\u0e07\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e22\u0e32\u0e07\u0e2d\u0e38\u0e48\u0e19"
+    const-string v2, "K2342_FRONT_0F_C_REAR_0F_C_CLEARS_ITSELF_ONCE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Front %.0f \u00b0C \u00b7 Rear %.0f \u00b0C \u00b7 Clears itself once the tyres warm up"
@@ -5497,7 +5497,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e15\u0e37\u0e2d\u0e19\u0e08\u0e32\u0e01\u0e04\u0e48\u0e32\u0e23\u0e16"
+    const-string v2, "K2343_BIKE_VALUE_ALERTS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Bike value alerts"
@@ -5513,7 +5513,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " (\u0e21\u0e35\u0e40\u0e2a\u0e35\u0e22\u0e07)"
+    const-string v2, "K2344_WITH_SOUND"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " (with sound)"
@@ -5529,7 +5529,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e16\u0e32\u0e21\u0e2b\u0e25\u0e31\u0e07\u0e40\u0e15\u0e34\u0e21\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19"
+    const-string v2, "K2345_ASK_AFTER_REFUELLING"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Ask after refuelling"
@@ -5545,7 +5545,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e02\u0e35\u0e14\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19 %d \u2192 %d"
+    const-string v2, "K2346_FUEL_BARS_D_D"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Fuel bars %d \u2192 %d"
@@ -5561,7 +5561,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u00b7 \u0e40\u0e25\u0e02\u0e44\u0e21\u0e25\u0e4c %,.0f \u0e01\u0e21."
+    const-string v2, "K2347_ODOMETER_0F_KM"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " \u00b7 Odometer %,.0f km"
@@ -5577,7 +5577,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\n\u0e41\u0e15\u0e30\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e08\u0e14\u0e25\u0e07\u0e2a\u0e21\u0e38\u0e14 (\u0e43\u0e2a\u0e48\u0e41\u0e04\u0e48\u0e25\u0e34\u0e15\u0e23\u0e01\u0e31\u0e1a\u0e23\u0e32\u0e04\u0e32)"
+    const-string v2, "K2348_TAP_TO_LOG_IT_JUST_ENTER_LITRES_AND_PRIC"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "\nTap to log it (just enter litres and price)"
@@ -5593,7 +5593,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e1e\u0e34\u0e48\u0e07\u0e40\u0e15\u0e34\u0e21\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19\u0e43\u0e0a\u0e48\u0e44\u0e2b\u0e21"
+    const-string v2, "K2349_JUST_REFUELLED"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Just refuelled?"
@@ -5609,7 +5609,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e08\u0e14\u0e40\u0e25\u0e22"
+    const-string v2, "K2350_LOG_IT"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Log it"
@@ -5625,7 +5625,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e41\u0e15\u0e30 = \u0e14\u0e39\u0e23\u0e32\u0e22\u0e25\u0e30\u0e40\u0e2d\u0e35\u0e22\u0e14 \u00b7 \u0e41\u0e15\u0e30\u0e27\u0e07\u0e01\u0e25\u0e21 = \u0e40\u0e25\u0e37\u0e2d\u0e01 \u00b7 \u0e41\u0e15\u0e30\u0e04\u0e49\u0e32\u0e07 = \u0e41\u0e0a\u0e23\u0e4c / \u0e41\u0e22\u0e01 / \u0e25\u0e1a"
+    const-string v2, "K2351_TAP_DETAILS_TAP_CIRCLE_SELECT_LONG_PRESS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Tap = details \u00b7 Tap circle = select \u00b7 Long-press = share / split / delete"
@@ -5641,7 +5641,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e04\u0e23\u0e31\u0e49\u0e07"
+    const-string v2, "K2352_TIMES"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "times"
@@ -5657,7 +5657,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e0a\u0e21. \u0e02\u0e35\u0e48"
+    const-string v2, "K2353_H_RIDDEN"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "h ridden"
@@ -5673,7 +5673,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e27\u0e31\u0e19\u0e17\u0e35\u0e48\u0e02\u0e35\u0e48 (\u0e2a\u0e35\u0e40\u0e02\u0e49\u0e21 = \u0e02\u0e35\u0e48\u0e44\u0e01\u0e25)"
+    const-string v2, "K2354_RIDING_DAYS_DARKER_LONGER_RIDE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Riding days (darker = longer ride)"
@@ -5689,7 +5689,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e02\u0e35\u0e48\u0e1b\u0e23\u0e30\u0e2b\u0e22\u0e31\u0e14\u0e2a\u0e38\u0e14\u0e40\u0e14\u0e37\u0e2d\u0e19\u0e19\u0e35\u0e49: \u0e0a\u0e48\u0e27\u0e07 %s \u0e01\u0e21./\u0e0a\u0e21. (~%.1f \u0e01\u0e21./\u0e25.)"
+    const-string v2, "K2355_MOST_ECONOMICAL_THIS_MONTH_S_KM_H_1F_KM"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Most economical this month: %s km/h (~%.1f km/L)"
@@ -5705,7 +5705,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u0e42\u0e04\u0e49\u0e07"
+    const-string v2, "K2356_BENDS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " bends"
@@ -5721,7 +5721,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e41\u0e15\u0e30\u0e27\u0e07\u0e01\u0e25\u0e21\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e25\u0e37\u0e2d\u0e01"
+    const-string v2, "K2357_TAP_A_CIRCLE_TO_SELECT"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Tap a circle to select"
@@ -5737,7 +5737,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e14\u0e39\u0e23\u0e32\u0e22\u0e25\u0e30\u0e40\u0e2d\u0e35\u0e22\u0e14 \u00b7 \u0e27\u0e34\u0e40\u0e04\u0e23\u0e32\u0e30\u0e2b\u0e4c\u0e42\u0e04\u0e49\u0e07"
+    const-string v2, "K2358_VIEW_DETAILS_BEND_ANALYSIS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "View details \u00b7 Bend analysis"
@@ -5753,7 +5753,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e2a\u0e48\u0e07\u0e23\u0e32\u0e22\u0e07\u0e32\u0e19\u0e1b\u0e31\u0e0d\u0e2b\u0e32"
+    const-string v2, "K2359_SEND_PROBLEM_REPORT"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Send problem report"
@@ -5769,7 +5769,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e2a\u0e48\u0e07\u0e16\u0e36\u0e07\u0e23\u0e49\u0e32\u0e19 \u0e0a\u0e48\u0e27\u0e22\u0e43\u0e2b\u0e49\u0e41\u0e01\u0e49\u0e44\u0e14\u0e49\u0e40\u0e23\u0e47\u0e27\u0e02\u0e36\u0e49\u0e19"
+    const-string v2, "K2360_SENT_TO_THE_SHOP_HELPS_GET_IT_FIXED_FAST"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Sent to the shop, helps get it fixed faster"
@@ -5785,7 +5785,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e2a\u0e48\u0e07\u0e43\u0e2b\u0e49\u0e23\u0e49\u0e32\u0e19"
+    const-string v2, "K2361_SEND_TO_SHOP"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Send to shop"
@@ -5801,7 +5801,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e1b\u0e31\u0e0d\u0e2b\u0e32\u0e40\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e2d\u0e30\u0e44\u0e23"
+    const-string v2, "K2362_WHAT_IS_THE_PROBLEM_ABOUT"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "What is the problem about?"
@@ -5817,7 +5817,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e25\u0e48\u0e32\u0e2a\u0e31\u0e49\u0e19 \u0e46"
+    const-string v2, "K2363_DESCRIBE_BRIEFLY"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Describe briefly"
@@ -5833,7 +5833,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e01\u0e34\u0e14\u0e15\u0e2d\u0e19\u0e44\u0e2b\u0e19 \u0e17\u0e33\u0e2d\u0e30\u0e44\u0e23\u0e2d\u0e22\u0e39\u0e48"
+    const-string v2, "K2364_WHEN_DID_IT_HAPPEN_WHAT_WERE_YOU_DOING"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "When did it happen, what were you doing?"
@@ -5849,7 +5849,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e0a\u0e48\u0e19 \u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e44\u0e21\u0e48\u0e02\u0e36\u0e49\u0e19\u0e08\u0e2d\u0e23\u0e16\u0e15\u0e2d\u0e19\u0e02\u0e35\u0e48\u0e2d\u0e2d\u0e01\u0e08\u0e32\u0e01\u0e1a\u0e49\u0e32\u0e19"
+    const-string v2, "K2365_E_G_THE_MAP_DID_NOT_SHOW_ON_THE_BIKE_SCR"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "e.g. The map did not show on the bike screen when riding out of home"
@@ -5865,7 +5865,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e41\u0e19\u0e1a\u0e44\u0e1b\u0e14\u0e49\u0e27\u0e22"
+    const-string v2, "K2366_ATTACHED"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Attached"
@@ -5881,7 +5881,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e08\u0e32\u0e01\u0e41\u0e2d\u0e1b"
+    const-string v2, "K2367_APP_DATA"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "App data"
@@ -5897,7 +5897,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e2a\u0e34\u0e48\u0e07\u0e17\u0e35\u0e48\u0e41\u0e2d\u0e1b\u0e08\u0e14\u0e44\u0e27\u0e49\u0e25\u0e48\u0e32\u0e2a\u0e38\u0e14 (100 \u0e1a\u0e23\u0e23\u0e17\u0e31\u0e14)"
+    const-string v2, "K2368_WHAT_THE_APP_LOGGED_MOST_RECENTLY_100_LI"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "What the app logged most recently (100 lines)"
@@ -5913,7 +5913,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e08\u0e32\u0e01\u0e23\u0e16"
+    const-string v2, "K2369_BIKE_DATA"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Bike data"
@@ -5929,7 +5929,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e2d\u0e48\u0e32\u0e19\u0e08\u0e32\u0e01\u0e23\u0e16\u2026"
+    const-string v2, "K2370_READING_FROM_THE_BIKE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Reading from the bike\u2026"
@@ -5945,7 +5945,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e23\u0e39\u0e1b (\u0e44\u0e21\u0e48\u0e43\u0e2a\u0e48\u0e01\u0e47\u0e44\u0e14\u0e49)"
+    const-string v2, "K2371_PHOTO_OPTIONAL"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Photo (optional)"
@@ -5961,7 +5961,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e0a\u0e48\u0e19 \u0e20\u0e32\u0e1e\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d \u0e2b\u0e23\u0e37\u0e2d\u0e23\u0e39\u0e1b\u0e08\u0e2d\u0e23\u0e16"
+    const-string v2, "K2372_E_G_A_SCREENSHOT_OR_A_PHOTO_OF_THE_BIKE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "e.g. a screenshot or a photo of the bike screen"
@@ -5977,7 +5977,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e23\u0e39\u0e1b"
+    const-string v2, "K2373_CHOOSE_PHOTO"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Choose photo"
@@ -5993,7 +5993,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e44\u0e21\u0e48\u0e2a\u0e48\u0e07: \u0e0a\u0e37\u0e48\u0e2d / \u0e23\u0e2b\u0e31\u0e2a Wi-Fi \u00b7 \u0e2d\u0e35\u0e40\u0e21\u0e25 \u00b7 \u0e40\u0e1a\u0e2d\u0e23\u0e4c\u0e42\u0e17\u0e23 \u00b7 \u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07 (\u0e41\u0e2d\u0e1b\u0e25\u0e1a\u0e2d\u0e2d\u0e01\u0e43\u0e2b\u0e49\u0e01\u0e48\u0e2d\u0e19\u0e2a\u0e48\u0e07)"
+    const-string v2, "K2374_NOT_SENT_WI_FI_NAME_PASSWORD_EMAIL_PHONE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Not sent: Wi-Fi name / password \u00b7 email \u00b7 phone number \u00b7 location (the app removes them before sending)"
@@ -6009,7 +6009,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e14\u0e39\u0e2a\u0e34\u0e48\u0e07\u0e17\u0e35\u0e48\u0e08\u0e30\u0e2a\u0e48\u0e07 \u203a"
+    const-string v2, "K2375_SEE_WHAT_WILL_BE_SENT"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "See what will be sent \u203a"
@@ -6025,7 +6025,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e21\u0e35\u0e23\u0e32\u0e22\u0e07\u0e32\u0e19\u0e17\u0e35\u0e48\u0e22\u0e31\u0e07\u0e23\u0e2d\u0e40\u0e19\u0e47\u0e15\u0e2d\u0e22\u0e39\u0e48 1 \u0e09\u0e1a\u0e31\u0e1a: \u0e08\u0e30\u0e2a\u0e48\u0e07\u0e40\u0e2d\u0e07\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15"
+    const-string v2, "K2376_1_REPORT_IS_STILL_WAITING_FOR_INTERNET_I"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "1 report is still waiting for internet: it will be sent automatically when online"
@@ -6041,7 +6041,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e2d\u0e48\u0e32\u0e19\u0e08\u0e32\u0e01\u0e23\u0e16\u0e41\u0e25\u0e49\u0e27 "
+    const-string v2, "K2377_READ_FROM_THE_BIKE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Read from the bike: "
@@ -6057,7 +6057,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, " \u0e1a\u0e23\u0e23\u0e17\u0e31\u0e14 (\u0e23\u0e38\u0e48\u0e19\u0e0a\u0e38\u0e14\u0e08\u0e2d \u00b7 \u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e02\u0e2d\u0e07\u0e15\u0e31\u0e27\u0e42\u0e2b\u0e25\u0e14)"
+    const-string v2, "K2378_LINES_KIT_VERSION_LOADER_LOG"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, " lines (kit version \u00b7 loader log)"
@@ -6073,7 +6073,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49: \u0e44\u0e21\u0e48\u0e21\u0e35\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e08\u0e32\u0e01\u0e23\u0e16 (\u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16\u0e01\u0e48\u0e2d\u0e19\u0e16\u0e49\u0e32\u0e40\u0e1b\u0e47\u0e19\u0e1b\u0e31\u0e0d\u0e2b\u0e32\u0e17\u0e35\u0e48\u0e08\u0e2d\u0e23\u0e16)"
+    const-string v2, "K2379_NOT_CONNECTED_TO_THE_BIKE_WI_FI_NOW_NO_B"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Not connected to the bike Wi-Fi now: no bike data (connect to the bike Wi-Fi first if the problem is on the bike screen)"
@@ -6089,7 +6089,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e23\u0e49\u0e32\u0e19\u0e1b\u0e34\u0e14\u0e01\u0e32\u0e23\u0e23\u0e31\u0e1a\u0e23\u0e32\u0e22\u0e07\u0e32\u0e19\u0e0a\u0e31\u0e48\u0e27\u0e04\u0e23\u0e32\u0e27 \u00b7 \u0e2a\u0e48\u0e07\u0e17\u0e32\u0e07 LINE \u0e41\u0e17\u0e19"
+    const-string v2, "K2380_THE_SHOP_HAS_PAUSED_REPORTS_FOR_NOW_SEND"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "The shop has paused reports for now \u00b7 send via LINE instead"
@@ -6105,7 +6105,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e25\u0e48\u0e32\u0e2a\u0e31\u0e49\u0e19 \u0e46 \u0e01\u0e48\u0e2d\u0e19\u0e27\u0e48\u0e32\u0e40\u0e01\u0e34\u0e14\u0e2d\u0e30\u0e44\u0e23"
+    const-string v2, "K2381_FIRST_DESCRIBE_BRIEFLY_WHAT_HAPPENED"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "First describe briefly what happened"
@@ -6121,7 +6121,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15"
+    const-string v2, "K2382_NO_INTERNET_YET"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "No internet yet"
@@ -6137,7 +6137,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e01\u0e47\u0e1a\u0e23\u0e32\u0e22\u0e07\u0e32\u0e19\u0e44\u0e27\u0e49\u0e43\u0e19\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e41\u0e25\u0e49\u0e27 \u00b7 \u0e41\u0e2d\u0e1b\u0e08\u0e30\u0e2a\u0e48\u0e07\u0e40\u0e2d\u0e07\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15 (\u0e40\u0e1b\u0e34\u0e14\u0e41\u0e2d\u0e1b\u0e15\u0e2d\u0e19\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15)"
+    const-string v2, "K2383_REPORT_SAVED_ON_YOUR_PHONE_THE_APP_WILL"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Report saved on your phone \u00b7 the app will send it when online (open the app when you have internet)"
@@ -6153,7 +6153,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e2a\u0e48\u0e07\u2026"
+    const-string v2, "K2384_SENDING"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Sending\u2026"
@@ -6169,7 +6169,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e2a\u0e48\u0e07\u0e41\u0e25\u0e49\u0e27 \u2713"
+    const-string v2, "K2385_SENT"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Sent \u2713"
@@ -6185,7 +6185,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e25\u0e02\u0e23\u0e32\u0e22\u0e07\u0e32\u0e19 "
+    const-string v2, "K2386_REPORT_NO"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Report no. "
@@ -6201,7 +6201,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\n\u0e1a\u0e2d\u0e01\u0e40\u0e25\u0e02\u0e19\u0e35\u0e49\u0e01\u0e31\u0e1a\u0e23\u0e49\u0e32\u0e19\u0e16\u0e49\u0e32\u0e04\u0e38\u0e22\u0e01\u0e31\u0e19\u0e17\u0e32\u0e07 LINE"
+    const-string v2, "K2387_GIVE_THIS_NUMBER_TO_THE_SHOP_IF_YOU_CHAT"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "\nGive this number to the shop if you chat on LINE"
@@ -6217,7 +6217,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\n\u0e40\u0e01\u0e47\u0e1a\u0e44\u0e27\u0e49 \u0e08\u0e30\u0e25\u0e2d\u0e07\u0e2a\u0e48\u0e07\u0e40\u0e2d\u0e07\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e40\u0e1b\u0e34\u0e14\u0e41\u0e2d\u0e1b \u00b7 \u0e2b\u0e23\u0e37\u0e2d\u0e01\u0e14 \"\u0e2a\u0e48\u0e07\u0e17\u0e32\u0e07 LINE\""
+    const-string v2, "K2388_SAVED_THE_APP_WILL_TRY_AGAIN_WHEN_YOU_OP"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "\nSaved. The app will try again when you open it \u00b7 or tap \"Send via LINE\""
@@ -6233,7 +6233,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e2a\u0e48\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49: "
+    const-string v2, "K2389_COULD_NOT_SEND"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Could not send: "
@@ -6249,7 +6249,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e40\u0e1b\u0e34\u0e14\u0e23\u0e39\u0e1b\u2026"
+    const-string v2, "K2390_OPENING_PHOTO"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Opening photo\u2026"
@@ -6265,7 +6265,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e1b\u0e34\u0e14\u0e23\u0e39\u0e1b\u0e19\u0e35\u0e49\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49"
+    const-string v2, "K2391_CAN_T_OPEN_THIS_PHOTO"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Can\'t open this photo"
@@ -6281,7 +6281,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e43\u0e2a\u0e48\u0e23\u0e39\u0e1b\u0e41\u0e25\u0e49\u0e27 1 \u0e23\u0e39\u0e1b ("
+    const-string v2, "K2392_ADDED_1_PHOTO"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Added 1 photo ("
@@ -6297,7 +6297,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e40\u0e1e\u0e25\u0e07\u0e1a\u0e19\u0e08\u0e2d\u0e23\u0e16"
+    const-string v2, "K2393_MUSIC_ON_THE_BIKE_SCREEN"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Music on the bike screen"
@@ -6313,7 +6313,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e2d\u0e48\u0e32\u0e19\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07\u0e08\u0e32\u0e01\u0e17\u0e35\u0e48\u0e41\u0e0a\u0e23\u0e4c\u0e21\u0e32\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49 \u00b7 \u0e25\u0e32\u0e01\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e43\u0e2b\u0e49\u0e2b\u0e21\u0e38\u0e14\u0e2d\u0e22\u0e39\u0e48\u0e15\u0e23\u0e07\u0e17\u0e35\u0e48\u0e08\u0e30\u0e44\u0e1b \u0e2b\u0e23\u0e37\u0e2d\u0e01\u0e25\u0e31\u0e1a\u0e44\u0e1b\u0e04\u0e49\u0e19\u0e0a\u0e37\u0e48\u0e2d\n(\u0e2a\u0e48\u0e07\u0e23\u0e32\u0e22\u0e07\u0e32\u0e19\u0e1b\u0e31\u0e0d\u0e2b\u0e32\u0e44\u0e14\u0e49 \u0e23\u0e49\u0e32\u0e19\u0e08\u0e30\u0e2a\u0e2d\u0e19\u0e41\u0e2d\u0e1b\u0e43\u0e2b\u0e49\u0e2d\u0e48\u0e32\u0e19\u0e41\u0e1a\u0e1a\u0e19\u0e35\u0e49\u0e44\u0e14\u0e49)"
+    const-string v2, "K2394_COULDN_T_READ_THE_LOCATION_FROM_WHAT_WAS"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Couldn\'t read the location from what was shared \u00b7 drag the map so the pin is on your destination, or go back and search by name\n(You can send a problem report so the shop can teach the app to read this)"
@@ -6329,7 +6329,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e16\u0e32\u0e21\u0e2b\u0e25\u0e31\u0e07\u0e40\u0e15\u0e34\u0e21"
+    const-string v2, "K2395_ASK_AFTER_REFUEL"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Ask after refuel"
@@ -6345,7 +6345,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e25\u0e21\u0e22\u0e32\u0e07"
+    const-string v2, "K2396_TYRE_PRESSURE"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Tyre pressure"
@@ -6361,7 +6361,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e41\u0e1a\u0e15"
+    const-string v2, "K2397_BATTERY"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Battery"
@@ -6377,7 +6377,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e04\u0e27\u0e32\u0e21\u0e23\u0e49\u0e2d\u0e19"
+    const-string v2, "K2398_HEAT"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Heat"
@@ -6393,7 +6393,7 @@
     aput-object v1, v0, v3
     const/4 v1, 0x4
     new-array v1, v1, [Ljava/lang/String;
-    const-string v2, "\u0e22\u0e32\u0e07\u0e40\u0e22\u0e47\u0e19"
+    const-string v2, "K2399_COLD_TYRES"
     const/4 v3, 0x0
     aput-object v2, v1, v3
     const-string v2, "Cold tyres"

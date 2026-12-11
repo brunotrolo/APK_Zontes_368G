@@ -679,7 +679,7 @@
 
     move-result-object v2
 
-    const-string v3, " \u0e0a\u0e21. "
+    const-string v3, "K0125_HR"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -695,7 +695,7 @@
 
     move-result-object p0
 
-    const-string p1, " \u0e19."
+    const-string p1, "K0133_STR"
 
     :goto_0
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -721,7 +721,7 @@
 
     move-result-object p0
 
-    const-string p1, " \u0e19\u0e32\u0e17\u0e35"
+    const-string p1, "K0134_MIN"
 
     goto :goto_0
 .end method
@@ -986,7 +986,7 @@
     packed-switch p0, :pswitch_data_0
 
     .line 90
-    const-string p0, "\u0e18.\u0e04."
+    const-string p0, "K0788_DEC"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -995,7 +995,7 @@
     return-object p0
 
     :pswitch_0
-    const-string p0, "\u0e1e.\u0e22."
+    const-string p0, "K0873_NOV"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1004,7 +1004,7 @@
     return-object p0
 
     :pswitch_1
-    const-string p0, "\u0e15.\u0e04."
+    const-string p0, "K0663_OCT"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1013,7 +1013,7 @@
     return-object p0
 
     :pswitch_2
-    const-string p0, "\u0e01.\u0e22."
+    const-string p0, "K0394_SEP"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1023,7 +1023,7 @@
 
     .line 89
     :pswitch_3
-    const-string p0, "\u0e2a.\u0e04."
+    const-string p0, "K1119_AUG"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1032,7 +1032,7 @@
     return-object p0
 
     :pswitch_4
-    const-string p0, "\u0e01.\u0e04."
+    const-string p0, "K0392_JUL"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1041,7 +1041,7 @@
     return-object p0
 
     :pswitch_5
-    const-string p0, "\u0e21\u0e34.\u0e22."
+    const-string p0, "K0889_JUN"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1050,7 +1050,7 @@
     return-object p0
 
     :pswitch_6
-    const-string p0, "\u0e1e.\u0e04."
+    const-string p0, "K0872_MAY"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1060,7 +1060,7 @@
 
     .line 88
     :pswitch_7
-    const-string p0, "\u0e40\u0e21.\u0e22."
+    const-string p0, "K1353_APR"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1069,7 +1069,7 @@
     return-object p0
 
     :pswitch_8
-    const-string p0, "\u0e21\u0e35.\u0e04."
+    const-string p0, "K0891_MAR"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1078,7 +1078,7 @@
     return-object p0
 
     :pswitch_9
-    const-string p0, "\u0e01.\u0e1e."
+    const-string p0, "K0393_FEB"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1087,7 +1087,7 @@
     return-object p0
 
     :pswitch_a
-    const-string p0, "\u0e21.\u0e04."
+    const-string p0, "K0887_JAN"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1633,7 +1633,7 @@
     .line 404
     sget-object v8, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    const-string v9, "\u0e27\u0e31\u0e19\u0e17\u0e35\u0e48 %d"
+    const-string v9, "K1991_DAY_D"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2351,7 +2351,7 @@
 
     if-eqz v9, :cond_d
 
-    const-string v9, "\u0e2a\u0e23\u0e38\u0e1b\u0e17\u0e23\u0e34\u0e1b"
+    const-string v9, "K1124_RIDE_SUMMARY"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2558,7 +2558,7 @@
 
     aput-object v6, v4, v16
 
-    const-string v6, "\u0e01\u0e34\u0e42\u0e25\u0e40\u0e21\u0e15\u0e23"
+    const-string v6, "K0476_KM"
 
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2597,7 +2597,7 @@
 
     aput-object v6, v4, v16
 
-    const-string v6, "\u0e40\u0e27\u0e25\u0e32\u0e02\u0e35\u0e48"
+    const-string v6, "K1390_RIDING_TIME"
 
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2653,7 +2653,7 @@
 
     aput-object v9, v4, v16
 
-    const-string v9, "\u0e40\u0e09\u0e25\u0e35\u0e48\u0e22 \u0e01\u0e21./\u0e0a\u0e21."
+    const-string v9, "K1296_AVG_KM_H"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2705,7 +2705,7 @@
 
     aput-object v9, v4, v16
 
-    const-string v9, "\u0e2a\u0e39\u0e07\u0e2a\u0e38\u0e14 \u0e01\u0e21./\u0e0a\u0e21."
+    const-string v9, "K1139_MAX_KM_H"
 
     invoke-static {v9}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2788,7 +2788,7 @@
 
     aput-object v4, v6, v16
 
-    const-string v4, "\u0e25\u0e34\u0e15\u0e23 (\u0e1b\u0e23\u0e30\u0e21\u0e32\u0e13)"
+    const-string v4, "K1107_LITRES_APPROX"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2858,7 +2858,7 @@
 
     aput-object v6, v4, v16
 
-    const-string v6, "\u0e1a\u0e32\u0e17 \u0e04\u0e48\u0e32\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19"
+    const-string v6, "K0831_BAHT_FUEL_COST"
 
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3641,7 +3641,7 @@
     invoke-virtual {v3, v8}, Landroid/graphics/Paint;->setTypeface(Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
 
     .line 335
-    const-string v8, "\u0e04\u0e37\u0e19\u0e17\u0e35\u0e48 %s"
+    const-string v8, "K1990_NIGHT_S"
 
     invoke-static {v8}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3804,7 +3804,7 @@
     invoke-virtual {v3, v5}, Landroid/graphics/Paint;->setTextSize(F)V
 
     .line 345
-    const-string v5, "\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07\u0e2a\u0e31\u0e49\u0e19 \u0e44\u0e21\u0e48\u0e41\u0e2a\u0e14\u0e07\u0e40\u0e2a\u0e49\u0e19"
+    const-string v5, "K1397_SHORT_ROUTE_LINE_NOT_SHOWN"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3845,12 +3845,12 @@
 
     if-le v5, v8, :cond_32
 
-    const-string v5, "\u0e44\u0e21\u0e48\u0e41\u0e2a\u0e14\u0e07\u0e0a\u0e48\u0e27\u0e07 500 \u0e21. \u0e41\u0e23\u0e01\u0e41\u0e25\u0e30\u0e2a\u0e38\u0e14\u0e17\u0e49\u0e32\u0e22\u0e02\u0e2d\u0e07\u0e41\u0e15\u0e48\u0e25\u0e30\u0e0a\u0e48\u0e27\u0e07"
+    const-string v5, "K1992_THE_FIRST_AND_LAST_500_M_OF_EACH_RIDE_AR"
 
     goto :goto_22
 
     :cond_32
-    const-string v5, "\u0e44\u0e21\u0e48\u0e41\u0e2a\u0e14\u0e07\u0e0a\u0e48\u0e27\u0e07 500 \u0e21. \u0e41\u0e23\u0e01\u0e41\u0e25\u0e30\u0e2a\u0e38\u0e14\u0e17\u0e49\u0e32\u0e22"
+    const-string v5, "K1558_FIRST_AND_LAST_500_M_NOT_SHOWN"
 
     :goto_22
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -3962,7 +3962,7 @@
 
     sget-object v10, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    const-string v11, "\u0e27\u0e31\u0e19\u0e17\u0e35\u0e48 %d"
+    const-string v11, "K1991_DAY_D"
 
     invoke-static {v11}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4026,7 +4026,7 @@
 
     move-result-object v8
 
-    const-string v10, " \u0e01\u0e21."
+    const-string v10, "K0086_KM"
 
     invoke-static {v10}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4345,7 +4345,7 @@
     invoke-virtual {v3, v4}, Landroid/graphics/Paint;->setColor(I)V
 
     .line 376
-    const-string v0, "\u0e41\u0e2d\u0e1b 368G \u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d"
+    const-string v0, "K1436_368G_SCREEN_APP"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5347,7 +5347,7 @@
 
     move-result-object p0
 
-    const-string p1, " \u0e27\u0e31\u0e19"
+    const-string p1, "K1989_DAYS"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

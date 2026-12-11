@@ -241,7 +241,7 @@
     .locals 4
 
     .line 264
-    const-string v0, "\u0e40\u0e1e\u0e34\u0e48\u0e21\u0e17\u0e35\u0e48\u0e42\u0e1b\u0e23\u0e14"
+    const-string v0, "K2154_ADD_A_FAVOURITE"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -251,7 +251,7 @@
 
     new-array v1, v1, [Ljava/lang/String;
 
-    const-string v2, "\u0e15\u0e23\u0e07\u0e19\u0e35\u0e49 (\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49)"
+    const-string v2, "K2155_HERE_WHERE_I_AM_NOW"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -261,7 +261,7 @@
 
     aput-object v2, v1, v3
 
-    const-string v2, "\u0e1b\u0e31\u0e01\u0e2b\u0e21\u0e38\u0e14\u0e40\u0e2d\u0e07"
+    const-string v2, "K2148_DROP_A_PIN_YOURSELF"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -271,7 +271,7 @@
 
     aput-object v2, v1, v3
 
-    const-string v2, "\u0e04\u0e49\u0e19\u0e2b\u0e32\u0e0a\u0e37\u0e48\u0e2d (\u0e41\u0e25\u0e49\u0e27\u0e40\u0e25\u0e37\u0e2d\u0e01 \u2b50 \u0e08\u0e32\u0e01\u0e1c\u0e25\u0e04\u0e49\u0e19\u0e2b\u0e32)"
+    const-string v2, "K2156_SEARCH_A_NAME_THEN_CHOOSE_ON_A_RESULT"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -342,7 +342,7 @@
     move-result-object v7
 
     .line 175
-    const-string v1, "\u0e17\u0e35\u0e48\u0e42\u0e1b\u0e23\u0e14"
+    const-string v1, "K2140_FAVOURITES"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -478,7 +478,7 @@
 
     invoke-direct {v6, v8}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    const-string v8, "\u0e40\u0e1e\u0e34\u0e48\u0e21"
+    const-string v8, "K2141_ADD"
 
     invoke-static {v8}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -645,7 +645,7 @@
 
     .line 200
     :cond_7
-    const-string v2, "\u0e41\u0e15\u0e30 = \u0e44\u0e1b\u0e17\u0e35\u0e48\u0e19\u0e31\u0e48\u0e19 \u00b7 \u0e41\u0e15\u0e30\u0e04\u0e49\u0e32\u0e07 = \u0e41\u0e01\u0e49\u0e0a\u0e37\u0e48\u0e2d / \u0e25\u0e1a \u00b7 \u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e44\u0e14\u0e49\u0e08\u0e32\u0e01\u0e1c\u0e25\u0e04\u0e49\u0e19\u0e2b\u0e32 \u0e2b\u0e19\u0e49\u0e32\u0e1b\u0e31\u0e01\u0e2b\u0e21\u0e38\u0e14 \u0e41\u0e25\u0e30\u0e15\u0e2d\u0e19\u0e41\u0e0a\u0e23\u0e4c\u0e08\u0e32\u0e01 Google Maps"
+    const-string v2, "K2142_TAP_GO_THERE_LONG_TAP_RENAME_REMOVE_SAVE"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -691,7 +691,7 @@
     if-nez v2, :cond_a
 
     .line 207
-    const-string v2, "\u0e1b\u0e31\u0e4a\u0e21\u0e02\u0e49\u0e32\u0e07\u0e2b\u0e19\u0e49\u0e32 (\u0e15\u0e32\u0e21\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07)"
+    const-string v2, "K2143_STATIONS_AHEAD_ON_THE_ROUTE"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -754,7 +754,7 @@
 
     if-eqz v1, :cond_8
 
-    const-string v1, "\u0e1b\u0e31\u0e4a\u0e21\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19"
+    const-string v1, "K2144_FUEL_STATION"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -773,7 +773,7 @@
     if-gez v5, :cond_9
 
     .line 212
-    const-string v5, "\u0e2d\u0e22\u0e39\u0e48\u0e1a\u0e19\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07"
+    const-string v5, "K2145_ON_THE_ROUTE"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -786,7 +786,7 @@
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v12, "\u0e2d\u0e2d\u0e01\u0e08\u0e32\u0e01\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07 ~"
+    const-string v12, "K2146_OFF_THE_ROUTE"
 
     invoke-static {v12}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -845,7 +845,7 @@
     if-nez v2, :cond_b
 
     .line 220
-    const-string v2, "\u0e44\u0e1b\u0e25\u0e48\u0e32\u0e2a\u0e38\u0e14"
+    const-string v2, "K2147_RECENT_PLACES"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -915,13 +915,13 @@
     move-result-object v6
 
     .line 226
-    const-string v1, "\u0e1b\u0e31\u0e01\u0e2b\u0e21\u0e38\u0e14\u0e40\u0e2d\u0e07"
+    const-string v1, "K2148_DROP_A_PIN_YOURSELF"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
-    const-string v1, "\u0e40\u0e25\u0e37\u0e48\u0e2d\u0e19\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e43\u0e2b\u0e49\u0e2b\u0e21\u0e38\u0e14\u0e2d\u0e22\u0e39\u0e48\u0e15\u0e23\u0e07\u0e17\u0e35\u0e48\u0e08\u0e30\u0e44\u0e1b"
+    const-string v1, "K2149_MOVE_THE_MAP_SO_THE_PIN_IS_ON_THE_PLACE"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1072,7 +1072,7 @@
 
     new-array v2, v2, [Ljava/lang/String;
 
-    const-string v3, "\u0e41\u0e01\u0e49\u0e0a\u0e37\u0e48\u0e2d / \u0e44\u0e2d\u0e04\u0e2d\u0e19"
+    const-string v3, "K2150_RENAME_ICON"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1082,7 +1082,7 @@
 
     aput-object v3, v2, v4
 
-    const-string v3, "\u0e25\u0e1a\u0e17\u0e35\u0e48\u0e42\u0e1b\u0e23\u0e14\u0e19\u0e35\u0e49"
+    const-string v3, "K2151_REMOVE_THIS_FAVOURITE"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1152,7 +1152,7 @@
     if-nez v0, :cond_0
 
     .line 267
-    const-string p1, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e23\u0e39\u0e49\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49 \u00b7 \u0e40\u0e1b\u0e34\u0e14 GPS \u0e41\u0e25\u0e49\u0e27\u0e25\u0e2d\u0e07\u0e43\u0e2b\u0e21\u0e48"
+    const-string p1, "K2157_THE_POSITION_IS_NOT_KNOWN_YET_TURN_GPS_O"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1164,7 +1164,7 @@
 
     .line 268
     :cond_0
-    const-string p1, "\u0e1a\u0e49\u0e32\u0e19"
+    const-string p1, "K2086_HOME"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1434,7 +1434,7 @@
 
     invoke-direct {p3}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "\u0e25\u0e1a \""
+    const-string v1, "K2152_REMOVE"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1450,7 +1450,7 @@
 
     move-result-object p1
 
-    const-string p3, "\" \u0e2d\u0e2d\u0e01\u0e08\u0e32\u0e01\u0e17\u0e35\u0e48\u0e42\u0e1b\u0e23\u0e14?"
+    const-string p3, "K2153_FROM_THE_FAVOURITES"
 
     invoke-static {p3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1468,7 +1468,7 @@
 
     move-result-object p1
 
-    const-string p2, "\u0e25\u0e1a"
+    const-string p2, "K1080_DELETE"
 
     .line 258
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -1483,7 +1483,7 @@
 
     move-result-object p1
 
-    const-string p2, "\u0e22\u0e01\u0e40\u0e25\u0e34\u0e01"
+    const-string p2, "K0904_CANCEL"
 
     .line 259
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -1695,7 +1695,7 @@
     :cond_1
     iget-object p1, p0, Lth/screen368g/app/PlaceActivity;->state:Landroid/widget/TextView;
 
-    const-string p2, "\u0e2d\u0e48\u0e32\u0e19\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07\u0e08\u0e32\u0e01\u0e25\u0e34\u0e07\u0e01\u0e4c\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49 \u00b7 \u0e25\u0e2d\u0e07\u0e1e\u0e34\u0e21\u0e1e\u0e4c\u0e0a\u0e37\u0e48\u0e2d \u0e2b\u0e23\u0e37\u0e2d\u0e1b\u0e31\u0e01\u0e2b\u0e21\u0e38\u0e14\u0e40\u0e2d\u0e07"
+    const-string p2, "K2159_CANNOT_READ_A_PLACE_FROM_THE_LINK_TYPE_T"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1795,7 +1795,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "\u0e04\u0e49\u0e19\u0e2b\u0e32\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49 ("
+    const-string v1, "K0566_SEARCH_FAILED"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1813,7 +1813,7 @@
 
     move-result-object p2
 
-    const-string v0, ") \u00b7 \u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e15\u0e49\u0e2d\u0e07\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15"
+    const-string v0, "K2162_THE_PHONE_NEEDS_INTERNET"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2502,7 +2502,7 @@
     .line 285
     iget-object v1, p0, Lth/screen368g/app/PlaceActivity;->state:Landroid/widget/TextView;
 
-    const-string v2, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e2d\u0e48\u0e32\u0e19\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07\u0e08\u0e32\u0e01\u0e25\u0e34\u0e07\u0e01\u0e4c..."
+    const-string v2, "K2158_READING_THE_PLACE_FROM_THE_LINK"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2537,7 +2537,7 @@
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v6, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e04\u0e49\u0e19\u0e2b\u0e32"
+    const-string v6, "K2160_SEARCHING"
 
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2557,7 +2557,7 @@
 
     invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v7, " (\u0e25\u0e2d\u0e07\u0e0a\u0e37\u0e48\u0e2d\u0e41\u0e1a\u0e1a\u0e2a\u0e31\u0e49\u0e19\u0e14\u0e49\u0e27\u0e22: "
+    const-string v7, "K2161_ALSO_TRYING_THE_SHORT_NAME"
 
     invoke-static {v7}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2672,7 +2672,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v5, "\u0e44\u0e21\u0e48\u0e1e\u0e1a \""
+    const-string v5, "K1526_COULDN_T_FIND"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2686,7 +2686,7 @@
 
     move-result-object v0
 
-    const-string v5, "\" \u00b7 \u0e25\u0e2d\u0e07\u0e0a\u0e37\u0e48\u0e2d\u0e2a\u0e31\u0e49\u0e19\u0e25\u0e07 \u0e2b\u0e23\u0e37\u0e2d\u0e1b\u0e31\u0e01\u0e2b\u0e21\u0e38\u0e14\u0e40\u0e2d\u0e07"
+    const-string v5, "K2163_TRY_A_SHORTER_NAME_OR_DROP_A_PIN"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2737,13 +2737,13 @@
     invoke-virtual {p1, v0, v2, v4, v3}, Landroid/widget/LinearLayout;->setPadding(IIII)V
 
     .line 321
-    const-string v0, "\u0e1b\u0e31\u0e01\u0e2b\u0e21\u0e38\u0e14\u0e40\u0e2d\u0e07"
+    const-string v0, "K2148_DROP_A_PIN_YOURSELF"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v9
 
-    const-string v0, "\u0e40\u0e25\u0e37\u0e48\u0e2d\u0e19\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e43\u0e2b\u0e49\u0e2b\u0e21\u0e38\u0e14\u0e2d\u0e22\u0e39\u0e48\u0e15\u0e23\u0e07\u0e17\u0e35\u0e48\u0e08\u0e30\u0e44\u0e1b"
+    const-string v0, "K2149_MOVE_THE_MAP_SO_THE_PIN_IS_ON_THE_PLACE"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2784,7 +2784,7 @@
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v7, "\u0e40\u0e08\u0e2d "
+    const-string v7, "K2164_FOUND"
 
     invoke-static {v7}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2802,7 +2802,7 @@
 
     move-result-object v5
 
-    const-string v7, " \u0e17\u0e35\u0e48"
+    const-string v7, "K2165_PLACES"
 
     invoke-static {v7}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2814,7 +2814,7 @@
 
     if-eqz v1, :cond_1
 
-    const-string v7, " \u00b7 \u0e43\u0e01\u0e25\u0e49\u0e15\u0e31\u0e27\u0e01\u0e48\u0e2d\u0e19"
+    const-string v7, "K2166_NEAREST_FIRST"
 
     invoke-static {v7}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2830,7 +2830,7 @@
 
     move-result-object v5
 
-    const-string v7, " \u00b7 \u0e41\u0e15\u0e30\u0e2d\u0e31\u0e19\u0e17\u0e35\u0e48\u0e43\u0e0a\u0e48"
+    const-string v7, "K2167_TAP_THE_RIGHT_ONE"
 
     invoke-static {v7}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2950,13 +2950,13 @@
 
     .line 331
     :cond_3
-    const-string v1, "\u0e44\u0e21\u0e48\u0e21\u0e35\u0e17\u0e35\u0e48\u0e43\u0e0a\u0e48 \u2192 \u0e1b\u0e31\u0e01\u0e2b\u0e21\u0e38\u0e14\u0e40\u0e2d\u0e07"
+    const-string v1, "K2168_NONE_IS_RIGHT_DROP_A_PIN"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
-    const-string v1, "\u0e40\u0e23\u0e34\u0e48\u0e21\u0e17\u0e35\u0e48\u0e1c\u0e25\u0e41\u0e23\u0e01 \u0e40\u0e25\u0e37\u0e48\u0e2d\u0e19\u0e43\u0e2b\u0e49\u0e15\u0e23\u0e07\u0e41\u0e25\u0e49\u0e27\u0e01\u0e14\u0e19\u0e33\u0e17\u0e32\u0e07"
+    const-string v1, "K2169_STARTS_AT_THE_FIRST_RESULT_MOVE_IT_TO_TH"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3171,7 +3171,7 @@
     invoke-virtual {v7, v10}, Landroid/widget/ImageView;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 61
-    const-string v10, "\u0e01\u0e25\u0e31\u0e1a"
+    const-string v10, "K0410_BACK"
 
     invoke-static {v10}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3211,12 +3211,12 @@
 
     if-eqz v10, :cond_1
 
-    const-string v10, "\u0e40\u0e1e\u0e34\u0e48\u0e21\u0e08\u0e38\u0e14\u0e41\u0e27\u0e30"
+    const-string v10, "K2137_ADD_A_STOP"
 
     goto :goto_1
 
     :cond_1
-    const-string v10, "\u0e44\u0e1b\u0e17\u0e35\u0e48\u0e44\u0e2b\u0e19?"
+    const-string v10, "K2138_WHERE_TO"
 
     :goto_1
     invoke-static {v10}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -3244,7 +3244,7 @@
 
     invoke-direct {v10}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v14, "\u0e41\u0e27\u0e30\u0e01\u0e48\u0e2d\u0e19\u0e16\u0e36\u0e07 "
+    const-string v14, "K2139_A_STOP_BEFORE"
 
     invoke-static {v14}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3506,7 +3506,7 @@
     iput-object v2, v0, Lth/screen368g/app/PlaceActivity;->box:Landroid/widget/EditText;
 
     .line 95
-    const-string v4, "\u0e0a\u0e37\u0e48\u0e2d\u0e2a\u0e16\u0e32\u0e19\u0e17\u0e35\u0e48 \u0e2b\u0e23\u0e37\u0e2d\u0e27\u0e32\u0e07\u0e25\u0e34\u0e07\u0e01\u0e4c\u0e08\u0e32\u0e01 Google Maps"
+    const-string v4, "K0605_PLACE_NAME_OR_PASTE_A_GOOGLE_MAPS_LINK"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3598,7 +3598,7 @@
     invoke-virtual {v1, v4, v2}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 110
-    const-string v2, "\u0e04\u0e49\u0e19\u0e2b\u0e32"
+    const-string v2, "K0563_SEARCH"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

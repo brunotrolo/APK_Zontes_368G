@@ -160,7 +160,7 @@
 
     if-ne v2, v0, :cond_5
 
-    const-string v0, "\u0e40\u0e1b\u0e34\u0e14\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e02\u0e36\u0e49\u0e19\u0e08\u0e2d\u0e41\u0e25\u0e49\u0e27"
+    const-string v0, "K1630_MAP_ON_THE_BIKE_SCREEN_STARTED"
 
     :goto_2
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -170,7 +170,7 @@
     goto :goto_3
 
     :cond_5
-    const-string v0, "\u0e15\u0e48\u0e2d\u0e23\u0e16\u0e41\u0e25\u0e49\u0e27 (\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e15\u0e32\u0e21\u0e17\u0e35\u0e48\u0e15\u0e31\u0e49\u0e07\u0e44\u0e27\u0e49: \u0e40\u0e21\u0e37\u0e48\u0e2d\u0e23\u0e16\u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08)"
+    const-string v0, "K2566_CONNECTED_THE_MAP_AS_SET_IN_WHEN_THE_BIK"
 
     goto :goto_2
 
@@ -201,7 +201,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v3, "\u0e40\u0e1b\u0e34\u0e14\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e40\u0e2d\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49 ("
+    const-string v3, "K1631_COULD_NOT_START_THE_MAP_BY_ITSELF"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

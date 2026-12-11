@@ -102,63 +102,63 @@
     .line 480
     new-array v1, v1, [Ljava/lang/String;
 
-    const-string v2, "\u0e21.\u0e04."
+    const-string v2, "K0887_JAN"
 
     aput-object v2, v1, v3
 
-    const-string v2, "\u0e01.\u0e1e."
+    const-string v2, "K0393_FEB"
 
     aput-object v2, v1, v4
 
-    const-string v2, "\u0e21\u0e35.\u0e04."
+    const-string v2, "K0891_MAR"
 
     aput-object v2, v1, v5
 
-    const-string v2, "\u0e40\u0e21.\u0e22."
+    const-string v2, "K1353_APR"
 
     aput-object v2, v1, v6
 
-    const-string v2, "\u0e1e.\u0e04."
+    const-string v2, "K0872_MAY"
 
     aput-object v2, v1, v7
 
-    const-string v2, "\u0e21\u0e34.\u0e22."
+    const-string v2, "K0889_JUN"
 
     aput-object v2, v1, v0
 
     const/4 v0, 0x6
 
-    const-string v2, "\u0e01.\u0e04."
+    const-string v2, "K0392_JUL"
 
     aput-object v2, v1, v0
 
     const/4 v0, 0x7
 
-    const-string v2, "\u0e2a.\u0e04."
+    const-string v2, "K1119_AUG"
 
     aput-object v2, v1, v0
 
     const/16 v0, 0x8
 
-    const-string v2, "\u0e01.\u0e22."
+    const-string v2, "K0394_SEP"
 
     aput-object v2, v1, v0
 
     const/16 v0, 0x9
 
-    const-string v2, "\u0e15.\u0e04."
+    const-string v2, "K0663_OCT"
 
     aput-object v2, v1, v0
 
     const/16 v0, 0xa
 
-    const-string v2, "\u0e1e.\u0e22."
+    const-string v2, "K0873_NOV"
 
     aput-object v2, v1, v0
 
     const/16 v0, 0xb
 
-    const-string v2, "\u0e18.\u0e04."
+    const-string v2, "K0788_DEC"
 
     aput-object v2, v1, v0
 
@@ -540,7 +540,7 @@
 
     if-eqz v0, :cond_0
 
-    const-string p0, "\u0e2d\u0e37\u0e48\u0e19 \u0e46"
+    const-string p0, "K1263_OTHER"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -592,7 +592,7 @@
 
     if-eqz v1, :cond_1
 
-    const-string v0, "\u0e27\u0e31\u0e19\u0e19\u0e35\u0e49"
+    const-string v0, "K1117_TODAY"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -608,7 +608,7 @@
 
     if-eqz v0, :cond_2
 
-    const-string v0, "\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e27\u0e32\u0e19"
+    const-string v0, "K1355_YESTERDAY"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2749,7 +2749,7 @@
     .locals 1
 
     .line 115
-    const-string v0, "\u0e23\u0e16 V1 \u0e22\u0e31\u0e07\u0e14\u0e39\u0e01\u0e25\u0e49\u0e2d\u0e07\u0e08\u0e32\u0e01\u0e41\u0e2d\u0e1b\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\n\u0e0a\u0e38\u0e14\u0e25\u0e32\u0e22\u0e02\u0e2d\u0e07\u0e23\u0e16 V1 \u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e21\u0e35\u0e2a\u0e48\u0e27\u0e19\u0e01\u0e25\u0e49\u0e2d\u0e07 \u00b7 \u0e25\u0e32\u0e22\u0e41\u0e25\u0e30\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e43\u0e0a\u0e49\u0e44\u0e14\u0e49\u0e15\u0e32\u0e21\u0e1b\u0e01\u0e15\u0e34"
+    const-string v0, "K2853_THE_APP_CANNOT_SHOW_THE_CAMERA_OF_A_V1_B"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3023,7 +3023,7 @@
 
     if-eqz v0, :cond_1
 
-    const-string p0, "\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e23\u0e16\u0e15\u0e49\u0e2d\u0e07\u0e40\u0e1b\u0e47\u0e19 v47 \u0e02\u0e36\u0e49\u0e19\u0e44\u0e1b (\u0e2d\u0e31\u0e1b\u0e40\u0e14\u0e15\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e23\u0e16\u0e01\u0e48\u0e2d\u0e19: \u0e01\u0e32\u0e23\u0e4c\u0e14 \"\u0e2d\u0e31\u0e1b\u0e40\u0e14\u0e15\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e23\u0e16\")"
+    const-string p0, "K1204_THE_BIKE_SCREEN_MUST_BE_V47_OR_NEWER_UPD"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3041,7 +3041,7 @@
 
     if-eqz v0, :cond_2
 
-    const-string p0, "\u0e01\u0e25\u0e49\u0e2d\u0e07\u0e23\u0e16\u0e21\u0e35\u0e01\u0e32\u0e23\u0e40\u0e0a\u0e37\u0e48\u0e2d\u0e21\u0e15\u0e48\u0e2d\u0e04\u0e49\u0e32\u0e07\u0e2d\u0e22\u0e39\u0e48 (\u0e40\u0e15\u0e47\u0e21) \u00b7 \u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08\u0e23\u0e16 \u0e23\u0e2d 30 \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35 \u0e41\u0e25\u0e49\u0e27\u0e40\u0e1b\u0e34\u0e14\u0e43\u0e2b\u0e21\u0e48 \u0e08\u0e32\u0e01\u0e19\u0e31\u0e49\u0e19\u0e25\u0e2d\u0e07\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07"
+    const-string p0, "K0418_THE_DASH_CAM_HAS_STALE_CONNECTIONS_FULL"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3122,7 +3122,7 @@
 
     if-nez p0, :cond_5
 
-    const-string p0, "\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e15\u0e48\u0e2d Wi-Fi \u0e2d\u0e37\u0e48\u0e19\u0e2d\u0e22\u0e39\u0e48 (\u0e44\u0e21\u0e48\u0e43\u0e0a\u0e48 Wi-Fi \u0e02\u0e2d\u0e07\u0e23\u0e16) \u00b7 \u0e44\u0e1b\u0e17\u0e35\u0e48\u0e15\u0e31\u0e49\u0e07\u0e04\u0e48\u0e32 Wi-Fi \u0e41\u0e25\u0e49\u0e27\u0e40\u0e25\u0e37\u0e2d\u0e01 ZT_... \u0e02\u0e2d\u0e07\u0e23\u0e16"
+    const-string p0, "K0896_THE_PHONE_IS_ON_ANOTHER_WI_FI_NOT_THE_BI"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3132,7 +3132,7 @@
 
     .line 473
     :cond_5
-    const-string p0, "\u0e15\u0e34\u0e14\u0e15\u0e48\u0e2d\u0e23\u0e16\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49 \u00b7 \u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08\u0e23\u0e16 \u0e43\u0e2b\u0e49\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e15\u0e48\u0e2d Wi-Fi \u0e02\u0e2d\u0e07\u0e23\u0e16 (ZT_...) \u0e41\u0e25\u0e49\u0e27\u0e25\u0e2d\u0e07\u0e43\u0e2b\u0e21\u0e48"
+    const-string p0, "K0713_CAN_T_REACH_THE_BIKE_KEY_ON_JOIN_THE_BIK"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3170,7 +3170,7 @@
 
     const-string v0, "wm_text"
 
-    const-string v1, "368G \u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d"
+    const-string v1, "K0259_368G_SCREEN"
 
     invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 

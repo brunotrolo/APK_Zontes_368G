@@ -678,7 +678,7 @@
 
     if-eqz v0, :cond_0
 
-    const-string p0, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e1a\u0e25\u0e39\u0e17\u0e39\u0e18\u0e02\u0e2d\u0e07\u0e23\u0e16"
+    const-string p0, "K1619_NO_BIKE_BLUETOOTH_CHOSEN_YET"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -694,7 +694,7 @@
 
     if-nez v0, :cond_1
 
-    const-string p0, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e2d\u0e19\u0e38\u0e0d\u0e32\u0e15 \"\u0e2d\u0e38\u0e1b\u0e01\u0e23\u0e13\u0e4c\u0e17\u0e35\u0e48\u0e2d\u0e22\u0e39\u0e48\u0e43\u0e01\u0e25\u0e49\u0e40\u0e04\u0e35\u0e22\u0e07\""
+    const-string p0, "K1620_NEARBY_DEVICES_NOT_ALLOWED_YET"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -732,7 +732,7 @@
 
     if-nez p0, :cond_3
 
-    const-string p0, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e2d\u0e19\u0e38\u0e0d\u0e32\u0e15\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07"
+    const-string p0, "K1622_LOCATION_NOT_ALLOWED_YET"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -749,7 +749,7 @@
     .line 222
     :cond_4
     :goto_0
-    const-string p0, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e43\u0e2a\u0e48\u0e0a\u0e37\u0e48\u0e2d\u0e40\u0e15\u0e47\u0e21\u0e02\u0e2d\u0e07 Wi-Fi \u0e23\u0e16"
+    const-string p0, "K1621_THE_FULL_NAME_OF_THE_BIKE_WI_FI_IS_NOT_S"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -803,7 +803,7 @@
     .line 151
     new-instance v2, Landroid/app/NotificationChannel;
 
-    const-string v3, "\u0e15\u0e48\u0e2d\u0e23\u0e16\u0e40\u0e2d\u0e07\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08"
+    const-string v3, "K1618_CONNECT_BY_ITSELF_AT_KEY_ON"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -849,7 +849,7 @@
 
     move-result-object v1
 
-    const-string v3, "368G \u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d"
+    const-string v3, "K0259_368G_SCREEN"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -914,7 +914,7 @@
     .line 158
     new-instance p1, Landroid/app/Notification$Action$Builder;
 
-    const-string p2, "\u0e15\u0e31\u0e14\u0e01\u0e32\u0e23\u0e40\u0e0a\u0e37\u0e48\u0e2d\u0e21\u0e15\u0e48\u0e2d"
+    const-string p2, "K1690_DISCONNECT"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1490,12 +1490,12 @@
     if-eqz v1, :cond_3
 
     .line 120
-    const-string p1, "\u0e23\u0e16\u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08 \u00b7 \u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e17\u0e33\u0e07\u0e32\u0e19\u0e2d\u0e22\u0e39\u0e48 \u00b7 \u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16\u0e43\u0e2b\u0e21\u0e48"
+    const-string p1, "K1689_KEY_ON_THE_MAP_IS_RUNNING_JOINING_THE_BI"
 
     goto :goto_0
 
     :cond_3
-    const-string p1, "\u0e23\u0e16\u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08 \u00b7 \u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e17\u0e33\u0e07\u0e32\u0e19\u0e2d\u0e22\u0e39\u0e48\u0e41\u0e25\u0e49\u0e27"
+    const-string p1, "K1614_KEY_ON_THE_MAP_IS_ALREADY_RUNNING"
 
     :goto_0
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -1512,7 +1512,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v2, "\u0e23\u0e16\u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08 ("
+    const-string v2, "K1615_KEY_ON"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1555,7 +1555,7 @@
 
     .line 131
     :catch_1
-    const-string p1, "\u0e23\u0e16\u0e1e\u0e23\u0e49\u0e2d\u0e21\u0e41\u0e25\u0e49\u0e27 \u00b7 \u0e41\u0e15\u0e30\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e15\u0e48\u0e2d\u0e23\u0e16\u0e41\u0e25\u0e30\u0e40\u0e1b\u0e34\u0e14\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e02\u0e36\u0e49\u0e19\u0e08\u0e2d"
+    const-string p1, "K1616_BIKE_READY_TAP_TO_CONNECT_AND_PUT_THE_MA"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1564,7 +1564,7 @@
     invoke-static {p0, p1, v1}, Lth/screen368g/app/AutoLink;->notifyTap(Landroid/content/Context;Ljava/lang/String;Z)V
 
     .line 132
-    const-string p1, "\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e44\u0e21\u0e48\u0e22\u0e2d\u0e21\u0e43\u0e2b\u0e49\u0e41\u0e2d\u0e1b\u0e17\u0e33\u0e07\u0e32\u0e19\u0e40\u0e1a\u0e37\u0e49\u0e2d\u0e07\u0e2b\u0e25\u0e31\u0e07 (\u0e15\u0e31\u0e49\u0e07\u0e41\u0e1a\u0e15\u0e40\u0e15\u0e2d\u0e23\u0e35\u0e48\u0e40\u0e1b\u0e47\u0e19 \u0e44\u0e21\u0e48\u0e08\u0e33\u0e01\u0e31\u0e14)"
+    const-string p1, "K1617_THE_PHONE_DOES_NOT_LET_THE_APP_WORK_IN_T"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

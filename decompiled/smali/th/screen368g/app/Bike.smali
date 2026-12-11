@@ -996,7 +996,7 @@
     :cond_2
     new-instance p0, Ljava/io/IOException;
 
-    const-string p1, "\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e15\u0e48\u0e2d Wi-Fi \u0e02\u0e2d\u0e07\u0e23\u0e16"
+    const-string p1, "K1918_NOT_ON_THE_BIKE_S_WI_FI"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

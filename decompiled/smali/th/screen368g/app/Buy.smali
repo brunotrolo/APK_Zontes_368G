@@ -307,7 +307,7 @@
     :cond_1
     new-instance p0, Ljava/io/IOException;
 
-    const-string v0, "\u0e44\u0e21\u0e48\u0e21\u0e35\u0e01\u0e32\u0e23\u0e0b\u0e37\u0e49\u0e2d\u0e17\u0e35\u0e48\u0e23\u0e2d\u0e22\u0e37\u0e19\u0e22\u0e31\u0e19"
+    const-string v0, "K1533_NO_PURCHASE_WAITING_TO_BE_CONFIRMED"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -539,7 +539,7 @@
     :cond_2
     new-instance p0, Ljava/io/IOException;
 
-    const-string p1, "\u0e01\u0e23\u0e30\u0e14\u0e32\u0e19\u0e01\u0e25\u0e32\u0e07\u0e15\u0e2d\u0e1a\u0e44\u0e21\u0e48\u0e16\u0e39\u0e01\u0e15\u0e49\u0e2d\u0e07"
+    const-string p1, "K0405_BAD_ANSWER_FROM_THE_HUB"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1661,7 +1661,7 @@
 
     const-string v0, "req_state"
 
-    const-string v1, "\u0e2d\u0e19\u0e38\u0e21\u0e31\u0e15\u0e34"
+    const-string v1, "K1236_APPROVE"
 
     invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
@@ -1749,7 +1749,7 @@
 
     if-eqz p1, :cond_0
 
-    const-string p0, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e01\u0e39\u0e49\u0e04\u0e37\u0e19\u0e2d\u0e22\u0e39\u0e48 \u0e25\u0e2d\u0e07\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07\u0e43\u0e19\u0e2d\u0e35\u0e01\u0e2a\u0e31\u0e01\u0e04\u0e23\u0e39\u0e48"
+    const-string p0, "K0428_ALREADY_RESTORING_TRY_AGAIN_IN_A_MOMENT"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

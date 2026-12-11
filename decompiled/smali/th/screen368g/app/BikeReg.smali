@@ -200,7 +200,7 @@
 
     invoke-static {}, Lth/screen368g/app/BikeReg;->forget()V
 
-    const-string v0, "\u0e23\u0e16\u0e04\u0e31\u0e19\u0e19\u0e35\u0e49\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e25\u0e07\u0e0a\u0e38\u0e14\u0e08\u0e2d"
+    const-string v0, "K1000_THIS_BIKE_HAS_NO_SCREEN_KIT_INSTALLED"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -271,7 +271,7 @@
 
     invoke-static {}, Lth/screen368g/app/BikeReg;->forget()V
 
-    const-string v0, "\u0e2d\u0e48\u0e32\u0e19\u0e0a\u0e37\u0e48\u0e2d Wi-Fi \u0e23\u0e16\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49"
+    const-string v0, "K1266_CANNOT_READ_THE_NAME_OF_THE_BIKE_WI_FI"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -618,7 +618,7 @@
     if-nez v2, :cond_f
 
     .line 167
-    const-string v0, "\u0e01\u0e23\u0e30\u0e14\u0e32\u0e19\u0e01\u0e25\u0e32\u0e07\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e23\u0e2d\u0e07\u0e23\u0e31\u0e1a"
+    const-string v0, "K0407_THE_HUB_DOES_NOT_SUPPORT_THIS_YET"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -767,7 +767,7 @@
 
     if-nez v0, :cond_15
 
-    const-string v0, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e15\u0e23\u0e27\u0e08 (\u0e15\u0e49\u0e2d\u0e07\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15)"
+    const-string v0, "K0958_NOT_CHECKED_YET_NEEDS_INTERNET"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -789,7 +789,7 @@
     :catch_2
     invoke-static {}, Lth/screen368g/app/BikeReg;->forget()V
 
-    const-string v0, "\u0e23\u0e16\u0e44\u0e21\u0e48\u0e15\u0e2d\u0e1a"
+    const-string v0, "K1027_THE_BIKE_DOES_NOT_ANSWER"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1176,7 +1176,7 @@
     if-eq v0, v1, :cond_0
 
     .line 67
-    const-string v0, "\u0e23\u0e16\u0e04\u0e31\u0e19\u0e19\u0e35\u0e49\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e25\u0e07\u0e17\u0e30\u0e40\u0e1a\u0e35\u0e22\u0e19\n\u0e2a\u0e48\u0e27\u0e19\u0e17\u0e35\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e15\u0e48\u0e2d\u0e23\u0e16 (\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e02\u0e36\u0e49\u0e19\u0e08\u0e2d \u0e41\u0e15\u0e48\u0e07\u0e08\u0e2d \u0e04\u0e25\u0e31\u0e07\u0e2a\u0e35) \u0e43\u0e0a\u0e49\u0e44\u0e14\u0e49\u0e01\u0e31\u0e1a\u0e23\u0e16\u0e17\u0e35\u0e48\u0e25\u0e07\u0e17\u0e30\u0e40\u0e1a\u0e35\u0e22\u0e19\u0e01\u0e31\u0e1a\u0e1c\u0e39\u0e49\u0e02\u0e32\u0e22\u0e40\u0e17\u0e48\u0e32\u0e19\u0e31\u0e49\u0e19"
+    const-string v0, "K1001_THIS_BIKE_IS_NOT_REGISTERED_THE_PARTS_TH"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1186,7 +1186,7 @@
 
     .line 66
     :cond_0
-    const-string v0, "\u0e23\u0e16\u0e04\u0e31\u0e19\u0e19\u0e35\u0e49\u0e43\u0e0a\u0e49\u0e01\u0e31\u0e1a\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e04\u0e23\u0e1a\u0e08\u0e33\u0e19\u0e27\u0e19\u0e41\u0e25\u0e49\u0e27 \u0e15\u0e34\u0e14\u0e15\u0e48\u0e2d\u0e1c\u0e39\u0e49\u0e02\u0e32\u0e22\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e25\u0e1a\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e40\u0e01\u0e48\u0e32"
+    const-string v0, "K1003_THIS_BIKE_IS_ALREADY_USED_WITH_THE_FULL"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1196,7 +1196,7 @@
 
     .line 65
     :cond_1
-    const-string v0, "\u0e23\u0e16\u0e04\u0e31\u0e19\u0e19\u0e35\u0e49\u0e16\u0e39\u0e01\u0e23\u0e30\u0e07\u0e31\u0e1a\u0e01\u0e32\u0e23\u0e43\u0e0a\u0e49\u0e07\u0e32\u0e19\u0e01\u0e31\u0e1a\u0e41\u0e2d\u0e1b \u0e15\u0e34\u0e14\u0e15\u0e48\u0e2d\u0e1c\u0e39\u0e49\u0e02\u0e32\u0e22"
+    const-string v0, "K0998_THIS_BIKE_HAS_BEEN_SUSPENDED_FROM_USE_WI"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1206,7 +1206,7 @@
 
     .line 64
     :cond_2
-    const-string v0, "\u0e23\u0e16\u0e04\u0e31\u0e19\u0e19\u0e35\u0e49\u0e23\u0e2d\u0e1c\u0e39\u0e49\u0e02\u0e32\u0e22\u0e2d\u0e19\u0e38\u0e21\u0e31\u0e15\u0e34\u0e01\u0e32\u0e23\u0e25\u0e07\u0e17\u0e30\u0e40\u0e1a\u0e35\u0e22\u0e19\n\u0e2a\u0e48\u0e27\u0e19\u0e17\u0e35\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e15\u0e48\u0e2d\u0e23\u0e16 (\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e02\u0e36\u0e49\u0e19\u0e08\u0e2d \u0e41\u0e15\u0e48\u0e07\u0e08\u0e2d \u0e04\u0e25\u0e31\u0e07\u0e2a\u0e35) \u0e08\u0e30\u0e43\u0e0a\u0e49\u0e44\u0e14\u0e49\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e2d\u0e19\u0e38\u0e21\u0e31\u0e15\u0e34\u0e41\u0e25\u0e49\u0e27"
+    const-string v0, "K1002_THIS_BIKE_IS_WAITING_FOR_THE_SELLER_TO_A"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1974,7 +1974,7 @@
 
     if-nez p0, :cond_0
 
-    const-string p0, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e15\u0e48\u0e2d\u0e23\u0e16"
+    const-string p0, "K0970_NOT_CONNECTED_TO_THE_BIKE"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1992,7 +1992,7 @@
     return-object p0
 
     :cond_1
-    const-string p0, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e15\u0e23\u0e27\u0e08..."
+    const-string p0, "K0434_CHECKING"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2006,7 +2006,7 @@
     if-ne v2, p0, :cond_3
 
     .line 75
-    const-string v1, "\u0e25\u0e07\u0e17\u0e30\u0e40\u0e1a\u0e35\u0e22\u0e19\u0e41\u0e25\u0e49\u0e27"
+    const-string v1, "K1079_REGISTERED"
 
     :goto_0
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -2020,7 +2020,7 @@
 
     if-ne v2, v1, :cond_4
 
-    const-string v1, "\u0e23\u0e2d\u0e1c\u0e39\u0e49\u0e02\u0e32\u0e22\u0e2d\u0e19\u0e38\u0e21\u0e31\u0e15\u0e34"
+    const-string v1, "K1052_WAITING_FOR_THE_SELLER_TO_APPROVE"
 
     goto :goto_0
 
@@ -2029,7 +2029,7 @@
 
     if-ne v2, v1, :cond_5
 
-    const-string v1, "\u0e16\u0e39\u0e01\u0e23\u0e30\u0e07\u0e31\u0e1a"
+    const-string v1, "K0746_SUSPENDED"
 
     goto :goto_0
 
@@ -2039,7 +2039,7 @@
     if-ne v2, v1, :cond_6
 
     .line 76
-    const-string v1, "\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e04\u0e23\u0e1a\u0e08\u0e33\u0e19\u0e27\u0e19\u0e41\u0e25\u0e49\u0e27"
+    const-string v1, "K0895_PHONE_LIMIT_REACHED"
 
     :goto_1
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -2053,7 +2053,7 @@
 
     if-ne v2, v1, :cond_7
 
-    const-string v1, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e25\u0e07\u0e17\u0e30\u0e40\u0e1a\u0e35\u0e22\u0e19"
+    const-string v1, "K0972_NOT_REGISTERED"
 
     goto :goto_1
 
@@ -2067,7 +2067,7 @@
     goto :goto_2
 
     :cond_8
-    const-string v1, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e15\u0e23\u0e27\u0e08 (\u0e15\u0e49\u0e2d\u0e07\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15)"
+    const-string v1, "K0958_NOT_CHECKED_YET_NEEDS_INTERNET"
 
     goto :goto_1
 
@@ -2087,7 +2087,7 @@
 
     move-result-object p0
 
-    const-string v0, " \u00b7 \u0e22\u0e31\u0e07\u0e43\u0e0a\u0e49\u0e44\u0e14\u0e49\u0e15\u0e32\u0e21\u0e1b\u0e01\u0e15\u0e34"
+    const-string v0, "K0060_STILL_WORKS_AS_USUAL"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

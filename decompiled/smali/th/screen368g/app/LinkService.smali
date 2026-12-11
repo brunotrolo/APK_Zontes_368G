@@ -206,7 +206,7 @@
 
     if-eqz v0, :cond_0
 
-    const-string v0, "\u0e15\u0e48\u0e2d\u0e23\u0e16\u0e2d\u0e22\u0e39\u0e48 \u00b7 \u0e41\u0e15\u0e30\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e1b\u0e34\u0e14\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e02\u0e36\u0e49\u0e19\u0e08\u0e2d"
+    const-string v0, "K1692_CONNECTED_TO_THE_BIKE_TAP_TO_PUT_THE_MAP"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -215,7 +215,7 @@
     return-object v0
 
     :cond_0
-    const-string v0, "\u0e15\u0e48\u0e2d\u0e23\u0e16\u0e2d\u0e22\u0e39\u0e48 \u00b7 \u0e41\u0e15\u0e30\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e1b\u0e34\u0e14\u0e41\u0e2d\u0e1b"
+    const-string v0, "K1693_CONNECTED_TO_THE_BIKE_TAP_TO_OPEN_THE_AP"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -227,7 +227,7 @@
     if-eqz v0, :cond_2
 
     .line 65
-    const-string v0, "\u0e15\u0e48\u0e2d\u0e23\u0e16\u0e41\u0e25\u0e49\u0e27 \u00b7 \u0e41\u0e15\u0e30\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e1b\u0e34\u0e14\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e02\u0e36\u0e49\u0e19\u0e08\u0e2d"
+    const-string v0, "K1625_BIKE_CONNECTED_TAP_TO_PUT_THE_MAP_ON_THE"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -236,7 +236,7 @@
     return-object v0
 
     :cond_2
-    const-string v0, "\u0e15\u0e48\u0e2d\u0e23\u0e16\u0e41\u0e25\u0e49\u0e27 \u00b7 \u0e41\u0e15\u0e30\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e1b\u0e34\u0e14\u0e41\u0e2d\u0e1b"
+    const-string v0, "K1626_BIKE_CONNECTED_TAP_TO_OPEN_THE_APP"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -393,7 +393,7 @@
     if-eqz v1, :cond_5
 
     .line 51
-    const-string v1, "\u0e15\u0e48\u0e2d\u0e23\u0e16\u0e2d\u0e22\u0e39\u0e48"
+    const-string v1, "K1691_CONNECTED_TO_THE_BIKE"
 
     :goto_2
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -403,7 +403,7 @@
     goto :goto_3
 
     :cond_5
-    const-string v1, "\u0e23\u0e16\u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08\u0e41\u0e25\u0e49\u0e27 \u00b7 \u0e01\u0e33\u0e25\u0e31\u0e07\u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16..."
+    const-string v1, "K1623_KEY_ON_JOINING_THE_BIKE_WI_FI"
 
     goto :goto_2
 

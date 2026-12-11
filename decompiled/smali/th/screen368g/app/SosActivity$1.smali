@@ -94,7 +94,7 @@
 
     if-eqz v4, :cond_1
 
-    const-string v4, "(\u0e08\u0e33\u0e25\u0e2d\u0e07 \u0e44\u0e21\u0e48\u0e2a\u0e48\u0e07\u0e08\u0e23\u0e34\u0e07)\n"
+    const-string v4, "K0211_SIMULATION_NOTHING_IS_SENT"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -110,7 +110,7 @@
 
     move-result-object v3
 
-    const-string v4, "\u0e2a\u0e48\u0e07 SOS \u0e43\u0e19 "
+    const-string v4, "K1145_SENDING_SOS_IN"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -132,7 +132,7 @@
 
     move-result-object v0
 
-    const-string v1, " \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35\n\u0e44\u0e21\u0e48\u0e40\u0e1b\u0e47\u0e19\u0e44\u0e23 \u0e01\u0e14 \"\u0e09\u0e31\u0e19\u0e44\u0e21\u0e48\u0e40\u0e1b\u0e47\u0e19\u0e44\u0e23\""
+    const-string v1, "K0165_SECONDS_IF_YOU_RE_FINE_TAP_I_M_OK"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

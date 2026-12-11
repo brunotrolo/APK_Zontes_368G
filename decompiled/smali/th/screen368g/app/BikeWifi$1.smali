@@ -66,7 +66,7 @@
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 77
-    const-string v0, "\u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16\u0e41\u0e25\u0e49\u0e27"
+    const-string v0, "K0723_CONNECTED_TO_THE_BIKE_WI_FI"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -129,7 +129,7 @@
     .line 85
     iget-object p1, p0, Lth/screen368g/app/BikeWifi$1;->val$c:Landroid/content/Context;
 
-    const-string v0, "Wi-Fi \u0e23\u0e16\u0e2b\u0e25\u0e38\u0e14"
+    const-string v0, "K0308_BIKE_WI_FI_DISCONNECTED"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -146,7 +146,7 @@
     .line 86
     iget-object v0, p0, Lth/screen368g/app/BikeWifi$1;->val$c:Landroid/content/Context;
 
-    const-string v1, "\u0e44\u0e21\u0e48\u0e1e\u0e1a Wi-Fi \u0e23\u0e16 (\u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08 \u0e41\u0e25\u0e30\u0e40\u0e1b\u0e34\u0e14 Wi-Fi \u0e23\u0e16\u0e17\u0e35\u0e48\u0e2b\u0e19\u0e49\u0e32 \u0e15\u0e31\u0e49\u0e07\u0e04\u0e48\u0e32 > \u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25 \u0e02\u0e2d\u0e07\u0e23\u0e16)"
+    const-string v1, "K1525_BIKE_WI_FI_NOT_FOUND_TURN_THE_KEY_ON_AND"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

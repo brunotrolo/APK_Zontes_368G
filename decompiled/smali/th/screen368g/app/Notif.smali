@@ -588,7 +588,7 @@
 
     if-eqz v4, :cond_b
 
-    const-string v4, "\u0e2a\u0e32\u0e22\u0e40\u0e02\u0e49\u0e32"
+    const-string v4, "K1860_INCOMING_CALL"
 
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -605,7 +605,7 @@
 
     move-result-object v4
 
-    const-string v5, " \u0e42\u0e17\u0e23\u0e40\u0e02\u0e49\u0e32"
+    const-string v5, "K1861_CALL"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -869,7 +869,7 @@
     .line 116
     :cond_17
     :goto_6
-    const-string p0, "\u0e02\u0e49\u0e2d\u0e04\u0e27\u0e32\u0e21\u0e43\u0e2b\u0e21\u0e48"
+    const-string p0, "K1862_NEW_MESSAGE"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -986,7 +986,7 @@
 
     const/4 v3, 0x2
 
-    const-string v5, "\u0e2a\u0e32\u0e22\u0e40\u0e02\u0e49\u0e32"
+    const-string v5, "K1860_INCOMING_CALL"
 
     aput-object v5, v2, v3
 

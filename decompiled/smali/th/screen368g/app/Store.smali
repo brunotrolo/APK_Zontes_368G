@@ -465,7 +465,7 @@
     if-nez v1, :cond_0
 
     .line 196
-    const-string p2, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e40\u0e1b\u0e34\u0e14\u0e02\u0e32\u0e22\u0e23\u0e32\u0e22\u0e01\u0e32\u0e23\u0e19\u0e35\u0e49\u0e43\u0e19 Google Play"
+    const-string p2, "K0956_THIS_ITEM_IS_NOT_ON_SALE_IN_GOOGLE_PLAY"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -762,7 +762,7 @@
 
     .line 228
     :cond_1
-    const-string p2, "Google Play \u0e1a\u0e2d\u0e01\u0e27\u0e48\u0e32\u0e0b\u0e37\u0e49\u0e2d\u0e41\u0e25\u0e49\u0e27 \u0e41\u0e15\u0e48\u0e2b\u0e32\u0e43\u0e1a\u0e40\u0e2a\u0e23\u0e47\u0e08\u0e44\u0e21\u0e48\u0e40\u0e08\u0e2d \u0e25\u0e2d\u0e07\u0e43\u0e2b\u0e21\u0e48\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07"
+    const-string p2, "K0281_GOOGLE_PLAY_SAYS_IT_IS_BOUGHT_BUT_THE_RE"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1238,7 +1238,7 @@
     invoke-static {}, Lth/screen368g/app/Store;->renew()V
 
     .line 102
-    const-string v0, "\u0e15\u0e48\u0e2d Google Play \u0e44\u0e21\u0e48\u0e44\u0e14\u0e49 (\u0e15\u0e49\u0e2d\u0e07\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15: \u0e16\u0e49\u0e32\u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16\u0e2d\u0e22\u0e39\u0e48 \u0e43\u0e2b\u0e49\u0e1b\u0e34\u0e14\u0e01\u0e48\u0e2d\u0e19)"
+    const-string v0, "K0716_CANNOT_REACH_GOOGLE_PLAY_NEEDS_INTERNET"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1455,7 +1455,7 @@
     if-ne v2, v1, :cond_8
 
     .line 258
-    const-string p0, "\u0e0b\u0e37\u0e49\u0e2d\u0e23\u0e32\u0e22\u0e01\u0e32\u0e23\u0e19\u0e35\u0e49\u0e41\u0e25\u0e49\u0e27 \u00b7 \u0e01\u0e14 \"\u0e01\u0e39\u0e49\u0e04\u0e37\u0e19\u0e17\u0e35\u0e48\u0e0b\u0e37\u0e49\u0e2d\u0e41\u0e25\u0e49\u0e27\""
+    const-string p0, "K0627_ALREADY_BOUGHT_TAP_RESTORE_PURCHASES"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1473,7 +1473,7 @@
 
     if-eqz v1, :cond_9
 
-    const-string p0, "Google Play \u0e2b\u0e25\u0e38\u0e14\u0e23\u0e30\u0e2b\u0e27\u0e48\u0e32\u0e07\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e48\u0e32\u0e22\u0e40\u0e07\u0e34\u0e19\n\n\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e23\u0e39\u0e49\u0e27\u0e48\u0e32\u0e08\u0e48\u0e32\u0e22\u0e40\u0e07\u0e34\u0e19\u0e41\u0e25\u0e49\u0e27\u0e2b\u0e23\u0e37\u0e2d\u0e22\u0e31\u0e07: \u0e40\u0e1b\u0e34\u0e14 Play Store > \u0e23\u0e39\u0e1b\u0e42\u0e1b\u0e23\u0e44\u0e1f\u0e25\u0e4c > \u0e01\u0e32\u0e23\u0e0a\u0e33\u0e23\u0e30\u0e40\u0e07\u0e34\u0e19\u0e41\u0e25\u0e30\u0e01\u0e32\u0e23\u0e2a\u0e21\u0e31\u0e04\u0e23\u0e43\u0e0a\u0e49\u0e1a\u0e23\u0e34\u0e01\u0e32\u0e23 > \u0e07\u0e1a\u0e1b\u0e23\u0e30\u0e21\u0e32\u0e13\u0e41\u0e25\u0e30\u0e1b\u0e23\u0e30\u0e27\u0e31\u0e15\u0e34 \u0e14\u0e39\u0e01\u0e48\u0e2d\u0e19\n\u2022 \u0e21\u0e35\u0e23\u0e32\u0e22\u0e01\u0e32\u0e23\u0e19\u0e35\u0e49\u0e41\u0e25\u0e49\u0e27: \u0e01\u0e14 \"\u0e01\u0e39\u0e49\u0e04\u0e37\u0e19\u0e17\u0e35\u0e48\u0e0b\u0e37\u0e49\u0e2d\u0e41\u0e25\u0e49\u0e27\" (\u0e2d\u0e22\u0e48\u0e32\u0e0b\u0e37\u0e49\u0e2d\u0e0b\u0e49\u0e33)\n\u2022 \u0e44\u0e21\u0e48\u0e21\u0e35: \u0e01\u0e14 \"\u0e0b\u0e37\u0e49\u0e2d\" \u0e43\u0e2b\u0e21\u0e48\u0e44\u0e14\u0e49"
+    const-string p0, "K3065_GOOGLE_PLAY_DROPPED_WHILE_THE_PAYMENT_PA"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1929,7 +1929,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "Google Play \u0e15\u0e2d\u0e1a\u0e27\u0e48\u0e32 "
+    const-string v1, "K0280_GOOGLE_PLAY_ANSWERED"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2009,7 +2009,7 @@
 
     .line 144
     :cond_2
-    const-string p0, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e40\u0e1b\u0e34\u0e14\u0e02\u0e32\u0e22\u0e23\u0e32\u0e22\u0e01\u0e32\u0e23\u0e19\u0e35\u0e49\u0e43\u0e19 Google Play"
+    const-string p0, "K0956_THIS_ITEM_IS_NOT_ON_SALE_IN_GOOGLE_PLAY"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2019,7 +2019,7 @@
 
     .line 141
     :cond_3
-    const-string p0, "\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e19\u0e35\u0e49\u0e0b\u0e37\u0e49\u0e2d\u0e1c\u0e48\u0e32\u0e19 Google Play \u0e44\u0e21\u0e48\u0e44\u0e14\u0e49 (\u0e25\u0e07\u0e0a\u0e37\u0e48\u0e2d\u0e40\u0e02\u0e49\u0e32\u0e43\u0e0a\u0e49 Play Store \u0e2b\u0e23\u0e37\u0e2d\u0e2d\u0e31\u0e1b\u0e40\u0e14\u0e15 Play Store \u0e01\u0e48\u0e2d\u0e19)"
+    const-string p0, "K0898_THIS_PHONE_CANNOT_BUY_THROUGH_GOOGLE_PLA"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2029,7 +2029,7 @@
 
     .line 143
     :cond_4
-    const-string p0, "\u0e15\u0e48\u0e2d Google Play \u0e44\u0e21\u0e48\u0e44\u0e14\u0e49 (\u0e15\u0e49\u0e2d\u0e07\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15: \u0e16\u0e49\u0e32\u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16\u0e2d\u0e22\u0e39\u0e48 \u0e43\u0e2b\u0e49\u0e1b\u0e34\u0e14\u0e01\u0e48\u0e2d\u0e19)"
+    const-string p0, "K0716_CANNOT_REACH_GOOGLE_PLAY_NEEDS_INTERNET"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2039,7 +2039,7 @@
 
     .line 145
     :cond_5
-    const-string p0, "\u0e15\u0e48\u0e2d Google Play \u0e44\u0e21\u0e48\u0e15\u0e34\u0e14 (\u0e25\u0e2d\u0e07\u0e43\u0e2b\u0e21\u0e48\u0e40\u0e2d\u0e07\u0e41\u0e25\u0e49\u0e27 1 \u0e04\u0e23\u0e31\u0e49\u0e07)\n\n1. \u0e40\u0e1b\u0e34\u0e14\u0e41\u0e2d\u0e1b Play Store 1 \u0e04\u0e23\u0e31\u0e49\u0e07 \u0e41\u0e25\u0e49\u0e27\u0e01\u0e25\u0e31\u0e1a\u0e21\u0e32\u0e01\u0e14 \"\u0e0b\u0e37\u0e49\u0e2d\" \u0e43\u0e2b\u0e21\u0e48\n2. \u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49: \u0e2d\u0e31\u0e1b\u0e40\u0e14\u0e15 Play Store (Play Store > \u0e23\u0e39\u0e1b\u0e42\u0e1b\u0e23\u0e44\u0e1f\u0e25\u0e4c > \u0e01\u0e32\u0e23\u0e15\u0e31\u0e49\u0e07\u0e04\u0e48\u0e32 > \u0e40\u0e01\u0e35\u0e48\u0e22\u0e27\u0e01\u0e31\u0e1a > \u0e2d\u0e31\u0e1b\u0e40\u0e14\u0e15 Play Store) \u0e2b\u0e23\u0e37\u0e2d\u0e1b\u0e34\u0e14-\u0e40\u0e1b\u0e34\u0e14\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\n3. \u0e15\u0e49\u0e2d\u0e07\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15: \u0e16\u0e49\u0e32\u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16\u0e2d\u0e22\u0e39\u0e48 \u0e43\u0e2b\u0e49\u0e40\u0e1b\u0e34\u0e14\u0e40\u0e19\u0e47\u0e15\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d\u0e14\u0e49\u0e27\u0e22\n\n\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e21\u0e35\u0e01\u0e32\u0e23\u0e15\u0e31\u0e14\u0e40\u0e07\u0e34\u0e19"
+    const-string p0, "K3064_COULD_NOT_REACH_GOOGLE_PLAY_THE_APP_TRIE"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

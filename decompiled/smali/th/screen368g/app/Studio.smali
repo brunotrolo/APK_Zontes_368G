@@ -1800,7 +1800,7 @@
     .line 230
     const-string v2, "ok"
 
-    const-string v3, "\u0e2a\u0e48\u0e07\u0e44\u0e21\u0e48\u0e2a\u0e33\u0e40\u0e23\u0e47\u0e08 ("
+    const-string v3, "K1198_SEND_FAILED"
 
     const-string v4, ")"
 
@@ -1846,7 +1846,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v12, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e2a\u0e48\u0e07 "
+    const-string v12, "K0446_SENDING"
 
     invoke-static {v12}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2056,7 +2056,7 @@
 
     if-eqz v5, :cond_3
 
-    const-string v0, "\u0e1e\u0e37\u0e49\u0e19\u0e17\u0e35\u0e48\u0e43\u0e19\u0e23\u0e16\u0e44\u0e21\u0e48\u0e1e\u0e2d"
+    const-string v0, "K0880_NOT_ENOUGH_SPACE_ON_THE_BIKE"
 
     :goto_4
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -2089,7 +2089,7 @@
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v6, "\u0e23\u0e16\u0e44\u0e21\u0e48\u0e23\u0e31\u0e1a ("
+    const-string v6, "K1028_BIKE_REJECTED_IT"
 
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2115,7 +2115,7 @@
 
     :cond_5
     :goto_5
-    const-string v0, "\u0e43\u0e19\u0e23\u0e16\u0e44\u0e21\u0e48\u0e21\u0e35\u0e25\u0e32\u0e22\u0e17\u0e35\u0e48\u0e43\u0e0a\u0e49\u0e40\u0e1b\u0e47\u0e19\u0e41\u0e1a\u0e1a (\u0e2d\u0e31\u0e1b\u0e40\u0e14\u0e15\u0e0a\u0e38\u0e14\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e01\u0e48\u0e2d\u0e19)"
+    const-string v0, "K1477_THE_BIKE_HAS_NO_LOOK_THAT_SUPPORTS_DESIG"
 
     goto :goto_4
 
@@ -2199,7 +2199,7 @@
 
     if-eqz v5, :cond_8
 
-    const-string v1, " \u00b7 \u0e43\u0e0a\u0e49\u0e41\u0e1a\u0e1a\u0e25\u0e48\u0e32\u0e2a\u0e38\u0e14\u0e41\u0e25\u0e49\u0e27 \u0e08\u0e2d\u0e23\u0e16\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e43\u0e19 2-3 \u0e27\u0e34\u0e19\u0e32\u0e17\u0e35"
+    const-string v1, "K0081_LATEST_DESIGN_APPLIED_THE_BIKE_SCREEN_C"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2228,7 +2228,7 @@
 
     if-eqz v1, :cond_9
 
-    const-string v1, " \u00b7 \u0e43\u0e0a\u0e49\u0e41\u0e1a\u0e1a\u0e25\u0e48\u0e32\u0e2a\u0e38\u0e14\u0e41\u0e25\u0e49\u0e27"
+    const-string v1, "K0080_LATEST_DESIGN_APPLIED"
 
     :goto_7
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -2238,7 +2238,7 @@
     goto :goto_8
 
     :cond_9
-    const-string v1, " \u00b7 \u0e40\u0e25\u0e37\u0e2d\u0e01\u0e41\u0e1a\u0e1a\u0e25\u0e48\u0e32\u0e2a\u0e38\u0e14\u0e41\u0e25\u0e49\u0e27 \u0e08\u0e30\u0e02\u0e36\u0e49\u0e19\u0e2b\u0e25\u0e31\u0e07\u0e1b\u0e34\u0e14-\u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08\u0e2b\u0e19\u0e36\u0e48\u0e07\u0e04\u0e23\u0e31\u0e49\u0e07"
+    const-string v1, "K0074_LATEST_DESIGN_SELECTED_SHOWS_AFTER_ONE"
 
     goto :goto_7
 
@@ -2257,7 +2257,7 @@
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v6, "\u0e2a\u0e48\u0e07\u0e02\u0e36\u0e49\u0e19\u0e23\u0e16\u0e41\u0e25\u0e49\u0e27 "
+    const-string v6, "K1150_SENT_TO_THE_BIKE"
 
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2271,7 +2271,7 @@
 
     move-result-object v5
 
-    const-string v6, " \u0e41\u0e1a\u0e1a"
+    const-string v6, "K0183_DESIGN_S"
 
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2346,7 +2346,7 @@
     if-le v9, v1, :cond_e
 
     .line 262
-    const-string v1, "\n(\u0e23\u0e16\u0e40\u0e01\u0e47\u0e1a\u0e23\u0e39\u0e1b/\u0e41\u0e1a\u0e1a\u0e02\u0e2d\u0e07\u0e09\u0e31\u0e19\u0e44\u0e27\u0e49\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e25\u0e30 3 \u0e2d\u0e31\u0e19\u0e25\u0e48\u0e32\u0e2a\u0e38\u0e14)"
+    const-string v1, "K0314_THE_BIKE_KEEPS_THE_3_LATEST_OF_MY_PICTU"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2368,7 +2368,7 @@
 
     if-eqz v1, :cond_f
 
-    const-string v0, "\u0e44\u0e21\u0e48\u0e21\u0e35\u0e41\u0e1a\u0e1a\u0e23\u0e2d\u0e2a\u0e48\u0e07"
+    const-string v0, "K1543_NO_DESIGNS_WAITING_TO_SEND"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3009,7 +3009,7 @@
 
     if-eqz v0, :cond_0
 
-    const-string p0, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e2a\u0e48\u0e07\u0e2d\u0e22\u0e39\u0e48"
+    const-string p0, "K0452_ALREADY_SENDING"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

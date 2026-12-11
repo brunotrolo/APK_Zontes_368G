@@ -274,7 +274,7 @@
     sput-object v4, Lth/screen368g/app/BikeWifi;->cb:Landroid/net/ConnectivityManager$NetworkCallback;
 
     .line 89
-    const-string p0, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16..."
+    const-string p0, "K0437_CONNECTING_TO_THE_BIKE_WI_FI"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -308,7 +308,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v3, "\u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16\u0e08\u0e32\u0e01\u0e41\u0e2d\u0e1b\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49 ("
+    const-string v3, "K0719_CANNOT_CONNECT_TO_THE_BIKE_WI_FI_FROM_TH"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

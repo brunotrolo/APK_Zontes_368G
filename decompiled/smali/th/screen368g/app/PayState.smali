@@ -46,7 +46,7 @@
     if-ne p0, v0, :cond_0
 
     .line 53
-    const-string p0, "\u0e40\u0e0a\u0e47\u0e01\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49"
+    const-string p0, "K2827_CHECK_NOW"
 
     return-object p0
 
@@ -55,12 +55,12 @@
 
     if-ne p0, v0, :cond_1
 
-    const-string p0, "\u0e25\u0e2d\u0e07\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07"
+    const-string p0, "K2983_TRY_AGAIN"
 
     return-object p0
 
     :cond_1
-    const-string p0, "\u0e22\u0e37\u0e19\u0e22\u0e31\u0e19\u0e01\u0e32\u0e23\u0e0b\u0e37\u0e49\u0e2d"
+    const-string p0, "K0988_CONFIRM_PURCHASE"
 
     return-object p0
 .end method
@@ -116,7 +116,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "\n\u0e40\u0e25\u0e02\u0e04\u0e33\u0e2a\u0e31\u0e48\u0e07\u0e0b\u0e37\u0e49\u0e2d "
+    const-string v1, "K2955_ORDER_NUMBER"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -150,7 +150,7 @@
 
     invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v0, "\u0e02\u0e31\u0e49\u0e19\u0e17\u0e35\u0e48 4 \u0e08\u0e32\u0e01 8 \u00b7 \u0e23\u0e2d Google \u0e22\u0e37\u0e19\u0e22\u0e31\u0e19\u0e01\u0e32\u0e23\u0e08\u0e48\u0e32\u0e22\u0e40\u0e07\u0e34\u0e19\n"
+    const-string v0, "K2956_STEP_4_OF_8_WAITING_FOR_GOOGLE_TO_CONFIR"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -167,7 +167,7 @@
 
     if-eqz v0, :cond_2
 
-    const-string p2, "\u0e08\u0e48\u0e32\u0e22\u0e1c\u0e48\u0e32\u0e19\u0e18\u0e19\u0e32\u0e04\u0e32\u0e23 / \u0e1e\u0e23\u0e49\u0e2d\u0e21\u0e40\u0e1e\u0e22\u0e4c \u0e2d\u0e32\u0e08\u0e43\u0e0a\u0e49 1-10 \u0e19\u0e32\u0e17\u0e35 \u00b7 \u0e44\u0e21\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e01\u0e14\u0e0b\u0e37\u0e49\u0e2d\u0e2d\u0e35\u0e01 \u00b7 \u0e41\u0e2d\u0e1b\u0e40\u0e0a\u0e47\u0e01\u0e40\u0e2d\u0e07\u0e17\u0e38\u0e01 1 \u0e19\u0e32\u0e17\u0e35"
+    const-string p2, "K2957_PAYING_BY_BANK_PROMPTPAY_CAN_TAKE_1_10_M"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -198,7 +198,7 @@
 
     invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v0, "\u0e02\u0e31\u0e49\u0e19\u0e17\u0e35\u0e48 4 \u0e08\u0e32\u0e01 8 \u00b7 \u0e08\u0e48\u0e32\u0e22\u0e40\u0e07\u0e34\u0e19\u0e41\u0e25\u0e49\u0e27 \u2713 \u0e23\u0e49\u0e32\u0e19\u0e22\u0e31\u0e07\u0e23\u0e31\u0e1a\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\n"
+    const-string v0, "K2958_STEP_4_OF_8_PAID_THE_SHOP_CANNOT_TAKE_IT"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -215,7 +215,7 @@
 
     if-eqz v0, :cond_4
 
-    const-string p2, "\u0e23\u0e30\u0e1a\u0e1a\u0e23\u0e49\u0e32\u0e19\u0e21\u0e35\u0e1b\u0e31\u0e0d\u0e2b\u0e32\u0e0a\u0e31\u0e48\u0e27\u0e04\u0e23\u0e32\u0e27 \u0e40\u0e07\u0e34\u0e19\u0e44\u0e21\u0e48\u0e2b\u0e32\u0e22 \u00b7 \u0e41\u0e2d\u0e1b\u0e25\u0e2d\u0e07\u0e43\u0e2b\u0e21\u0e48\u0e40\u0e2d\u0e07\u0e17\u0e38\u0e01 5 \u0e19\u0e32\u0e17\u0e35 \u00b7 \u0e2b\u0e49\u0e32\u0e21\u0e25\u0e1a\u0e41\u0e2d\u0e1b / \u0e25\u0e49\u0e32\u0e07\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e41\u0e2d\u0e1b"
+    const-string p2, "K2959_THE_SHOP_S_SYSTEM_HAS_A_SHORT_PROBLEM_TH"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -242,7 +242,7 @@
 
     invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v0, "\u0e02\u0e31\u0e49\u0e19\u0e17\u0e35\u0e48 4 \u0e08\u0e32\u0e01 8 \u00b7 \u0e0b\u0e37\u0e49\u0e2d\u0e41\u0e25\u0e49\u0e27 \u0e23\u0e2d\u0e22\u0e37\u0e19\u0e22\u0e31\u0e19\n"
+    const-string v0, "K2867_STEP_4_OF_8_BOUGHT_WAITING_FOR_CONFIRMAT"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -258,7 +258,7 @@
 
     if-eqz v0, :cond_6
 
-    const-string p2, "\u0e41\u0e2d\u0e1b\u0e22\u0e37\u0e19\u0e22\u0e31\u0e19\u0e43\u0e2b\u0e49\u0e40\u0e2d\u0e07\u0e20\u0e32\u0e22\u0e43\u0e19 1 \u0e19\u0e32\u0e17\u0e35 \u0e2b\u0e23\u0e37\u0e2d\u0e01\u0e14 \"\u0e22\u0e37\u0e19\u0e22\u0e31\u0e19\u0e01\u0e32\u0e23\u0e0b\u0e37\u0e49\u0e2d\""
+    const-string p2, "K2868_THE_APP_CONFIRMS_BY_ITSELF_WITHIN_1_MINU"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -336,7 +336,7 @@
     if-ne p0, v0, :cond_0
 
     .line 56
-    const-string p0, "\u25bc \u0e44\u0e21\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e0b\u0e37\u0e49\u0e2d\u0e43\u0e2b\u0e21\u0e48 \u00b7 \u0e01\u0e14\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e0a\u0e47\u0e01\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49"
+    const-string p0, "K2985_NO_NEED_TO_BUY_AGAIN_TAP_TO_CHECK_NOW"
 
     return-object p0
 
@@ -345,12 +345,12 @@
 
     if-ne p0, v0, :cond_1
 
-    const-string p0, "\u25bc \u0e40\u0e07\u0e34\u0e19\u0e44\u0e21\u0e48\u0e2b\u0e32\u0e22 \u00b7 \u0e01\u0e14\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e25\u0e2d\u0e07\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07"
+    const-string p0, "K2984_THE_MONEY_IS_NOT_LOST_TAP_TO_TRY_AGAIN"
 
     return-object p0
 
     :cond_1
-    const-string p0, "\u25bc \u0e01\u0e14\u0e1b\u0e38\u0e48\u0e21\u0e2a\u0e35\u0e40\u0e2b\u0e25\u0e37\u0e2d\u0e07\u0e19\u0e35\u0e49 \u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e22\u0e37\u0e19\u0e22\u0e31\u0e19\u0e01\u0e32\u0e23\u0e0b\u0e37\u0e49\u0e2d"
+    const-string p0, "K1585_TAP_THIS_YELLOW_BUTTON_TO_CONFIRM_THE_P"
 
     return-object p0
 .end method
@@ -387,7 +387,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "\u26a0 \u0e43\u0e1a\u0e40\u0e2a\u0e23\u0e47\u0e08 "
+    const-string v1, "K2967_RECEIPT"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -437,7 +437,7 @@
 
     move-result-object p0
 
-    const-string v0, "\u0e43\u0e0a\u0e49\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49 \u00b7 \u0e2a\u0e48\u0e07\u0e40\u0e25\u0e02\u0e19\u0e35\u0e49\u0e43\u0e2b\u0e49\u0e23\u0e49\u0e32\u0e19 (\u0e2d\u0e37\u0e48\u0e19 \u0e46) \u0e23\u0e49\u0e32\u0e19\u0e0a\u0e48\u0e27\u0e22\u0e44\u0e14\u0e49 \u0e44\u0e21\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e08\u0e48\u0e32\u0e22\u0e0b\u0e49\u0e33\n"
+    const-string v0, "K2968_CANNOT_BE_USED_SEND_THIS_NUMBER_TO_THE_S"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -538,7 +538,7 @@
     if-ne p0, v0, :cond_0
 
     .line 60
-    const-string p0, "Google \u0e22\u0e31\u0e07\u0e23\u0e2d\u0e01\u0e32\u0e23\u0e08\u0e48\u0e32\u0e22\u0e40\u0e07\u0e34\u0e19\u0e2d\u0e22\u0e39\u0e48\n\n\u0e08\u0e48\u0e32\u0e22\u0e1c\u0e48\u0e32\u0e19\u0e18\u0e19\u0e32\u0e04\u0e32\u0e23 / \u0e1e\u0e23\u0e49\u0e2d\u0e21\u0e40\u0e1e\u0e22\u0e4c / \u0e23\u0e49\u0e32\u0e19\u0e04\u0e49\u0e32 \u0e2d\u0e32\u0e08\u0e43\u0e0a\u0e49 1-10 \u0e19\u0e32\u0e17\u0e35\n\u0e44\u0e21\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e01\u0e14\u0e0b\u0e37\u0e49\u0e2d\u0e2d\u0e35\u0e01 \u00b7 \u0e41\u0e2d\u0e1b\u0e40\u0e0a\u0e47\u0e01\u0e40\u0e2d\u0e07\u0e17\u0e38\u0e01 1 \u0e19\u0e32\u0e17\u0e35 \u0e41\u0e25\u0e49\u0e27\u0e17\u0e33\u0e15\u0e48\u0e2d\u0e43\u0e2b\u0e49\u0e40\u0e2d\u0e07"
+    const-string p0, "K2960_GOOGLE_IS_STILL_WAITING_FOR_THE_PAYMENT"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -552,7 +552,7 @@
     if-ne p0, v0, :cond_1
 
     .line 61
-    const-string p0, "\u0e08\u0e48\u0e32\u0e22\u0e40\u0e07\u0e34\u0e19\u0e41\u0e25\u0e49\u0e27 \u2713 \u0e41\u0e15\u0e48\u0e23\u0e30\u0e1a\u0e1a\u0e23\u0e49\u0e32\u0e19\u0e23\u0e31\u0e1a\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e0a\u0e31\u0e48\u0e27\u0e04\u0e23\u0e32\u0e27\n\n\u0e40\u0e07\u0e34\u0e19\u0e44\u0e21\u0e48\u0e2b\u0e32\u0e22 \u0e43\u0e1a\u0e40\u0e2a\u0e23\u0e47\u0e08\u0e22\u0e31\u0e07\u0e2d\u0e22\u0e39\u0e48\u0e43\u0e19\u0e41\u0e2d\u0e1b \u00b7 \u0e41\u0e2d\u0e1b\u0e25\u0e2d\u0e07\u0e43\u0e2b\u0e21\u0e48\u0e40\u0e2d\u0e07\u0e17\u0e38\u0e01 5 \u0e19\u0e32\u0e17\u0e35\n\u0e2b\u0e49\u0e32\u0e21\u0e25\u0e1a\u0e41\u0e2d\u0e1b / \u0e25\u0e49\u0e32\u0e07\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e41\u0e2d\u0e1b \u00b7 \u0e23\u0e49\u0e32\u0e19\u0e44\u0e14\u0e49\u0e23\u0e31\u0e1a\u0e41\u0e08\u0e49\u0e07\u0e41\u0e25\u0e49\u0e27"
+    const-string p0, "K2961_PAID_BUT_THE_SHOP_S_SYSTEM_CANNOT_TAKE_I"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -566,7 +566,7 @@
 
     invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v0, "\u0e22\u0e31\u0e07\u0e22\u0e37\u0e19\u0e22\u0e31\u0e19\u0e01\u0e32\u0e23\u0e0b\u0e37\u0e49\u0e2d\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49 ("
+    const-string v0, "K0917_COULD_NOT_CONFIRM_THE_PURCHASE_YET"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -580,7 +580,7 @@
 
     move-result-object p0
 
-    const-string p1, ")\n\n\u0e44\u0e21\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e0b\u0e37\u0e49\u0e2d\u0e43\u0e2b\u0e21\u0e48 \u0e41\u0e2d\u0e1b\u0e08\u0e33\u0e01\u0e32\u0e23\u0e0b\u0e37\u0e49\u0e2d\u0e44\u0e27\u0e49\u0e41\u0e25\u0e49\u0e27"
+    const-string p1, "K2906_NO_NEED_TO_BUY_AGAIN_THE_APP_HAS_KEPT_T"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -605,7 +605,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "\u0e08\u0e48\u0e32\u0e22\u0e2a\u0e34\u0e17\u0e18\u0e34\u0e4c\u0e15\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07 368G \u0e1c\u0e48\u0e32\u0e19 Google Play \u0e41\u0e25\u0e49\u0e27 \u0e41\u0e15\u0e48\u0e15\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\n"
+    const-string v1, "K2962_PAID_FOR_THE_368G_INSTALL_RIGHT_THROUGH"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -615,7 +615,7 @@
 
     move-result-object v0
 
-    const-string v1, "\u0e40\u0e25\u0e02\u0e04\u0e33\u0e2a\u0e31\u0e48\u0e07\u0e0b\u0e37\u0e49\u0e2d: "
+    const-string v1, "K2963_ORDER_NUMBER"
 
     .line 68
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -635,7 +635,7 @@
     if-eqz v1, :cond_1
 
     :cond_0
-    const-string p0, "(\u0e41\u0e2d\u0e1b\u0e44\u0e21\u0e48\u0e23\u0e39\u0e49 \u0e14\u0e39\u0e43\u0e19\u0e2d\u0e35\u0e40\u0e21\u0e25\u0e43\u0e1a\u0e40\u0e2a\u0e23\u0e47\u0e08\u0e02\u0e2d\u0e07 Google Play)"
+    const-string p0, "K2964_THE_APP_DOES_NOT_KNOW_IT_SEE_THE_GOOGLE"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -652,7 +652,7 @@
 
     move-result-object p0
 
-    const-string v1, "\u0e40\u0e27\u0e25\u0e32: "
+    const-string v1, "K2965_TIME"
 
     .line 69
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -671,7 +671,7 @@
 
     move-result-object p0
 
-    const-string p2, "\u0e41\u0e2d\u0e1b\u0e1a\u0e2d\u0e01\u0e27\u0e48\u0e32: "
+    const-string p2, "K2966_THE_APP_SAYS"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

@@ -156,7 +156,7 @@
     .line 184
     new-array v12, v10, [Ljava/lang/String;
 
-    const-string v13, "\u0e1a\u0e49\u0e32\u0e19"
+    const-string v13, "K2086_HOME"
 
     invoke-static {v13}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -164,7 +164,7 @@
 
     aput-object v13, v12, v8
 
-    const-string v13, "\u0e17\u0e35\u0e48\u0e1e\u0e31\u0e01"
+    const-string v13, "K2087_STAY"
 
     invoke-static {v13}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -172,7 +172,7 @@
 
     aput-object v13, v12, v1
 
-    const-string v1, "\u0e23\u0e49\u0e32\u0e19"
+    const-string v1, "K2088_SHOP"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -182,7 +182,7 @@
 
     aput-object v1, v12, v13
 
-    const-string v1, "\u0e2d\u0e37\u0e48\u0e19 \u0e46"
+    const-string v1, "K1263_OTHER"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -356,12 +356,12 @@
 
     if-ltz v6, :cond_6
 
-    const-string v4, "\u0e41\u0e01\u0e49\u0e17\u0e35\u0e48\u0e42\u0e1b\u0e23\u0e14"
+    const-string v4, "K2089_EDIT_FAVOURITE"
 
     goto :goto_4
 
     :cond_6
-    const-string v4, "\u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e40\u0e1b\u0e47\u0e19\u0e17\u0e35\u0e48\u0e42\u0e1b\u0e23\u0e14"
+    const-string v4, "K2090_SAVE_AS_A_FAVOURITE"
 
     :goto_4
     invoke-static {v4}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -376,7 +376,7 @@
 
     move-result-object v10
 
-    const-string v0, "\u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01"
+    const-string v0, "K0813_SAVE"
 
     .line 199
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -401,7 +401,7 @@
 
     move-result-object v0
 
-    const-string v1, "\u0e22\u0e01\u0e40\u0e25\u0e34\u0e01"
+    const-string v1, "K0904_CANCEL"
 
     .line 206
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -454,7 +454,7 @@
 
     invoke-direct {v1, p0}, Landroid/app/AlertDialog$Builder;-><init>(Landroid/content/Context;)V
 
-    const-string v2, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e2b\u0e32\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07..."
+    const-string v2, "K0457_FINDING_A_ROUTE"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -791,7 +791,7 @@
 
     if-nez p0, :cond_2
 
-    const-string p0, "\u0e17\u0e35\u0e48\u0e42\u0e1b\u0e23\u0e14\u0e04\u0e23\u0e1a 12 \u0e17\u0e35\u0e48\u0e41\u0e25\u0e49\u0e27 \u00b7 \u0e25\u0e1a\u0e2d\u0e31\u0e19\u0e40\u0e01\u0e48\u0e32\u0e01\u0e48\u0e2d\u0e19 (\u0e41\u0e15\u0e30\u0e04\u0e49\u0e32\u0e07)"
+    const-string p0, "K2091_12_FAVOURITES_ALREADY_REMOVE_AN_OLD_ONE"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1090,7 +1090,7 @@
 
     if-gtz v13, :cond_5
 
-    const-string v2, " \u00b7 \u0e16\u0e36\u0e07\u0e01\u0e48\u0e2d\u0e19\u0e21\u0e37\u0e14 \u2713"
+    const-string v2, "K2078_ARRIVES_BEFORE_DARK"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1103,7 +1103,7 @@
 
     invoke-direct {v13}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v15, " \u00b7 \u0e16\u0e36\u0e07\u0e2b\u0e25\u0e31\u0e07\u0e21\u0e37\u0e14 ~"
+    const-string v15, "K2079_ARRIVES_AFTER_DARK"
 
     invoke-static {v15}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1152,7 +1152,7 @@
 
     if-nez v4, :cond_7
 
-    const-string v16, "\u0e40\u0e23\u0e47\u0e27\u0e2a\u0e38\u0e14"
+    const-string v16, "K2080_FASTEST"
 
     :goto_4
     invoke-static/range {v16 .. v16}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -1168,12 +1168,12 @@
     :cond_7
     if-ne v4, v9, :cond_8
 
-    const-string v16, "\u0e2a\u0e31\u0e49\u0e19\u0e2a\u0e38\u0e14"
+    const-string v16, "K2081_SHORTEST"
 
     goto :goto_4
 
     :cond_8
-    const-string v16, "\u0e17\u0e32\u0e07\u0e40\u0e25\u0e37\u0e2d\u0e01"
+    const-string v16, "K2082_ALTERNATIVE"
 
     goto :goto_4
 
@@ -1222,7 +1222,7 @@
 
     invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v5, " \u00b7 \u0e42\u0e04\u0e49\u0e07\u0e2b\u0e31\u0e01\u0e28\u0e2d\u0e01 "
+    const-string v5, "K2083_HAIRPIN_BENDS"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1236,7 +1236,7 @@
 
     move-result-object v4
 
-    const-string v5, " \u0e08\u0e38\u0e14"
+    const-string v5, "K2084_STR"
 
     invoke-static {v5}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1279,7 +1279,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v3, "\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07 \u00b7 \u0e44\u0e1b "
+    const-string v3, "K2085_CHOOSE_A_ROUTE_TO"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1497,7 +1497,7 @@
 
     if-nez p0, :cond_1
 
-    const-string p0, "\u0e21\u0e35\u0e08\u0e38\u0e14\u0e41\u0e27\u0e30\u0e04\u0e23\u0e1a 5 \u0e08\u0e38\u0e14\u0e41\u0e25\u0e49\u0e27 \u00b7 \u0e25\u0e1a\u0e08\u0e38\u0e14\u0e40\u0e14\u0e34\u0e21\u0e01\u0e48\u0e2d\u0e19"
+    const-string p0, "K2077_THERE_ARE_ALREADY_5_STOPS_REMOVE_ONE_FIR"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1833,7 +1833,7 @@
 
     move-result-object p0
 
-    const-string p1, "\u0e22\u0e01\u0e40\u0e25\u0e34\u0e01"
+    const-string p1, "K0904_CANCEL"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1864,7 +1864,7 @@
 
     move-result-object p0
 
-    const-string p1, "\u0e15\u0e01\u0e25\u0e07"
+    const-string p1, "K0664_OK"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1933,7 +1933,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07\u0e17\u0e35\u0e48\u0e2d\u0e48\u0e32\u0e19\u0e44\u0e14\u0e49\u0e2d\u0e22\u0e39\u0e48\u0e44\u0e01\u0e25\u0e1c\u0e34\u0e14\u0e1b\u0e01\u0e15\u0e34 ("
+    const-string v1, "K0697_THE_LOCATION_READ_IS_UNUSUALLY_FAR_AWAY"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1983,7 +1983,7 @@
 
     move-result-object p1
 
-    const-string v0, "\n\u0e19\u0e48\u0e32\u0e08\u0e30\u0e2d\u0e48\u0e32\u0e19\u0e1c\u0e34\u0e14 \u0e08\u0e36\u0e07\u0e44\u0e21\u0e48\u0e19\u0e33\u0e17\u0e32\u0e07\u0e44\u0e1b\u0e17\u0e35\u0e48\u0e19\u0e31\u0e48\u0e19"
+    const-string v0, "K0359_IT_WAS_PROBABLY_MISREAD_SO_NO_NAVIGATION"
 
     .line 92
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -2064,7 +2064,7 @@
 
     invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v8, "\n\u0e2b\u0e48\u0e32\u0e07\u0e08\u0e32\u0e01\u0e15\u0e23\u0e07\u0e19\u0e35\u0e49\u0e1b\u0e23\u0e30\u0e21\u0e32\u0e13 "
+    const-string v8, "K0371_ABOUT"
 
     invoke-static {v8}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2082,7 +2082,7 @@
 
     move-result-object v5
 
-    const-string v6, " (\u0e40\u0e2a\u0e49\u0e19\u0e15\u0e23\u0e07)"
+    const-string v6, "K0030_FROM_HERE_STRAIGHT_LINE"
 
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2130,7 +2130,7 @@
     .line 101
     invoke-interface {v5, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    const-string v7, "\u0e40\u0e1e\u0e34\u0e48\u0e21\u0e40\u0e1b\u0e47\u0e19\u0e08\u0e38\u0e14\u0e41\u0e27\u0e30"
+    const-string v7, "K2071_ADD_AS_A_STOP"
 
     invoke-static {v7}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2148,12 +2148,12 @@
 
     if-eqz v3, :cond_6
 
-    const-string v7, "\u0e19\u0e33\u0e17\u0e32\u0e07\u0e44\u0e1b\u0e17\u0e35\u0e48\u0e19\u0e35\u0e48 (\u0e41\u0e17\u0e19\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07\u0e40\u0e14\u0e34\u0e21)"
+    const-string v7, "K2072_GO_HERE_INSTEAD_OF_THE_CURRENT_ROUTE"
 
     goto :goto_4
 
     :cond_6
-    const-string v7, "\u0e19\u0e33\u0e17\u0e32\u0e07\u0e44\u0e1b\u0e17\u0e35\u0e48\u0e19\u0e35\u0e48"
+    const-string v7, "K2073_GO_HERE"
 
     :goto_4
     invoke-static {v7}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -2169,7 +2169,7 @@
     .line 103
     invoke-interface {v5, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    const-string v1, "\u0e40\u0e1e\u0e34\u0e48\u0e21\u0e40\u0e1b\u0e47\u0e19\u0e08\u0e38\u0e14\u0e41\u0e27\u0e30 (\u0e41\u0e27\u0e30\u0e01\u0e48\u0e2d\u0e19\u0e16\u0e36\u0e07\u0e1b\u0e25\u0e32\u0e22\u0e17\u0e32\u0e07)"
+    const-string v1, "K2074_ADD_AS_A_STOP_BEFORE_THE_DESTINATION"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2187,7 +2187,7 @@
 
     invoke-interface {v5, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    const-string v1, "\u2b50 \u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e40\u0e1b\u0e47\u0e19\u0e17\u0e35\u0e48\u0e42\u0e1b\u0e23\u0e14"
+    const-string v1, "K2075_SAVE_AS_A_FAVOURITE"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2208,7 +2208,7 @@
 
     invoke-interface {v5, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    const-string v1, "\ud83d\udccd \u0e1b\u0e31\u0e01\u0e2b\u0e21\u0e38\u0e14\u0e41\u0e01\u0e49\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07"
+    const-string v1, "K2076_FIX_THE_PLACE_WITH_A_PIN"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

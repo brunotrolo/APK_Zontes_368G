@@ -1187,7 +1187,7 @@
     :cond_2
     new-instance v0, Ljava/io/IOException;
 
-    const-string v1, "\u0e0a\u0e38\u0e14\u0e19\u0e35\u0e49\u0e15\u0e49\u0e2d\u0e07\u0e43\u0e2a\u0e48\u0e23\u0e2b\u0e31\u0e2a\u0e01\u0e48\u0e2d\u0e19"
+    const-string v1, "K0614_THIS_SET_NEEDS_A_CODE_FIRST"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1386,7 +1386,7 @@
     :cond_5
     new-instance v0, Ljava/io/IOException;
 
-    const-string v1, "\u0e23\u0e49\u0e32\u0e19\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e21\u0e35\u0e44\u0e1f\u0e25\u0e4c\u0e25\u0e32\u0e22\u0e19\u0e35\u0e49\u0e2a\u0e33\u0e2b\u0e23\u0e31\u0e1a\u0e23\u0e16 V1 (\u0e2b\u0e23\u0e37\u0e2d\u0e01\u0e23\u0e30\u0e14\u0e32\u0e19\u0e01\u0e25\u0e32\u0e07\u0e22\u0e31\u0e07\u0e40\u0e1b\u0e47\u0e19\u0e23\u0e38\u0e48\u0e19\u0e40\u0e01\u0e48\u0e32)"
+    const-string v1, "K3088_THE_SHOP_HAS_NO_V1_FILE_OF_THIS_LOOK_YET"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1501,7 +1501,7 @@
     :cond_8
     new-instance v0, Ljava/io/IOException;
 
-    const-string v1, "\u0e44\u0e1f\u0e25\u0e4c\u0e43\u0e2b\u0e0d\u0e48\u0e40\u0e01\u0e34\u0e19"
+    const-string v1, "K1516_FILE_TOO_LARGE"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1521,7 +1521,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v2, "\u0e2a\u0e48\u0e27\u0e19\u0e17\u0e35\u0e48 "
+    const-string v2, "K1203_PART"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1537,7 +1537,7 @@
 
     move-result-object v1
 
-    const-string v2, " \u0e27\u0e48\u0e32\u0e07"
+    const-string v2, "K0166_IS_EMPTY"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1777,7 +1777,7 @@
 
     new-instance v0, Ljava/io/IOException;
 
-    const-string v1, "\u0e40\u0e01\u0e47\u0e1a\u0e44\u0e1f\u0e25\u0e4c\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49"
+    const-string v1, "K1280_COULDN_T_SAVE_THE_FILE"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1793,7 +1793,7 @@
 
     new-instance v0, Ljava/io/IOException;
 
-    const-string v1, "\u0e44\u0e1f\u0e25\u0e4c\u0e17\u0e35\u0e48\u0e44\u0e14\u0e49\u0e44\u0e21\u0e48\u0e15\u0e23\u0e07\u0e01\u0e31\u0e1a\u0e23\u0e32\u0e22\u0e01\u0e32\u0e23 (\u0e42\u0e2b\u0e25\u0e14\u0e43\u0e2b\u0e21\u0e48\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07)"
+    const-string v1, "K1505_THE_FILE_DOES_NOT_MATCH_THE_LIST_DOWNLOA"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1815,7 +1815,7 @@
     :cond_12
     new-instance v0, Ljava/io/IOException;
 
-    const-string v1, "\u0e25\u0e32\u0e22\u0e19\u0e35\u0e49\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e21\u0e35\u0e44\u0e1f\u0e25\u0e4c\u0e2a\u0e33\u0e2b\u0e23\u0e31\u0e1a\u0e23\u0e16 V1"
+    const-string v1, "K3087_THIS_LOOK_HAS_NO_FILE_FOR_V1_BIKES_YET"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4755,7 +4755,7 @@
 
     invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v0, "\u0e23\u0e16\u0e15\u0e2d\u0e1a: "
+    const-string v0, "K1007_BIKE_SAID"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4781,7 +4781,7 @@
     :pswitch_0
     new-instance p0, Ljava/io/IOException;
 
-    const-string p1, "\u0e23\u0e16\u0e44\u0e21\u0e48\u0e23\u0e31\u0e1a\u0e44\u0e1f\u0e25\u0e4c\u0e19\u0e35\u0e49"
+    const-string p1, "K1033_THE_BIKE_REJECTED_THIS_FILE"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4795,7 +4795,7 @@
     :pswitch_1
     new-instance p0, Ljava/io/IOException;
 
-    const-string p1, "\u0e17\u0e35\u0e48\u0e27\u0e48\u0e32\u0e07\u0e43\u0e19\u0e23\u0e16\u0e44\u0e21\u0e48\u0e1e\u0e2d"
+    const-string p1, "K0777_NOT_ENOUGH_FREE_SPACE_ON_THE_BIKE"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4809,7 +4809,7 @@
     :pswitch_2
     new-instance p0, Ljava/io/IOException;
 
-    const-string p1, "\u0e23\u0e16\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e21\u0e35\u0e0a\u0e38\u0e14\u0e08\u0e2d\u0e23\u0e38\u0e48\u0e19\u0e17\u0e35\u0e48\u0e23\u0e31\u0e1a\u0e44\u0e1f\u0e25\u0e4c\u0e2a\u0e35 (\u0e2d\u0e31\u0e1b\u0e40\u0e14\u0e15\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e01\u0e48\u0e2d\u0e19)"
+    const-string p1, "K1015_THE_BIKE_DOES_NOT_HAVE_THE_SCREEN_KIT_TH"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4869,7 +4869,7 @@
     :cond_8
     new-instance p0, Ljava/io/IOException;
 
-    const-string p1, "\u0e44\u0e1f\u0e25\u0e4c\u0e43\u0e19\u0e42\u0e17\u0e23\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e40\u0e2a\u0e35\u0e22 - \u0e42\u0e2b\u0e25\u0e14\u0e43\u0e2b\u0e21\u0e48"
+    const-string p1, "K1513_THE_FILE_ON_THE_PHONE_IS_DAMAGED_DOWNLOA"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4980,7 +4980,7 @@
 
     .line 472
     :goto_0
-    const-string v6, "\u0e23\u0e16\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e21\u0e35\u0e0a\u0e38\u0e14\u0e08\u0e2d\u0e23\u0e38\u0e48\u0e19\u0e17\u0e35\u0e48\u0e23\u0e31\u0e1a\u0e25\u0e32\u0e22 (\u0e2d\u0e31\u0e1b\u0e40\u0e14\u0e15\u0e2b\u0e19\u0e49\u0e32\u0e08\u0e2d\u0e40\u0e1b\u0e47\u0e19 v53 \u0e01\u0e48\u0e2d\u0e19)"
+    const-string v6, "K1013_THE_BIKE_SCREEN_KIT_DOES_NOT_TAKE_LOOKS"
 
     if-eqz v5, :cond_7
 
@@ -5097,7 +5097,7 @@
 
     invoke-direct {p2}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v0, "\u0e23\u0e16\u0e15\u0e2d\u0e1a: "
+    const-string v0, "K1007_BIKE_SAID"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5136,7 +5136,7 @@
     :cond_4
     new-instance p0, Ljava/io/IOException;
 
-    const-string p1, "\u0e43\u0e19\u0e23\u0e16\u0e21\u0e35\u0e25\u0e32\u0e22\u0e0a\u0e37\u0e48\u0e2d\u0e40\u0e14\u0e35\u0e22\u0e27\u0e01\u0e31\u0e19\u0e2d\u0e22\u0e39\u0e48\u0e41\u0e25\u0e49\u0e27 (\u0e15\u0e34\u0e14\u0e15\u0e48\u0e2d\u0e1c\u0e39\u0e49\u0e02\u0e32\u0e22)"
+    const-string p1, "K1476_THE_BIKE_ALREADY_HAS_A_LOOK_WITH_THIS_NA"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5150,7 +5150,7 @@
     :cond_5
     new-instance p0, Ljava/io/IOException;
 
-    const-string p1, "\u0e17\u0e35\u0e48\u0e27\u0e48\u0e32\u0e07\u0e43\u0e19\u0e23\u0e16\u0e44\u0e21\u0e48\u0e1e\u0e2d"
+    const-string p1, "K0777_NOT_ENOUGH_FREE_SPACE_ON_THE_BIKE"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5216,7 +5216,7 @@
     :cond_9
     new-instance p0, Ljava/io/IOException;
 
-    const-string p1, "\u0e44\u0e1f\u0e25\u0e4c\u0e43\u0e19\u0e42\u0e17\u0e23\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e40\u0e2a\u0e35\u0e22 - \u0e42\u0e2b\u0e25\u0e14\u0e43\u0e2b\u0e21\u0e48"
+    const-string p1, "K1513_THE_FILE_ON_THE_PHONE_IS_DAMAGED_DOWNLOA"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5292,7 +5292,7 @@
     :cond_0
     new-instance p0, Ljava/io/IOException;
 
-    const-string p1, "\u0e17\u0e35\u0e48\u0e27\u0e48\u0e32\u0e07\u0e43\u0e19\u0e23\u0e16\u0e44\u0e21\u0e48\u0e1e\u0e2d"
+    const-string p1, "K0777_NOT_ENOUGH_FREE_SPACE_ON_THE_BIKE"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5409,7 +5409,7 @@
     :cond_5
     new-instance p0, Ljava/io/IOException;
 
-    const-string p1, "\u0e23\u0e16\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e21\u0e35\u0e0a\u0e38\u0e14\u0e25\u0e32\u0e22\u0e23\u0e38\u0e48\u0e19\u0e17\u0e35\u0e48\u0e23\u0e31\u0e1a\u0e25\u0e32\u0e22\u0e23\u0e49\u0e32\u0e19 (\u0e2d\u0e31\u0e1b\u0e40\u0e14\u0e15\u0e0a\u0e38\u0e14\u0e25\u0e32\u0e22\u0e23\u0e16 V1 \u0e40\u0e1b\u0e47\u0e19 P14 \u0e02\u0e36\u0e49\u0e19\u0e44\u0e1b\u0e01\u0e48\u0e2d\u0e19)"
+    const-string p1, "K3090_THE_BIKE_S_LOOK_KIT_CANNOT_TAKE_SHOP_LOO"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5423,7 +5423,7 @@
     :catch_2
     new-instance p0, Ljava/io/IOException;
 
-    const-string p1, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e40\u0e08\u0e2d\u0e23\u0e16 \u00b7 \u0e40\u0e1b\u0e34\u0e14\u0e01\u0e38\u0e0d\u0e41\u0e08 \u0e41\u0e25\u0e49\u0e27\u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16\u0e01\u0e48\u0e2d\u0e19"
+    const-string p1, "K3089_BIKE_NOT_FOUND_KEY_ON_AND_JOIN_THE_BIKE"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5693,7 +5693,7 @@
     :cond_0
     new-instance p0, Ljava/io/IOException;
 
-    const-string p1, "\u0e01\u0e23\u0e30\u0e14\u0e32\u0e19\u0e01\u0e25\u0e32\u0e07\u0e15\u0e2d\u0e1a\u0e44\u0e21\u0e48\u0e16\u0e39\u0e01\u0e15\u0e49\u0e2d\u0e07"
+    const-string p1, "K0405_BAD_ANSWER_FROM_THE_HUB"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5707,7 +5707,7 @@
     :cond_1
     new-instance p0, Ljava/io/IOException;
 
-    const-string p1, "\u0e23\u0e2b\u0e31\u0e2a\u0e2a\u0e31\u0e49\u0e19\u0e40\u0e01\u0e34\u0e19\u0e44\u0e1b"
+    const-string p1, "K1040_CODE_TOO_SHORT"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -5802,7 +5802,7 @@
 
     if-eqz v1, :cond_1
 
-    const-string p0, "\u0e17\u0e35\u0e48\u0e27\u0e48\u0e32\u0e07\u0e43\u0e19\u0e23\u0e16\u0e44\u0e21\u0e48\u0e1e\u0e2d"
+    const-string p0, "K0777_NOT_ENOUGH_FREE_SPACE_ON_THE_BIKE"
 
     return-object p0
 
@@ -5816,7 +5816,7 @@
 
     if-eqz v1, :cond_2
 
-    const-string p0, "\u0e43\u0e19\u0e23\u0e16\u0e21\u0e35\u0e25\u0e32\u0e22\u0e0a\u0e37\u0e48\u0e2d\u0e40\u0e14\u0e35\u0e22\u0e27\u0e01\u0e31\u0e19\u0e2d\u0e22\u0e39\u0e48\u0e41\u0e25\u0e49\u0e27 (\u0e15\u0e34\u0e14\u0e15\u0e48\u0e2d\u0e1c\u0e39\u0e49\u0e02\u0e32\u0e22)"
+    const-string p0, "K1476_THE_BIKE_ALREADY_HAS_A_LOOK_WITH_THIS_NA"
 
     return-object p0
 
@@ -5830,7 +5830,7 @@
 
     if-eqz v1, :cond_3
 
-    const-string p0, "\u0e23\u0e16\u0e01\u0e33\u0e25\u0e31\u0e07\u0e23\u0e31\u0e1a\u0e44\u0e1f\u0e25\u0e4c\u0e2d\u0e37\u0e48\u0e19\u0e2d\u0e22\u0e39\u0e48 \u00b7 \u0e23\u0e2d\u0e2a\u0e31\u0e01\u0e04\u0e23\u0e39\u0e48\u0e41\u0e25\u0e49\u0e27\u0e2a\u0e48\u0e07\u0e43\u0e2b\u0e21\u0e48"
+    const-string p0, "K3091_THE_BIKE_IS_RECEIVING_ANOTHER_FILE_WAIT"
 
     return-object p0
 
@@ -5844,7 +5844,7 @@
 
     if-eqz v1, :cond_4
 
-    const-string p0, "\u0e44\u0e1f\u0e25\u0e4c\u0e25\u0e32\u0e22\u0e43\u0e2b\u0e0d\u0e48\u0e40\u0e01\u0e34\u0e19\u0e17\u0e35\u0e48\u0e23\u0e16\u0e23\u0e31\u0e1a"
+    const-string p0, "K3092_THE_LOOK_FILE_IS_LARGER_THAN_THE_BIKE_TA"
 
     return-object p0
 
@@ -5904,7 +5904,7 @@
     :cond_6
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string v1, "\u0e23\u0e16\u0e15\u0e2d\u0e1a: "
+    const-string v1, "K1007_BIKE_SAID"
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -5936,14 +5936,14 @@
     .line 518
     :cond_8
     :goto_1
-    const-string p0, "\u0e23\u0e16\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e21\u0e35\u0e0a\u0e38\u0e14\u0e25\u0e32\u0e22\u0e23\u0e38\u0e48\u0e19\u0e17\u0e35\u0e48\u0e23\u0e31\u0e1a\u0e25\u0e32\u0e22\u0e23\u0e49\u0e32\u0e19 (\u0e2d\u0e31\u0e1b\u0e40\u0e14\u0e15\u0e0a\u0e38\u0e14\u0e25\u0e32\u0e22\u0e23\u0e16 V1 \u0e40\u0e1b\u0e47\u0e19 P14 \u0e02\u0e36\u0e49\u0e19\u0e44\u0e1b\u0e01\u0e48\u0e2d\u0e19)"
+    const-string p0, "K3090_THE_BIKE_S_LOOK_KIT_CANNOT_TAKE_SHOP_LOO"
 
     return-object p0
 
     .line 517
     :cond_9
     :goto_2
-    const-string p0, "\u0e23\u0e16\u0e44\u0e21\u0e48\u0e23\u0e31\u0e1a\u0e44\u0e1f\u0e25\u0e4c\u0e19\u0e35\u0e49 (\u0e44\u0e1f\u0e25\u0e4c\u0e44\u0e21\u0e48\u0e43\u0e0a\u0e48\u0e25\u0e32\u0e22\u0e02\u0e2d\u0e07\u0e23\u0e16 V1) \u00b7 \u0e01\u0e14 \"\u0e42\u0e2b\u0e25\u0e14\u0e43\u0e2b\u0e21\u0e48\" \u0e41\u0e25\u0e49\u0e27\u0e2a\u0e48\u0e07\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07"
+    const-string p0, "K3093_THE_BIKE_REFUSED_THIS_FILE_IT_IS_NOT_A_V"
 
     return-object p0
 .end method

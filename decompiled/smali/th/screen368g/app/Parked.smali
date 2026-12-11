@@ -89,7 +89,7 @@
     if-eqz p2, :cond_0
 
     .line 99
-    const-string p0, "\u0e27\u0e31\u0e19\u0e19\u0e35\u0e49"
+    const-string p0, "K1117_TODAY"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -122,7 +122,7 @@
     if-gez p1, :cond_1
 
     .line 100
-    const-string p1, "\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e2a\u0e31\u0e01\u0e04\u0e23\u0e39\u0e48"
+    const-string p1, "K1357_JUST_NOW"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -145,7 +145,7 @@
 
     move-result-object p1
 
-    const-string p2, " \u0e19\u0e32\u0e17\u0e35\u0e17\u0e35\u0e48\u0e41\u0e25\u0e49\u0e27"
+    const-string p2, "K0138_MIN_AGO"
 
     :goto_1
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -179,7 +179,7 @@
 
     move-result-object p1
 
-    const-string p2, " \u0e0a\u0e21. \u0e17\u0e35\u0e48\u0e41\u0e25\u0e49\u0e27"
+    const-string p2, "K0126_HR_AGO"
 
     goto :goto_1
 
@@ -194,7 +194,7 @@
 
     move-result-object p1
 
-    const-string p2, " \u0e27\u0e31\u0e19\u0e17\u0e35\u0e48\u0e41\u0e25\u0e49\u0e27"
+    const-string p2, "K0161_DAYS_AGO"
 
     goto :goto_1
 
@@ -204,7 +204,7 @@
 
     invoke-direct {p2}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string p3, "\u0e08\u0e2d\u0e14\u0e40\u0e21\u0e37\u0e48\u0e2d "
+    const-string p3, "K0574_PARKED"
 
     invoke-static {p3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

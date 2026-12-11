@@ -55,7 +55,7 @@
     if-gez p0, :cond_1
 
     .line 19
-    const-string p0, "\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e2a\u0e31\u0e01\u0e04\u0e23\u0e39\u0e48"
+    const-string p0, "K1357_JUST_NOW"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -79,7 +79,7 @@
 
     move-result-object p0
 
-    const-string p1, " \u0e19\u0e32\u0e17\u0e35\u0e17\u0e35\u0e48\u0e41\u0e25\u0e49\u0e27"
+    const-string p1, "K0138_MIN_AGO"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -114,7 +114,7 @@
 
     move-result-object p0
 
-    const-string p1, " \u0e0a\u0e21. \u0e17\u0e35\u0e48\u0e41\u0e25\u0e49\u0e27"
+    const-string p1, "K0126_HR_AGO"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -142,7 +142,7 @@
 
     move-result-object p0
 
-    const-string p1, " \u0e27\u0e31\u0e19\u0e17\u0e35\u0e48\u0e41\u0e25\u0e49\u0e27"
+    const-string p1, "K0161_DAYS_AGO"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -257,7 +257,7 @@
 
     invoke-direct {p2}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string p3, "\u0e0a\u0e38\u0e14\u0e43\u0e19\u0e23\u0e16: "
+    const-string p3, "K2969_KIT_ON_THE_BIKE"
 
     invoke-static {p3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -283,7 +283,7 @@
 
     if-eqz p2, :cond_1
 
-    const-string p1, "\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e40\u0e04\u0e22\u0e40\u0e0a\u0e47\u0e01\u0e0a\u0e38\u0e14\u0e43\u0e2b\u0e21\u0e48"
+    const-string p1, "K2970_NOT_CHECKED_FOR_A_NEW_KIT_YET"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -296,7 +296,7 @@
 
     invoke-direct {p2}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string p3, "\u0e40\u0e0a\u0e47\u0e01\u0e25\u0e48\u0e32\u0e2a\u0e38\u0e14 "
+    const-string p3, "K2892_LAST_CHECK"
 
     invoke-static {p3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -395,7 +395,7 @@
 
     move-result-object p0
 
-    const-string p1, "\u0e25\u0e2d\u0e07\u0e43\u0e2b\u0e21\u0e48\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07\u0e43\u0e19\u0e2d\u0e35\u0e01\u0e2a\u0e31\u0e01\u0e04\u0e23\u0e39\u0e48"
+    const-string p1, "K2982_TRY_AGAIN_IN_A_MOMENT"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -426,7 +426,7 @@
 
     move-result-object p0
 
-    const-string p1, "\n\n\u0e16\u0e49\u0e32\u0e04\u0e34\u0e14\u0e27\u0e48\u0e32\u0e44\u0e21\u0e48\u0e16\u0e39\u0e01 \u0e2a\u0e48\u0e07\u0e02\u0e49\u0e2d\u0e04\u0e27\u0e32\u0e21\u0e2b\u0e32\u0e23\u0e49\u0e32\u0e19\u0e17\u0e32\u0e07 LINE"
+    const-string p1, "K2981_IF_YOU_THINK_THIS_IS_WRONG_SEND_A_MESSAG"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -459,7 +459,7 @@
 
     :cond_6
     :goto_1
-    const-string p0, "\u0e15\u0e48\u0e2d\u0e40\u0e19\u0e47\u0e15\u0e41\u0e25\u0e49\u0e27\u0e01\u0e14\u0e43\u0e2b\u0e21\u0e48"
+    const-string p0, "K2980_CONNECT_TO_THE_INTERNET_AND_TAP_AGAIN"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -473,7 +473,7 @@
 
     invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string p2, "\u0e0a\u0e38\u0e14\u0e43\u0e19\u0e23\u0e16: "
+    const-string p2, "K2969_KIT_ON_THE_BIKE"
 
     invoke-static {p2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -499,7 +499,7 @@
 
     move-result-object p0
 
-    const-string p1, "\n\u0e44\u0e21\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e17\u0e33\u0e2d\u0e30\u0e44\u0e23 \u00b7 \u0e21\u0e35\u0e0a\u0e38\u0e14\u0e43\u0e2b\u0e21\u0e48\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e44\u0e23 \u0e2b\u0e19\u0e49\u0e32\u0e41\u0e23\u0e01\u0e08\u0e30\u0e02\u0e36\u0e49\u0e19\u0e41\u0e16\u0e27 \"\u0e21\u0e35\u0e0a\u0e38\u0e14\u0e43\u0e2b\u0e21\u0e48\u0e2a\u0e33\u0e2b\u0e23\u0e31\u0e1a\u0e23\u0e16\u0e04\u0e31\u0e19\u0e19\u0e35\u0e49\" \u0e40\u0e2d\u0e07"
+    const-string p1, "K3128_NOTHING_TO_DO_WHEN_THERE_IS_A_NEW_KIT_TH"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -521,7 +521,7 @@
 
     invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string p3, "\u0e0a\u0e38\u0e14\u0e43\u0e19\u0e23\u0e16\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49: "
+    const-string p3, "K2976_KIT_ON_THE_BIKE_NOW"
 
     invoke-static {p3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -547,7 +547,7 @@
 
     move-result-object p0
 
-    const-string p1, "\n\u0e0a\u0e38\u0e14\u0e43\u0e2b\u0e21\u0e48: "
+    const-string p1, "K2977_NEW_KIT"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -561,7 +561,7 @@
 
     move-result-object p0
 
-    const-string p1, "\n\n\u0e02\u0e31\u0e49\u0e19\u0e17\u0e35\u0e48 1: \u0e14\u0e32\u0e27\u0e19\u0e4c\u0e42\u0e2b\u0e25\u0e14 (\u0e43\u0e0a\u0e49\u0e40\u0e19\u0e47\u0e15)\n\u0e02\u0e31\u0e49\u0e19\u0e17\u0e35\u0e48 2: \u0e15\u0e48\u0e2d Wi-Fi \u0e23\u0e16 \u0e41\u0e25\u0e49\u0e27\u0e01\u0e14 \"\u0e15\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07\" \u0e17\u0e35\u0e48\u0e41\u0e16\u0e27 \"\u0e21\u0e35\u0e0a\u0e38\u0e14\u0e43\u0e2b\u0e21\u0e48\u0e2a\u0e33\u0e2b\u0e23\u0e31\u0e1a\u0e23\u0e16\u0e04\u0e31\u0e19\u0e19\u0e35\u0e49\" \u0e43\u0e19\u0e2b\u0e19\u0e49\u0e32\u0e41\u0e23\u0e01"
+    const-string p1, "K3127_STEP_1_DOWNLOAD_NEEDS_INTERNET_STEP_2_JO"
 
     .line 56
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -597,7 +597,7 @@
     if-eq p0, p1, :cond_0
 
     .line 48
-    const-string p0, "\u0e40\u0e0a\u0e47\u0e01\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49"
+    const-string p0, "K2975_CANNOT_CHECK_NOW"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -607,7 +607,7 @@
 
     .line 47
     :cond_0
-    const-string p0, "\u0e23\u0e49\u0e32\u0e19\u0e44\u0e21\u0e48\u0e43\u0e2b\u0e49\u0e0a\u0e38\u0e14\u0e43\u0e2b\u0e21\u0e48\u0e01\u0e31\u0e1a\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e19\u0e35\u0e49"
+    const-string p0, "K2974_THE_SHOP_GIVES_NO_NEW_KIT_TO_THIS_PHONE"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -617,7 +617,7 @@
 
     .line 46
     :cond_1
-    const-string p0, "\u0e40\u0e0a\u0e47\u0e01\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49: \u0e44\u0e21\u0e48\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15"
+    const-string p0, "K2973_CANNOT_CHECK_NO_INTERNET"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -627,7 +627,7 @@
 
     .line 45
     :cond_2
-    const-string p0, "\u0e0a\u0e38\u0e14\u0e43\u0e19\u0e23\u0e16\u0e40\u0e1b\u0e47\u0e19\u0e23\u0e38\u0e48\u0e19\u0e25\u0e48\u0e32\u0e2a\u0e38\u0e14\u0e41\u0e25\u0e49\u0e27"
+    const-string p0, "K2972_THE_KIT_ON_THE_BIKE_IS_THE_LATEST"
 
     invoke-static {p0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -641,7 +641,7 @@
 
     invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v0, "\u2713 \u0e21\u0e35\u0e0a\u0e38\u0e14\u0e43\u0e2b\u0e21\u0e48 "
+    const-string v0, "K2971_NEW_KIT"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

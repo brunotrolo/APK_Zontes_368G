@@ -68,13 +68,13 @@
     .line 313
     iget-object v0, p0, Lth/screen368g/app/StudioActivity$Bridge;->this$0:Lth/screen368g/app/StudioActivity;
 
-    const-string v1, "\u0e40\u0e01\u0e47\u0e1a\u0e44\u0e14\u0e49\u0e2a\u0e39\u0e07\u0e2a\u0e38\u0e14 6 \u0e41\u0e1a\u0e1a"
+    const-string v1, "K1279_UP_TO_6_DESIGNS_CAN_BE_STORED"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    const-string v2, "\u0e2a\u0e48\u0e07\u0e02\u0e36\u0e49\u0e19\u0e23\u0e16\u0e2b\u0e23\u0e37\u0e2d\u0e25\u0e1a\u0e1a\u0e32\u0e07\u0e41\u0e1a\u0e1a\u0e43\u0e19\u0e1b\u0e38\u0e48\u0e21 \"\u0e23\u0e32\u0e22\u0e01\u0e32\u0e23\" \u0e01\u0e48\u0e2d\u0e19"
+    const-string v2, "K1149_SEND_TO_THE_BIKE_OR_DELETE_SOME_DESIGNS"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

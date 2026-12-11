@@ -312,7 +312,7 @@
     sput p2, Lth/screen368g/app/Route;->off:I
 
     .line 180
-    const-string p1, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e2b\u0e32\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07..."
+    const-string p1, "K0457_FINDING_A_ROUTE"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -987,7 +987,7 @@
     :cond_a
     new-instance v0, Ljava/io/IOException;
 
-    const-string v1, "\u0e44\u0e21\u0e48\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d"
+    const-string v1, "K1542_NO_MOBILE_DATA"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1260,7 +1260,7 @@
     :cond_7
     new-instance p0, Ljava/io/IOException;
 
-    const-string p1, "\u0e44\u0e21\u0e48\u0e21\u0e35\u0e2d\u0e34\u0e19\u0e40\u0e17\u0e2d\u0e23\u0e4c\u0e40\u0e19\u0e47\u0e15"
+    const-string p1, "K1539_NO_INTERNET"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1318,7 +1318,7 @@
     :cond_9
     new-instance p0, Ljava/io/IOException;
 
-    const-string p1, "\u0e2d\u0e48\u0e32\u0e19\u0e15\u0e33\u0e41\u0e2b\u0e19\u0e48\u0e07\u0e08\u0e32\u0e01\u0e17\u0e35\u0e48\u0e41\u0e0a\u0e23\u0e4c\u0e21\u0e32\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49"
+    const-string p1, "K1267_COULDN_T_READ_THE_SHARED_LOCATION"
 
     invoke-static {p1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1918,7 +1918,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v2, "\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07\u0e44\u0e1b "
+    const-string v2, "K1398_ROUTE_TO"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1950,7 +1950,7 @@
 
     move-result-object v0
 
-    const-string v2, " \u0e1b\u0e23\u0e30\u0e21\u0e32\u0e13 "
+    const-string v2, "K0147_ABOUT"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2043,7 +2043,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v3, "\u0e2b\u0e32\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49 ("
+    const-string v3, "K1231_COULDN_T_FIND_A_ROUTE"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2061,7 +2061,7 @@
 
     move-result-object v0
 
-    const-string v2, ") - \u0e08\u0e30\u0e25\u0e2d\u0e07\u0e43\u0e2b\u0e21\u0e48"
+    const-string v2, "K0214_WILL_RETRY"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2831,7 +2831,7 @@
     invoke-static/range {p0 .. p0}, Lth/screen368g/app/Route;->clear(Landroid/content/Context;)V
 
     .line 214
-    const-string v0, "\u0e22\u0e01\u0e40\u0e25\u0e34\u0e01\u0e08\u0e38\u0e14\u0e2b\u0e21\u0e32\u0e22\u0e17\u0e35\u0e48\u0e2d\u0e48\u0e32\u0e19\u0e1c\u0e34\u0e14 (\u0e44\u0e01\u0e25\u0e40\u0e01\u0e34\u0e19 1,500 \u0e01\u0e21.)"
+    const-string v0, "K0911_DISCARDED_A_MISREAD_DESTINATION_OVER_1_5"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3178,7 +3178,7 @@
     sput v20, Lth/screen368g/app/Route;->misfit:I
 
     .line 257
-    const-string v0, "\u0e1b\u0e23\u0e31\u0e1a\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07\u0e43\u0e2b\u0e49\u0e15\u0e23\u0e07\u0e01\u0e31\u0e1a Google Maps..."
+    const-string v0, "K0843_MATCHING_THE_ROUTE_TO_GOOGLE_MAPS"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3241,7 +3241,7 @@
     if-lez v0, :cond_f
 
     .line 265
-    const-string v0, "\u0e2d\u0e2d\u0e01\u0e19\u0e2d\u0e01\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07 - \u0e01\u0e33\u0e25\u0e31\u0e07\u0e2b\u0e32\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07\u0e43\u0e2b\u0e21\u0e48..."
+    const-string v0, "K1246_OFF_ROUTE_FINDING_A_NEW_ROUTE"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3269,7 +3269,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "\u0e16\u0e36\u0e07\u0e08\u0e38\u0e14\u0e2b\u0e21\u0e32\u0e22\u0e41\u0e25\u0e49\u0e27: "
+    const-string v1, "K0743_ARRIVED"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3843,7 +3843,7 @@
     :cond_6
     new-instance v0, Ljava/io/IOException;
 
-    const-string v1, "\u0e44\u0e21\u0e48\u0e21\u0e35\u0e40\u0e19\u0e47\u0e15\u0e21\u0e37\u0e2d\u0e16\u0e37\u0e2d"
+    const-string v1, "K1542_NO_MOBILE_DATA"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4364,7 +4364,7 @@
     :cond_6
     new-instance v0, Ljava/io/IOException;
 
-    const-string v1, "\u0e44\u0e21\u0e48\u0e21\u0e35\u0e2d\u0e34\u0e19\u0e40\u0e17\u0e2d\u0e23\u0e4c\u0e40\u0e19\u0e47\u0e15"
+    const-string v1, "K1539_NO_INTERNET"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4501,7 +4501,7 @@
 
     move-result-object v5
 
-    const-string v6, "\u0e44\u0e21\u0e48\u0e21\u0e35\u0e2d\u0e34\u0e19\u0e40\u0e17\u0e2d\u0e23\u0e4c\u0e40\u0e19\u0e47\u0e15"
+    const-string v6, "K1539_NO_INTERNET"
 
     invoke-static {v6}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4617,7 +4617,7 @@
     .line 445
     iput-boolean v12, v5, Lth/screen368g/app/Route$Place;->pump:Z
 
-    const-string v2, "\u0e08\u0e32\u0e01\u0e23\u0e32\u0e22\u0e01\u0e32\u0e23\u0e1b\u0e31\u0e4a\u0e21\u0e43\u0e19\u0e41\u0e2d\u0e1b"
+    const-string v2, "K2204_FROM_THE_APP_S_LIST_OF_STATIONS"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4760,7 +4760,7 @@
     invoke-static {}, Lth/screen368g/app/RideAlerts;->forget()V
 
     .line 102
-    const-string v1, "\u0e01\u0e33\u0e25\u0e31\u0e07\u0e2b\u0e32\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07..."
+    const-string v1, "K0457_FINDING_A_ROUTE"
 
     invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4953,7 +4953,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v2, "\u0e40\u0e2a\u0e49\u0e19\u0e17\u0e32\u0e07\u0e44\u0e1b "
+    const-string v2, "K1398_ROUTE_TO"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4985,7 +4985,7 @@
 
     move-result-object v1
 
-    const-string v2, " \u0e1b\u0e23\u0e30\u0e21\u0e32\u0e13 "
+    const-string v2, "K0147_ABOUT"
 
     invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 

@@ -85,7 +85,7 @@
 
     if-eqz v0, :cond_0
 
-    const-string v0, "\u0e23\u0e39\u0e1b\u0e02\u0e2d\u0e07\u0e09\u0e31\u0e19"
+    const-string v0, "K1074_MY_PICTURES"
 
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -130,7 +130,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v3, "\u0e41\u0e1a\u0e1a\u0e02\u0e2d\u0e07\u0e09\u0e31\u0e19"
+    const-string v3, "K1421_MY_DESIGNS"
 
     invoke-static {v3}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -148,7 +148,7 @@
 
     if-eqz v3, :cond_2
 
-    const-string v0, " (\u0e27\u0e07\u0e01\u0e25\u0e21\u0e04\u0e39\u0e48)"
+    const-string v0, "K0024_TWIN_DIALS"
 
     :goto_1
     invoke-static {v0}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
@@ -166,7 +166,7 @@
 
     if-eqz v3, :cond_3
 
-    const-string v0, " (\u0e40\u0e2b\u0e25\u0e35\u0e48\u0e22\u0e21 \u0e19\u0e35\u0e2d\u0e2d\u0e19)"
+    const-string v0, "K0031_SQUARE_NEON"
 
     goto :goto_1
 
