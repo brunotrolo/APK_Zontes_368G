@@ -1,0 +1,160 @@
+1600|✓ Ativa|✓ Activa
+1601|✓ Arquivos do painel copiados|✓ Archivos del panel copiados
+1602|✕ Fechar|✕ Cerrar
+1603|✕ Suspensa|✕ Suspendida
+1604|✗ Esta moto ainda não é compatível|✗ Esta moto aún no es compatible
+1605|✗ Não enviado|✗ No enviado
+1606|Data/hora,ODO,Reais,Litros,Preço/litro,Distância (km),km/L,R$/km,Observações\n|Fecha/hora,ODO,Importe,Litros,Precio/litro,Distancia (km),km/L,$/km,Notas\n
+1607|Data hora,ODO,Reais,Litros,Preço/L,Distância (km),km/L,R$/km,Cheio,Tipo,Posto,Observação\n|Fecha hora,ODO,Importe,Litros,Precio/L,Distancia (km),km/L,$/km,Lleno,Tipo,Gasolinera,Nota\n
+1608|🆘 SOS ativo ·|🆘 SOS activo ·
+1609|🆘 O SOS está ativo\n|🆘 El SOS está activo\n
+1610|🔒 Bloqueio: ligado (toque para desligar)|🔒 Bloqueo: activado (toca para desactivar)
+1611|🔓 Bloqueio: desligado - todas as motos funcionam (toque para ligar)|🔓 Bloqueo: desactivado - todas las motos funcionan (toca para activar)
+1612|🔔 Aguardando aprovação:|🔔 Esperando aprobación:
+1613|🟢 Monitorando|🟢 Vigilando
+1614|Chave ligada · o mapa já está rodando|Llave encendida · el mapa ya está en marcha
+1615|Chave ligada (|Llave encendida (
+1616|Moto pronta · toque para conectar e colocar o mapa no painel|Moto lista · toca para conectar y poner el mapa en el panel
+1617|O celular não deixa o app funcionar em segundo plano (defina Bateria como Sem restrições)|El móvil no deja que la app funcione en segundo plano (pon Batería en Sin restricciones)
+1618|Conectar sozinho ao ligar a chave|Conectar sola al girar la llave
+1619|Nenhum Bluetooth da moto escolhido ainda|Aún no se eligió el Bluetooth de la moto
+1620|"Dispositivos próximos" ainda não permitido|"Dispositivos cercanos" aún no permitido
+1621|O nome completo do Wi-Fi da moto ainda não foi definido|Aún no se definió el nombre completo del Wi-Fi de la moto
+1622|Localização ainda não permitida|Ubicación aún no permitida
+1623|Chave ligada · conectando ao Wi-Fi da moto...|Llave encendida · conectando al Wi-Fi de la moto...
+1624|Conectou sozinho · mapa no painel em|Se conectó sola · mapa en el panel en
+1625|Moto conectada · toque para colocar o mapa no painel|Moto conectada · toca para poner el mapa en el panel
+1626|Moto conectada · toque para abrir o app|Moto conectada · toca para abrir la app
+1627|Conectou sozinho ao Wi-Fi da moto em|Se conectó sola al Wi-Fi de la moto en
+1628|s · aguardando um toque para iniciar o mapa|s · esperando un toque para iniciar el mapa
+1629|Wi-Fi da moto não encontrado (o "Wi-Fi da moto ligado ao ligar a chave" está ativado no kit de painel?)|No se encontró el Wi-Fi de la moto (¿está activado "Wi-Fi de la moto al girar la llave" en el kit de panel?)
+1630|Mapa no painel da moto iniciado|Mapa en el panel de la moto iniciado
+1631|Não foi possível iniciar o mapa sozinho (|No se pudo iniciar el mapa solo (
+1632|Permissão concedida · na próxima vez que ligar a chave o mapa aparece sem precisar tocar|Permiso concedido · al próximo encendido de llave el mapa aparecerá sin tocar nada
+1633|Incompleto ·|Incompleto ·
+1634|· o mapa inicia sozinho|· el mapa se inicia solo
+1635|· toque na notificação para iniciar o mapa|· toca la notificación para iniciar el mapa
+1636|Ao ligar a chave, o Bluetooth da moto conecta ao celular; o app então entra no Wi-Fi da moto e coloca o mapa no painel sozinho.\nO Bluetooth é só o sinal de que a chave está ligada: o app não envia nada por Bluetooth e não mexe no sistema de chave da moto.|Al girar la llave, el Bluetooth de la moto se conecta al móvil; la app entonces se une al Wi-Fi de la moto y pone el mapa en el panel sola.\nEl Bluetooth es solo la señal de que la llave está encendida: la app no envía nada por Bluetooth y no toca el sistema de llave de la moto.
+1637|1. Bluetooth da moto:|1. Bluetooth de la moto:
+1638|ainda não escolhido|aún no elegido
+1639|2. Wi-Fi da moto (nome completo + senha):|2. Wi-Fi de la moto (nombre completo + contraseña):
+1640|nome completo ainda não definido, ex.: ZT_xxxx|nombre completo aún no definido, p. ej. ZT_xxxx
+1641|3. Bateria do app:|3. Batería de la app:
+1642|Sem restrições|Sin restricciones
+1643|ainda restrita (o celular pode fechar o app em segundo plano)|aún restringida (el móvil puede cerrar la app en segundo plano)
+1644|4. Permissões: Dispositivos próximos · Localização · Notificações|4. Permisos: Dispositivos cercanos · Ubicación · Notificaciones
+1645|5. Iniciar o mapa sem tocar:|5. Iniciar el mapa sin tocar:
+1646|permissão concedida|permiso concedido
+1647|ainda não solicitado (por enquanto uma notificação pede um toque)|aún no solicitado (por ahora una notificación pide un toque)
+1648|O kit de painel na moto também precisa ter o "Wi-Fi da moto ligado ao ligar a chave" ativado|El kit de panel de la moto también debe tener activado "Wi-Fi de la moto al girar la llave"
+1649|Último:|Último:
+1650|Conceda as permissões que faltam (item 4)|Concede los permisos que faltan (elemento 4)
+1651|Trocar o Bluetooth da moto (item 1)|Cambiar el Bluetooth de la moto (elemento 1)
+1652|Escolher o Bluetooth da moto (item 1)|Elegir el Bluetooth de la moto (elemento 1)
+1653|Definir o Wi-Fi da moto (item 2)|Configurar el Wi-Fi de la moto (elemento 2)
+1654|Definir Bateria como Sem restrições (item 3)|Poner Batería en Sin restricciones (elemento 3)
+1655|Pedir permissão para iniciar o mapa sozinho (item 5 · ligue a chave primeiro)|Pedir permiso para iniciar el mapa solo (elemento 5 · gira primero la llave)
+1656|Testar agora (como se a chave tivesse acabado de ser ligada)|Probar ahora (como si se acabara de girar la llave)
+1657|teste|prueba
+1658|Ativar|Activar
+1659|Escolha o Bluetooth da moto primeiro (item 1)|Elige primero el Bluetooth de la moto (elemento 1)
+1660|Ativado · desligue e ligue a chave para testar|Activado · apaga y enciende la llave para probar
+1661|Ativado, mas incompleto:|Activado, pero incompleto:
+1662|Nenhum dispositivo Bluetooth pareado encontrado\nPareie o celular com o Bluetooth da moto nos ajustes de Bluetooth do celular primeiro (o nome começa com ICANTRON_BT)|No se encontró ningún dispositivo Bluetooth emparejado\nEmpareja primero el móvil con el Bluetooth de la moto en los ajustes de Bluetooth del móvil (el nombre empieza por ICANTRON_BT)
+1663|← Bluetooth da moto|← Bluetooth de la moto
+1664|Escolher o Bluetooth da moto|Elegir el Bluetooth de la moto
+1665|Não foi possível abrir a página de ajustes do app. Vá em Ajustes do celular > Apps > Painel 368G > Bateria > Sem restrições|No se pudo abrir la página de ajustes de la app. Ve a Ajustes del móvil > Aplicaciones > Panel 368G > Batería > Sin restricciones
+1666|Bateria > Sem restrições (permitir atividade em segundo plano)|Batería > Sin restricciones (permitir actividad en segundo plano)
+1667|Mantenha a chave ligada para o Bluetooth da moto ficar conectado ao celular e espere um momento: o Android mostrará uma janela para permitir|Mantén la llave encendida para que el Bluetooth de la moto esté conectado al móvil y espera un momento: Android mostrará una ventana para permitirlo
+1668|Não foi possível abrir a janela do Android (|No se pudo abrir la ventana de Android (
+1669|Permissão não concedida (o Android não encontrou o Bluetooth da moto, ou não foi permitido)\nO app ainda conecta sozinho, mas é preciso um toque na notificação para iniciar o mapa|Permiso no concedido (Android no encontró el Bluetooth de la moto, o no se permitió)\nLa app aún se conecta sola, pero hace falta un toque en la notificación para iniciar el mapa
+1670|Não foi possível abrir a tela de discagem (|No se pudo abrir la pantalla de marcación (
+1671|Obtendo a posição e preparando o SMS para você enviar|Buscando la posición y preparando el SMS para que lo envíes
+1672|: toque em "Enviar SMS" e depois no botão de enviar no app de mensagens|: toca "Enviar SMS" y luego el botón de enviar en la app de mensajes
+1673|: mensagem preparada para você enviar (versão Google Play)|: mensaje preparado para que lo envíes (versión de Google Play)
+1674|Não foi possível abrir o app de mensagens sozinho; use o botão na notificação|No se pudo abrir la app de mensajes sola; usa el botón de la notificación
+1675|SOS parado · toque em enviar no "estou seguro" no app de mensagens|SOS detenido · toca enviar en "ya estoy a salvo" en la app de mensajes
+1676|Enviar SMS|Enviar SMS
+1677|Ligar|Llamar
+1678|Enviar SMS com a posição aos parentes|Enviar SMS con la posición a los familiares
+1679|Ligar para o número 1|Llamar al número 1
+1680|Compartilhar posição no LINE / outro app|Compartir posición en LINE / otra app
+1681|Versão Google Play: quando o SOS dispara, o app avisa os amigos da viagem sozinho e depois abre o app de mensagens com os números dos parentes e o link da posição preenchidos - toque em enviar uma vez · Ligar: toque em "Ligar para o número 1" e depois no botão de chamada|Versión de Google Play: cuando se activa el SOS, la app avisa sola a los amigos del viaje y luego abre la app de mensajes con los números de los familiares y el enlace de la posición ya puestos - toca enviar una vez · Llamar: toca "Llamar al número 1" y luego el botón de llamada
+1682|· a cada|· cada
+1683|min o app prepara a posição mais recente para você enviar de novo|min la app prepara la posición más reciente para que la vuelvas a enviar
+1684|\nO SMS custa o preço normal do chip · você tem 10 segundos para cancelar depois de apertar|\nEl SMS cuesta el precio normal de la SIM · tienes 10 segundos para cancelar después de pulsar
+1685|App de mensagens aberto (envie você mesmo)|App de mensajes abierta (envíalo tú)
+1686|Não foi possível abrir o app de mensagens|No se pudo abrir la app de mensajes
+1687|Não foi possível abrir a tela de compartilhamento|No se pudo abrir la pantalla de compartir
+1688|Versão Google Play: envie você mesmo pelo app de mensagens|Versión de Google Play: envíalo tú desde la app de mensajes
+1689|Chave ligada · o mapa está rodando · conectando de novo ao Wi-Fi da moto|Llave encendida · el mapa está en marcha · volviendo a conectar al Wi-Fi de la moto
+1690|Desconectar|Desconectar
+1691|Conectado à moto|Conectado a la moto
+1692|Conectado à moto · toque para colocar o mapa no painel|Conectado a la moto · toca para poner el mapa en el panel
+1693|Conectado à moto · toque para abrir o app|Conectado a la moto · toca para abrir la app
+1694|Dar os visuais comprados para:|Dar los aspectos comprados a:
+1695|Nenhum código de conjunto de cores / visual encontrado para esta moto|No se encontraron códigos de juegos de colores / aspectos para esta moto
+1696|Este celular agora pode usar|Este móvil ya puede usar
+1697|· já tinha|· ya tenía
+1698|\n|\n
+1699|conjunto(s) a mais já estão em 2 celulares: remova o celular antigo da moto primeiro e toque de novo|juego(s) más ya están en 2 móviles: quita primero el móvil antiguo de la moto y vuelve a tocar
+1700|\n\nPeça ao cliente para abrir a Galeria de cores no app com internet ligada (versão Google Play: toque em "Restaurar compras")|\n\nPide al cliente que abra la Galería de colores en la app con internet (versión de Google Play: toca "Restaurar compras")
+1701|conjunto(s)|juego(s)
+1702|Arquivo novo|Archivo nuevo
+1703|Arquivo novo ainda não enviado para a moto|Archivo nuevo aún no enviado a la moto
+1704|Baixar de novo|Descargar de nuevo
+1705|Enviar para a moto de novo|Enviar a la moto otra vez
+1706|Arquivo novo baixado ✓\n\nNa moto: conecte ao Wi-Fi da moto e toque em "Enviar para a moto de novo". O arquivo novo substitui o que está na moto|Archivo nuevo descargado ✓\n\nEn la moto: conéctate al Wi-Fi de la moto y pulsa "Enviar a la moto otra vez". El archivo nuevo sustituye al de la moto
+1707|Calor durante a pilotagem|Calor durante la conducción
+1708|Registra a temperatura do celular a cada 30 s enquanto o mapa roda · fica só no celular|Registra la temperatura del móvil cada 30 s mientras el mapa está en marcha · solo se guarda en el móvil
+1709|Registrar calor|Registrar calor
+1710|Registrado automaticamente enquanto o mapa está no painel da moto · sem internet, não é enviado a lugar nenhum|Se registra automáticamente mientras el mapa está en el panel de la moto · sin internet, no se envía a ningún sitio
+1711|Coloque o mapa no painel da moto e pilote normalmente; o app registra a cada 30 s sozinho.\nVolte aqui depois do trajeto para ver a temperatura do celular durante todo o trajeto|Pon el mapa en el panel de la moto y conduce como siempre; la app registra cada 30 s sola.\nVuelve aquí tras el viaje para ver la temperatura del móvil durante todo el viaje
+1712|Registrando agora ·|Registrando ahora ·
+1713|Último trajeto ·|Último viaje ·
+1714|· tela do celular ligada o tempo todo|· pantalla del móvil encendida todo el tiempo
+1715|· tela do celular desligada o tempo todo|· pantalla del móvil apagada todo el tiempo
+1716|· carregando|· cargando
+1717|· não carregando|· sin cargar
+1718|Este trajeto é curto demais para um gráfico (precisa de mais de 1 minuto)|Este viaje es demasiado corto para un gráfico (necesita más de 1 minuto)
+1719|Este celular não informa a temperatura da bateria|Este móvil no informa de la temperatura de la batería
+1720|Normal|Normal
+1721|Morno|Templado
+1722|Quente|Caliente
+1723|Carregando|Cargando
+1724|Imagens por segundo enviadas ao painel da moto|Imágenes por segundo enviadas al panel de la moto
+1725|Resumo|Resumen
+1726|Temperatura máxima do celular|Temperatura máxima del móvil
+1727|Tempo morno|Tiempo templado
+1728|Nenhum|Ninguno
+1729|Tempo quente|Tiempo caliente
+1730|Máxima do painel da moto (chip)|Máxima del panel de la moto (chip)
+1731|— (precisa do próximo kit de painel)|— (necesita el próximo kit de panel)
+1732|Tela do celular|Pantalla del móvil
+1733|desligada|apagada
+1734|/ ligada|/ encendida
+1735|Morno = 39 °C ou mais, ou o Android diz que o celular está esquentando · Quente = 43 °C ou mais, ou o Android começa a deixar o celular mais lento\nA temperatura registrada é a da bateria do celular (a que todo celular informa)|Templado = 39 °C o más, o Android dice que el móvil se está calentando · Caliente = 43 °C o más, o Android empieza a ralentizar el móvil\nLa temperatura registrada es la de la batería del móvil (la que informan todos los móviles)
+1736|Exportar arquivo (CSV)|Exportar archivo (CSV)
+1737|Trajetos anteriores|Viajes anteriores
+1738|Exportar o registro de calor|Exportar el registro de calor
+1739|Não é possível exportar:|No se puede exportar:
+1740|Trajetos registrados (|Viajes registrados (
+1741|Apagar todos os registros|Borrar todos los registros
+1742|Apagar todos os registros de calor deste celular?|¿Borrar todos los registros de calor de este móvil?
+1743|Avisar quando sair uma nova versão do painel da moto|Avisar cuando salga una nueva versión del panel de la moto
+1744|Verificado uma vez por dia com internet · um aviso por versão · nada é enviado para a moto sozinho|Se comprueba una vez al día con internet · un aviso por versión · no se envía nada a la moto por sí solo
+1745|Arquivos novos para|Archivos nuevos para
+1746|conjunto(s) · toque para baixar de novo|juego(s) · toca para descargar de nuevo
+1747|· na moto|· en la moto
+1748|Na moto|En la moto
+1749|· atualizado|· actualizado
+1750|Registra a temperatura do celular enquanto o mapa roda · veja o gráfico depois do trajeto|Registra la temperatura del móvil mientras el mapa está en marcha · mira el gráfico tras el viaje
+1751|Atualização do painel da moto disponível|Actualización del panel de la moto disponible
+1752|Depois|Más tarde
+1753|No Wi-Fi da moto · o app pede confirmação antes de enviar · não desligue a chave durante a instalação|En el Wi-Fi de la moto · la app pide confirmación antes de enviar · no apagues la llave durante la instalación
+1754|Baixado no celular ✓ · na moto: ligue a chave, conecte ao Wi-Fi da moto e toque em "Enviar atualização para a moto" neste cartão|Descargado en el móvil ✓ · en la moto: gira la llave, conéctate al Wi-Fi de la moto y pulsa "Enviar actualización a la moto" en esta tarjeta
+1755|Baixe agora enquanto tem internet|Descárgalo ahora mientras tienes internet
+1756|· envie para a moto depois, sem internet|· envíalo a la moto después, sin internet
+1757|Enviar atualização para a moto|Enviar actualización a la moto
+1758|salvo ✓\n\nNa moto: ligue a chave, conecte ao Wi-Fi da moto e toque em "Enviar atualização para a moto" no cartão da página inicial\n(nesse momento não precisa de internet)|guardado ✓\n\nEn la moto: gira la llave, conéctate al Wi-Fi de la moto y pulsa "Enviar actualización a la moto" en la tarjeta de la página de inicio\n(en ese momento no hace falta internet)
+1759|Nova versão do painel da moto|Nueva versión del panel de la moto

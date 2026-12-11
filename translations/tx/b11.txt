@@ -1,0 +1,160 @@
+1760|toque para ver|toca para ver
+1761|Nova versão do painel da moto|Nueva versión del panel de la moto
+1762|Simulação: o app finge que a moto tem a versão|Simulación: la app finge que la moto tiene la versión
+1763|\nVeja o cartão na página inicial e uma notificação\n\nNa próxima conexão real o app lê a versão verdadeira da moto e o cartão some|\nMira la tarjeta en la página de inicio y una notificación\n\nEn la próxima conexión real la app lee la versión verdadera de la moto y la tarjeta desaparece
+1764|envio interrompido (o SOS foi parado)|envío detenido (se detuvo el SOS)
+1765|· sem sinal de GPS, observando mais um pouco|· sin señal GPS, vigilando un poco más
+1766|e depois sem sinal de GPS por 1 minuto (não se sabe se a moto parou)|y luego sin señal GPS durante 1 minuto (no se sabe si la moto se detuvo)
+1767|Ninguém cancelou · o SOS está começando (veja o resultado no registro abaixo)|Nadie canceló · el SOS está empezando (mira el resultado en el registro de abajo)
+1768|Não foi possível parar o SOS:|No se pudo detener el SOS:
+1769|O Android não deixou o serviço de SOS iniciar (|Android no dejó iniciar el servicio de SOS (
+1770|) · uma rodada é enviada direto pelo app, sem repetições|) · se envía una ronda directamente desde la app, sin repeticiones
+1771|O SOS só conseguiu enviar uma rodada (o Android bloqueia tarefas em segundo plano) · abra a página de SOS para continuar|El SOS solo pudo enviar una ronda (Android bloquea el trabajo en segundo plano) · abre la página de SOS para continuar
+1772|\nToque em "Enviar SMS" e depois aperte enviar no app de mensagens|\nToca "Enviar SMS" y luego pulsa enviar en la app de mensajes
+1773|Mensagem preparada para você enviar (sem permissão de SMS)|Mensaje preparado para que lo envíes (sin permiso de SMS)
+1774|\nEnviando SMS...|\nEnviando SMS...
+1775|SMS (direto)|SMS (directo)
+1776|Sem permissão para ligar · tentou abrir a tela de discagem, toque em ligar você mesmo|Sin permiso para llamar · se intentó abrir la pantalla de marcación, toca llamar tú mismo
+1777|O SOS agora roda em primeiro plano|El SOS ahora funciona en primer plano
+1778|O SOS continua (o Android fechou o app por um momento)|El SOS continúa (Android cerró la app un momento)
+1779|O Android fechou o app durante o SOS · continuando a partir da rodada|Android cerró la app durante el SOS · continuando desde la ronda
+1780|O SOS roda junto com o mapa / registro de trajeto (o Android não permitiu primeiro plano próprio) · é melhor manter a página de SOS aberta|El SOS funciona junto con el mapa / registro de viaje (Android no permitió su propio primer plano) · mejor mantén abierta la página de SOS
+1781|O Android não deixou o SOS ir para o primeiro plano (|Android no dejó que el SOS pasara a primer plano (
+1782|O SOS roda em modo curto por 3 minutos · abra a página de SOS para ele poder repetir|El SOS funciona en modo corto durante 3 minutos · abre la página de SOS para que pueda repetir
+1783|Os 3 minutos de SOS em modo curto acabaram · abra a página de SOS para ele poder repetir|Se acabaron los 3 minutos de SOS en modo corto · abre la página de SOS para que pueda repetir
+1784|: mensagem preparada para você enviar (permissão de SMS não concedida)|: mensaje preparado para que lo envíes (permiso de SMS no concedido)
+1785|O Android fechou o serviço de SOS (enviou|Android cerró el servicio de SOS (envió
+1786|vezes) · abra a página de SOS e envie de novo se ainda for necessário|veces) · abre la página de SOS y vuelve a enviar si aún hace falta
+1787|\n\nSem isso: segure o botão de SOS de novo; o app avisa os amigos da viagem, liga e abre o app de mensagens com os números e o texto preenchidos (você aperta enviar)|\n\nSin esto: vuelve a mantener pulsado el botón de SOS; la app avisa a los amigos del viaje, llama y abre la app de mensajes con los números y el texto puestos (pulsas enviar tú)
+1788|\n⚠ Ainda sem número de parente: depois de uma queda nenhum SMS chegaria a ninguém|\n⚠ Aún no hay número de familiar: tras una caída ningún SMS llegaría a nadie
+1789|\n⚠ Permissão de SMS não concedida: depois de uma queda o app não consegue enviar sozinho (toque em "Enviar SMS de teste" para permitir)|\n⚠ Permiso de SMS no concedido: tras una caída la app no puede enviarlo sola (pulsa "Enviar SMS de prueba" para permitirlo)
+1790|\n⚠ Notificações não permitidas: nenhuma tela de contagem regressiva apareceria depois de uma queda|\n⚠ Notificaciones no permitidas: tras una caída no aparecería ninguna pantalla de cuenta atrás
+1791|Nenhum SOS em andamento|No hay ningún SOS en curso
+1792|Não é um arquivo de cor permanente (tamanho errado)|No es un archivo de color permanente (tamaño incorrecto)
+1793|O arquivo de cor permanente está cortado|El archivo de color permanente está cortado
+1794|O arquivo de cor permanente não é válido|El archivo de color permanente no es válido
+1795|O arquivo de cor permanente está incompleto (sem|El archivo de color permanente está incompleto (sin
+1796|A cor permanente ainda não está instalada nesta moto. Faça os passos 1 e 2 primeiro|El color permanente aún no está instalado en esta moto. Haz primero los pasos 1 y 2
+1797|A moto ainda não tem este arquivo de cor, enviando (cerca de 1-2 minutos)|La moto aún no tiene este archivo de color, enviando (unos 1-2 minutos)
+1798|Parou no meio, a moto continua funcionando normalmente:|Se detuvo a mitad, la moto sigue funcionando como siempre:
+1799|Não passou, nada mudou na moto:|No pasó, no cambió nada en la moto:
+1800|Toque em "Enviar relatório" para mandar ao instalador|Pulsa "Enviar informe" para mandarlo al instalador
+1801|!! A cor foi desligada por segurança (|!! El color se desactivó por seguridad (
+1802|) · envie o relatório ao instalador e toque em "Ligar de novo" quando o instalador disser|) · envía el informe al instalador y pulsa "Volver a activar" cuando el instalador lo diga
+1803|Verificação aprovada: esta moto aceita a cor permanente · nada foi alterado na moto\n\nToque em "Enviar relatório" para mandar o resultado ao instalador primeiro e aguarde até o instalador dizer que o passo 2 pode ser feito|Comprobación superada: esta moto admite el color permanente · no se cambió nada en la moto\n\nPulsa primero "Enviar informe" para mandar el resultado al instalador y espera a que el instalador diga que se puede hacer el paso 2
+1804|Instalado (ainda com as cores próprias da moto)\n\nDesligue a chave, espere 30 segundos e ligue: o painel deve aparecer como sempre\nDepois toque em "Enviar relatório" e só então faça o passo 3, escolher uma cor|Instalado (aún con los colores propios de la moto)\n\nApaga la llave, espera 30 segundos y enciéndela: el panel debe aparecer como siempre\nLuego pulsa "Enviar informe" y solo entonces haz el paso 3, elegir un color
+1805|Definido para as cores próprias da moto|Configurado con los colores propios de la moto
+1806|Cor escolhida:|Color elegido:
+1807|\n\nDesligue a chave, espere 30 segundos e ligue: o painel muda de cor|\n\nApaga la llave, espera 30 segundos y enciéndela: el panel cambia de color
+1808|Ligado de novo · aparece depois de desligar a chave, 30 segundos, ligar a chave|Activado de nuevo · aparece tras apagar la llave, 30 segundos, encender la llave
+1809|Removido, a moto voltou ao original\n(a cor que aparece agora some depois de desligar / ligar a chave)|Quitado, la moto volvió al original\n(el color que se ve ahora desaparece tras apagar / encender la llave)
+1810|instalado só em parte (toque em Remover e comece de novo)|instalado solo en parte (pulsa Quitar y empieza de nuevo)
+1811|Cor permanente:|Color permanente:
+1812|Cor escolhida:|Color elegido:
+1813|as cores próprias da moto|los colores propios de la moto
+1814|Cor no painel agora:|Color en el panel ahora:
+1815|Cor permanente do painel (moto V1 · teste)|Color permanente del panel (moto V1 · prueba)
+1816|As mesmas cores do teste curto, mas elas ficam a cada vez que liga a chave\n\n• O programa do painel da moto não é alterado: um carregador de cores e 2 linhas no arquivo de inicialização são adicionados (o arquivo antigo é guardado)\n• Se o painel ficar escuro depois de ligar a chave, o sistema desliga a cor sozinho e reinicia o painel com as cores próprias\n• Pode ser removido a qualquer momento, a moto volta ao original\n\n|Los mismos colores que la prueba corta, pero se quedan en cada encendido de llave\n\n• El programa del panel de la moto no se cambia: se añaden un cargador de colores y 2 líneas en el archivo de arranque (el archivo antiguo se conserva)\n• Si el panel se queda oscuro tras girar la llave, el sistema desactiva el color solo y reinicia el panel con sus colores propios\n• Se puede quitar en cualquier momento, la moto vuelve al original\n\n
+1817|Esta é uma versão de teste: faça um passo de cada vez e envie o relatório ao instalador depois de cada um\nO arquivo de cor permanente (.u1p) do instalador precisa estar no celular primeiro|Esta es una versión de prueba: haz un paso cada vez y envía el informe al instalador después de cada uno\nEl archivo de color permanente (.u1p) del instalador debe estar primero en el móvil
+1818|Escolher o arquivo de cor permanente|Elegir el archivo de color permanente
+1819|1. Verificação completa (não altera nada na moto)|1. Comprobación completa (no cambia nada en la moto)
+1820|2. Instalar (ainda com as cores próprias)|2. Instalar (aún con los colores propios)
+1821|3. Escolher uma cor|3. Elegir un color
+1822|Mostrar o estado|Mostrar el estado
+1823|Ligar de novo (depois que o sistema desligou a cor)|Volver a activar (tras desactivar el sistema el color)
+1824|Remover (tudo volta ao original)|Quitar (todo vuelve al original)
+1825|Enviar o último resultado ao instalador|Enviar el último resultado al instalador
+1826|Escolher outro arquivo de cor permanente|Elegir otro archivo de color permanente
+1827|Verificação completa|Comprobación completa
+1828|O app envia o verificador para a moto e confere se esta moto aceita a cor permanente\nNada é alterado na moto · menos de 1 minuto|La app envía el comprobador a la moto y comprueba si esta moto admite el color permanente\nNo se cambia nada en la moto · menos de 1 minuto
+1829|Passe primeiro no passo 1 "Verificação completa" e envie o relatório ao instalador|Supera primero el paso 1 "Comprobación completa" y envía el informe al instalador
+1830|Instalar a cor permanente|Instalar el color permanente
+1831|Isto grava na moto:\n• o carregador de cores e sua proteção\n• 2 linhas no arquivo de inicialização da moto (o arquivo antigo é guardado)\n\nAs cores continuam as próprias da moto até uma ser escolhida no passo 3 · o programa do painel da moto não é alterado nem reiniciado\n\nEstacione a moto, mantenha a chave ligada e não desligue durante o processo (menos de 1 minuto)|Esto escribe en la moto:\n• el cargador de colores y su protección\n• 2 líneas en el archivo de arranque de la moto (el archivo antiguo se conserva)\n\nLos colores siguen siendo los propios de la moto hasta elegir uno en el paso 3 · el programa del panel de la moto no se cambia ni se reinicia\n\nAparca la moto, mantén la llave encendida y no la apagues mientras tanto (menos de 1 minuto)
+1832|Estado da cor permanente|Estado del color permanente
+1833|Ligar a cor de novo|Volver a activar el color
+1834|Use quando o sistema desligou a cor por segurança e o instalador mandou ligar\nAparece depois de desligar / ligar a chave|Úsalo cuando el sistema desactivó el color por seguridad y el instalador dijo que lo activaras\nAparece tras apagar / encender la llave
+1835|Remover a cor permanente|Quitar el color permanente
+1836|Isto remove da moto o carregador de cores, os arquivos de cor e as 2 linhas do arquivo de inicialização\nA moto volta ao original · estacione a moto, mantenha a chave ligada e não desligue durante o processo|Esto quita de la moto el cargador de colores, los archivos de color y las 2 líneas del archivo de arranque\nLa moto vuelve al original · aparca la moto, mantén la llave encendida y no la apagues mientras tanto
+1837|Ainda não há resultado para enviar|Aún no hay resultado que enviar
+1838|Escolha uma cor (aparece depois de desligar / ligar a chave)|Elige un color (aparece tras apagar / encender la llave)
+1839|O app define esta cor na moto (se a moto ainda não tiver este arquivo de cor, ele é enviado antes, cerca de 1-2 minutos)\nO painel não muda na hora: desligue a chave, espere 30 segundos e ligue\n\nEstacione a moto, mantenha a chave ligada e o celular perto da moto|La app pone este color en la moto (si la moto aún no tiene este archivo de color, se envía primero, unos 1-2 minutos)\nEl panel no cambia en el acto: apaga la llave, espera 30 segundos y enciéndela\n\nAparca la moto, mantén la llave encendida y el móvil cerca de la moto
+1840|instalado|instalado
+1841|ainda não instalado|aún no instalado
+1842|A conexão com a moto caiu durante a verificação, nada mudou na moto · tente de novo|La conexión con la moto se cortó durante la comprobación, no cambió nada en la moto · inténtalo de nuevo
+1843|Resultado ainda desconhecido: a conexão com a moto caiu durante o passo (a moto termina este passo sozinha)\n\nNão desligue a chave ainda · conecte ao Wi-Fi da moto de novo, espere 1 minuto e toque em "Mostrar o estado" e "Enviar relatório"|Resultado aún desconocido: la conexión con la moto se cortó durante el paso (la moto termina este paso sola)\n\nNo apagues aún la llave · vuelve a conectarte al Wi-Fi de la moto, espera 1 minuto y pulsa "Mostrar el estado" y "Enviar informe"
+1844|Chegada|Llegada
+1845|Calculado pelo app: caderno de abastecimento + barras de combustível|Calculado por la app: libro de combustible + barras de combustible
+1846|Calculado pelo app: caderno de abastecimento|Calculado por la app: libro de combustible
+1847|Calculado pelo app: barras de combustível (o caderno não confere)|Calculado por la app: barras de combustible (el libro no coincide)
+1848|Calculado pelo app: barras de combustível|Calculado por la app: barras de combustible
+1849|· ODO estimado|· ODO estimado
+1850|A moto diz|La moto dice
+1851|Restante no tanque|Restante en el depósito
+1852|Média (caderno)|Media (libro)
+1853|Desde o tanque cheio|Desde el depósito lleno
+1854|L|L
+1855|O caderno diz ~|El libro dice ~
+1856|L restantes, mas as barras de combustível mostram|L restantes, pero las barras de combustible muestran
+1857|de 8 · um abastecimento não anotado? Toque para abrir o caderno de abastecimento|de 8 · ¿un repostaje sin anotar? Toca para abrir el libro de combustible
+1858|O número da própria moto|El número propio de la moto
+1859|Anote 2 abastecimentos de tanque cheio seguidos no caderno, depois o app calcula a autonomia sozinho|Anota 2 repostajes de depósito lleno seguidos en el libro y luego la app calcula la autonomía sola
+1860|Chamada recebida|Llamada entrante
+1861|chamada|llamada
+1862|Nova mensagem|Nuevo mensaje
+1863|Último mostrado na moto:|Último mostrado en la moto:
+1864|A moto não aceitou o cartão (|La moto no aceptó la tarjeta (
+1865|Chamadas e mensagens no painel da moto|Llamadas y mensajes en el panel de la moto
+1866|Desligado · quando ligado, o nome de quem liga e o remetente de uma mensagem do LINE / Messenger aparecem no canto do painel da moto (a caixa da seta de curva)|Desactivado · al activarlo, el nombre de quien llama y el remitente de un mensaje de LINE / Messenger aparecen en la esquina del panel de la moto (el recuadro de la flecha de giro)
+1867|O app ainda não tem permissão para ler notificações|La app aún no tiene permiso para leer notificaciones
+1868|Nome e mensagem|Nombre y mensaje
+1869|Só o nome do remetente|Solo el nombre del remitente
+1870|\nToque neste cartão para escolher o que aparece ou para desligar|\nToca esta tarjeta para elegir qué se muestra o para desactivarlo
+1871|Quando ligado, o app lê dois tipos de notificação deste celular:\n• uma chamada tocando (o nome ou número de quem liga)\n• novas mensagens do LINE e do Messenger (o nome do remetente, e a mensagem se você escolher mostrá-la)\n\n|Al activarlo, la app lee dos tipos de notificaciones de este móvil:\n• una llamada sonando (el nombre o número de quien llama)\n• mensajes nuevos de LINE y Messenger (el nombre del remitente, y el mensaje si eliges mostrarlo)\n\n
+1872|O app transforma isso numa imagem de cartão e envia ao painel da moto só pelo Wi-Fi da moto.\nNada é guardado, nada vai para a internet, nada vai para o vendedor.\n\n|La app lo convierte en una imagen de tarjeta y la envía al panel de la moto solo por el Wi-Fi de la moto.\nNo se guarda nada, nada va a internet, nada va al vendedor.\n\n
+1873|Conversas silenciadas no celular, e qualquer coisa durante o Não perturbe, não aparecem na moto.\nPara sua segurança, não leia mensagens pilotando: pare primeiro.|Los chats silenciados en el móvil, y todo lo que llegue en No molestar, no aparecen en la moto.\nPor tu seguridad no leas mensajes mientras conduces: detente primero.
+1874|Só o nome do remetente (recomendado)|Solo el nombre del remitente (recomendado)
+1875|Desligar|Desactivar
+1876|Enviando um cartão de teste...|Enviando una tarjeta de prueba...
+1877|Teste: João|Prueba: Juan
+1878|O cartão de teste fica no painel da moto por 8 segundos (o canto da seta de curva)|La tarjeta de prueba aparece en el panel de la moto durante 8 segundos (la esquina de la flecha de giro)
+1879|Formato da última notificação (para relatar um problema)|Formato de la última notificación (para informar de un problema)
+1880|Nenhuma chamada ou mensagem desde que o app iniciou\nPeça para alguém ligar ou mandar mensagem primeiro e toque aqui de novo|No hubo llamadas ni mensajes desde que se inició la app\nPide a alguien que te llame o te escriba primero y vuelve a tocar aquí
+1881|Formato da última notificação (sem nome, sem texto)|Formato de la última notificación (sin nombre ni texto)
+1882|O kit de painel da moto é antigo demais para este cartão: atualize o kit de painel primeiro|El kit de panel de la moto es demasiado antiguo para esta tarjeta: actualiza primero el kit de panel
+1883|O arquivo do caderno de abastecimento neste celular não pode ser lido, então nada foi gravado por cima (seu histórico está preservado) · restaure seu último arquivo de backup ou fale com o vendedor|El archivo del libro de combustible de este móvil no se puede leer, así que no se escribió nada encima (tu historial se conserva) · restaura tu última copia de seguridad o contacta al vendedor
+1884|O arquivo do registro de revisões neste celular não pode ser lido, então nada foi gravado por cima (seu histórico está preservado) · restaure seu último arquivo de backup ou fale com o vendedor|El archivo del registro de revisiones de este móvil no se puede leer, así que no se escribió nada encima (tu historial se conserva) · restaura tu última copia de seguridad o contacta al vendedor
+1885|O arquivo do caderno de abastecimento neste celular não pode ser lido|El archivo del libro de combustible de este móvil no se puede leer
+1886|O app não vai gravar por cima, então seu histórico não se perde\nRestaure seu último arquivo de backup (Ajustes > Restaurar de arquivo) ou envie esta mensagem ao vendedor|La app no escribirá encima, así que tu historial no se pierde\nRestaura tu última copia de seguridad (Ajustes > Restaurar desde archivo) o envía este mensaje al vendedor
+1887|O arquivo de registro neste celular estava danificado: o app usou a cópia anterior|El archivo de registro de este móvil estaba dañado: la app usó la copia anterior
+1888|O último registro que você escreveu pode estar faltando: confira e escreva de novo se precisar|Puede que falte el último registro que escribiste: compruébalo y vuelve a escribirlo si hace falta
+1889|Não é possível escolher um horário no futuro: o horário atual foi usado|No se puede elegir una hora futura: se usa la hora actual
+1890|O preço está alto demais - confira os números de novo|El precio es demasiado alto - revisa los números otra vez
+1891|Abastecimentos com números impossíveis deixados de fora:|Repostajes con números imposibles omitidos:
+1892|sozinho (nenhum amigo na viagem por mais de 24 horas) · entre de novo com o mesmo link de convite|sola (ningún amigo en el viaje durante más de 24 horas) · vuelve a unirte con el mismo enlace de invitación
+1893|\nAbra o mapa ou toque em "Iniciar registro": só então seus amigos veem onde você está|\nAbre el mapa o pulsa "Iniciar registro": solo entonces tus amigos ven dónde estás
+1894|e depois a moto para de vez · um alarme alto toca por 30 segundos: toque em "Estou bem" · ninguém toca = seus amigos da viagem são avisados, e a notificação mostra os botões "Enviar SMS" e "Ligar" para alguém por perto apertar (a versão Google Play não consegue enviar SMS nem ligar sozinha)|y luego la moto se detiene del todo · suena una alarma fuerte 30 segundos: pulsa "Estoy bien" · si nadie pulsa = se avisa a tus amigos del viaje, y la notificación muestra los botones "Enviar SMS" y "Llamar" para que alguien cercano los pulse (la versión de Google Play no puede enviar SMS ni llamar sola)
+1895|\n⚠ Versão Google Play: depois de uma queda o app não consegue enviar SMS nem ligar para seus parentes sozinho: alguém precisa apertar o botão na notificação · os amigos da viagem são avisados automaticamente (quando você está numa viagem e tem internet)|\n⚠ Versión de Google Play: tras una caída la app no puede enviar SMS ni llamar a tus familiares sola: alguien tiene que pulsar el botón de la notificación · los amigos del viaje reciben aviso automáticamente (si estás en un viaje y tienes internet)
+1896|Sem resposta da moto · o mapa para sozinho depois de 10 minutos parado|Sin respuesta de la moto · el mapa se detiene solo tras 10 minutos parado
+1897|O app só tem a localização "aproximada". O mapa e a gravação de trajeto precisam da "precisa".\n\nAbra os ajustes do app > Permissões > Localização e ative "Usar localização precisa"|La app solo tiene la ubicación "aproximada". El mapa y el registro de viaje necesitan la "precisa".\n\nAbre los ajustes de la app > Permisos > Ubicación y activa "Usar ubicación precisa"
+1898|Abrir ajustes|Abrir ajustes
+1899|Os arquivos de registro neste celular não podem ser lidos, então nenhum backup foi feito (ficaria vazio) · restaure um arquivo de backup mais antigo primeiro|Los archivos de registro de este móvil no se pueden leer, así que no se hizo copia (quedaría vacía) · restaura primero una copia más antigua
+1900|O arquivo do registro de revisões neste celular não pode ser lido|El archivo del registro de revisiones de este móvil no se puede leer
+1901|Localização aproximada|Ubicación aproximada
+1902|O app só tem a localização "aproximada": a posição na mensagem de SOS pode ter quilômetros de erro.\n\nAbra os ajustes do app > Permissões > Localização e ative "Usar localização precisa"|La app solo tiene la ubicación "aproximada": la posición del mensaje de SOS puede estar a kilómetros.\n\nAbre los ajustes de la app > Permisos > Ubicación y activa "Usar ubicación precisa"
+1903|Viagem com amigos|Viaje con amigos
+1904|Saiu da viagem sozinho:|Salió del viaje solo:
+1905|\nCelular: desenhar|\nMóvil: dibujar
+1906|· empacotar|· empaquetar
+1907|· enviar|· enviar
+1908|ms por imagem|ms por imagen
+1909|Não é possível gerar a imagem do mapa (|No se puede crear la imagen del mapa (
+1910|\nO celular está muito quente: 1 imagem de mapa por segundo até esfriar|\nEl móvil está muy caliente: 1 imagen de mapa por segundo hasta que se enfríe
+1911|\nO celular está quente: um pouco menos de imagens de mapa|\nEl móvil está caliente: algunas imágenes de mapa menos
+1912|Números de SOS:|Números de SOS:
+1913|· abra a página de SOS e toque em "Enviar SMS de teste" uma vez para permitir SMS neste celular|· abre la página de SOS y pulsa "Enviar SMS de prueba" una vez para permitir SMS en este móvil
+1914|Este arquivo não tem números de SOS (feito por um app mais antigo) · defina os números dos seus parentes na página de SOS de novo|Este archivo no tiene números de SOS (hecho con una app más antigua) · vuelve a poner los números de tus familiares en la página de SOS
+1915|O ODO é maior que o último (|El ODO es mayor que el último (
+1916|) em mais de 2.000 km\nEstá certo? Confira a quantidade de dígitos|) en más de 2.000 km\n¿Es correcto? Revisa el número de dígitos
+1917|Certo, salvar|Correcto, guardar
+1918|Não está no Wi-Fi da moto|No estás en el Wi-Fi de la moto
+1919|· o sensor deste celular lê até %.1f g, então %.1f g é usado|· el sensor de este móvil lee hasta %.1f g, así que se usa %.1f g

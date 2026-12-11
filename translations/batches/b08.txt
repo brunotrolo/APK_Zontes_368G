@@ -1,0 +1,160 @@
+1280|Couldn't save the file
+1281|Saved on the phone · at the bike, join its Wi-Fi and tap "Send to bike"
+1282|Needle Blue
+1283|Needle Green
+1284|Needle Red
+1285|Join
+1286|Join trip
+1287|Joined trip 
+1288|Join a trip on the home screen first, then test with friends
+1289|Can't log in to the bike (no login prompt, or it asks for a password) - key off, key on, then try again
+1290|Serviced
+1291|Network refused to send (no credit / no SMS plan on this SIM?)
+1292|Hub owner only
+1293|Average
+1294|Average 
+1295|Average (bike)
+1296|avg km/h
+1297|Check now if it's approved (needs internet)
+1298|Couldn't check (
+1299|Service
+1300|Next service
+1301|Last service round done
+1302|e.g. Kru It
+1303|e.g. Kru Ittirat
+1304|e.g. PTT Thung Pho
+1305| 
+1306|Couldn't prepare the screen software (
+1307|Couldn't prepare the screen software (before starting): 
+1308|Fills 
+1309|Amount (baht)
+1310|Fill-up
+1311|Fill the tank every time for the most accurate km/L
+1312|How did you fill?
+1313|Remind 
+1314|Remind before due
+1315|Reminder at 
+1316|Service reminder
+1317|Service reminder before due: 
+1318|Full tank
+1319|Mobile data
+1320|Benzine 95
+1321|Relatives / emergency contacts
+1322|Number 
+1323|number 1 only
+1324|Number 1 only (saves money)
+1325|Phone number / LINE / licence plate
+1326|Change look
+1327|Look changed - if the screen doesn't change within 10 seconds, key off and on
+1328|Recolours the bike's stock screens (not our looks) · 
+1329|Switch to look
+1330|On
+1331|Can't turn on GPS - allow location for the app first
+1332|Can't turn on GPS: 
+1333|Open the installer's LINE (
+1334|Could not open LINE · LINE ID: 
+1335|Couldn't open LINE · copied ID 
+1336|Switch on
+1337|Switch the lock on?
+1338|Key on, then join the bike's Wi-Fi (ZT_...) on your phone first
+1339|Key on, join the bike's Wi-Fi (ZT_...) on your phone, then tap send again\nOr open the app while connected and it will offer to send
+1340|Enable crash detection
+1341|Couldn't open the file picker
+1342|Couldn't open the photo
+1343|On (tap to turn off)
+1344|On - tap to turn off
+1345|On · 
+1346|Turn map on
+1347|Can't open the map
+1348|Open the app when the phone has internet and it will check for you. Once approved, it will tell you and show a Download button
+1349|Couldn't open file
+1350|Cannot open the file (
+1351|On · monitoring starts when the map or ride recording is running
+1352|Watching (
+1353|Apr
+1354|April
+1355|Yesterday
+1356|Yesterday 
+1357|Just now
+1358|Start
+1359|SOS started (
+1360|SOS started by crash detection
+1361|Can't start SOS (
+1362|Can't start SOS: 
+1363|Starting...
+1364|Start recording
+1365|Start recording (no need to open the map)
+1366|Recording ride · you can turn off the phone screen
+1367|Starting download...
+1368|Start trial
+1369|Couldn't start (
+1370|Odometer (ODO)
+1371|Odometer now (km)
+1372|Odometer at the service (km)
+1373|Odometer is less than last time (
+1374|Overdue by 
+1375|End test
+1376|Test ended
+1377|End SOS test in trip 
+1378|Picked from earlier fills · tap to change
+1379|Pick from the list
+1380|Choose the colour set to try
+1381|Choose destination
+1382|Choose a screen look
+1383|Choose a colour and start
+1384|Selected · key off/on to show it
+1385|Use this set (already on the bike)
+1386|Pick file
+1387|Choose the colour trial file
+1388|Choose a file on the phone (.u3k)
+1389|Can't play this clip in the app\nTap "Save" and open it from the gallery instead
+1390|Riding time
+1391|Route (hide start/end points)
+1392|Route: OSRM / FOSSGIS · © OpenStreetMap
+1393|Routing: OSRM on FOSSGIS servers (routing.openstreetmap.de) · place search: Nominatim (OpenStreetMap)\n
+1394|Route: searching 
+1395|Route: reading the shared location...
+1396|Route too long (
+1397|Short route, line not shown
+1398|Route to 
+1399|Remaining 
+1400|Seeing 
+1401|Edit
+1402|Edit fill-up
+1403|Edit service record
+1404|Gasohol 91
+1405|Gasohol 95
+1406|Also alert trip friends (red SOS on their bike screens)
+1407|Share
+1408|Share ride image
+1409|Share last ride image
+1410|Share design
+1411|Cannot share: 
+1412|Tap here to connect to the bike Wi-Fi
+1413|Tap to navigate to 
+1414|Tap to type a name
+1415|Tap to correct the odometer (see the bike screen)
+1416|Tap to enter the odometer from the bike screen
+1417|Designing offline · no designs waiting
+1418|Design the screen, no bike needed
+1419|Bottom info bar (strip H)
+1420|Battery
+1421|My designs
+1422|Design from a friend
+1423|Designs waiting to send
+1424|368G screen design: open this file with the 368G Screen app, then tap "Send to bike"
+1425|Map: OpenFreeMap © OpenMapTiles · data © OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/copyright\n
+1426|The map along this route is already fully on the phone
+1427|Map on the 368G screen
+1428|Map on the bike screen
+1429|Map error? Report it at https://www.openstreetmap.org/fixthemap
+1430|%d map tiles on the phone (%.0f MB)
+1431|Fuel stop
+1432|Rest / toilet stop
+1433|Show 
+1434|Show more (
+1435|Add on LINE
+1436|368G Screen app
+1437|When does the app save the parked spot
+1438|The app saves the position at key off (the bike's Wi-Fi drops about 15-20 seconds after key off) if "Map" was left open while riding\n\n
+1439|The app connects to the bike Wi-Fi by itself, no need to open the phone settings · mobile data keeps working\nThe first time Android asks you to confirm (Android 10 asks every time)\nThe password is kept on this phone only

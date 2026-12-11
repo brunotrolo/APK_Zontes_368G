@@ -1,0 +1,160 @@
+1920| · ⚠ this phone's sensor has a small range: false alarms may come often
+1921|\n⚠ Android does not let the app show a full screen over the lock screen: switch on "Full-screen notifications" in the app's settings
+1922|\n\nThis file also holds the relatives' numbers of your SOS: do not send it to anybody
+1923|Last seen 
+1924|🆘 Test
+1925|Parked
+1926|Not while the bike is moving, for your safety\n\nStop first, then tap
+1927|Navigate to them (Google Maps)
+1928|Open the position in a map
+1929|The position is from when they were last seen: a friend who is still riding has moved on
+1930| · open the SOS page and check the settings
+1931|⚠ This route may use an expressway / motorway (could not be avoided): watch the signs
+1932|Maps on the phone: counting…
+1933|The old parking spot was removed (the bike is with you, not at that spot)
+1934|No parked bike yet · the app saves it when you key off (the map or the ride recording must be on while riding), or tap the card and choose "Save current location"
+1935|If neither the map nor the ride recording is on, the app does not know the bike was switched off; tap the card and choose "Save current position"\n\n
+1936|By the fuel log: ~
+1937| · ridden since: 
+1938|The bike's number (when it was last connected)
+1939|The log and the bike differ by ~
+1940| · the bike's number is used (it reads the tank sensor)
+1941| of 8 · the bars are used (no number from the bike)
+1942| (PNG, 256 colours)
+1943|256-colour map pictures
+1944|Pictures under half the size reach the bike faster · turn off if the map colours on the bike look wrong
+1945|Try on other map looks
+1946|Eyes look only
+1947|Amber gold
+1948|Emerald green
+1949|Deep brown
+1950|Ocean blue
+1951|sleepy
+1952|happy
+1953|excited
+1954|fierce
+1955|worried
+1956|looking left
+1957|looking right
+1958|Cannot open the eye pictures in the app
+1959|The eyes are sent, but the look on the bike has no picture window - choose the eyes look (or a map look) on the bike screen
+1960|Living eyes on the bike screen · mood: 
+1961| frames/s · takes about 
+1962| eye pictures/s · a blink is 
+1963| pictures
+1964|\nPhone: sending 
+1965|\nThe bike does not show the eyes yet - send a screenshot of this page to the developer
+1966|Living eyes
+1967|Eye colour
+1968|Eyes on the bike screen that blink and change with the ride (the eyes look)
+1969|Human eyes (pictures)
+1970|Naga eyes (changing faces)
+1971|Gold
+1972|Emerald
+1973|Ice blue
+1974|Ruby
+1975|Violet
+1976|Silver
+1977|As the look on the bike
+1978|startled
+1979|hello
+1980|100 km done
+1981|Hello
+1982|Kind of eyes
+1983|Naga eye colour
+1984|Name the eyes greet
+1985|for the human eyes (pictures)
+1986|used when trying on another map look (an eyes look chooses by itself)
+1987|Not set · the naga eyes say "Hello ..." when they come up
+1988|e.g. Ton (16 characters at most)
+1989| days
+1990|Night %s
+1991|Day %d
+1992|The first and last 500 m of each ride are not shown
+1993|Multi-day
+1994|Past trips · join trips
+1995|Multi-day trip · day %d
+1996|No ride yet · every ride counts into this trip until you press "End trip"
+1997|%.1f km in all · today %.1f km · riding time %s
+1998| · %d days in all
+1999|End trip
+2000|End the multi-day trip
+2001|Start a multi-day trip (nights away still count as one trip)
+2002|Past trips (join / share / delete)
+2003|• A stop of up to 2 hours counts as the same trip · the newest 500 trips are kept on the phone (those older than the newest 30 keep a simplified path)\n
+2004|• Multi-day trip: press "Multi-day" before you leave. Key off or a night away, it stays the same trip until you press "End trip" (forgotten: after 3 days without a ride the app ends it)\n
+2005|• Forgot to press it: open "Past trips", tick the days you want and press "Join trips"
+2006|This trip has no ride yet
+2007|%.1f km in all · %d days
+2008|\n\nThe next ride will be a new trip\nThis trip stays in "Past trips": share its picture any time
+2009|From now on every ride counts into one trip, also after key off or a night away, until you press "End trip"\n\n
+2010|• Forgot to end it: after 3 days without a ride the app ends the trip\n• The app still has to record every day as before (the map on, "Record", or automatic recording)
+2011|\n• The ride being recorded now is part of it
+2012|\n\nYou just rode %.1f km (ended %d minutes ago)\nShould it be part of this trip?
+2013|Start a multi-day trip
+2014|Start · with it
+2015|Start · without it
+2016|Multi-day trip started · press "End trip" when you are home
+2017|Today · 
+2018|Yesterday · 
+2019| · the multi-day trip that is on
+2020| · %d rides
+2021| · ● recording
+2022|Tick the trips you want, then press "Join trips" or "Share picture"\nHold a trip = split joined trips / delete
+2023|%d trips ticked · %.1f km in all
+2024|Past trips
+2025|Join trips
+2026|Tick the trip to share first (several ticked = one picture of all)
+2027|Tick at least 2 trips, then press "Join trips"\ne.g. today and yesterday
+2028|Join into one trip
+2029|Join the %d ticked trips into one (%.1f km)\n\nThe picture shows the sum and the distance of each day\nYou can split it later: hold the trip
+2030|Join
+2031|Share the picture of this trip
+2032|Split the joined trip (back to %d trips)
+2033|This is the multi-day trip that is on\nPress "End trip" first, then it can be split
+2034|Delete this trip
+2035|%s · %.1f km\n\nDeleted from the phone for good
+2036|This trip is being recorded · press "Stop" first, then delete
+2037|Distance of each day
+2038|Where the nights were spent
+2039|Hawk eyes (changing faces)
+2040|Changes with the speed
+2041|Colour of the naga / hawk eyes
+2042|the naga look takes the naga eyes and the hawk eyes
+2043|the hawk look takes the hawk eyes by itself · on the naga look you choose
+2044|Eyes on the bike screen
+2045|The eyes the app draws on the bike screen while the map is on · for the eyes looks
+2046|Off: the eye window of the look shows the map
+2047|The eyes come up in place of the map on every map look (to try them before you have an eyes look)
+2048|Naga eyes
+2049|Hawk eyes
+2050|The hawk look always takes the hawk eyes · the naga look lets you choose
+2051|At the start the eyes say "Hello" and this name · empty = no greeting
+2052|Which colour at which speed
+2053|Under
+2054|to
+2055|Over
+2056|− / + moves 5 km/h · tap a colour name to change the colour of that band
+2057|Back to the app's values
+2058|Colour of this band
+2059|Try it before the ride
+2060|Slide to see the colour of the eyes at a speed
+2061|Example · on the bike the eyes blink and change mood with the ride
+2062|The real colour is the one of the look on the bike (gold here)
+2063|Off · tap to switch the eyes on
+2064|colour by the speed
+2065|colour of the look
+2066|greets
+2067|km/h
+2068|The picture eyes are for map looks · on the naga / hawk look the bike still shows the eyes of that look
+2069|− / + moves 5 km/h (speeds stay at least 10 apart) · tap a colour name to change the colour of that band
+2070|The picture on top shows the picture eyes · this colour is for the eyes on the naga / hawk look
+2071|Add as a stop
+2072|Go here (instead of the current route)
+2073|Go here
+2074|Add as a stop (before the destination)
+2075|⭐ Save as a favourite
+2076|📍 Fix the place with a pin
+2077|There are already 5 stops · remove one first
+2078| · arrives before dark ✓
+2079| · arrives after dark ~

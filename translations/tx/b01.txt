@@ -1,0 +1,160 @@
+160|L)|L)
+161|dias atrás|días atrás
+162|s|s
+163|segundos|segundos
+164|segundos\nToque em Cancelar se nada aconteceu|segundos\nToca Cancelar si no pasó nada
+165|segundos\nSe você estiver bem, toque em "Estou bem"|segundos\nSi estás bien, toca "Estoy bien"
+166|está vazio|está vacío
+167|enviou um SOS|envió un SOS
+168|Depois disso você pode criar o design do painel em qualquer lugar, sem conectar à moto</p><p>A moto precisa de um kit de painel que tenha "Meus designs" (visual neon quadrado / mostradores duplos)</p></body>|Después puedes diseñar el panel en cualquier lugar, sin conectar la moto</p><p>La moto necesita un kit de panel que tenga "Mis diseños" (aspecto neón cuadrado / relojes dobles)</p></body>
+169|está no celular\n\n|está en el móvil\n\n
+170|R$|$
+171|R$/L|$/L
+172|salvo ✓\n\nNa moto: ligue a chave, conecte ao Wi-Fi da moto e toque em "Atualizar painel da moto" > Verificar\n(Nesse momento não precisa de internet)|guardado ✓\n\nEn la moto: gira la llave, conéctate al Wi-Fi de la moto y toca "Actualizar el panel de la moto" > Revisar\n(En ese momento no hace falta internet)
+173|servidores|servidores
+174|meses)|meses)
+175|meses atrás|meses atrás
+176|número(s)|número(s)
+177|número(s)|número(s)
+178|vez(es) a mais, caso você tenha se movido|vez/veces más, por si te has movido
+179|fps · mapa no painel|fps · mapa al panel
+180|concluído\n\nDesligue a chave, espere 30 segundos e ligue de novo|hecho\n\nApaga la llave, espera 30 segundos y vuelve a encenderla
+181|mas a moto continuou andando (|pero la moto siguió moviéndose (
+182|linhas (ignoradas)|filas (omitidas)
+183|design(s)|diseño(s)
+184|·|·
+185|blocos de mapa|teselas
+186|blocos de mapa - toque em baixar de novo para pegar os que faltam|teselas - toca descargar otra vez para obtener las que faltan
+187|blocos de mapa - escolha um raio menor da próxima vez|teselas - elige un radio menor la próxima vez
+188|blocos de mapa, cerca de|teselas, unos
+189|blocos de mapa, acima do limite de|teselas, por encima del límite de
+190|blocos de mapa por download - escolha uma área menor (ou uma rota mais curta)|teselas por descarga - elige un área menor (o una ruta más corta)
+191|blocos de mapa por download)\n\nDivida em trechos, por exemplo, defina primeiro uma cidade no caminho como destino e depois baixe trecho por trecho|teselas por descarga)\n\nDivídelo en tramos, por ejemplo, pon primero como destino un pueblo del camino y luego descarga tramo a tramo
+192|criado|creado
+193|✓|✓
+194|baixado\n\nPasso 6 de 8: ligue a chave, conecte ao Wi-Fi da moto e toque em "Instalar" na linha "Instalar o painel nesta moto"|descargado\n\nPaso 6 de 8: gira la llave, conéctate al Wi-Fi de la moto y toca "Instalar" en la fila "Instalar el panel en esta moto"
+195|\n\nDeixe o "Mapa" ligado e os amigos da viagem aparecerão como pontos no mapa do painel|\n\nDeja el "Mapa" activado y los amigos del viaje aparecerán como puntos en el mapa del panel
+196|e a moto parou|y la moto se detuvo
+197|e a moto para de andar · Quando detectado, um alarme alto toca por 30 segundos; toque em "Estou bem" · Se ninguém tocar = o SOS é enviado conforme configurado acima|y la moto deja de moverse · Al detectarlo suena una alarma fuerte 30 segundos; toca "Estoy bien" · Si nadie toca = se envía el SOS según lo configurado arriba
+198|depois repete a cada|luego se repite cada
+199|lugares|lugares
+200|por perto (|cerca (
+201|usando|usando
+202|para você\nAbra o LINE > Adicionar amigo > Buscar por ID|para ti\nAbre LINE > Añadir amigo > Buscar por ID
+203|salvo no celular\nVocê pode instalar uma moto nova mesmo sem internet|guardado en el móvil\nPuedes instalar una moto nueva incluso sin internet
+204|!Não foi possível carregar o verificador da moto (|!No se pudo cargar el comprobador de la moto (
+205|%.1f g a %.0f km/h|%.1f g a %.0f km/h
+206|%.1f km|%.1f km
+207|%.1f km · %s|%.1f km · %s
+208|%.1f km · %s · média %d km/h · máx. %d|%.1f km · %s · media %d km/h · máx. %d
+209|%s%.1f km|%s%.1f km
+210|(km/L e R$/km não contam o primeiro abastecimento, o ponto de partida - igual ao Fuelio)|(km/L y $/km no cuentan el primer repostaje, el punto de partida - igual que Fuelio)
+211|(simulação, nada é enviado)\n|(simulación, no se envía nada)\n
+212|(Este registro pode ser de um teste anterior)|(Este registro puede ser de una prueba anterior)
+213|(ainda sem nome - defina em Ajustes > Nome na viagem)|(aún sin nombre - ponlo en Ajustes > Nombre en el viaje)
+214|) - vai tentar de novo|) - se reintentará
+215|) - vai tentar de novo na próxima vez|) - se reintentará la próxima vez
+216|) - confira o número de novo|) - revisa el número otra vez
+217|) - nada foi instalado, tente de novo|) - no se instaló nada, inténtalo de nuevo
+218|) - você instalou a v15?|) - ¿instalaste la v15?
+219|) - a v27 já está instalada?|) - ¿ya está instalada la v27?
+220|) toque em "Instalar / Atualizar" para atualizar|) toca "Instalar / Actualizar" para actualizar
+221|) Solicitando reinstalação|) Solicitando reinstalación
+222|) visual em uso:|) aspecto en uso:
+223|)\n2. Aguarde o instalador aprovar\n\n|)\n2. Espera a que el instalador apruebe\n\n
+224|)\n\nPrecisa de dados móveis: se estiver no Wi-Fi da moto, desligue-o e toque em "Baixar" de novo|)\n\nHacen falta datos móviles: si estás en el Wi-Fi de la moto, desactívalo y toca "Descargar" otra vez
+225|)\n\nSe você pagou e não foi reembolsado, toque em "Outro" > Obter ajuda|)\n\nSi pagaste y no se te reembolsó, toca "Otro" > Obtener ayuda
+226|)\n\nSe ainda não enviou o código ao instalador, toque em "Enviar código"\nQuando aprovado, o app avisará você|)\n\nSi aún no enviaste el código al instalador, toca "Enviar código"\nCuando se apruebe, la app te avisará
+227|)\n\nConteúdo compartilhado:\n|)\n\nContenido compartido:\n
+228|)\n\nEste celular não tem internet enquanto está no Wi-Fi da moto, e ainda não há verificador da moto salvo:\n|)\n\nEste móvil no tiene internet mientras está en el Wi-Fi de la moto, y aún no hay comprobador de la moto guardado:\n
+229|)\n\nNão precisa comprar de novo, o app lembra da compra\nPrecisa de internet: se estiver no Wi-Fi da moto, desligue-o e toque em "Confirmar compra" de novo|)\n\nNo hace falta comprar otra vez, la app recuerda la compra\nNecesita internet: si estás en el Wi-Fi de la moto, desactívalo y toca "Confirmar compra" otra vez
+230|)\n\nNão precisa verificar a moto de novo, o app salvou a solicitação\n|)\n\nNo hace falta revisar la moto otra vez, la app guardó la solicitud\n
+231|)\nPrecisa de internet: se estiver no Wi-Fi da moto, desligue-o primeiro|)\nHace falta internet: si estás en el Wi-Fi de la moto, desactívalo primero
+232|)\nSe for um abastecimento anterior, pode salvar; se for erro de digitação, volte e corrija|)\nSi es un repostaje anterior puedes guardarlo; si es un error de escritura, vuelve y corrígelo
+233|)\nO celular precisa de internet|)\nEl móvil necesita internet
+234|)\nToque em "Comprar" de novo quando a internet estiver melhor · Nada foi cobrado|)\nToca "Comprar" otra vez cuando la conexión sea mejor · No se ha cobrado nada
+235|)\nO Code.gs 1.18.0 foi colado e publicado como nova versão?|)\n¿Se pegó Code.gs 1.18.0 y se publicó como versión nueva?
+236|)\nNão precisa comprar de novo: com internet, toque em "Restaurar compras"|)\nNo hace falta comprar otra vez: con internet, toca "Restaurar compras"
+237|+ outro|+ otro
+238|- (km/L ainda desconhecido)|- (km/L aún desconocido)
+239|-- Restauração de fábrica: removendo tudo. Não desligue a chave|-- Restablecimiento de fábrica: eliminando todo. No apagues la llave
+240|-- Verificando o que está instalado (nada mudou ainda)|-- Comprobando lo instalado (aún no se cambió nada)
+241|-- Primeira instalação, visual:|-- Primera instalación, aspecto:
+242|-- Enviando o kit do painel para a moto|-- Enviando el kit del panel a la moto
+243|-- Atualizando (o visual escolhido continua o mesmo)|-- Actualizando (el aspecto elegido no cambia)
+244|-- Conectando à moto...|-- Conectando a la moto...
+245|-- Preparando o software do painel da moto (moto de fábrica: 2 etapas, o original é guardado em cada etapa). Não desligue a chave|-- Preparando el software del panel de la moto (moto de fábrica: 2 pasos, el original se guarda en cada paso). No apagues la llave
+246|-> Distância:|-> Distancia:
+247|... · faltam 1,2 km|... · faltan 1,2 km
+248|1 vez (sem repetir)|1 vez (sin repetir)
+249|1. Estacione a moto, ligue a chave (motor desligado)\n2. Conecte o celular ao Wi-Fi da moto (ZT_...)\n3. Toque em "Iniciar teste" e mantenha o celular perto da moto\n\n|1. Aparca la moto, gira la llave (motor apagado)\n2. Conecta el móvil al Wi-Fi de la moto (ZT_...)\n3. Toca "Iniciar prueba" y mantén el móvil cerca de la moto\n\n
+250|1. Verificar a moto (só leitura, não altera nada)|1. Revisar la moto (solo lectura, no cambia nada)
+251|1. Desligue o Wi-Fi da moto (para o celular usar dados móveis)\n2. Toque em "Enviar solicitação"\n\nNão precisa verificar a moto de novo, o app lembra|1. Desactiva el Wi-Fi de la moto (para que el móvil use datos móviles)\n2. Toca "Enviar solicitud"\n\nNo hace falta revisar la moto otra vez, la app lo recuerda
+252|1. Desligue o Wi-Fi da moto para o celular usar dados móveis e mantenha este app aberto por 10 segundos (ele baixa e salva o verificador sozinho)\n2. Conecte de novo ao Wi-Fi da moto e toque em Verificar a moto\n\nNada foi alterado na moto ainda|1. Desactiva el Wi-Fi de la moto para que el móvil use datos móviles y mantén esta app abierta 10 segundos (descarga y guarda el comprobador sola)\n2. Vuelve a conectarte al Wi-Fi de la moto y toca Revisar la moto\n\nAún no se cambió nada en la moto
+253|1. Ligue a chave, conecte ao Wi-Fi da moto\n2. Toque em "Instalar" e escolha um visual\n3. Aguarde 1-3 minutos, não desligue a chave\n|1. Gira la llave, conéctate al Wi-Fi de la moto\n2. Toca "Instalar" y elige un aspecto\n3. Espera 1-3 minutos, no apagues la llave\n
+254|12 vezes|12 veces
+255|2. Instalar / atualizar|2. Instalar / actualizar
+256|3 vezes|3 veces
+257|3. Trocar visual|3. Cambiar aspecto
+258|300 m|300 m
+259|Painel 368G|Panel 368G
+260|4. Ao terminar, desligue a chave, espere 30 segundos, ligue de novo e escolha o tema 4 "Novo painel"|4. Al terminar, apaga la llave, espera 30 segundos, enciéndela de nuevo y elige el tema 4 "Panel nuevo"
+261|6 vezes|6 veces
+262|: enviando SMS...|: enviando SMS...
+263|: localização ±|: ubicación ±
+264|: localização desconhecida (ainda sem sinal de GPS)|: ubicación desconocida (aún sin señal GPS)
+265|: não foi possível enviar a localização (|: no se pudo enviar la ubicación (
+266|: sem resposta da rede|: sin respuesta de la red
+267|<h3>Ainda não há editor de painel neste celular</h3><p>Conecte ao Wi-Fi da moto uma vez (ligue a chave e abra este app na aba Painel) e o app salvará o editor de painel sozinho|<h3>Aún no hay editor de panel en este móvil</h3><p>Conéctate al Wi-Fi de la moto una vez (gira la llave y abre esta app en la pestaña Panel) y la app guardará el editor de panel sola
+268|Adventure White|Adventure White
+269|Adventure Blue|Adventure Blue
+270|Adventure Cyan|Adventure Cyan
+271|Adventure Purple|Adventure Purple
+272|Adventure Green|Adventure Green
+273|Adventure Amber|Adventure Amber
+274|Logo do Clube|Logo del Club
+275|O GPS do celular está desligado - ative a localização no celular|El GPS del móvil está apagado - activa la ubicación en el móvil
+276|GS Rally White|GS Rally White
+277|GS Rally Sky Blue|GS Rally Sky Blue
+278|GS Rally Orange|GS Rally Orange
+279|O Google Drive recusou o download - o arquivo está como "Qualquer pessoa com o link"?|Google Drive rechazó la descarga - ¿el archivo está como "Cualquier persona con el enlace"?
+280|O Google Play respondeu|Google Play respondió
+281|O Google Play diz que foi comprado, mas o recibo não foi encontrado. Tente de novo|Google Play dice que está comprado, pero no se encontró el recibo. Inténtalo de nuevo
+282|O Google Play não devolveu o recibo|Google Play no devolvió el recibo
+283|Map Neon|Map Neon
+284|Milky Way Photo|Milky Way Photo
+285|Muang Loei Neon|Muang Loei Neon
+286|Muang Loei Round|Muang Loei Round
+287|Muang Loei Square|Muang Loei Square
+288|ODO atual (km)|ODO actual (km)
+289|O ODO é menor que da última vez (|El ODO es menor que la última vez (
+290|SMS nº|SMS n.º
+291|SMS "Estou seguro"|SMS "Ya estoy a salvo"
+292|SOS ativo|SOS activo
+293|SOS - ajuda urgente|SOS - ayuda urgente
+294|Meu SOS|Mi SOS
+295|SOS de um amigo da viagem|SOS de un amigo del viaje
+296|SOS de emergência|SOS de emergencia
+297|O SOS precisa enviar SMS · permita "SMS" para este app (Ajustes > Apps > Painel 368G > Permissões)|El SOS necesita enviar SMS · permite "SMS" para esta app (Ajustes > Aplicaciones > Panel 368G > Permisos)
+298|Qual chip usar nas chamadas de SOS|Qué SIM usar para las llamadas de SOS
+299|Sweet Ride Pink|Sweet Ride Pink
+300|Sweet Ride Mint|Sweet Ride Mint
+301|Sweet Ride Purple|Sweet Ride Purple
+302|Twin Ring Sky Blue|Twin Ring Sky Blue
+303|Twin Ring Purple|Twin Ring Purple
+304|Twin Ring Orange|Twin Ring Orange
+305|V1 roxo (Sport verde · Cozy dourado · City roxo)|V1 morado (Sport verde · Cozy dorado · City morado)
+306|V1 vermelho (Sport vermelho · Cozy azul · City vermelho)|V1 rojo (Sport rojo · Cozy azul · City rojo)
+307|Wi-Fi da moto|Wi-Fi de la moto
+308|Wi-Fi da moto desconectado|Wi-Fi de la moto desconectado
+309|" (canto inferior esquerdo)  ›  toque para editar|" (abajo a la izquierda)  ›  toca para editar
+310|" no lugar|" en su lugar
+311|"\nTente outro nome ou compartilhe o local do Google Maps para este app|"\nPrueba otro nombre o comparte el lugar desde Google Maps a esta app
+312|\n!! O novo painel foi desativado pela proteção de segurança (a moto falhou ao ligar várias vezes) - toque em "Instalar / Atualizar" para reativá-lo|\n!! El panel nuevo fue desactivado por la protección de seguridad (la moto falló al arrancar varias veces) - toca "Instalar / Actualizar" para reactivarlo
+313|\n(configure o quadro central primeiro)|\n(configura primero el panel central)
+314|\n(a moto guarda as 3 imagens/designs mais recentes de cada)|\n(la moto guarda las 3 imágenes/diseños más recientes de cada uno)
+315|\n(fique perto da moto e mantenha a tela do celular ligada durante o carregamento)|\n(quédate cerca de la moto y mantén la pantalla del móvil encendida durante la carga)
+316|\n(app Painel 368G > Mapa · Viagem > Viagem > Entrar, depois cole esta mensagem)|\n(app Panel 368G > Mapa · Viaje > Viaje > Unirse, luego pega este mensaje)
+317|\n-> Instrução:|\n-> Instrucción:
+318|\n-> Direção:|\n-> Dirección:
+319|\n-> Imagem:|\n-> Imagen:

@@ -1,0 +1,160 @@
+2080|Mais rápida|Más rápida
+2081|Mais curta|Más corta
+2082|Alternativa|Alternativa
+2083|· curvas fechadas|· curvas cerradas
+2084| |
+2085|Escolha uma rota · até|Elige una ruta · a
+2086|Casa|Casa
+2087|Hospedagem|Alojamiento
+2088|Loja|Tienda
+2089|Editar favorito|Editar favorito
+2090|Salvar como favorito|Guardar como favorito
+2091|Já há 12 favoritos · remova um antigo primeiro (toque longo)|Ya hay 12 favoritos · quita uno antiguo primero (pulsación larga)
+2092|O que o Google Maps compartilhou não tem posição (o link do Google não abre fora do app dele) · buscando pelo nome · nenhum está certo = coloque um alfinete você mesmo|Lo que compartió Google Maps no tiene posición (el enlace de Google no se abre fuera de su app) · buscando por el nombre · si ninguno es correcto = pon tú un pin
+2093|Parada|Parada
+2094|(|(
+2095|a mais)|más)
+2096|Rota|Ruta
+2097|Paradas e visão geral da rota|Paradas y resumen de la ruta
+2098|+ Adicionar parada|+ Añadir parada
+2099|Ajudas para viagens longas|Ayudas para viajes largos
+2100|Aviso de abastecimento|Aviso de repostaje
+2101|Lembrete de descanso|Recordatorio de descanso
+2102|Pôr do sol|Puesta de sol
+2103|Não chega antes de escurecer / 30 minutos antes de escurecer (não precisa de internet)|No llega antes del anochecer / 30 minutos antes del anochecer (no hace falta internet)
+2104|Aviso de curva fechada|Aviso de curva cerrada
+2105|Só durante a navegação · cerca de 300 m antes · algumas curvas podem não ser detectadas|Solo durante la navegación · unos 300 m antes · algunas curvas pueden no detectarse
+2106|Aviso de via íngreme|Aviso de pendiente pronunciada
+2107|Mais íngreme que ~8% por mais de 1 km · precisa de internet quando a rota é criada|Más de ~8% durante más de 1 km · necesita internet al crear la ruta
+2108|Cidade / estado + altitude|Municipio / provincia + altitud
+2109|Abaixo da bússola no mapa em tela cheia · os nomes precisam de internet (a posição é enviada arredondada para ~1 km)|Bajo la brújula en el mapa a pantalla completa · los nombres necesitan internet (la posición se envía redondeada a ~1 km)
+2110|Escolher a rota antes de sair|Elegir la ruta antes de salir
+2111|Escolha entre 2-3 rotas · desligado = a mais rápida na hora, como antes|Elige entre 2-3 rutas · desactivado = la más rápida al momento, como antes
+2112|Testar os avisos no painel da moto|Probar los avisos en el panel de la moto
+2113|O mapa precisa estar no painel da moto|El mapa debe estar en el panel de la moto
+2114|O próximo posto está mais longe do que o combustível alcança · reserve|La próxima gasolinera está más lejos de lo que alcanza el combustible · reserva
+2115|km (toque para mudar)|km (toca para cambiar)
+2116|Desligado (toque para mudar)|Desactivado (toca para cambiar)
+2117|Depois de pilotar sem pausa por|Tras conducir sin descanso durante
+2118|· uma parada de 10 minutos recomeça a contagem|· una parada de 10 minutos reinicia la cuenta
+2119|Reservar|Reservar
+2120|A cada 1 h 30 min|Cada 1 h 30 min
+2121|A cada 2 h|Cada 2 h
+2122|A cada 3 h|Cada 3 h
+2123|Parada alcançada|Parada alcanzada
+2124|Curva fechada|Curva cerrada
+2125|Via íngreme|Pendiente pronunciada
+2126|Descanso|Descanso
+2127|Testar um aviso no painel da moto (10 segundos)|Probar un aviso en el panel de la moto (10 segundos)
+2128|O aviso aparece enquanto o mapa está no painel da moto · inicie o mapa e tente de novo|El aviso aparece mientras el mapa está en el panel de la moto · inicia el mapa y vuelve a intentarlo
+2129|Destino|Destino
+2130|· abasteça aqui|· reposta aquí
+2131|Colocar um alfinete|Poner un pin
+2132|Mova o mapa para o alfinete ficar no local · dois dedos para zoom|Mueve el mapa para que el pin quede en el lugar · dos dedos para hacer zoom
+2133|O local marcado|El lugar marcado
+2134|Ir (substituir rota)|Ir (sustituir ruta)
+2135|·|·
+2136|Perto de:|Cerca de:
+2137|Adicionar parada|Añadir parada
+2138|Para onde?|¿Adónde?
+2139|Uma parada antes de|Una parada antes de
+2140|Favoritos|Favoritos
+2141|Adicionar|Añadir
+2142|Toque = ir até lá · toque longo = renomear / remover · salve a partir dos resultados de busca, da página do alfinete ou de um local compartilhado do Google Maps|Toque = ir allí · pulsación larga = renombrar / quitar · guárdalo desde los resultados de búsqueda, la página del pin o un lugar compartido desde Google Maps
+2143|Postos à frente (na rota)|Gasolineras adelante (en la ruta)
+2144|Posto de combustível|Gasolinera
+2145|Na rota|En la ruta
+2146|Fora da rota ~|Fuera de la ruta ~
+2147|Lugares recentes|Lugares recientes
+2148|Colocar um alfinete você mesmo|Poner tú un pin
+2149|Mova o mapa para o alfinete ficar no local|Mueve el mapa para que el pin quede en el lugar
+2150|Renomear / ícone|Renombrar / icono
+2151|Remover este favorito|Quitar este favorito
+2152|Remover "|¿Quitar "
+2153|" dos favoritos?|" de los favoritos?
+2154|Adicionar um favorito|Añadir un favorito
+2155|Aqui (onde estou agora)|Aquí (donde estoy ahora)
+2156|Buscar um nome (depois escolha ⭐ num resultado)|Buscar un nombre (luego elige ⭐ en un resultado)
+2157|A posição ainda não é conhecida · ligue o GPS e tente de novo|La posición aún no se conoce · activa el GPS y vuelve a intentarlo
+2158|Lendo o local do link...|Leyendo el lugar del enlace...
+2159|Não é possível ler um local do link · digite o nome ou coloque um alfinete|No se puede leer un lugar del enlace · escribe el nombre o pon un pin
+2160|Buscando|Buscando
+2161|(também tentando o nome curto:|(probando también el nombre corto:
+2162|) · o celular precisa de internet|) · el móvil necesita internet
+2163|" · tente um nome mais curto ou coloque um alfinete|" · prueba un nombre más corto o pon un pin
+2164|Encontrados|Encontrados
+2165|lugares|lugares
+2166|· mais próximos primeiro|· más cercanos primero
+2167|· toque no certo|· toca el correcto
+2168|Nenhum está certo → coloque um alfinete|Ninguno es correcto → pon un pin
+2169|Começa no primeiro resultado: mova até o local e toque em ir|Empieza en el primer resultado: muévelo al lugar y toca ir
+2170|Próximo: parada|Siguiente: parada
+2171|Próximo: destino ·|Siguiente: destino ·
+2172|Parada|Parada
+2173|à esquerda|a la izquierda
+2174|à direita|a la derecha
+2175|curvas seguidas · diminua a velocidade|curvas seguidas · reduce la velocidad
+2176|Diminua a velocidade|Reduce la velocidad
+2177|Descida íngreme|Bajada pronunciada
+2178|Subida íngreme|Subida pronunciada
+2179|à frente|adelante
+2180|Cerca de|Unos
+2181|% por|% durante
+2182|· freie aos poucos|· frena por tramos
+2183|Próximo posto em|Próxima gasolinera en
+2184|Sem posto por|Sin gasolinera durante
+2185|até o destino|hasta el destino
+2186|Abasteça neste posto|Reposta en esta gasolinera
+2187|· combustível para|· combustible para
+2188|Próximo posto em ~|Próxima gasolinera en ~
+2189|até escurecer (|hasta el anochecer (
+2190|· farol ligado|· faro encendido
+2191|Farol ligado · pilote com cuidado|Faro encendido · conduce con cuidado
+2192|Rodou|Recorrido
+2193|· hora de descansar|· hora de descansar
+2194|Pare num lugar seguro|Detente en un lugar seguro
+2195|Parada 1 alcançada|Parada 1 alcanzada
+2196|Próximo: destino|Siguiente: destino
+2197|Curva fechada à esquerda 300 m|Curva cerrada a la izquierda 300 m
+2198|3 curvas seguidas · diminua a velocidade|3 curvas seguidas · reduce la velocidad
+2199|Descida íngreme 500 m à frente|Bajada pronunciada 500 m adelante
+2200|Cerca de 9% por 2,4 km · freie aos poucos|Unos 9% durante 2,4 km · frena por tramos
+2201|Próximo posto em 72 km · combustível para 58 km|Próxima gasolinera en 72 km · combustible para 58 km
+2202|45 minutos até escurecer (17:52)|45 minutos hasta el anochecer (17:52)
+2203|Rodou 2 h 0 min · hora de descansar|Recorrido 2 h 0 min · hora de descansar
+2204|Da lista de postos do app|De la lista de gasolineras de la app
+2205|Ainda sem dados de altitude (precisa de internet quando a rota é criada)|Aún no hay datos de altitud (necesita internet al crear la ruta)
+2206|Ainda não há postos ao longo da rota (|Aún no hay gasolineras a lo largo de la ruta (
+2207|Ainda sem rota · toque em "Ir para..." na página do mapa|Aún no hay ruta · toca "Ir a..." en la página del mapa
+2208|Paradas|Paradas
+2209|Aqui|Aquí
+2210|Passou|Pasada
+2211|Remover parada|Quitar parada
+2212|Pular a próxima parada|Omitir la siguiente parada
+2213|▲ ▼ = mudar a ordem · × = remover · uma parada alcançada (a até 60 m) é marcada pelo app · no máximo 5 paradas|▲ ▼ = cambiar el orden · × = quitar · la app marca una parada alcanzada (a menos de 60 m) · 5 paradas como máximo
+2214|Visão geral da rota|Resumen de la ruta
+2215|Chegada ~|Llegada ~
+2216|Mais alto|Más alto
+2217|m (km|m (km
+2218|) · mais baixo|) · más bajo
+2219|m · laranja = íngreme|m · naranja = pronunciada
+2220|Carregando os dados de altitude...|Cargando los datos de altitud...
+2221|Carregando os postos ao longo da rota...|Cargando las gasolineras a lo largo de la ruta...
+2222|Postos: OpenStreetMap (Overpass)|Gasolineras: OpenStreetMap (Overpass)
+2223|Tudo isto é aproximado (alguns postos podem não estar no mapa · algumas curvas podem não ser avisadas): nunca confie só nisto|Todo esto es aproximado (puede que falten gasolineras en el mapa · puede que algunas curvas no se avisen): nunca te fíes solo de esto
+2224|Combustível para|Combustible para
+2225|Antes de um trecho sem postos|Antes de un tramo sin gasolineras
+2226|⚠ Sem posto por|⚠ Sin gasolinera durante
+2227|(km|(km
+2228|) · abasteça no km|) · reposta en el km
+2229|Curvas fechadas:|Curvas cerradas:
+2230|km|km
+2231|Descida íngreme ~|Bajada pronunciada ~
+2232|Subida íngreme ~|Subida pronunciada ~
+2233| |
+2234|de pilotagem por aqui|de conducción por aquí
+2235|Descanse num posto / café por perto|Descansa en una gasolinera / cafetería cercana
+2236|· pôr do sol|· puesta de sol
+2237|· depois do pôr do sol (|· después de la puesta de sol (
+2238|km|km
+2239|Altitude: Terrain Tiles (Mapzen / AWS Open Data · SRTM e outros)|Altitud: Terrain Tiles (Mapzen / AWS Open Data · SRTM y otros)

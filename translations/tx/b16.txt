@@ -1,0 +1,160 @@
+2560|Automático · o mapa só para visuais com janela de mapa / visuais de olhos|Automático · el mapa solo para aspectos con ventana de mapa / aspectos de ojos
+2561|Automático (recomendado) · mapa / mapa claro / mapa em tela cheia / visuais de olhos = mapa enviado · outros visuais = só conectar (economiza bateria)|Automático (recomendado) · mapa / mapa claro / mapa a pantalla completa / aspectos de ojos = mapa enviado · otros aspectos = solo conectar (ahorra batería)
+2562|Sempre mostrar o mapa · como antes, imagens do mapa o tempo todo com a moto ligada|Mostrar siempre el mapa · como antes, imágenes del mapa todo el tiempo con la moto encendida
+2563|Só conectar · sem mapa; toque em "Abrir mapa" quando quiser|Solo conectar · sin mapa; toca "Abrir mapa" cuando lo quieras
+2564|Quando a moto é ligada|Cuando se enciende la moto
+2565|Em todas as opções: registro de viagem · valores da moto · cartões de chamada / música / curva continuam funcionando · o app pergunta à moto se o visual tem janela de mapa|En todas las opciones: registro de viaje · valores de la moto · tarjetas de llamada / música / giro siguen funcionando · la app pregunta a la moto si su aspecto tiene ventana de mapa
+2566|Conectado (o mapa conforme "Quando a moto é ligada")|Conectado (el mapa según "Cuando se enciende la moto")
+2567|configurado para só conectar|configurado para solo conectar
+2568|a moto mostra a tela original|la moto muestra la pantalla de fábrica
+2569|o visual na moto não tem janela de mapa|el aspecto de la moto no tiene ventana de mapa
+2570|Conectado · nenhum mapa enviado (|Conectado · no se envía mapa (
+2571|) · economiza bateria\nRegistro de viagem, valores da moto, cartões de chamada / música / curva continuam funcionando · toque em "Mostrar o mapa na moto" para usar o mapa|) · ahorra batería\nRegistro de viaje, valores de la moto, tarjetas de llamada / música / giro siguen funcionando · toca "Mostrar el mapa en la moto" para usar el mapa
+2572|Conectado · nenhum mapa enviado|Conectado · no se envía mapa
+2573|Restauração de fábrica completa (remover tudo da moto)|Restauración de fábrica completa (quitar todo de la moto)
+2574|Restauração de fábrica completa?|¿Restauración de fábrica completa?
+2575|Remove tudo que foi instalado na moto: a nova tela e todos os visuais · as cores da tela original · a barra de ODO/TRIP e km/L · o programa de tela alterado\nA moto volta a ser como saiu da fábrica\n\n|Quita todo lo instalado en la moto: la nueva pantalla y todos los aspectos · los colores de la pantalla de fábrica · la barra de ODO/TRIP y km/L · el programa de pantalla modificado\nLa moto vuelve a como salió de fábrica\n\n
+2576|• O app verifica a moto primeiro e lista o que encontrou (a verificação não altera nada)\n|• La app revisa la moto primero y lista lo que encontró (la revisión no cambia nada)\n
+2577|Se você só quer a tela original, não precisa disto: basta escolher a tela original no menu da moto|Si solo quieres la pantalla de fábrica, no necesitas esto: elige la pantalla de fábrica en el menú de la moto
+2578|Verificar a moto primeiro|Revisar la moto primero
+2579|Não fazer|No hacerlo
+2580|Leva de 2 a 5 minutos. Não desligue a chave nesse tempo\nMantenha o celular perto da moto com a tela ligada|Tarda de 2 a 5 minutos. No apagues la llave mientras tanto\nMantén el móvil cerca de la moto con la pantalla encendida
+2581|O arquivo de restauração de fábrica no app não é válido. Nada foi alterado na moto|El archivo de restauración de fábrica de la app no es válido. No se cambió nada en la moto
+2582|A nova tela ainda está na moto, mas o celular ainda não tem o desinstalador (ele não pode ser baixado enquanto estiver no Wi-Fi da moto)\n\n|La nueva pantalla sigue en la moto, pero el móvil aún no tiene el desinstalador (no se puede descargar mientras está en el Wi-Fi de la moto)\n\n
+2583|1. Saia do Wi-Fi da moto para o celular usar dados móveis e mantenha este app aberto por 10 segundos (ele baixa e guarda o arquivo sozinho)\n2. Conecte de novo ao Wi-Fi da moto e inicie a restauração de fábrica de novo\n\nNada foi alterado na moto|1. Sal del Wi-Fi de la moto para que el móvil use datos móviles y mantén esta app abierta 10 segundos (descarga y guarda el archivo sola)\n2. Vuelve a conectarte al Wi-Fi de la moto e inicia de nuevo la restauración de fábrica\n\nNo se cambió nada en la moto
+2584|Esta moto não guarda cópia do programa de tela de fábrica (não foi instalado com este app, ou o modelo ainda não é suportado)|Esta moto no guarda copia del programa de pantalla de fábrica (no se instaló con esta app, o el modelo aún no es compatible)
+2585|Os arquivos de desinstalação guardados na moto na instalação estão faltando ou foram alterados. O instalador precisa fazer a restauração de fábrica|Faltan o cambiaron los archivos de desinstalación guardados en la moto al instalar. El instalador debe hacer la restauración de fábrica
+2586|O arquivo de inicialização da moto tem uma linha que o app não conhece. O instalador precisa verificar primeiro|El archivo de arranque de la moto tiene una línea que la app no conoce. El instalador debe revisarlo primero
+2587|\nToque em "Enviar relatório" e envie ao instalador|\nToca "Enviar informe" y envíalo al instalador
+2588|A conexão com a moto caiu durante a restauração de fábrica. Algumas partes podem já ter sido removidas (cada parte sai inteira; a moto liga normalmente)\n\nConecte de novo ao Wi-Fi da moto e inicie "Restauração de fábrica completa" de novo: o app verifica e faz o resto|Se perdió la conexión con la moto durante la restauración de fábrica. Algunas partes pueden haberse quitado ya (cada parte sale entera; la moto arranca normalmente)\n\nVuelve a conectarte al Wi-Fi de la moto e inicia de nuevo "Restauración de fábrica completa": la app revisa y hace el resto
+2589|\nAlgumas partes podem já ter sido removidas; a moto liga normalmente. Inicie "Restauração de fábrica completa" de novo para verificar|\nAlgunas partes pueden haberse quitado ya; la moto arranca normalmente. Inicia de nuevo "Restauración de fábrica completa" para revisar
+2590|Mostrar viagens anteriores (mais %d)|Mostrar viajes anteriores (%d más)
+2591|Ano |Año
+2592|Meses 1-12 (mais escuro = mais km · toque = ver o mês)|Meses 1-12 (más oscuro = más km · toca = ver ese mes)
+2593|Mais km em: %s %,.0f km · viagem mais longa %,.0f km|Más km en: %s %,.0f km · viaje más largo %,.0f km
+2594|As %d viagens mais recentes são mantidas (%d agora) · viagens além das %d mais recentes guardam um trajeto simplificado|Se guardan los %d viajes más recientes (%d ahora) · los viajes más allá de los %d más recientes guardan un trazado simplificado
+2595|trajeto simplificado|trazado simplificado
+2596|Gerar códigos de visual (dono)|Generar códigos de aspecto (dueño)
+2597|Abre a página de códigos da central: escolha o visual · quantidade · nome do cliente, depois copie / envie pelo LINE|Abre la página de códigos de la central: elige el aspecto · cuántos · nombre del cliente, luego copia / envía por LINE
+2598|Verificando a central...|Revisando la central...
+2599|O app não encontrou a página "ออกรหัสลาย" na central\n\nA central provavelmente é anterior à 1.22.8\nPublique a 1.22.8 primeiro: Gerenciar implantações → ✏️ → Nova versão\n\nSe já estiver publicada, toque em "Abrir" (a página certa tem o título ออกรหัสลาย)|La app no encontró la página "ออกรหัสลาย" en la central\n\nProbablemente la central es anterior a 1.22.8\nPublica primero la 1.22.8: Gestionar implementaciones → ✏️ → Nueva versión\n\nSi ya está publicada, toca "Abrir" (la página correcta se titula ออกรหัสลาย)
+2600|Não foi possível verificar a central: |No se pudo revisar la central:
+2601|\n\nToque em "Abrir" para tentar no navegador|\n\nToca "Abrir" para probar en el navegador
+2602|Gerar códigos de visual|Generar códigos de aspecto
+2603|Abrir|Abrir
+2604|Não foi possível abrir um navegador (não há app de navegador neste celular)|No se pudo abrir un navegador (no hay app de navegador en este móvil)
+2605|\n\nCelular no guidão: escolha "No guidão" e o app também verifica se o celular tombou junto com a moto · um buraco e depois uma parada (moto em pé) = sem alarme · um impacto muito forte (8 g ou mais) ou o celular fora do suporte = o alarme como antes|\n\nMóvil en el manillar: elige "En el manillar" y la app también comprueba si el móvil cayó con la moto · un bache y luego una parada (moto de pie) = sin alarma · un golpe muy fuerte (8 g o más) o el móvil fuera de su soporte = la alarma como antes
+2606|Celular durante a pilotagem: |Móvil durante la conducción:
+2607|No bolso / mochila (como antes)|En el bolsillo / mochila (como antes)
+2608|No guidão (verifica se a moto realmente caiu)|En el manillar (comprueba si la moto realmente cayó)
+2609|\nÂngulo do celular na pilotagem: ainda desconhecido (pilote acima de 15 km/h por cerca de 15 s) · do jeito antigo até lá|\nÁngulo del móvil al conducir: aún desconocido (conduce a más de 15 km/h unos 15 s) · a la manera antigua hasta entonces
+2610|\nÂngulo do celular na pilotagem: conhecido|\nÁngulo del móvil al conducir: conocido
+2611|\n⚠ O celular fica quase deitado na pilotagem: o app não consegue distinguir um celular que caiu e está no chão, então usa o jeito antigo (incline mais o celular)|\n⚠ El móvil va casi plano al conducir: la app no puede distinguir un móvil que cayó y está en el suelo, así que usa la manera antigua (inclina más el móvil)
+2612|Onde fica o celular na pilotagem|Dónde va el móvil al conducir
+2613|No bolso / mochila · como antes (um impacto forte, depois a moto para)|En el bolsillo / mochila · como antes (un golpe fuerte, luego la moto se detiene)
+2614|No guidão · também verifica se o celular tombou junto com a moto (um buraco e depois uma parada = sem alarme)|En el manillar · también comprueba si el móvil cayó con la moto (un bache y luego una parada = sin alarma)
+2615| · o sensor deste celular mede pouca força, então a verificação de ângulo ajuda pouco| · el sensor de este móvil mide poca fuerza, así que la comprobación de ángulo ayuda poco
+2616| mas o celular não tombou (no máximo | pero el móvil no cayó (como máximo
+2617|°): não é queda, sem alarme|°): no es caída, sin alarma
+2618| · o celular está deitado (fora do suporte)| · el móvil está plano (fuera de su soporte)
+2619| · o celular inclinou | · el móvil se inclinó
+2620| · o celular não tombou, mas o impacto foi muito forte: alarme| · el móvil no cayó, pero el golpe fue muy fuerte: alarma
+2621| · o ângulo do celular não permite dizer (do jeito antigo)| · el ángulo del móvil no permite saberlo (a la manera antigua)
+2622|Viagem antiga: o app guarda um trajeto simplificado, então as curvas não são mais listadas · tinha %d curvas|Viaje antiguo: la app guarda un trazado simplificado, así que las curvas ya no se listan · tenía %d curvas
+2623|Sem contar as viagens antigas guardadas simplificadas (mais %d curvas)|Sin contar los viajes antiguos guardados simplificados (%d curvas más)
+2624|A central diz que esta chave de dono não funciona mais (pode ter sido trocada)\nConfigure o link de dono de novo em Ajustes > Link da central|La central dice que esta clave de dueño ya no funciona (puede haberse cambiado)\nConfigura de nuevo el enlace de dueño en Ajustes > Enlace de la central
+2625|Pacote com todos os visuais (comprado)|Paquete con todos los aspectos (comprado)
+2626|Pacote com todos os visuais|Paquete con todos los aspectos
+2627|Todos os visuais liberados · novos visuais são liberados sozinhos · funciona em 2 celulares|Todos los aspectos desbloqueados · los nuevos se desbloquean solos · funciona en 2 móviles
+2628|Todos os visuais de tela atuais (%d visuais|Todos los aspectos de pantalla actuales (%d aspectos
+2629|, %s baht um por um|, %s baht uno por uno
+2630|) + todos os novos visuais futuros, grátis\nNão inclui as cores das telas originais da moto|) + todos los aspectos nuevos futuros, gratis\nNo incluye los colores de las pantallas de fábrica de la moto
+2631|Comprar com Google Play|Comprar con Google Play
+2632|Inserir código do pacote · contato para comprar|Introducir código del paquete · contacto para comprar
+2633|Todos os visuais de tela da biblioteca agora, e todos os novos depois, sem mais nada a comprar\nNão inclui as cores das telas originais · 2 celulares · para a moto registrada neste celular\nCelular novo / app reinstalado: toque em "Restaurar compras"|Todos los aspectos de pantalla de la biblioteca ahora, y todos los nuevos después, sin nada más que comprar\nNo incluye los colores de las pantallas de fábrica · 2 móviles · para la moto registrada en este móvil\nMóvil nuevo / app reinstalada: toca "Restaurar compras"
+2634|Todos os visuais liberados ✓\nToque em "Baixar" no visual que quiser e envie à moto · novos visuais são liberados sozinhos quando aparecem na lista|Todos los aspectos desbloqueados ✓\nToca "Descargar" en el aspecto que quieras y envíalo a la moto · los nuevos se desbloquean solos cuando aparecen en la lista
+2635|Celular do dono: você já tem todos os visuais, nada a comprar · os clientes veem este cartão|Móvil del dueño: ya tienes todos los aspectos, nada que comprar · los clientes ven esta tarjeta
+2636|Todos os visuais liberados ✓|Todos los aspectos desbloqueados ✓
+2637|Comprado ✓ confirmando com a central · feche esta página e abra de novo daqui a pouco (ou toque em "Restaurar compras")|Comprado ✓ confirmando con la central · cierra esta página y ábrela de nuevo en un momento (o toca "Restaurar compras")
+2638|Visual na tela da moto (moto V1)|Aspecto en la pantalla de la moto (moto V1)
+2639|Moto V1 · troque o visual da tela da moto aqui mesmo no app\n\nToque aqui para escolher um visual|Moto V1 · cambia el aspecto de la pantalla de la moto aquí mismo en la app\n\nToca aquí para elegir un aspecto
+2640|Agora: as cores originais da moto (sem visual)|Ahora: los colores propios de la moto (sin aspecto)
+2641|Agora: |Ahora:
+2642|Instale primeiro o kit de visuais V1 (all-in-one P3 ou mais novo)|Instala primero el kit de aspectos V1 (all-in-one P3 o más nuevo)
+2643|Escolha o visual da tela da moto (moto V1)|Elige el aspecto de la pantalla de la moto (moto V1)
+2644|Toque num visual = ver grande · pare a moto antes de trocar|Toca un aspecto = verlo grande · detén la moto antes de cambiar
+2645|Lendo os visuais da moto...|Leyendo los aspectos de la moto...
+2646|Esta moto ainda não tem kit de visuais V1 (all-in-one P3 ou mais novo)\nMotos V2 trocam visuais na aba Painel / galeria de cores como antes|Esta moto aún no tiene kit de aspectos V1 (all-in-one P3 o más nuevo)\nLas motos V2 cambian aspectos en la pestaña Panel / galería de colores como antes
+2647|Moto ainda não encontrada\nLigue a chave, conecte ao Wi-Fi da moto (ZT_...) nos ajustes do celular e toque em "Tentar de novo"|Moto aún no encontrada\nGira la llave, conéctate al Wi-Fi de la moto (ZT_...) en los ajustes del móvil y toca "Reintentar"
+2648|O kit da moto não tem visuais - instale o kit de visuais V1 de novo|El kit de la moto no tiene aspectos - instala de nuevo el kit de aspectos V1
+2649|Tentar de novo|Reintentar
+2650|Conexão com a moto perdida durante a troca · olhe a tela da moto e toque em "Recarregar"|Se perdió la moto durante el cambio · mira la pantalla de la moto y toca "Recargar"
+2651|O visual foi desligado por segurança (a tela apagou, ou várias ligadas de chave muito curtas) · agora as cores originais da moto\nPara tentar de novo: toque em "Ligar de novo", depois desligue e ligue a chave · se acontecer de novo, avise a loja|El aspecto se desactivó por seguridad (la pantalla se apagó, o varios encendidos de llave muy cortos) · ahora los colores propios de la moto\nPara reintentar: toca "Activar de nuevo", luego apaga y enciende la llave · si vuelve a pasar, avisa a la tienda
+2652|Ligar de novo|Activar de nuevo
+2653|Ligando o visual de novo...|Activando de nuevo el aspecto...
+2654|As cores da tela foram desligadas por segurança (nenhum visual também) · avise a loja|Los colores de la pantalla se desactivaron por seguridad (tampoco hay aspecto) · avisa a la tienda
+2655|Voltar às cores originais da moto (sem visual)|Volver a los colores propios de la moto (sin aspecto)
+2656|Voltar às cores originais da moto?|¿Volver a los colores propios de la moto?
+2657|O visual sai da tela da moto após desligar a chave, esperar 30 segundos e ligar · você pode escolher um visual de novo a qualquer momento|El aspecto se quita de la pantalla tras apagar la llave, esperar 30 segundos y encenderla · puedes elegir un aspecto de nuevo cuando quieras
+2658|Voltar às cores originais|Volver a los colores propios
+2659|Voltando às cores originais da moto...|Volviendo a los colores propios de la moto...
+2660|iPhone: troque os visuais na página 192.168.3.1:8090 como antes|iPhone: cambia los aspectos en la página 192.168.3.1:8090 como antes
+2661|Todos|Todos
+2662| · em uso ✓| · en uso ✓
+2663|Este visual já está em uso|Este aspecto ya está en uso
+2664|Pare a moto primeiro · a tela muda em 1-2 segundos, sem desligar a chave\n(se a moto estiver andando, o visual muda sozinho quando ela parar)|Detén la moto primero · la pantalla cambia en 1-2 segundos, sin apagar la llave\n(si la moto está en marcha, el aspecto cambia solo cuando se detenga)
+2665|Usar este visual na moto|Usar este aspecto en la moto
+2666|Enviando para a moto: |Enviando a la moto:
+2667|A moto não confirmou que o visual está na tela · olhe a tela da moto e toque em "Recarregar"|La moto no confirmó que el aspecto esté en pantalla · mira la pantalla de la moto y toca "Recargar"
+2668|Atualizar kit|Actualizar kit
+2669|\nNovo kit |\nNuevo kit
+2670| · toque em "Atualizar kit"| · toca "Actualizar kit"
+2671|Instalar o novo kit|Instalar el nuevo kit
+2672|Kit de instalação V1 |Kit de instalación V1
+2673|1. Ligue a chave, conecte ao Wi-Fi da moto\n2. Toque em "Instalar"\n3. Aguarde 1-3 minutos, não desligue a chave\n4. Depois desligue a chave, espere 30 segundos e ligue: o visual aparece sozinho|1. Gira la llave, conéctate al Wi-Fi de la moto\n2. Toca "Instalar"\n3. Espera 1-3 minutos, no apagues la llave\n4. Luego apaga la llave, espera 30 segundos y enciéndela: el aspecto aparece solo
+2674|Esta moto V1 pode usar o kit de visuais da loja\n\nVocê recebe: 33 visuais em tela cheia · escolha no app, muda na hora com a moto parada · o mapa do app em tela cheia na moto\n\n|Esta moto V1 puede usar el kit de aspectos de la tienda\n\nObtienes: 33 aspectos a pantalla completa · elige en la app, cambia al momento con la moto parada · el mapa de la app a pantalla completa en la moto\n\n
+2675|Comprar a instalação para 1 moto no Google Play (preço conforme mostrado no Google Play)|Comprar la instalación para 1 moto en Google Play (precio según muestre Google Play)
+2676|Preço da instalação |Precio de instalación
+2677| baht\nSeguidores da loja no TikTok / Facebook: 10% de desconto = | baht\nSeguidores de la tienda en TikTok / Facebook: 10% de descuento =
+2678| baht (anexe uma imagem mostrando que segue ao enviar o código à loja)| baht (adjunta una imagen de que sigues a la tienda al enviarle el código)
+2679|\n\nEnvie a solicitação e aguarde a loja aprovar; depois o app baixa e instala o kit (os mesmos passos de uma moto V2)|\n\nEnvía la solicitud y espera a que la tienda la apruebe; luego la app descarga e instala el kit (los mismos pasos que una moto V2)
+2680|Esta moto é compatível ✓ (moto V1)|Esta moto es compatible ✓ (moto V1)
+2681|✓ Kit de instalação V1 baixado |✓ Kit de instalación V1 descargado
+2682|Instalar os visuais V1|Instalar los aspectos V1
+2683|O app envia o kit de visuais à moto, verifica a moto primeiro e depois instala\nLeva 1-3 minutos, não desligue a chave · mantenha o celular perto da moto com a tela ligada|La app envía el kit de aspectos a la moto, revisa la moto primero y luego instala\nTarda 1-3 minutos, no apagues la llave · mantén el móvil cerca de la moto con la pantalla encendida
+2684|✓ Instalado (moto V1)|✓ Instalado (moto V1)
+2685|Desligue a chave, espere 30 segundos e ligue: aparece o visual "Standard blue"\n\n|Apaga la llave, espera 30 segundos y enciéndela: aparece el aspecto "Standard blue"\n\n
+2686|Trocar o visual: o cartão "Visual na tela da moto (moto V1)" na página inicial ou na aba Painel (parada: muda na hora)\n|Cambiar el aspecto: la tarjeta "Aspecto en la pantalla de la moto (moto V1)" en el inicio o en la pestaña Panel (parada: cambia al momento)\n
+2687|Mapa: escolha o visual "Map cyan" e toque em "Mostrar o mapa na moto"\nQuando houver um kit novo, o cartão da página inicial avisa|Mapa: elige el aspecto "Map cyan" y toca "Mostrar el mapa en la moto"\nCuando haya un kit nuevo, la tarjeta del inicio lo indicará
+2688|Atualizar o kit de visuais V1|Actualizar el kit de aspectos V1
+2689|Novo kit |Nuevo kit
+2690|\n\nEtapa 1: baixar (dados móveis: não precisa sair do Wi-Fi da moto)\nEtapa 2: conecte ao Wi-Fi da moto e toque em "Atualizar kit" de novo para instalar|\n\nPaso 1: descargar (datos móviles: no hace falta salir del Wi-Fi de la moto)\nPaso 2: conéctate al Wi-Fi de la moto y toca "Actualizar kit" de nuevo para instalar
+2691|O kit recebido não é a versão anunciada|El kit recibido no es la versión anunciada
+2692|)\n\nPrecisa de dados móveis: se o Wi-Fi da moto estiver ligado, desligue e tente de novo|)\n\nNecesita datos móviles: si el Wi-Fi de la moto está activo, desactívalo y vuelve a intentarlo
+2693|✓ Novo kit baixado|✓ Nuevo kit descargado
+2694|Etapa 2: ligue a chave, conecte ao Wi-Fi da moto e toque em "Instalar o novo kit" (ou "Atualizar kit" no cartão da página inicial)|Paso 2: gira la llave, conéctate al Wi-Fi de la moto y toca "Instalar el nuevo kit" (o "Actualizar kit" en la tarjeta del inicio)
+2695|Instalar o novo kit |Instalar el nuevo kit
+2696|O visual escolhido é mantido · leva 1-3 minutos, não desligue a chave\nMantenha o celular perto da moto com a tela ligada|El aspecto elegido se mantiene · tarda 1-3 minutos, no apagues la llave\nMantén el móvil cerca de la moto con la pantalla encendida
+2697|Instalar o novo kit (moto V1)|Instalar el nuevo kit (moto V1)
+2698|✓ Kit de visuais V1 atualizado|✓ Kit de aspectos V1 actualizado
+2699|Desligue a chave, espere 30 segundos e ligue|Apaga la llave, espera 30 segundos y enciéndela
+2700|A verificação da moto não passou, nada foi alterado na moto: |La revisión de la moto no pasó, no se cambió nada en la moto:
+2701|Resultado ainda desconhecido: a conexão com a moto caiu durante a instalação (a moto termina esta etapa sozinha)\n\nNão desligue a chave ainda · espere 2 minutos e toque em "Enviar relatório" ao instalador|Resultado aún desconocido: se cortó la conexión con la moto durante la instalación (la moto termina este paso sola)\n\nNo apagues la llave todavía · espera 2 minutos y toca "Enviar informe" al instalador
+2702|Visuais V1 instalados ✓|Aspectos V1 instalados ✓
+2703|  A moto ainda não tem a base: instalando a base primeiro|  La moto aún no tiene la base: instalando la base primero
+2704|A central não enviou o kit V1 (a loja precisa atualizar a central) · avise a loja, nada foi alterado na moto|La central no envió el kit V1 (la tienda debe actualizar su central) · avisa a la tienda, no se cambió nada en la moto
+2705|O app envia o kit de visuais à moto, verifica a moto primeiro e depois instala (uma moto sem a base de cores recebe a base primeiro, na mesma vez)\nLeva 1-3 minutos, não desligue a chave · mantenha o celular perto da moto com a tela ligada|La app envía el kit de aspectos a la moto, revisa la moto primero y luego instala (una moto sin la base de colores recibe primero la base, en la misma vez)\nTarda 1-3 minutos, no apagues la llave · mantén el móvil cerca de la moto con la pantalla encendida
+2706|A base de cores está instalada (a tela fica como antes), mas a verificação do kit de visuais não passou: |La base de colores está instalada (la pantalla se ve como antes), pero la revisión del kit de aspectos no pasó:
+2707|Ver como instalar, passo a passo (8 passos) ›|Ver cómo instalar, paso a paso (8 pasos) ›
+2708|Passo 7 de 8 · Instalado ✓\nDesligue a chave, espere 30 segundos e ligue de novo (o app conta para você)|Paso 7 de 8 · Instalado ✓\nApaga la llave, espera 30 segundos y enciéndela de nuevo (la app cuenta por ti)
+2709|Passo 8 de 8 · Pode ligar a chave agora\nVeja a nova tela na moto · toque no botão amarelo para ver como|Paso 8 de 8 · Ya puedes encender la llave\nMira la nueva pantalla en la moto · toca el botón amarillo para ver cómo
+2710|Faça o passo |Haz el paso
+2711|▼ Instalado, falta só um pouco|▼ Instalado, solo falta un poco
+2712|✓ Atualizado para |✓ Actualizado a
+2713|A nova versão aparece sozinha, seu visual é mantido|La nueva versión aparece sola, tu aspecto se mantiene
+2714|Nenhuma solicitação aguardando aprovação · veja o passo a fazer na lista de passos|Ninguna solicitud esperando aprobación · mira el paso a hacer en la lista de pasos
+2715|Instalar passo a passo + resolver problemas sozinho|Instalar paso a paso + resolver problemas tú mismo
+2716|Na tela da moto, escolha o item 4 "Nova tela"|En la pantalla de la moto, elige el elemento 4 "Nueva pantalla"
+2717|O visual "Standard blue" aparece na moto sozinho|El aspecto "Standard blue" aparece solo en la moto
+2718|Seu visual aparece na moto sozinho|Tu aspecto aparece solo en la moto
+2719|Não ligue a chave ainda|No enciendas la llave todavía

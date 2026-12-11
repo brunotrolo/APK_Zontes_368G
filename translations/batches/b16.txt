@@ -1,0 +1,160 @@
+2560|Automatic · the map only for looks with a map window / eye looks
+2561|Automatic (recommended) · map / bright map / full-screen map / eye looks = map sent · other looks = connect only (saves battery)
+2562|Always show the map · as before, map pictures the whole time the bike is on
+2563|Connect only · no map; tap "Open map" yourself when you want it
+2564|When the bike is switched on
+2565|Every choice: trip log · bike values · call / music / turn cards still work · the app asks the bike whether its look has a map window
+2566|Connected (the map as set in "When the bike is switched on")
+2567|set to connect only
+2568|the bike shows its stock screen
+2569|the look on the bike has no map window
+2570|Connected · no map sent (
+2571|) · saves battery\nTrip log, bike values, call / music / turn cards still work · tap "Show the map on the bike" to use the map
+2572|Connected · no map sent
+2573|Full factory restore (take everything off the bike)
+2574|Full factory restore?
+2575|Takes everything that was installed off the bike: the new screen and all looks · the stock-screen colours · the ODO/TRIP and km/L bar · the changed screen program\nThe bike goes back to the way it left the factory\n\n
+2576|• The app checks the bike first and lists what it found (the check changes nothing)\n
+2577|If you only want the stock screen, you do not need this: just choose the stock screen in the bike's menu
+2578|Check the bike first
+2579|Do not
+2580|Takes 2-5 minutes. Do not turn the key off meanwhile\nKeep the phone near the bike with its screen on
+2581|The factory-restore file in the app is not valid. Nothing was changed on the bike
+2582|The new screen is still on the bike, but the phone has no uninstaller for it yet (it cannot be downloaded while on the bike's Wi-Fi)\n\n
+2583|1. Leave the bike's Wi-Fi so the phone uses mobile data, then keep this app open for 10 seconds (it downloads and keeps the file by itself)\n2. Join the bike's Wi-Fi again and start the factory restore again\n\nNothing was changed on the bike
+2584|This bike holds no copy of the factory screen program (it was not installed with this app, or the model is not supported yet)
+2585|The uninstall files kept on the bike at install time are missing or changed. The installer has to do the factory restore
+2586|The bike's start-up file has a line the app does not know. The installer has to look at it first
+2587|\nTap "Send report" and send it to the installer
+2588|The link to the bike was lost during the factory restore. Some parts may be off already (each part comes off whole; the bike starts normally)\n\nJoin the bike's Wi-Fi again and start "Full factory restore" again: the app checks and does the rest
+2589|\nSome parts may be off already; the bike starts normally. Start "Full factory restore" again to check
+2590|Show older trips (%d more)
+2591|Year 
+2592|Months 1-12 (darker = more km · tap = see that month)
+2593|Most km in: %s %,.0f km · longest trip %,.0f km
+2594|The newest %d trips are kept (%d now) · trips older than the newest %d keep a simplified path
+2595|simplified path
+2596|Make look codes (owner)
+2597|Opens the hub's page for codes: pick the look · how many · customer name, then copy / send by LINE
+2598|Checking the hub...
+2599|The app did not see the "ออกรหัสลาย" page on the hub\n\nThe hub is probably older than 1.22.8\nDeploy 1.22.8 first: Manage deployments → ✏️ → New version\n\nIf it is deployed already, tap "Open" (the right page is headed ออกรหัสลาย)
+2600|Could not check the hub: 
+2601|\n\nTap "Open" to try it in the browser
+2602|Make look codes
+2603|Open
+2604|Could not open a browser (no browser app on this phone)
+2605|\n\nPhone on the handlebar: choose "On the handlebar" and the app also checks whether the phone went down with the bike · a pothole and then a stop (bike upright) = no alarm · a very hard knock (8 g or more) or the phone off its holder = the alarm as before
+2606|Phone while riding: 
+2607|In a pocket / bag (as before)
+2608|On the handlebar (checks if the bike really went down)
+2609|\nPhone angle while riding: not known yet (ride over 15 km/h for about 15 s) · the old way until then
+2610|\nPhone angle while riding: known
+2611|\n⚠ The phone rides nearly flat: the app cannot tell a phone that fell off and lies on the road, so the old way is used (tilt the phone up more)
+2612|Where is the phone while riding
+2613|In a pocket / bag · as before (a hard knock, then the bike stops)
+2614|On the handlebar · also checks whether the phone went down with the bike (a pothole, then a stop = no alarm)
+2615| · this phone's sensor measures little force, so the angle check helps little
+2616| but the phone did not go down (at most 
+2617|°): not a crash, no alarm
+2618| · the phone lies flat (off its holder)
+2619| · the phone tilted 
+2620| · the phone did not go down, but the knock was very hard: alarm
+2621| · the phone's angle cannot tell (the old way)
+2622|An old trip: the app keeps a simplified path, so the bends are no longer listed · it had %d bends
+2623|Not counting the older rides kept simplified (%d more bends)
+2624|The hub says this owner key no longer works (it may have been changed)\nSet the owner link again in Settings > Hub link
+2625|All-looks pack (bought)
+2626|All looks pack
+2627|Every look unlocked · new looks unlock by themselves · works on 2 phones
+2628|Every screen look there is now (%d looks
+2629|, %s baht one by one
+2630|) + every new look later, free\nNot the colours of the bike's stock screens
+2631|Buy with Google Play
+2632|Enter pack code · contact to buy
+2633|Every screen look in the library now, and every new look later, with nothing more to buy\nNot the colours of the stock screens · 2 phones · for the bike this phone is registered with\nNew phone / app installed again: tap "Restore purchases"
+2634|Every look unlocked ✓\nTap "Download" on the look you want, then send it to the bike · new looks unlock by themselves when they appear in the list
+2635|Owner's phone: you have every look already, nothing to buy · customers see this card
+2636|Every look unlocked ✓
+2637|Bought ✓ confirming with the hub · close this page and open it again in a moment (or tap "Restore purchases")
+2638|Look on the bike screen (V1 bike)
+2639|V1 bike · change the look on the bike screen right here in the app\n\nTap here to choose a look
+2640|Now: the bike's own colours (no look)
+2641|Now: 
+2642|Install the V1 look kit (all-in-one P3 or newer) first
+2643|Choose the look on the bike screen (V1 bike)
+2644|Tap a look = see it large · stop the bike before changing
+2645|Reading the looks from the bike...
+2646|This bike has no V1 look kit yet (all-in-one P3 or newer)\nV2 bikes change looks in the Screen tab / colour library as before
+2647|Bike not found yet\nTurn the key on, connect to the bike's Wi-Fi (ZT_...) in the phone's settings, then tap "Try again"
+2648|The bike's kit has no looks - install the V1 look kit again
+2649|Try again
+2650|Lost the bike while changing · look at the bike screen, then tap "Reload"
+2651|The look was switched off for safety (the screen went dark, or several very short key-ons) · the bike's own colours now\nTo try again: tap "Switch on again", then key off and on · if it happens again, tell the shop
+2652|Switch on again
+2653|Switching the look on again...
+2654|The screen colours were switched off for safety (no look either) · tell the shop
+2655|Back to the bike's own colours (no look)
+2656|Back to the bike's own colours?
+2657|The look leaves the bike screen after key off, wait 30 seconds, key on · you can choose a look again any time
+2658|Back to own colours
+2659|Going back to the bike's own colours...
+2660|iPhone: change looks on the page 192.168.3.1:8090 as before
+2661|All
+2662| · in use ✓
+2663|This look is in use already
+2664|Stop the bike first · the screen changes in 1-2 seconds, no key off needed\n(if the bike is moving, the look changes by itself when it stops)
+2665|Use this look on the bike
+2666|Sending to the bike: 
+2667|The bike has not confirmed the look is on screen · look at the bike screen, then tap "Reload"
+2668|Update kit
+2669|\nNew kit 
+2670| · tap "Update kit"
+2671|Install the new kit
+2672|V1 install kit 
+2673|1. Turn the key on, connect to the bike Wi-Fi\n2. Tap "Install"\n3. Wait 1-3 minutes, do not turn the key off\n4. Then key off, wait 30 seconds, key on: the look shows by itself
+2674|This V1 bike can use the shop's look kit\n\nYou get: 33 full-screen looks · choose in the app, changes at once when parked · the app's map full screen on the bike\n\n
+2675|Buy the install for 1 bike on Google Play (price as Google Play shows)
+2676|Install price 
+2677| baht\nFollowers of the shop on TikTok / Facebook: 10% off = 
+2678| baht (attach a picture of your follow when you send the code to the shop)
+2679|\n\nSend the request and wait for the shop to approve; then the app downloads and installs the kit (the same steps as a V2 bike)
+2680|This bike is supported ✓ (V1 bike)
+2681|✓ Downloaded the V1 install kit 
+2682|Install the V1 looks
+2683|The app sends the look kit to the bike, checks the bike first, then installs\nTakes 1-3 minutes, do not turn the key off · keep the phone near the bike with its screen on
+2684|✓ Installed (V1 bike)
+2685|Key off, wait 30 seconds, key on: the look "Standard blue" shows\n\n
+2686|Change the look: the card "Look on the bike screen (V1 bike)" on the home page or the Screen tab (parked: changes at once)\n
+2687|Map: choose the look "Map cyan", then tap "Show the map on the bike"\nWhen there is a new kit, the home card says so
+2688|Update the V1 look kit
+2689|New kit 
+2690|\n\nStep 1: download (mobile data: no need to leave the bike's Wi-Fi)\nStep 2: connect to the bike Wi-Fi and tap "Update kit" again to install
+2691|The kit received is not the version announced
+2692|)\n\nNeeds mobile data: if the bike Wi-Fi is on, turn it off and try again
+2693|✓ New kit downloaded
+2694|Step 2: key on, connect to the bike Wi-Fi, then tap "Install the new kit" (or "Update kit" on the home card)
+2695|Install the new kit 
+2696|The chosen look stays · takes 1-3 minutes, do not turn the key off\nKeep the phone near the bike with its screen on
+2697|Install the new kit (V1 bike)
+2698|✓ V1 look kit updated
+2699|Key off, wait 30 seconds, key on
+2700|The bike check did not pass, nothing changed on the bike: 
+2701|Result not known yet: the link to the bike dropped while installing (the bike finishes this step by itself)\n\nDo not turn the key off yet · wait 2 minutes, then tap "Send report" to the installer
+2702|V1 looks installed ✓
+2703|  The bike has no base yet: installing the base first
+2704|The hub did not send the V1 kit (the shop must update its hub) · tell the shop, nothing changed on the bike
+2705|The app sends the look kit to the bike, checks the bike first, then installs (a bike without the colour base gets the base first, in the same go)\nTakes 1-3 minutes, do not turn the key off · keep the phone near the bike with its screen on
+2706|The colour base is installed (the screen looks as before) but the look kit check did not pass: 
+2707|See how to install, step by step (8 steps) ›
+2708|Step 7 of 8 · Installed ✓\nKey off, wait 30 seconds, then key on again (the app counts for you)
+2709|Step 8 of 8 · You can key on now\nSee the new screen on the bike · tap the yellow button to see how
+2710|Do step 
+2711|▼ Installed, just a little more to do
+2712|✓ Updated to 
+2713|The new version comes up by itself, your look is kept
+2714|No request is waiting for approval · see the step to do in the list of steps
+2715|Install step by step + fix problems yourself
+2716|On the bike screen, choose item 4 "New screen"
+2717|The look "Standard blue" comes up on the bike by itself
+2718|Your look comes up on the bike by itself
+2719|Do not key on yet

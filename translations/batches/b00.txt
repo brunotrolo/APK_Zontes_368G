@@ -1,0 +1,160 @@
+0|   (Android doesn't let an app turn on GPS by itself while it's closed, so open the app once when you start riding)\n
+1|  Fetching file... (stay near the bike, keep the phone screen on)
+2|  last time 
+3|  Checked 
+4|  Sent 
+5|  Logged in to the bike
+6|  Screen software prepared
+7|  Screen software on the bike 
+8|  Complete, matches the bike ✓
+9|  Files complete and correct
+10|  ›  tap to change
+11|  ›  tap to select
+12| (last 5 fills 
+13| (repeat request)
+14| (default)
+15| (from the bike)
+16| (saved manually)
+17| (paid via Google Play)
+18| (paid via Google Play) · 
+19| (repeats to number 1 only)
+20| (location as of 
+21| (existing ones untouched) and settings
+22| (est.)
+23| (not set yet)
+24| (twin dials)
+25| (fuel log)
+26| (most important)
+27| (don't key off)
+28| (allow "Phone" for the app)
+29| (the original is kept on the bike and can be restored; takes about 3-5 extra minutes)
+30| from here (straight line)
+31| (square neon)
+32| (368G Screen app) - not a real emergency
+33| (update file: can't install on a new bike)
+34| (if it fails, tries the other SIM)
+35| (optional)
+36| - waiting for location (keep the map open)
+37| - nothing was restored
+38| ?\nYour position will stop being shared with friends
+39| MB\n\nBest on home Wi-Fi; keep the app open until it finishes
+40| [via 
+41| var t=window.toast;window.toast=function(m,bad){if(/จอรถเปลี่ยน|จะขึ้นหลังปิด|bike screen changes|shows after one key/.test(m)){m='Saved on the phone, will be sent to the bike next time it is on the bike Wi-Fi';bad=false;try{ZQ.saved()}catch(e){}}return t(m,bad)};
+42| var y=document.getElementById('dyes');if(y)y.textContent='Save to send to bike';var p=document.getElementById('pyes');if(p)p.textContent='Keep this picture';
+43| window.conn=function(){var c=document.getElementById('conn');if(c){c.className='pill on';c.lastChild.textContent='Designing offline'}};
+44| · %.1f MB/s
+45| · time is up (every 
+46| · kit 
+47| · Hitting a pothole or braking hard then riding on doesn't count · If the phone falls off the bike or the battery dies, this can't help
+48| · crash detection: waiting for map/ride recording
+49| · crash detection: watching
+50| · installed 
+51| · connected
+52| · connects when tapped
+53| · connects when the app opens
+54| · lowest 
+55| · tank 
+56| · due at 
+57| · If you're in a trip, friends see a red SOS on their bike screen and get a phone alert · You have 10 seconds to cancel before sending
+58| · at 
+59| · phones 
+60| · still works as usual
+61| · no record in the app yet
+62| · Not bought
+63| · colour-set codes 
+64| · supported
+65| · supported (stock bike)
+66| · waiting 
+67| · tried 
+68| · can send once on the bike's Wi-Fi
+69| · stops by itself after 10 min away from the bike
+70| · avg 
+71| · service 
+72| · reminder 
+73| · Friends need app 1.12.0 or newer · Ask them to send a screenshot if anything looks wrong
+74| · latest design selected, shows after one key off-on
+75| · remaining ~
+76| · last seen 
+77| · trip friends notified
+78| · then calls number 1
+79| · cached: 
+80| · latest design applied
+81| · latest design applied, the bike screen changes in 2-3 seconds
+82| · works on 2 phones
+83| · Works on 2 phones · For the bike this phone is connected to
+84| · 2 phones · only on the first bike the code is used with
+85| · newest first
+86| km
+87| km  ▾
+88| km (
+89| km to go (dealer set it at 
+90| km + 4,000 (the way the bike counts)
+91| km · 
+92| km · tap "Serviced" if it is done
+93| km · fuel cost 
+94| km · no fuel station found within 25 km
+95| km · 
+96| km · overdue by 
+97| km to go · tap to see what it needs
+98| km · enter the odometer so the app can count down and remind you
+99| km, reminder 
+100| km since last fill (
+101| km/h
+102| km/h), not a crash
+103| km/L
+104| km/L
+105| km/L · 
+106| , needs help urgently\n
+107| messages (+ "I'm safe" when stopped)
+108| message(s) per number · If all are sent, up to 
+109| friend(s)
+110| complete and correct
+111| time(s)
+112| fills (the rest are already here, skipped)
+113| fills · 
+114| fill-ups · last ODO 
+115| times, every 
+116| #
+117| once
+118| sends done · tap "Stop SOS" when you're safe
+119| clips
+120| bikes
+121| (Settings > Registered bikes)
+122| · waiting 
+123| \n\nBefore switching on, make sure every customer bike in use is in the list (customers must update the app to 1.18 and connect to the bike once with internet)\nYou can switch it off at any time
+124| of 
+125| hr 
+126| hr ago
+127| sets · 
+128| needs
+129| SOS test (not a real emergency)
+130| via 
+131| opaque 
+132| every 
+133| 
+134| min
+135| min · repeats to
+136| min, 
+137| min)
+138| min ago
+139| ฿
+140| baht
+141| baht · 
+142| baht · not bought yet
+143| baht)
+144| baht/km
+145| baht/L
+146| baht
+147| about 
+148| is safe now (
+149| ready
+150| images/s
+151| m
+152| m (
+153| m away · tap to change
+154| crashed
+155| entries
+156| entries (existing ones untouched) and settings
+157| photos
+158| L
+159| L · 

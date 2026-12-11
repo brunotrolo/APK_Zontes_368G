@@ -1,0 +1,160 @@
+480|Restaurar compras (comprado mas não aparece)|Restaurar compras (comprado pero no aparece)
+481|Restaurado|Restaurado
+482|Restaurado · Toque em "Baixar" no conjunto que você quer|Restaurado · Toca "Descargar" en el juego que quieras
+483|Restaurado: abastecimentos adicionados|Restaurado: repostajes añadidos
+484|Não foi possível restaurar:|No se pudo restaurar:
+485|Agora mesmo|Ahora mismo
+486|Capacidade do tanque (litros)|Capacidad del depósito (litros)
+487|Capacidade do tanque:|Capacidad del depósito:
+488|Preciso de ajuda|Necesito ayuda
+489|Obter ajuda (LINE|Obtener ayuda (LINE
+490|Solicitar instalação|Solicitar instalación
+491|Solicitando permissão para instalar o painel 368G\nCódigo da solicitação|Solicitando permiso para instalar el panel 368G\nCódigo de solicitud
+492|Passo 1|Paso 1
+493|Passos 1-3 de 8 · Verificar a moto|Pasos 1-3 de 8 · Revisar la moto
+494|Passos 1-3 de 8 · Verificar a moto\nLigue a chave, conecte ao Wi-Fi da moto e toque no botão amarelo "Verificar moto" abaixo|Pasos 1-3 de 8 · Revisar la moto\nGira la llave, conéctate al Wi-Fi de la moto y toca el botón amarillo "Revisar moto" de abajo
+495|Passos 1-3 de 8 · Verificar a moto antes de comprar|Pasos 1-3 de 8 · Revisar la moto antes de comprar
+496|Passos 1-3 de 8 · Verificar a moto antes de comprar\nLigue a chave, conecte ao Wi-Fi da moto e toque em "Verificar moto" · Moto não compatível não mostra o botão de compra|Pasos 1-3 de 8 · Revisar la moto antes de comprar\nGira la llave, conéctate al Wi-Fi de la moto y toca "Revisar moto" · Una moto no compatible no muestra el botón de compra
+497|Passo 4 de 8 · Moto verificada, mas a solicitação não pôde ser enviada (sem internet)\nDesligue o Wi-Fi da moto para o celular usar dados móveis e toque em "Enviar solicitação"|Paso 4 de 8 · Moto revisada, pero no se pudo enviar la solicitud (sin internet)\nDesactiva el Wi-Fi de la moto para que el móvil use datos móviles y toca "Enviar solicitud"
+498|Passo 4 de 8 · Enviar solicitação|Paso 4 de 8 · Enviar solicitud
+499|Passo 1 concluído, os arquivos de fábrica ficam guardados na moto|Paso 1 hecho, los archivos de fábrica se guardan en la moto
+500|Passo 2|Paso 2
+501|Passo 4 de 8 · Comprar o direito de instalação|Paso 4 de 8 · Comprar el derecho de instalación
+502|Passo 4 de 8 · Comprado, aguardando confirmação\nPrecisa de internet: o app confirma sozinho ao abrir, ou toque em "Confirmar compra"|Paso 4 de 8 · Comprado, esperando confirmación\nNecesita internet: la app confirma sola al abrirse, o toca "Confirmar compra"
+503|Passo 4 de 8 · Confirmar compra|Paso 4 de 8 · Confirmar compra
+504|Passo 4 de 8 · Moto compatível ✓ Compre o direito de instalação para 1 moto\nMantenha os dados móveis ligados e toque em "Comprar" (não precisa sair do Wi-Fi da moto)|Paso 4 de 8 · Moto compatible ✓ Compra el derecho de instalación para 1 moto\nMantén los datos móviles activados y toca "Comprar" (no hace falta salir del Wi-Fi de la moto)
+505|Passo 4 de 8 · Aguardando o instalador aprovar · Código|Paso 4 de 8 · Esperando a que el instalador apruebe · Código
+506|Passo 4 de 8 · Aguardando aprovação|Paso 4 de 8 · Esperando aprobación
+507|Passo 5 de 8 · Comprado ✓|Paso 5 de 8 · Comprado ✓
+508|Passo 5 de 8 · Comprado ✓\nToque no botão amarelo "Baixar" abaixo para obter o kit de instalação (dados móveis)|Paso 5 de 8 · Comprado ✓\nToca el botón amarillo "Descargar" de abajo para obtener el kit de instalación (datos móviles)
+509|Passo 5 de 8 · Baixar|Paso 5 de 8 · Descargar
+510|Passo 5 de 8 · Aprovado ✓|Paso 5 de 8 · Aprobado ✓
+511|Passo 5 de 8 · Aprovado ✓\nToque no botão amarelo "Baixar" abaixo para obter o kit de instalação (usa dados móveis)|Paso 5 de 8 · Aprobado ✓\nToca el botón amarillo "Descargar" de abajo para obtener el kit de instalación (usa datos móviles)
+512|Passo 6 de 8 · Kit de instalação pronto\nConecte ao Wi-Fi da moto e toque no botão amarelo "Instalar" abaixo|Paso 6 de 8 · Kit de instalación listo\nConéctate al Wi-Fi de la moto y toca el botón amarillo "Instalar" de abajo
+513|Passo 6 de 8 · Instalar|Paso 6 de 8 · Instalar
+514|barras|barras
+515|Mensagem|Mensaje
+516|Texto (até 40 caracteres), ex.: seu nome, clube, nome da viagem, placa|Texto (hasta 40 caracteres), p. ej. tu nombre, club, nombre del viaje, matrícula
+517|Mensagem inválida|Mensaje no válido
+518|As informações do kit de instalação no quadro central estão incompletas|La información del kit de instalación en la central del grupo está incompleta
+519|Dados de navegação 368G (app 1.9.7)\n|Datos de navegación 368G (app 1.9.7)\n
+520|Dados de navegação mais recentes do Google Maps|Datos de navegación más recientes de Google Maps
+521|As informações da nova versão no quadro central estão incompletas|La información de la nueva versión en la central del grupo está incompleta
+522|Informações do aparelho (app 368G)\nApp|Información del dispositivo (app 368G)\nApp
+523|Pular|Omitir
+524|Atingiu o limite de 50 MB por download (regra do OpenFreeMap), obteve|Se alcanzó el límite de 50 MB por descarga (norma de OpenFreeMap), se obtuvieron
+525|Última vez|Última vez
+526|Enviar|Enviar
+527|A partir da 2ª vez, enviar para|A partir de la 2.ª vez, enviar a
+528|Este abastecimento dá cerca de|Este repostaje da unos
+529|Cada vez|Cada vez
+530|Última revisão|Última revisión
+531|uma vez|una vez
+532|Primeiro abastecimento: as médias começam a partir do próximo|Primer repostaje: las medias empiezan a partir del siguiente
+533|Conjuntos de cores|Juegos de colores
+534|Clipes bloqueados|Clips bloqueados
+535|Clipes e fotos na câmera veicular|Clips y fotos en la cámara de la moto
+536|Velocidade máxima|Velocidad máxima
+537|Velocidade média|Velocidad media
+538|Sensibilidade:|Sensibilidad:
+539|Sensibilidade de detecção|Sensibilidad de detección
+540|Copiar|Copiar
+541|Copiar link|Copiar enlace
+542|Copiado, você pode colar numa conversa|Copiado, puedes pegarlo en un chat
+543|Copia o software do painel da moto (cerca de 110-130 MB) para o celular, para o fabricante ver como esta versão difere das compatíveis\n\n|Copia el software del panel de la moto (unos 110-130 MB) al móvil para que el creador vea en qué se diferencia esta versión de las compatibles\n\n
+544|Solicitação|Solicitud
+545|Solicitações de instalação|Solicitudes de instalación
+546|A solicitação que você enviou deixará de valer. Você precisará verificar a moto, enviar uma nova solicitação e aguardar o instalador aprovar de novo\n\nSe você só está aguardando a aprovação, não cancele, apenas aguarde|La solicitud que enviaste dejará de ser válida. Tendrás que revisar la moto, enviar una nueva solicitud y esperar a que el instalador apruebe de nuevo\n\nSi solo estás esperando la aprobación, no canceles, solo espera
+547|Esta solicitação já foi instalada|Esta solicitud ya se instaló
+548|resposta ilegível|respuesta ilegible
+549|Comando inválido|Comando no válido
+550|calculado no próximo tanque cheio|calculado en el próximo depósito lleno
+551|contado com o próximo abastecimento|contado con el siguiente repostaje
+552|Restauração de fábrica|Restablecimiento de fábrica
+553|Restauração de fábrica (remover tudo)|Restablecimiento de fábrica (quitar todo)
+554|Restaurar padrão de fábrica?|¿Restablecer de fábrica?
+555|Restauração de fábrica concluída - desligue a chave, espere 30 segundos e ligue de novo; o painel ficará como saiu da fábrica|Restablecimiento de fábrica hecho - apaga la llave, espera 30 segundos y enciéndela; el panel quedará como salió de fábrica
+556|Custo de combustível|Coste de combustible
+557|Custo de combustível|Coste de combustible
+558|Custo de combustível (R$)|Coste de combustible ($)
+559|Custo de combustível por mês|Coste de combustible por mes
+560|Última leitura ·|Última lectura ·
+561|Padrão|Predeterminado
+562|Custo real (R$, opcional)|Coste real ($, opcional)
+563|Buscar|Buscar
+564|Buscar "|Buscar "
+565|Buscar este nome|Buscar este nombre
+566|A busca falhou (|La búsqueda falló (
+567|Anote o ODO e o valor a cada abastecimento; o app calcula km/L e o custo de combustível por km · já usou o Fuelio? Importe o arquivo dele|Anota el ODO y el importe en cada repostaje; la app calcula km/L y el coste de combustible por km · ¿usabas Fuelio? Importa su archivo
+568|Gravar um trajeto|Registrar un viaje
+569|Gravar um trajeto = o celular registra o GPS: distância, tempo de pilotagem, velocidade e rota, para gerar uma imagem compartilhável (fica só no seu celular)\n\n|Registrar un viaje = el móvil guarda el GPS: distancia, tiempo de conducción, velocidad y ruta, para crear una imagen para compartir (solo se guarda en tu móvil)\n\n
+570|Como funciona a gravação de trajeto|Cómo funciona el registro de viajes
+571|Gravar automaticamente ao conectar ao Wi-Fi da moto:|Registrar automáticamente al conectarse al Wi-Fi de la moto:
+572|Navegação encerrada|Navegación finalizada
+573|Estacione a moto primeiro; não pilote durante o teste\nVocê precisa do arquivo de teste de cores (.u1t) do vendedor neste celular|Aparca primero la moto; no conduzcas durante la prueba\nNecesitas el archivo de prueba de colores (.u1t) del vendedor en este móvil
+574|Estacionada|Aparcada
+575|O painel funciona, mas o conjunto de cores não carregou (cores próprias)|El panel funciona, pero el juego de colores no se cargó (colores propios)
+576|Isto remove o novo painel, todos os visuais e a página web 192.168.3.1:8090 da moto. A moto usará o painel original a partir da próxima vez que ligar a chave\n\n|Esto quita el panel nuevo, todos los aspectos y la página web 192.168.3.1:8090 de la moto. La moto usará el panel de serie a partir del próximo encendido de llave\n\n
+577|Envia um SMS "Estou seguro" aos seus parentes e remove o SOS das telas dos amigos da viagem|Envía un SMS "Ya estoy a salvo" a tus familiares y quita el SOS de las pantallas de los amigos del viaje
+578|do GPS ·|del GPS ·
+579|Da moto ·|De la moto ·
+580|Salvar a posição atual como moto estacionada|Guardar la posición actual como moto aparcada
+581|Esta posição foi salva como moto estacionada|Se guardó esta posición como moto aparcada
+582|Mais litros do que cabem no tanque - confira o número|Más litros de los que caben en el depósito - revisa el número
+583|Simulação:|Simulación:
+584|Simulação: queda detectada|Simulación: caída detectada
+585|Simular uma queda (nada é enviado)|Simular una caída (no se envía nada)
+586|Simulação de queda: cancelada|Simulación de caída: cancelada
+587|Simulação de queda: 30 segundos se passaram (nada foi enviado de fato)|Simulación de caída: pasaron 30 segundos (en realidad no se envió nada)
+588|Simulação de queda concluída · numa situação real o SOS teria sido enviado agora (nada foi enviado)|Simulación de caída terminada · en un caso real el SOS se habría enviado ahora (no se envió nada)
+589|Moto estacionada|Moto aparcada
+590|Estou bem (cancelar)|Estoy bien (cancelar)
+591|Tipo de combustível|Tipo de combustible
+592|Outro tipo de combustível|Otro tipo de combustible
+593|Entre na minha viagem 368G, código|Únete a mi viaje 368G, código
+594|Convidar amigos|Invitar amigos
+595|Pago pelo Google Play|Pagado con Google Play
+596|Nome (dono da moto)|Nombre (dueño de la moto)
+597|Nome do Wi-Fi da moto, ex.: ZT_xxxx (vazio = escolher da lista)|Nombre del Wi-Fi de la moto, p. ej. ZT_xxxx (vacío = elegir de la lista)
+598|O nome do Wi-Fi não é válido|El nombre del Wi-Fi no es válido
+599|Nome:|Nombre:
+600|Nome do trajeto (em branco = Resumo do trajeto)|Nombre del viaje (vacío = Resumen del viaje)
+601|Nome que seus amigos verão no mapa|Nombre que verán tus amigos en el mapa
+602|Nome do combustível, ex.: Gasolina Aditivada|Nombre del combustible, p. ej. Súper 98
+603|Nome do posto|Nombre de la gasolinera
+604|Nome do piloto|Nombre del piloto
+605|Nome do lugar ou cole um link do Google Maps|Nombre del lugar o pega un enlace de Google Maps
+606|Nome no SMS|Nombre en el SMS
+607|Nome do arquivo:|Nombre del archivo:
+608|Kit de instalação|Kit de instalación
+609|Kit de instalação (só o dono)|Kit de instalación (solo el dueño)
+610|Kit de instalação:|Kit de instalación:
+611|Kit de instalação: ainda não está neste celular, toque em "Kit"|Kit de instalación: aún no está en este móvil, toca "Kit"
+612|O kit de instalação baixado está incompleto / corrompido, tente de novo|El kit de instalación descargado está incompleto / dañado, inténtalo de nuevo
+613|Kit de instalação inválido|Kit de instalación no válido
+614|Este conjunto precisa de um código primeiro|Este juego necesita un código primero
+615|O conjunto de cores não iniciou; a moto reiniciou o painel sozinha|El juego de colores no arrancó; la moto reinició el panel sola
+616|O conjunto de cores não iniciou; a moto reiniciou o painel sozinha · toque em "Enviar relatório" para mandar ao vendedor|El juego de colores no arrancó; la moto reinició su panel sola · toca "Enviar informe" para mandarlo al vendedor
+617|Período|Periodo
+618|Pôr do sol · Story|Atardecer · Historia
+619|Pôr do sol · Post|Atardecer · Publicación
+620|Chip|SIM
+621|Chip principal|SIM principal
+622|Chip de chamadas do aparelho|SIM de llamadas del dispositivo
+623|Chip padrão de chamadas do aparelho (se estiver como "Perguntar sempre", vai parar na escolha do chip)|SIM predeterminada de llamadas del dispositivo (si está en "Preguntar siempre", se detendrá en el selector de SIM)
+624|Comprar|Comprar
+625|Comprar|Comprar
+626|Comprado no Google Play, mas ainda não confirmado com o quadro central (sem internet naquele momento)\n\n1. Desligue o Wi-Fi da moto para o celular usar dados móveis\n2. Toque em "Confirmar compra"\n\nNão precisa comprar de novo, sem cobrança extra|Comprado en Google Play, pero aún sin confirmar con la central del grupo (sin internet en ese momento)\n\n1. Desactiva el Wi-Fi de la moto para que el móvil use datos móviles\n2. Toca "Confirmar compra"\n\nNo hace falta comprar otra vez, sin cargo extra
+627|Já comprado · Toque em "Restaurar compras"|Ya comprado · Toca "Restaurar compras"
+628|comprado · não baixado|comprado · no descargado
+629|Comprado, mas ainda não confirmado (|Comprado, pero aún sin confirmar (
+630|Comprado ✓\n\nToque em "Baixar" para obter o kit de instalação|Comprado ✓\n\nToca "Descargar" para obtener el kit de instalación
+631|Baixe no celular logo após comprar · Celular novo / app reinstalado: toque em "Restaurar compras"\nPrecisa de internet para comprar|Descárgalo al móvil justo después de comprar · Móvil nuevo / app reinstalada: toca "Restaurar compras"\nNecesita internet para comprar
+632|Ocultar|Ocultar
+633|Baixar|Descargar
+634|Baixar|Descargar
+635|Baixando %.1f / %.1f MB|Descargando %.1f / %.1f MB
+636|Baixando %d/%d blocos de mapa (%.1f MB) - mantenha o app aberto|Descargando %d/%d teselas (%.1f MB) - mantén la app abierta
+637|Baixando kit de instalação %.1f / %.1f MB|Descargando kit de instalación %.1f / %.1f MB
+638|Baixando ao longo da rota %d/%d blocos de mapa (%.1f MB) - mantenha o app aberto|Descargando a lo largo de la ruta %d/%d teselas (%.1f MB) - mantén la app abierta
+639|Baixar e salvar|Descargar y guardar

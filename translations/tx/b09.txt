@@ -1,0 +1,160 @@
+1440|O app precisa de permissão para armazenar arquivos antes de salvar fotos/clipes no celular|La app necesita permiso para guardar archivos antes de poder guardar fotos/clips en el móvil
+1441|O app envia os arquivos em cerca de 1-2 minutos; depois o painel da moto escurece por alguns segundos e volta com as novas cores · o Wi-Fi da moto pode cair enquanto isso, é normal|La app envía los archivos en unos 1-2 minutos; luego el panel de la moto se oscurece unos segundos y vuelve con los colores nuevos · el Wi-Fi de la moto puede cortarse mientras tanto, es normal
+1442|Ligar de:|Llamar desde:
+1443|Ligando para|Llamando a
+1444|Ligar automaticamente para o número 1 depois de enviar o SMS|Llamar automáticamente al número 1 después de enviar el SMS
+1445|Ligou (chip escolhido não encontrado, usou o chip de chamadas do aparelho)|Llamó (no se encontró la SIM elegida, se usó la SIM de llamadas del dispositivo)
+1446|Não é possível ligar (|No se puede llamar (
+1447|Software do painel modificado (voltar ao de fábrica)|Software del panel modificado (volver al de fábrica)
+1448|Pasta Download/368G|Carpeta Download/368G
+1449|Modo avião / rádio desligado|Modo avión / radio apagada
+1450|Baixar|Descargar
+1451|Não foi possível carregar o clipe\n|No se pudo cargar el clip\n
+1452|Não foi possível carregar as solicitações (|No se pudieron cargar las solicitudes (
+1453|Baixar do quadro central (usa ~15 MB de dados)|Descargar de la central del grupo (usa ~15 MB de datos)
+1454|Não foi possível baixar o kit de instalação (|No se pudo descargar el kit de instalación (
+1455|Não é possível carregar a lista de motos (|No se puede cargar la lista de motos (
+1456|Não foi possível carregar a lista:|No se pudo cargar la lista:
+1457|Baixar|Descargar
+1458|Baixar mapa ao longo da rota|Descargar mapa a lo largo de la ruta
+1459|Baixar mais mapa automaticamente durante a pilotagem (dados móveis):|Descargar más mapa automáticamente mientras conduces (datos móviles):
+1460|O download falhou:|La descarga falló:
+1461|Falha ao carregar|Error al cargar
+1462|O-ring da tampa de válvulas + folga de válvulas|Junta tórica de la tapa de válvulas + holgura de válvulas
+1463|Revisão vence em breve:|Revisión próxima:
+1464|Muito perto|Muy cerca
+1465|Sim|Sí
+1466|em cache:|en caché:
+1467|Usado em abastecimentos marcados como "Definir nível do tanque" (368G = 17 L)|Se usa en repostajes marcados como "Definir nivel del depósito" (368G = 17 L)
+1468|Define a próxima revisão corretamente; pode ser alterado depois (menu ⋯)|Fija correctamente la próxima revisión; se puede cambiar después (menú ⋯)
+1469|Usar o painel original de fábrica (os novos visuais ficam guardados, você pode voltar)|Usar el panel de serie de fábrica (los aspectos nuevos se conservan, puedes volver)
+1470|Só quando o Google reembolsou ou o pagamento foi cancelado\n\nSe você realmente pagou, não esqueça: toque em "Confirmar compra" com internet ou peça ajuda|Solo si Google la reembolsó o se canceló el pago\n\nSi de verdad pagaste, no la olvides: toca "Confirmar compra" con internet u obtén ayuda
+1471|Leva menos de 1 minuto. Não desligue a chave durante o processo\nMantenha o celular perto da moto com a tela ligada|Tarda menos de 1 minuto. No apagues la llave mientras tanto\nMantén el móvil cerca de la moto con la pantalla encendida
+1472|Este recibo não pode ser usado (|Este recibo no se puede usar (
+1473|Não é possível usar este arquivo (|No se puede usar este archivo (
+1474|No Fuelio: Configurações > Backup (Importar/Exportar) > Exportar CSV, depois compartilhe o arquivo com este app ou escolha o arquivo\n\nOu use o backup automático vehicle-…-sync.csv na pasta do Fuelio no Google Drive\n\nAbastecimentos já existentes no app são ignorados, nada é duplicado|En Fuelio: Ajustes > Copia de seguridad (Importar/Exportar) > Exportar CSV, luego comparte el archivo con esta app o elige el archivo\n\nO usa la copia automática vehicle-…-sync.csv de la carpeta de Fuelio en Google Drive\n\nLos repostajes que ya están en la app se omiten, nada se duplica
+1475|Na moto:|En la moto:
+1476|A moto já tem um visual com este nome (fale com o vendedor)|La moto ya tiene un aspecto con este nombre (contacta al vendedor)
+1477|A moto não tem visual que aceite designs (atualize o kit de painel primeiro)|La moto no tiene ningún aspecto que admita diseños (actualiza primero el kit de panel)
+1478|Neste celular|En este móvil
+1479|Informe também o ODO (veja o painel da moto)|Introduce también el ODO (mira el panel de la moto)
+1480|Informe os litros, ou o total e o R$/L|Introduce los litros, o el total y el $/L
+1481|Informe os litros no tanque agora (até|Introduce los litros que hay en el depósito ahora (hasta
+1482|Informe o valor ou os litros|Introduce el importe o los litros
+1483|Informe seu nome e contato para o instalador saber quem você é|Introduce tu nombre y contacto para que el instalador sepa quién eres
+1484|Informe um número de 3 a 60|Introduce un número del 3 al 60
+1485|Digite um código|Introduce un código
+1486|Adicionar marca d'água às fotos salvas no celular|Añadir marca de agua a las fotos guardadas en el móvil
+1487|Adicione pelo menos 1 número de parente e toque em Salvar primeiro|Añade al menos 1 número de familiar y toca Guardar primero
+1488|Adicione pelo menos 1 número de parente primeiro|Añade primero al menos 1 número de familiar
+1489|Informe o hodômetro|Introduce el odómetro
+1490|Informe o hodômetro (veja o painel da moto)|Introduce el odómetro (mira el panel de la moto)
+1491|Novo|Nuevo
+1492|Você recebe o código do vendedor depois de pagar · precisa de internet ao digitar|Recibes el código del vendedor tras pagar · hace falta internet al introducirlo
+1493|Continuar|Continuar
+1494|Ir para...|Ir a...
+1495|Para onde|Adónde
+1496|Para onde? Busque ou compartilhe um local do Google Maps|¿Adónde? Busca o comparte un lugar desde Google Maps
+1497|Fique na frente da câmera ·|Colócate delante de la cámara ·
+1498|O arquivo do kit de painel está truncado|El archivo del kit de panel está truncado
+1499|O arquivo do kit de painel está truncado (tar)|El archivo del kit de panel está truncado (tar)
+1500|O kit de painel contém um arquivo inesperado|El kit de panel contiene un archivo inesperado
+1501|O arquivo do kit de painel é grande demais|El archivo del kit de panel es demasiado grande
+1502|O arquivo do kit de painel está incompleto (falta|El archivo del kit de panel está incompleto (falta
+1503|O kit de painel não tem instalador|El kit de panel no tiene instalador
+1504|O arquivo baixado está corrompido (MD5 não confere)|El archivo descargado está dañado (MD5 no coincide)
+1505|O arquivo não confere com a lista (baixe de novo)|El archivo no coincide con la lista (descárgalo de nuevo)
+1506|O arquivo recebido não confere com o da moto (corrompido na transferência) - foi apagado, tente de novo (nada mudou na moto)|El archivo recibido no coincide con el de la moto (dañado en la transferencia) - se borró, inténtalo de nuevo (no cambió nada en la moto)
+1507|Este é um arquivo de atualização e não pode ser usado para instalar numa moto nova - use o "kit de instalação" do dono (.u3k). Nada mudou na moto|Este es un archivo de actualización y no sirve para instalar en una moto nueva - usa el "kit de instalación" del dueño (.u3k). No cambió nada en la moto
+1508|Este arquivo não é um design de painel 368G|Este archivo no es un diseño de panel 368G
+1509|O arquivo de teste de cores está incompleto (falta|El archivo de prueba de colores está incompleto (falta
+1510|O arquivo de teste de cores não é válido|El archivo de prueba de colores no es válido
+1511|O arquivo de backup tem um valor inválido no registro|El archivo de copia tiene un valor no válido en el registro
+1512|Arquivo de backup inválido (abastecimentos)|Archivo de copia no válido (repostajes)
+1513|O arquivo no celular está danificado - baixe de novo|El archivo del móvil está dañado - descárgalo de nuevo
+1514|O arquivo é maior que o informado|El archivo es más grande de lo indicado
+1515|O arquivo está estranhamente grande ou pequeno|El archivo es inusualmente grande o pequeño
+1516|Arquivo grande demais|Archivo demasiado grande
+1517|Arquivo grande demais|Archivo demasiado grande
+1518|O arquivo não chegou completo à moto (|El archivo no llegó completo a la moto (
+1519|Este não é um arquivo de backup deste app|Este no es un archivo de copia de esta app
+1520|Este não é um arquivo de backup deste app (tamanho errado)|Este no es un archivo de copia de esta app (tamaño incorrecto)
+1521|Não|No
+1522|Sem esperar a aprovação do vendedor · Moto não compatível não mostra o botão de compra (sem cobrança)\n\n|Sin esperar la aprobación del vendedor · Una moto no compatible no muestra el botón de compra (sin cargo)\n\n
+1523|Não remover|No quitar
+1524|modelo desconhecido|modelo desconocido
+1525|Wi-Fi da moto não encontrado (ligue a chave e ative o Wi-Fi da moto em Ajustes > Informações na moto)|No se encontró el Wi-Fi de la moto (gira la llave y activa el Wi-Fi de la moto en Ajustes > Información de la moto)
+1526|Não encontrado: "|No se encontró "
+1527|O nome do Wi-Fi da moto não foi encontrado, verifique a moto de novo|No se encontró el nombre del Wi-Fi de la moto, revisa la moto otra vez
+1528|Nenhum chip encontrado|No se encontró ninguna SIM
+1529|Nenhum código de viagem neste texto|No hay código de viaje en este texto
+1530|Nenhuma compra encontrada para esta conta Google|No se encontraron compras para esta cuenta de Google
+1531|App da câmera da moto não encontrado (esta moto pode não ter câmera, ou a câmera ainda não iniciou; tente de novo um pouco depois de ligar a chave)|No se encontró la app de la cámara de la moto (puede que esta moto no tenga cámara o que aún no haya arrancado; inténtalo un momento después de girar la llave)
+1532|Nenhuma compra não usada nesta conta Google\n(Visuais e conjuntos de cores comprados são restaurados na página Galeria de cores)|No hay compras sin usar en esta cuenta de Google\n(Los aspectos y juegos de colores comprados se restauran en la página Galería de colores)
+1533|Nenhuma compra aguardando confirmação|No hay compras pendientes de confirmar
+1534|sem dados em cache|sin datos en caché
+1535|Nenhum clipe nesta categoria|No hay clips en esta categoría
+1536|Sem nome|Sin nombre
+1537|Nada novo para importar|Nada nuevo que importar
+1538|Sem sinal|Sin señal
+1539|Sem internet|Sin internet
+1540|Sem internet - conecte ao Wi-Fi de casa ou aos dados móveis primeiro (o Wi-Fi da moto não tem internet)|Sin internet - conéctate primero al Wi-Fi de casa o a datos móviles (el Wi-Fi de la moto no tiene internet)
+1541|Sem internet · conecte uma vez para ver os conjuntos de cores|Sin internet · conéctate una vez para ver los juegos de colores
+1542|Sem dados móveis|Sin datos móviles
+1543|Nenhum design aguardando envio|No hay diseños pendientes de enviar
+1544|Ninguém cancelou · SOS enviado|Nadie canceló · SOS enviado
+1545|Não cancelar|No cancelar
+1546|Desconhecido|Desconocido
+1547|Manter|Conservar
+1548|Manter|Conservarlo
+1549|Negar|Denegar
+1550|Recusar|Rechazar
+1551|Parcial|Parcial
+1552|Se você estiver bem, toque em "Estou bem"|Si estás bien, toca "Estoy bien"
+1553|Não apareceu o resultado esperado|No se vio el resultado esperado
+1554|Não apareceu o resultado esperado - desligue a chave, espere 30 segundos e ligue: a moto terá suas próprias cores|No se vio el resultado esperado - apaga la llave, espera 30 segundos y enciéndela: la moto tendrá sus propios colores
+1555|Não obteve o resultado esperado|No se obtuvo el resultado esperado
+1556|Não obteve o resultado esperado - veja os detalhes abaixo|No se obtuvo el resultado esperado - mira los detalles abajo
+1557|Não tenho certeza|No estoy seguro
+1558|Os primeiros e últimos 500 m não são mostrados|No se muestran los primeros y últimos 500 m
+1559|Não é um arquivo CSV do Fuelio (precisa das seções ## Vehicle e ## Log)|No es un archivo CSV de Fuelio (necesita las secciones ## Vehicle y ## Log)
+1560|Não é um arquivo de kit de painel (tamanho errado)|No es un archivo de kit de panel (tamaño incorrecto)
+1561|Não é um arquivo de teste de cores (tamanho errado)|No es un archivo de prueba de colores (tamaño incorrecto)
+1562|Não usar|No usar
+1563|Sem posição · toque para digitar um nome ou escolha abaixo|Sin posición · toca para escribir un nombre o elige abajo
+1564|Não está num posto · toque para digitar um nome ou escolha abaixo|No estás en una gasolinera · toca para escribir un nombre o elige abajo
+1565|Menos sensível (6 g)|Menos sensible (6 g)
+1566|Baixa (6 g) · menos alarmes falsos, mas pode não detectar uma queda leve|Baja (6 g) · menos falsas alarmas, pero puede no detectar una caída leve
+1567|Muito sensível (3 g)|Muy sensible (3 g)
+1568|Alta (3 g) · detecta fácil, mas pode dar alarmes falsos com frequência|Alta (3 g) · detecta con facilidad, pero puede dar falsas alarmas a menudo
+1569|Confio, usar este link|Confío, usar este enlace
+1570|Filtro de óleo|Filtro de aceite
+1571|Filtro de ar|Filtro de aire
+1572|Filtro de ar do CVT|Filtro de aire del CVT
+1573|• Gravação automática: abra o app conectado ao Wi-Fi da moto; ele começa a gravar sozinho e para sozinho após 10 minutos longe da moto (sem Wi-Fi da moto)\n|• Registro automático: abre la app conectada al Wi-Fi de la moto; empieza a registrar sola y se detiene sola tras 10 minutos lejos de la moto (sin Wi-Fi de la moto)\n
+1574|• Para colocar o novo painel de volta, será preciso verificar a moto, enviar uma solicitação e aguardar a aprovação de novo\n\n|• Para volver a poner el panel nuevo, tendrás que revisar la moto, enviar una solicitud y esperar la aprobación otra vez\n\n
+1575|• Desligue a chave, espere 30 segundos e ligue = as cores próprias da moto voltam\n• Se o painel não voltar, a moto reinicia o painel sozinha (como desligar/ligar a chave)\n\n|• Apaga la llave, espera 30 segundos y enciéndela = vuelven los colores propios de la moto\n• Si el panel no vuelve, la moto reinicia el panel sola (como apagar/encender la llave)\n\n
+1576|• Desligue a chave, espere 30 segundos e ligue = as cores próprias da moto voltam\n• Se o programa do painel parar a qualquer momento, a moto reinicia o painel sozinha (como desligar/ligar a chave)\n\n|• Apaga la llave, espera 30 segundos y enciéndela = vuelven los colores propios de la moto\n• Si el programa del panel se detiene en cualquier momento, la moto reinicia el panel sola (como apagar/encender la llave)\n\n
+1577|• Paradas de menos de 2 horas contam como o mesmo trajeto · só o último trajeto é guardado|• Las paradas de menos de 2 horas cuentan como el mismo viaje · solo se guarda el último viaje
+1578|• Mapa aberto = já está gravando\n• Mapa fechado: toque em "Iniciar registro" (só GPS, nenhuma imagem enviada ao painel, economiza bateria, não precisa conectar à moto) e depois pode desligar a tela\n|• Mapa abierto = ya está registrando\n• Mapa cerrado: toca "Iniciar registro" (solo GPS, no se envía imagen al panel, ahorra batería, no hace falta conectar a la moto) y luego puedes apagar la pantalla\n
+1579|• Ao terminar: desligue a chave, espere 30 segundos e ligue = as cores próprias da moto\n\nDepois conecte ao Wi-Fi da moto de novo e toque em Mais > "Enviar o resultado do teste de cores (moto V1)" para mandar ao vendedor\n|• Al terminar: apaga la llave, espera 30 segundos y enciéndela = los colores propios de la moto\n\nLuego vuelve a conectarte al Wi-Fi de la moto y toca Más > "Enviar el resultado de la prueba de colores (moto V1)" para mandarlo al vendedor\n
+1580|• A barra de ODO/TRIP e km/L da tela original continua (para tirar tudo, use "Restauração completa de fábrica" em Mais)\n|• La barra de ODO/TRIP y km/L de la pantalla de serie se mantiene (para quitarlo todo, usa "Restablecimiento completo de fábrica" en Más)\n
+1581|… enviando|… enviando
+1582|‹ Voltar|‹ Atrás
+1583|⏳ Aguardando|⏳ Esperando
+1584|▼ Toque neste botão amarelo para comprar no Google Play|▼ Toca este botón amarillo para comprar en Google Play
+1585|▼ Toque neste botão amarelo para confirmar a compra|▼ Toca este botón amarillo para confirmar la compra
+1586|● Gravando trajeto|● Registrando viaje
+1587|● Gravando trajeto (automático)|● Registrando viaje (automático)
+1588|● Gravando trajeto com mapa|● Registrando viaje con mapa
+1589|⚠ Adicione pelo menos 1 número de parente abaixo primeiro|⚠ Añade primero al menos 1 número de familiar abajo
+1590|✓ Kit de instalação|✓ Kit de instalación
+1591|✓ Instalação concluída|✓ Instalación completada
+1592|✓ Clipe salvo|✓ Clip guardado
+1593|✓ Imagem do trajeto salva\nNa Galeria, álbum 368G|✓ Imagen del viaje guardada\nEn la Galería, álbum 368G
+1594|✓ Foto salva na galeria (álbum 368G) · toque na foto para ver / compartilhar|✓ Foto guardada en la galería (álbum 368G) · toca la foto para ver / compartir
+1595|✓ Foto salva|✓ Foto guardada
+1596|✓ Enviado|✓ Enviado
+1597|✓ Na moto · escolha a cor na aba Painel|✓ En la moto · elige el color en la pestaña Panel
+1598|✓ Teste iniciado|✓ Prueba iniciada
+1599|✓ em uso na moto|✓ en uso en la moto

@@ -1,0 +1,160 @@
+1280|Não foi possível salvar o arquivo|No se pudo guardar el archivo
+1281|Salvo no celular · na moto, conecte ao Wi-Fi dela e toque em "Enviar para a moto"|Guardado en el móvil · en la moto, conéctate a su Wi-Fi y toca "Enviar a la moto"
+1282|Needle Blue|Needle Blue
+1283|Needle Green|Needle Green
+1284|Needle Red|Needle Red
+1285|Entrar|Unirse
+1286|Entrar na viagem|Unirse al viaje
+1287|Entrou na viagem|Te uniste al viaje
+1288|Entre numa viagem na tela inicial primeiro e depois teste com os amigos|Únete primero a un viaje en la pantalla de inicio y luego prueba con los amigos
+1289|Não é possível entrar na moto (sem pedido de login, ou pede senha) - desligue a chave, ligue e tente de novo|No se puede iniciar sesión en la moto (sin solicitud de acceso, o pide contraseña) - apaga la llave, enciéndela y vuelve a intentarlo
+1290|Revisado|Revisado
+1291|A rede recusou o envio (sem crédito / sem plano de SMS neste chip?)|La red rechazó el envío (¿sin saldo / sin plan de SMS en esta SIM?)
+1292|Só para o dono do quadro central|Solo para el dueño de la central del grupo
+1293|Média|Media
+1294|Média|Media
+1295|Média (moto)|Media (moto)
+1296|km/h médio|km/h media
+1297|Verificar agora se foi aprovado (precisa de internet)|Comprobar ahora si está aprobado (necesita internet)
+1298|Não foi possível verificar (|No se pudo comprobar (
+1299|Revisão|Revisión
+1300|Próxima revisão|Próxima revisión
+1301|Última revisão feita|Última revisión hecha
+1302|ex.: Zé|p. ej. Pepe
+1303|ex.: José da Silva|p. ej. José García
+1304|ex.: Posto Ipiranga Centro|p. ej. Repsol Centro
+1305| |
+1306|Não foi possível preparar o software do painel (|No se pudo preparar el software del panel (
+1307|Não foi possível preparar o software do painel (antes de começar):|No se pudo preparar el software del panel (antes de empezar):
+1308|Abastecimentos|Repostajes
+1309|Valor (R$)|Importe ($)
+1310|Abastecimento|Repostaje
+1311|Encha o tanque sempre para um km/L mais preciso|Llena el depósito siempre para un km/L más preciso
+1312|Como você abasteceu?|¿Cómo repostaste?
+1313|Lembrar|Recordar
+1314|Lembrar antes do vencimento|Recordar antes del vencimiento
+1315|Lembrete em|Recordatorio a los
+1316|Lembrete de revisão|Recordatorio de revisión
+1317|Lembrete de revisão antes do vencimento:|Recordatorio de revisión antes del vencimiento:
+1318|Tanque cheio|Depósito lleno
+1319|Dados móveis|Datos móviles
+1320|Gasolina comum|Gasolina 95
+1321|Parentes / contatos de emergência|Familiares / contactos de emergencia
+1322|Número|Número
+1323|só o número 1|solo el número 1
+1324|Só o número 1 (economiza)|Solo el número 1 (ahorra)
+1325|Telefone / LINE / placa|Teléfono / LINE / matrícula
+1326|Trocar visual|Cambiar aspecto
+1327|Visual trocado - se o painel não mudar em 10 segundos, desligue e ligue a chave|Aspecto cambiado - si el panel no cambia en 10 segundos, apaga y enciende la llave
+1328|Muda as cores das telas originais da moto (não os nossos visuais) ·|Cambia los colores de las pantallas de serie de la moto (no nuestros aspectos) ·
+1329|Trocar para o visual|Cambiar al aspecto
+1330|Ligado|Activado
+1331|Não é possível ligar o GPS - permita a localização para o app primeiro|No se puede activar el GPS - permite primero la ubicación para la app
+1332|Não é possível ligar o GPS:|No se puede activar el GPS:
+1333|Abrir o LINE do instalador (|Abrir el LINE del instalador (
+1334|Não foi possível abrir o LINE · ID do LINE:|No se pudo abrir LINE · ID de LINE:
+1335|Não foi possível abrir o LINE · ID copiado|No se pudo abrir LINE · ID copiado
+1336|Ligar|Activar
+1337|Ligar o bloqueio?|¿Activar el bloqueo?
+1338|Ligue a chave e conecte o celular ao Wi-Fi da moto (ZT_...) primeiro|Gira la llave y conecta primero el móvil al Wi-Fi de la moto (ZT_...)
+1339|Ligue a chave, conecte o celular ao Wi-Fi da moto (ZT_...) e toque em enviar de novo\nOu abra o app enquanto estiver conectado e ele oferecerá o envio|Gira la llave, conecta el móvil al Wi-Fi de la moto (ZT_...) y toca enviar otra vez\nO abre la app mientras estés conectado y te ofrecerá enviarlo
+1340|Ativar detecção de queda|Activar detección de caídas
+1341|Não foi possível abrir o seletor de arquivos|No se pudo abrir el selector de archivos
+1342|Não foi possível abrir a foto|No se pudo abrir la foto
+1343|Ligado (toque para desligar)|Activado (toca para desactivar)
+1344|Ligado - toque para desligar|Activado - toca para desactivar
+1345|Ligado ·|Activado ·
+1346|Ligar o mapa|Activar el mapa
+1347|Não é possível abrir o mapa|No se puede abrir el mapa
+1348|Abra o app quando o celular tiver internet e ele verificará por você. Quando aprovado, ele avisará e mostrará um botão Baixar|Abre la app cuando el móvil tenga internet y lo comprobará por ti. Cuando se apruebe, te avisará y mostrará un botón Descargar
+1349|Não foi possível abrir o arquivo|No se pudo abrir el archivo
+1350|Não é possível abrir o arquivo (|No se puede abrir el archivo (
+1351|Ligado · o monitoramento começa quando o mapa ou a gravação de trajeto estiver em andamento|Activado · la vigilancia empieza cuando el mapa o el registro de viaje están en marcha
+1352|Monitorando (|Vigilando (
+1353|abr|abr
+1354|abril|abril
+1355|Ontem|Ayer
+1356|Ontem|Ayer
+1357|Agora mesmo|Ahora mismo
+1358|Iniciar|Iniciar
+1359|SOS iniciado (|SOS iniciado (
+1360|SOS iniciado pela detecção de queda|SOS iniciado por la detección de caídas
+1361|Não é possível iniciar o SOS (|No se puede iniciar el SOS (
+1362|Não é possível iniciar o SOS:|No se puede iniciar el SOS:
+1363|Iniciando...|Iniciando...
+1364|Iniciar registro|Iniciar registro
+1365|Iniciar registro (não precisa abrir o mapa)|Iniciar registro (no hace falta abrir el mapa)
+1366|Gravando trajeto · você pode desligar a tela do celular|Registrando viaje · puedes apagar la pantalla del móvil
+1367|Iniciando download...|Iniciando descarga...
+1368|Iniciar teste|Iniciar prueba
+1369|Não foi possível iniciar (|No se pudo iniciar (
+1370|Hodômetro (ODO)|Odómetro (ODO)
+1371|Hodômetro agora (km)|Odómetro ahora (km)
+1372|Hodômetro na revisão (km)|Odómetro en la revisión (km)
+1373|O hodômetro é menor que da última vez (|El odómetro es menor que la última vez (
+1374|Atrasado em|Atrasado por
+1375|Encerrar teste|Terminar prueba
+1376|Teste encerrado|Prueba terminada
+1377|Encerrar teste de SOS na viagem|Terminar prueba de SOS en el viaje
+1378|Escolhido de abastecimentos anteriores · toque para trocar|Elegido de repostajes anteriores · toca para cambiar
+1379|Escolher da lista|Elegir de la lista
+1380|Escolha o conjunto de cores para testar|Elige el juego de colores para probar
+1381|Escolher destino|Elegir destino
+1382|Escolha um visual de painel|Elige un aspecto de panel
+1383|Escolha uma cor e comece|Elige un color y empieza
+1384|Escolhido · desligue/ligue a chave para mostrar|Elegido · apaga/enciende la llave para mostrarlo
+1385|Usar este conjunto (já está na moto)|Usar este juego (ya está en la moto)
+1386|Escolher arquivo|Elegir archivo
+1387|Escolha o arquivo de teste de cores|Elige el archivo de prueba de colores
+1388|Escolha um arquivo no celular (.u3k)|Elige un archivo del móvil (.u3k)
+1389|Não é possível reproduzir este clipe no app\nToque em "Salvar" e abra pela galeria|No se puede reproducir este clip en la app\nToca "Guardar" y ábrelo desde la galería
+1390|Tempo de pilotagem|Tiempo de conducción
+1391|Rota (ocultar pontos de início/fim)|Ruta (ocultar puntos de inicio/fin)
+1392|Rota: OSRM / FOSSGIS · © OpenStreetMap|Ruta: OSRM / FOSSGIS · © OpenStreetMap
+1393|Rotas: OSRM nos servidores FOSSGIS (routing.openstreetmap.de) · busca de lugares: Nominatim (OpenStreetMap)\n|Rutas: OSRM en servidores FOSSGIS (routing.openstreetmap.de) · búsqueda de lugares: Nominatim (OpenStreetMap)\n
+1394|Rota: buscando|Ruta: buscando
+1395|Rota: lendo o local compartilhado...|Ruta: leyendo el lugar compartido...
+1396|Rota longa demais (|Ruta demasiado larga (
+1397|Rota curta, linha não exibida|Ruta corta, no se muestra la línea
+1398|Rota até|Ruta a
+1399|Restante|Restante
+1400|Vendo|Viendo
+1401|Editar|Editar
+1402|Editar abastecimento|Editar repostaje
+1403|Editar registro de revisão|Editar registro de revisión
+1404|Gasolina aditivada|Gasohol 91
+1405|Etanol|Gasohol 95
+1406|Também alertar os amigos da viagem (SOS vermelho no painel da moto deles)|Alertar también a los amigos del viaje (SOS rojo en el panel de su moto)
+1407|Compartilhar|Compartir
+1408|Compartilhar imagem do trajeto|Compartir imagen del viaje
+1409|Compartilhar imagem do último trajeto|Compartir imagen del último viaje
+1410|Compartilhar design|Compartir diseño
+1411|Não é possível compartilhar:|No se puede compartir:
+1412|Toque aqui para conectar ao Wi-Fi da moto|Toca aquí para conectarte al Wi-Fi de la moto
+1413|Toque para navegar até|Toca para navegar a
+1414|Toque para digitar um nome|Toca para escribir un nombre
+1415|Toque para corrigir o hodômetro (veja o painel da moto)|Toca para corregir el odómetro (mira el panel de la moto)
+1416|Toque para informar o hodômetro do painel da moto|Toca para introducir el odómetro del panel de la moto
+1417|Criando design offline · nenhum design aguardando|Diseñando sin conexión · no hay diseños pendientes
+1418|Crie o design do painel, sem precisar da moto|Diseña el panel, sin necesidad de la moto
+1419|Barra de informações inferior (faixa H)|Barra de información inferior (franja H)
+1420|Bateria|Batería
+1421|Meus designs|Mis diseños
+1422|Design de um amigo|Diseño de un amigo
+1423|Designs aguardando envio|Diseños pendientes de enviar
+1424|Design de painel 368G: abra este arquivo com o app Painel 368G e toque em "Enviar para a moto"|Diseño de panel 368G: abre este archivo con la app Panel 368G y toca "Enviar a la moto"
+1425|Mapa: OpenFreeMap © OpenMapTiles · dados © OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/copyright\n|Mapa: OpenFreeMap © OpenMapTiles · datos © OpenStreetMap contributors (ODbL) https://www.openstreetmap.org/copyright\n
+1426|O mapa ao longo desta rota já está completo no celular|El mapa a lo largo de esta ruta ya está completo en el móvil
+1427|Mapa no painel 368G|Mapa en el panel 368G
+1428|Mapa no painel da moto|Mapa en el panel de la moto
+1429|Erro no mapa? Informe em https://www.openstreetmap.org/fixthemap|¿Error en el mapa? Infórmalo en https://www.openstreetmap.org/fixthemap
+1430|%d blocos de mapa no celular (%.0f MB)|%d teselas en el móvil (%.0f MB)
+1431|Parada para abastecer|Parada para repostar
+1432|Parada para descanso / banheiro|Parada para descanso / baño
+1433|Mostrar|Mostrar
+1434|Mostrar mais (|Mostrar más (
+1435|Adicionar no LINE|Añadir en LINE
+1436|App Painel 368G|App Panel 368G
+1437|Quando o app salva o local estacionado|Cuándo guarda la app el lugar de aparcamiento
+1438|O app salva a posição ao desligar a chave (o Wi-Fi da moto cai cerca de 15-20 segundos depois) se o "Mapa" ficou aberto durante a pilotagem\n\n|La app guarda la posición al apagar la llave (el Wi-Fi de la moto se corta unos 15-20 segundos después) si el "Mapa" quedó abierto mientras conducías\n\n
+1439|O app conecta ao Wi-Fi da moto sozinho, sem precisar abrir os ajustes do celular · os dados móveis continuam funcionando\nNa primeira vez o Android pede confirmação (o Android 10 pede toda vez)\nA senha fica guardada só neste celular|La app se conecta sola al Wi-Fi de la moto, sin abrir los ajustes del móvil · los datos móviles siguen funcionando\nLa primera vez Android pide confirmación (Android 10 la pide cada vez)\nLa contraseña se guarda solo en este móvil

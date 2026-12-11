@@ -1,0 +1,160 @@
+160| L)
+161| days ago
+162| s
+163| seconds
+164| seconds\nTap Cancel if nothing happened
+165| seconds\nIf you're fine, tap "I'm OK"
+166| is empty
+167| sent an SOS
+168| After that you can design the screen anywhere, no bike connection needed</p><p>The bike needs a screen kit that has "My designs" (square neon / twin dials look)</p></body>
+169| is on the phone\n\n
+170| ฿
+171| ฿/L
+172| saved ✓\n\nAt the bike: key on, join the bike's Wi-Fi, then tap "Update bike screen" > Check\n(No internet needed at that point)
+173| servers
+174| months)
+175| months ago
+176| number(s)
+177| number(s) 
+178| more time(s) in case you've moved
+179| fps · map to screen 
+180| done\n\nKey off, wait 30 seconds, then key on again
+181| but the bike kept moving (
+182| rows (skipped)
+183| design(s)
+184| · 
+185| tiles
+186| tiles - tap download again to get the missing ones
+187| tiles - pick a smaller radius next time
+188| tiles, about 
+189| tiles, over the limit of 
+190| tiles per download - pick a smaller area (or a shorter route)
+191| tiles per download)\n\nSplit it into legs, e.g. set a town along the way as the destination first, then download leg by leg
+192| created
+193| ✓
+194| downloaded\n\nStep 6 of 8: key on, join the bike's Wi-Fi, then tap "Install" in the "Install the screen on this bike" row
+195| \n\nKeep "Map" on and friends in the trip will show as dots on the bike screen map
+196| and the bike stopped
+197| and the bike stops moving · When detected, a loud alarm sounds for 30 seconds, tap "I'm OK" · If nobody taps = SOS is sent as set above
+198| then repeats every 
+199| places
+200| nearby (
+201| using 
+202| for you\nOpen LINE > Add friend > Search by ID
+203| saved on the phone\nYou can install a new bike even without internet
+204|!Couldn't load the bike checker (
+205|%.1f g at %.0f km/h
+206|%.1f km
+207|%.1f km · %s
+208|%.1f km · %s · avg %d km/h · max %d
+209|%s%.1f km
+210|(km/L and baht/km leave out the first fill, the starting point - the same as Fuelio)
+211|(simulation, nothing is sent)\n
+212|(This log may be from an earlier trial)
+213|(no name yet - set it at Settings > Trip name)
+214|) - will retry
+215|) - will retry next time
+216|) - check the number again
+217|) - nothing was installed, try again
+218|) - have you installed v15?
+219|) - is v27 installed yet?
+220|) tap "Install / Upgrade" to update
+221|) Requesting reinstall
+222|) look in use: 
+223|)\n2. Wait for the installer to approve\n\n
+224|)\n\nMobile data needed: if you're on the bike's Wi-Fi, turn it off and tap "Download" again
+225|)\n\nIf you paid and were not refunded, tap "Other" > Get help
+226|)\n\nIf you haven't sent the code to the installer yet, tap "Send code"\nOnce approved, the app will let you know
+227|)\n\nShared content:\n
+228|)\n\nThis phone has no internet while on the bike's Wi-Fi, and no bike checker is saved yet:\n
+229|)\n\nNo need to buy again, the app remembers the purchase\nNeeds internet: if on the bike's Wi-Fi, turn it off and tap "Confirm purchase" again
+230|)\n\nNo need to check the bike again, the app has saved the request\n
+231|)\nInternet needed: if you're on the bike's Wi-Fi, turn it off first
+232|)\nIf this is an earlier fill you can save it; if it is a typo, go back and fix it
+233|)\nThe phone needs internet
+234|)\nTap "Buy" again when the internet is better · Nothing has been charged
+235|)\nHas Code.gs 1.18.0 been pasted and deployed as a new version?
+236|)\nNo need to buy again: with internet, tap "Restore purchases"
+237|+ other
+238|- (km/L not known yet)
+239|-- Factory reset: removing everything. Do not key off
+240|-- Checking what's installed (nothing changed yet)
+241|-- First install, look: 
+242|-- Sending the screen kit to the bike
+243|-- Upgrading (the selected look stays the same)
+244|-- Connecting to the bike...
+245|-- Preparing the bike's screen software (factory bike: 2 steps, the original is kept at every step). Do not key off
+246|-> Distance: 
+247|... · 1.2 km to go
+248|1 time (no repeat)
+249|1. Park the bike, key on (engine off)\n2. Connect the phone to the bike Wi-Fi (ZT_...)\n3. Tap "Start trial" and keep the phone near the bike\n\n
+250|1. Check the bike (read only, changes nothing)
+251|1. Turn off the bike's Wi-Fi (so the phone uses mobile data)\n2. Tap "Send request"\n\nNo need to check the bike again, the app remembers it
+252|1. Turn off the bike's Wi-Fi so the phone uses mobile data, then keep this app open for 10 seconds (it downloads and saves the checker by itself)\n2. Join the bike's Wi-Fi again and tap Check the bike\n\nNothing on the bike has been changed yet
+253|1. Key on, join the bike's Wi-Fi\n2. Tap "Install" and pick a look\n3. Wait 1-3 minutes, don't key off\n
+254|12 times
+255|2. Install / upgrade
+256|3 times
+257|3. Change look
+258|300 m
+259|368G Screen
+260|4. When done, key off, wait 30 seconds, key on again, then choose theme 4 "New screen"
+261|6 times
+262|: sending SMS...
+263|: location ±
+264|: location unknown (no GPS fix yet)
+265|: can't send location (
+266|: no response from network
+267|<h3>No screen designer on this phone yet</h3><p>Join the bike's Wi-Fi once (key on, then open this app on the Bike screen tab) and the app will save the screen designer by itself
+268|Adventure White
+269|Adventure Blue
+270|Adventure Cyan
+271|Adventure Purple
+272|Adventure Green
+273|Adventure Amber
+274|Club Logo
+275|The phone's GPS is off - turn on location on the phone
+276|GS Rally White
+277|GS Rally Sky Blue
+278|GS Rally Orange
+279|Google Drive refused the download - is the file set to "Anyone with the link"?
+280|Google Play answered 
+281|Google Play says it is bought, but the receipt was not found. Try again
+282|Google Play did not send the receipt back
+283|Map Neon
+284|Milky Way Photo
+285|Muang Loei Neon
+286|Muang Loei Round
+287|Muang Loei Square
+288|Current ODO (km)
+289|ODO is lower than last time (
+290|SMS # 
+291|"Safe now" SMS 
+292|SOS active
+293|SOS - urgent help
+294|My SOS
+295|SOS from a trip friend
+296|Emergency SOS
+297|SOS needs to send SMS · allow "SMS" for this app (Settings > Apps > 368G Screen > Permissions)
+298|Which SIM for SOS calls
+299|Sweet Ride Pink
+300|Sweet Ride Mint
+301|Sweet Ride Purple
+302|Twin Ring Sky Blue
+303|Twin Ring Purple
+304|Twin Ring Orange
+305|V1 purple (Sport green · Cozy gold · City purple)
+306|V1 red (Sport red · Cozy blue · City red)
+307|Bike Wi-Fi
+308|Bike Wi-Fi disconnected
+309|" (bottom left)  ›  tap to edit
+310|" instead
+311|"\nTry another name, or share the place from Google Maps to this app
+312|\n!! The new screen was disabled by the safety guard (the bike failed to start several times) - tap "Install / Upgrade" to turn it back on
+313|\n(set up the hub first)
+314|\n(the bike keeps the 3 latest of my pictures/designs each)
+315|\n(stay near the bike and keep the phone screen on while loading)
+316|\n(368G Screen app > Map · Trip > Trip > Join, then paste this message)
+317|\n-> Instruction: 
+318|\n-> Direction: 
+319|\n-> Image: 

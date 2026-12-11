@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="languages">
+        <item>Idioma del sistema</item>
+        <item>Português (Brasil)</item>
+        <item>English</item>
+        <item>Español</item>
+    </string-array>
+    <string-array name="text_sizes">
+        <item>Normal</item>
+        <item>Grande (predeterminado)</item>
+        <item>Muy grande</item>
+    </string-array>
+    <string-array name="themes">
+        <item>Igual que el móvil</item>
+        <item>Claro</item>
+        <item>Oscuro</item>
+    </string-array>
+</resources>

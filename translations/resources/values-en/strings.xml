@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- DRAFT English translation of the 368G app's own resources. Human review required. -->
+<resources>
+<string name="about_text">368G Dashboard version %1$s
+
+Map: OpenFreeMap © OpenMapTiles · Data © OpenStreetMap contributors (ODbL)
+Routing: OSRM (FOSSGIS) · Search: Nominatim
+Fonts: Chakra Petch, IBM Plex Sans Thai (SIL OFL)</string>
+<string name="app_name">368G Dashboard</string>
+<string name="btn_cancel">Cancel</string>
+<string name="btn_check">Check</string>
+<string name="btn_clips">Clips</string>
+<string name="btn_fill_up">Refuel</string>
+<string name="btn_history">History</string>
+<string name="btn_kit">Kit</string>
+<string name="btn_open">Open</string>
+<string name="btn_photo">Photo</string>
+<string name="btn_rec_start">Start recording</string>
+<string name="btn_requests">Requests</string>
+<string name="btn_save">Save</string>
+<string name="btn_send_line">Send via LINE</string>
+<string name="btn_share_pic">Share image</string>
+<string name="btn_start">Start</string>
+<string name="btn_take_back">Take back</string>
+<string name="btn_test">Test</string>
+<string name="cam_line">View front/rear camera clips saved on the phone · tap Photo to take a picture with the bike camera (needs the bike Wi‑Fi)</string>
+<string name="card_arrows">Turn arrows on the bike dashboard</string>
+<string name="card_fuel">Fuel log</string>
+<string name="card_install">Install the dashboard on this bike</string>
+<string name="card_last_ride">Last ride</string>
+<string name="card_owner_install">Install on a new bike · owner</string>
+<string name="card_parked">Parked location</string>
+<string name="card_service">Service by mileage</string>
+<string name="card_skins">Colour gallery</string>
+<string name="card_skins_sub">Colour sets for the bike's original screen, stored on the phone and sent to the dashboard one at a time</string>
+<string name="card_sos">Emergency SOS</string>
+<string name="card_studio">Customise the dashboard without connecting to the bike</string>
+<string name="card_trip">Trip with friends</string>
+<string name="card_update">Update bike dashboard</string>
+<string name="cust_hint_check">▼ First: tap this yellow button to check the bike</string>
+<string name="cust_hint_download">▼ Tap this yellow button to download</string>
+<string name="cust_hint_install">▼ Tap this yellow button to install on the bike</string>
+<string name="cust_hint_send">▼ Tap this yellow button to send the request</string>
+<string name="err_hub_link">Invalid hub link.
+It must be https://script.google.com/macros/s/.../exec</string>
+<string name="err_no_picker">Could not open the file picker</string>
+<string name="hero_avg">Average consumption, last 5 refuels (fuel log)</string>
+<string name="hero_none">No data yet · connect to the bike Wi‑Fi or log a refuel</string>
+<string name="hero_range">Fuel left · estimated range</string>
+<string name="hint_hub">Hub link (.../exec)</string>
+<string name="hint_trip_name">Name on the trip, e.g. Alex</string>
+<string name="home_hello">Hello!</string>
+<string name="hub_help">Get it from the group leader (or from the trip invite link) · the owner uses the link with ?owner=</string>
+<string name="map_help"><![CDATA[Arrows, map and blue line keep working even when you switch screens, close the app or turn off the phone screen.
+Blue line: in Google Maps open the place > Share > 368G Dashboard, or use the search box at the top.]]></string>
+<string name="pill_connected">Bike connected</string>
+<string name="pill_not_connected">Bike not connected</string>
+<string name="pill_other_wifi">Connected to another Wi‑Fi</string>
+<string name="route_go_to">Go to...</string>
+<string name="sec_bike_screen">Bike dashboard</string>
+<string name="sec_data">Data</string>
+<string name="sec_general">General</string>
+<string name="sec_help">Help</string>
+<string name="sec_my_bike">My bike</string>
+<string name="sec_riding">While riding</string>
+<string name="sec_while_riding">While riding</string>
+<string name="set_about">About the app</string>
+<string name="set_about_sub">Version %1$s</string>
+<string name="set_backup">Backup</string>
+<string name="set_backup_sub">Fuel log + settings to a file · no owner or installation codes included</string>
+<string name="set_contact">Contact the developer</string>
+<string name="set_contact_sub">Questions, report problems, send request code</string>
+<string name="set_device_info">Send device info</string>
+<string name="set_device_info_sub">Phone model and app version, for bug reports</string>
+<string name="set_follow_google">Follow Google Maps</string>
+<string name="set_follow_google_sub">When navigating with Google Maps at the same time: zooms in before turns based on Google's distance and aligns the blue line in the same direction</string>
+<string name="set_hub">Hub</string>
+<string name="set_language">Language</string>
+<string name="set_restore">Restore from file</string>
+<string name="set_restore_sub">Choose a backup file saved earlier</string>
+<string name="set_smooth">Smooth map</string>
+<string name="set_smooth_sub">Sends frames more often, and v50+ bikes scroll the map themselves between frames · turn off if the bike screen lags</string>
+<string name="set_text_size">Text size</string>
+<string name="set_theme">App appearance</string>
+<string name="set_trip_name">Name on the trip</string>
+<string name="stat_kml">km/L</string>
+<string name="stat_last_ride">Last ride</string>
+<string name="stat_odo">Latest ODO</string>
+<string name="status_bar_notification_info_overflow">999+</string>
+<string name="tab_cam">Camera</string>
+<string name="tab_home">Home</string>
+<string name="tab_map">Map</string>
+<string name="tab_screen">Dashboard</string>
+<string name="tab_settings">Settings</string>
+<string name="tile_cam">Bike camera</string>
+<string name="tile_fuel">Fuel log</string>
+<string name="tile_map">Map on dashboard</string>
+<string name="tile_screen">Dashboard and colours</string>
+<string name="tile_sos">Emergency</string>
+<string name="tile_trip">Trip</string>
+<string name="unit_baht_km">cost/km</string>
+<string name="unit_km">km</string>
+<string name="unit_kml">km/L</string>
+<string name="val_not_set">Not set</string>
+<string name="val_set">Set</string>
+<string name="val_set_owner">Set (owner)</string>
+<string name="web_no_page"><![CDATA[Connected to the bike Wi‑Fi, but the bike does not have the dashboard screen yet.
+
+Bike without the new dashboard installed: tap this text, or go to "Home" > the "Install the dashboard on this bike" card.
+
+Already installed: wait a moment after turning the key on, the app will retry by itself.]]></string>
+<string name="web_offline">Still no contact with the bike.
+
+Turn the bike key on, then connect the phone to the bike Wi‑Fi (ZT_...).
+The app connects by itself when ready.</string>
+</resources>

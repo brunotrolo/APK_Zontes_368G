@@ -1,0 +1,160 @@
+960|Quadro central ainda não configurado|La central del grupo aún no está configurada
+961|Quadro central ainda não configurado\n\nToque em "Ajustes" abaixo e cole o link do quadro central (o link que termina em /exec)|La central del grupo aún no está configurada\n\nToca "Ajustes" abajo y pega el enlace de la central (el que termina en /exec)
+962|Quadro central ainda não configurado\nToque em "Ajustes" e cole o link do quadro central|La central del grupo aún no está configurada\nToca "Ajustes" y pega el enlace de la central
+963|Ainda não está no Wi-Fi da moto|Aún no estás en el Wi-Fi de la moto
+964|Ainda não conectado ao Wi-Fi da moto\n\nLigue a chave > Ajustes > Informações (a página com o QR do app oficial) para ligar o Wi-Fi da moto e conecte o celular ao Wi-Fi da moto (ZT_...) · Você pode sair dessa página, o Wi-Fi continua ligado|Aún no conectado al Wi-Fi de la moto\n\nGira la llave > Ajustes > Información (la página con el QR de la app oficial) para activar el Wi-Fi de la moto y conecta el móvil al Wi-Fi de la moto (ZT_...) · Puedes salir de esa página, el Wi-Fi sigue activo
+965|Ainda não conectado ao Wi-Fi da moto\n\nLigue a chave > Ajustes > Informações (a página com o QR do app oficial) para ligar o Wi-Fi da moto e conecte o celular ao Wi-Fi da moto (ZT_...) · Você pode sair dessa página, o Wi-Fi continua ligado\nMantenha também os dados móveis ligados|Aún no conectado al Wi-Fi de la moto\n\nGira la llave > Ajustes > Información (la página con el QR de la app oficial) para activar el Wi-Fi de la moto y conecta el móvil al Wi-Fi de la moto (ZT_...) · Puedes salir de esa página, el Wi-Fi sigue activo\nMantén también los datos móviles activados
+966|Ainda não está no Wi-Fi da moto|Aún no estás en el Wi-Fi de la moto
+967|Não está no Wi-Fi da moto (o envio funciona depois de conectar)|No estás en el Wi-Fi de la moto (el envío funciona al conectarte)
+968|Ainda não está no Wi-Fi da moto · ligue a chave, conecte o celular ao Wi-Fi da moto (ZT_...) e toque nesta aba de novo|Aún no estás en el Wi-Fi de la moto · gira la llave, conecta el móvil al Wi-Fi de la moto (ZT_...) y toca esta pestaña otra vez
+969|Não está no Wi-Fi da moto\nLigue a chave e conecte o celular ao Wi-Fi da moto primeiro|No estás en el Wi-Fi de la moto\nGira la llave y conecta primero el móvil al Wi-Fi de la moto
+970|Não conectado à moto|No conectado a la moto
+971|Sem navegação|Sin navegación
+972|Não registrado|No registrado
+973|Permissão não concedida|Permiso no concedido
+974|Permissão de localização (GPS) não concedida|Permiso de ubicación (GPS) no concedido
+975|Permissão de SMS não concedida|Permiso de SMS no concedido
+976|Permissão de SMS não concedida|Permiso de SMS no concedido
+977|Permissão para ler a navegação do Google Maps ainda não concedida|Aún no se concedió permiso para leer la navegación de Google Maps
+978|Permissão de chamada não concedida|Permiso de llamada no concedido
+979|Ainda não está numa viagem|Aún no estás en un viaje
+980|Ainda não está numa viagem|Aún no estás en un viaje
+981|Ainda não está numa viagem (entre numa viagem na tela inicial primeiro)|Aún no estás en un viaje (únete primero a un viaje en la pantalla de inicio)
+982|Ainda não está numa viagem · amigos da viagem aparecem como pontos no mapa do painel|Aún no estás en un viaje · los amigos del viaje aparecen como puntos en el mapa del panel
+983|Teste não iniciado, nada mudou na moto:|Prueba no iniciada, no cambió nada en la moto:
+984|Ainda sem rota - aguarde o app terminar de calcular a rota (precisa de internet)|Aún no hay ruta - espera a que la app termine de calcularla (necesita internet)
+985|Nenhum número de parente adicionado|No se añadió ningún número de familiar
+986|Pneu dianteiro|Neumático delantero
+987|Pneu traseiro|Neumático trasero
+988|Confirmar compra|Confirmar compra
+989|Compra confirmada (nº %s)\n\nToque em "Baixar" para obter o kit de instalação %s (%.1f MB) pelos dados móveis\nDepois conecte ao Wi-Fi da moto e toque em "Instalar"|Compra confirmada (n.º %s)\n\nToca "Descargar" para obtener el kit de instalación %s (%.1f MB) con datos móviles\nLuego conéctate al Wi-Fi de la moto y toca "Instalar"
+990|Confirmar restauração de fábrica|Confirmar restablecimiento de fábrica
+991|Confirmar remoção do novo painel|Confirmar quitar el panel nuevo
+992|Reverter|Revertir
+993|Voltar para a versão anterior|Volver a la versión anterior
+994|A moto está instalando... não desligue a chave|La moto está instalando... no apagues la llave
+995|A moto já está atualizando, aguarde|La moto ya se está actualizando, espera
+996|Minha moto|Mi moto
+997|Esta moto já está instalada (|Esta moto ya está instalada (
+998|Esta moto foi suspensa do uso com o app. Fale com o vendedor|Esta moto fue suspendida para el uso con la app. Contacta al vendedor
+999|Esta moto ainda tem o software de painel de fábrica - é necessário um kit de instalação v36 ou mais novo (baixe um kit novo do quadro central). Nada mudou na moto|Esta moto aún tiene el software de panel de fábrica - hace falta un kit de instalación v36 o más nuevo (descarga un kit nuevo de la central del grupo). No cambió nada en la moto
+1000|Esta moto não tem kit de painel instalado|Esta moto no tiene kit de panel instalado
+1001|Esta moto não está registrada\nAs partes que precisam da moto (mapa no painel, editor, conjuntos de cores) só funcionam com motos registradas no vendedor|Esta moto no está registrada\nLas partes que necesitan la moto (mapa en el panel, editor, juegos de colores) solo funcionan con motos registradas con el vendedor
+1002|Esta moto está aguardando o vendedor aprovar o registro\nAs partes que precisam da moto (mapa no painel, editor, conjuntos de cores) funcionam depois da aprovação|Esta moto está esperando a que el vendedor apruebe su registro\nLas partes que necesitan la moto (mapa en el panel, editor, juegos de colores) funcionan una vez aprobada
+1003|Esta moto já está em uso com o número máximo de celulares. Fale com o vendedor para remover um celular antigo|Esta moto ya se usa con el número máximo de móviles. Contacta al vendedor para quitar un móvil antiguo
+1004|Esta moto usa uma versão de software ainda não suportada - toque em "Verificar a moto" e envie o relatório|Esta moto usa una versión de software aún no compatible - toca "Revisar la moto" y envía el informe
+1005|Esta moto usa uma versão de software ainda não suportada - toque em "Enviar relatório" para mandar ao fabricante do painel. Nada mudou na moto|Esta moto usa una versión de software aún no compatible - toca "Enviar informe" para mandarlo al creador del panel. No cambió nada en la moto
+1006|Moto estacionada aqui ·|Moto aparcada aquí ·
+1007|A moto disse:|La moto dijo:
+1008|A moto demorou demais para responder - tente de novo|La moto tardó demasiado en responder - inténtalo de nuevo
+1009|A moto desconectou no meio - tente de novo (nada mudou se ainda não tinha chegado à etapa de instalação)|La moto se desconectó a mitad - inténtalo de nuevo (no cambió nada si aún no había llegado al paso de instalación)
+1010|Motos registradas:|Motos registradas:
+1011|Motos registradas (dono)|Motos registradas (dueño)
+1012|A moto já tem a versão mais recente, nada a fazer|La moto ya tiene la versión más reciente, no hay nada que hacer
+1013|O kit de painel da moto ainda não aceita visuais (atualize o painel para a v53 primeiro)|El kit de panel de la moto aún no admite aspectos (actualiza primero el panel a la v53)
+1014|A moto ainda não tem o kit de painel que aceita arquivos de cores|La moto aún no tiene el kit de panel que admite archivos de colores
+1015|A moto ainda não tem o kit de painel que aceita arquivos de cores (atualize o painel primeiro)|La moto aún no tiene el kit de panel que admite archivos de colores (actualiza primero el panel)
+1016|Moto compatível - versão mais recente instalada (|Moto compatible - versión más reciente instalada (
+1017|Moto compatível - uma versão mais antiga está instalada (|Moto compatible - hay instalada una versión más antigua (
+1018|Moto compatível - o novo painel ainda não está instalado. Escolha um visual e toque em "Instalar"|Moto compatible - el panel nuevo aún no está instalado. Elige un aspecto y toca "Instalar"
+1019|Moto compatível - o software do painel ainda é de fábrica: na instalação, o app primeiro prepara o software do painel (1 etapa extra)|Moto compatible - el software del panel aún es de fábrica: al instalar, la app prepara primero el software del panel (1 paso extra)
+1020|Moto compatível ✓ Instalado (|Moto compatible ✓ Instalado (
+1021|Moto compatível ✓ Ainda não instalado|Moto compatible ✓ Aún no instalado
+1022|Moto compatível ✓ Moto de fábrica (o app prepara o software do painel antes de instalar)|Moto compatible ✓ Moto de fábrica (la app prepara primero el software del panel al instalar)
+1023|Moto compatível ✓\n\nKit de painel 368G para esta moto\n• Muitos visuais novos de painel, troque pelo app\n• Atualizações grátis do painel pela internet\n• Só para a moto verificada · Reinstalar na mesma moto é grátis\n\n|Moto compatible ✓\n\nKit de panel 368G para esta moto\n• Muchos aspectos nuevos de panel, cámbialos en la app\n• Actualizaciones gratis del panel por internet\n• Solo para la moto revisada · Reinstalar en la misma moto es gratis\n\n
+1024|A moto abriu o conjunto de cores normalmente (pelo registro)|La moto abrió el juego de colores con normalidad (según el registro)
+1025|A moto mostrou o conjunto de cores normalmente (pelo registro) · toque em "Enviar relatório" para mandar ao vendedor|La moto mostró el juego de colores con normalidad (según el registro) · toca "Enviar informe" para mandarlo al vendedor
+1026|Veículo no arquivo:|Vehículo en el archivo:
+1027|A moto não responde|La moto no responde
+1028|A moto recusou (|La moto lo rechazó (
+1029|A moto recusou o comando|La moto rechazó el comando
+1030|A moto não aceitou a seta (|La moto no aceptó la flecha (
+1031|A moto não está aceitando o mapa (|La moto no acepta el mapa (
+1032|A moto recusou o arquivo (HTTP|La moto rechazó el archivo (HTTP
+1033|A moto recusou este arquivo|La moto rechazó este archivo
+1034|Total (R$)|Total ($)
+1035|Seu código de solicitação:|Tu código de solicitud:
+1036|O código está certo, mas o conjunto não está na lista (recarregue a lista)|El código es correcto, pero el juego no está en la lista (recarga la lista)
+1037|Código de desbloqueio|Código de desbloqueo
+1038|A senha do Wi-Fi precisa ter de 8 a 63 caracteres (deixe vazio se o Wi-Fi da moto não tiver senha)|La contraseña del Wi-Fi debe tener de 8 a 63 caracteres (déjala vacía si el Wi-Fi de la moto no tiene contraseña)
+1039|Senha do Wi-Fi da moto (pelo menos 8 caracteres)|Contraseña del Wi-Fi de la moto (al menos 8 caracteres)
+1040|Código curto demais|Código demasiado corto
+1041|Aguardando o pagamento com o Google (ex.: pagamento em loja)\n\nDepois de pago, o app continua sozinho ao abrir, ou toque em "Confirmar compra" no cartão de instalação|Esperando el pago con Google (p. ej. pago en tienda)\n\nUna vez pagado, la app continúa sola al abrirse, o toca "Confirmar compra" en la tarjeta de instalación
+1042|Aguardando o pagamento com o Google (ex.: pagamento em loja)\nDepois de pago, toque em "Restaurar compras" nesta página|Esperando el pago con Google (p. ej. pago en tienda)\nUna vez pagado, toca "Restaurar compras" en esta página
+1043|Espere por mim|Espérame
+1044|Revisão|Revisión
+1045|Ao meu redor|A mi alrededor
+1046|Próxima revisão|Próxima revisión
+1047|Próxima revisão ·|Próxima revisión ·
+1048|Este tanque rendeu|Este depósito rindió
+1049|Última revisão informada:|Última revisión indicada:
+1050|Última revisão feita|Última revisión hecha
+1051|Esperou demais pela moto - abra a página Atualizar da moto para ver o resultado|Se esperó demasiado a la moto - abre la página Actualizar de la moto para ver el resultado
+1052|Aguardando o vendedor aprovar|Esperando a que el vendedor apruebe
+1053|Aguarde|Espera
+1054|Aguardando GPS|Esperando GPS
+1055|Aguardando GPS...|Esperando GPS...
+1056|Aguardando aprovação|Esperando aprobación
+1057|Aguardando confirmação da rede (reenvie manualmente se falhar)|Esperando confirmación de la red (reenvía manualmente si falla)
+1058|Suspender esta moto|Suspender esta moto
+1059|Distância|Distancia
+1060|Distância|Distancia
+1061|Design de um amigo recebido · está na lista de espera; toque em "Enviar para a moto" no Wi-Fi da moto|Diseño de un amigo recibido · está en la lista de espera; toca "Enviar a la moto" en el Wi-Fi de la moto
+1062|Preço|Precio
+1063|Preço por litro (se os litros forem desconhecidos)|Precio por litro (si no sabes los litros)
+1064|Os preços variam por concessionária e pelas peças realmente trocadas|Los precios varían según el concesionario y las piezas realmente cambiadas
+1065|preços aproximados de revisão|precios aproximados de revisión
+1066|Lista|Lista
+1067|A lista de espera está cheia (6 designs); apague um primeiro|La lista de espera está llena (6 diseños); borra uno primero
+1068|Mais adiante|Más adelante
+1069|Detalhes|Detalles
+1070|Esta versão não tem compras no app|Esta versión no tiene compras en la app
+1071|Versão mais recente:|Versión más reciente:
+1072|Imagem do Maps|Imagen de Maps
+1073|Imagem do Maps (imagem completa)|Imagen de Maps (imagen completa)
+1074|Minhas imagens|Mis imágenes
+1075|Fotos tiradas|Fotos hechas
+1076|Foto em resolução total da câmera da moto, salva na galeria do celular (álbum 368G)\nDefina uma contagem regressiva e fique na frente da câmera (a câmera traseira fica na parte de trás da moto)|Foto a resolución completa de la cámara de la moto, guardada en la galería del móvil (álbum 368G)\nPon una cuenta atrás y colócate delante de la cámara (la cámara trasera está en la parte de atrás de la moto)
+1077|Loja / concessionária (opcional)|Tienda / concesionario (opcional)
+1078|Reinstalar|Reinstalar
+1079|Registrado|Registrado
+1080|Apagar|Borrar
+1081|Apagar moto estacionada|Borrar moto aparcada
+1082|Remover kit de instalação do celular|Quitar kit de instalación del móvil
+1083|Apagar o registro da revisão|Borrar el registro de la revisión
+1084|Remover celular:|Quitar móvil:
+1085|Apagar registro do ODO|Borrar registro del ODO
+1086|Remover do celular (ainda não enviado para a moto)|Quitar del móvil (aún no enviado a la moto)
+1087|Remover do celular|Quitar del móvil
+1088|Remover do celular (pode baixar de novo)|Quitar del móvil (se puede volver a descargar)
+1089|Apagar este design?|¿Borrar este diseño?
+1090|Apagar todos os mapas do celular|Borrar todos los mapas del móvil
+1091|Pneus · Bateria|Neumáticos · Batería
+1092|Os valores dos pneus aparecem quando as rodas giram (os sensores dormem com a moto parada)|Los valores de los neumáticos aparecen cuando giran las ruedas (los sensores duermen con la moto aparcada)
+1093|Teste temporário de cores numa moto V1:\n• Nada é gravado na moto permanentemente (só um pequeno registro de resultado)\n• O painel escurece por alguns segundos e volta com as novas cores; use o menu Estilo no painel para ver todas as páginas\n|Prueba temporal de colores en una moto V1:\n• No se escribe nada de forma permanente en la moto (solo un breve registro de resultado)\n• El panel se oscurece unos segundos y vuelve con los colores nuevos; usa el menú Estilo del panel para ver todas las páginas\n
+1094|Teste temporário de cores|Prueba temporal de colores
+1095|Teste temporário de cores (moto V1)|Prueba temporal de colores (moto V1)
+1096|Visual, todas as cores ·|Aspecto, todos los colores ·
+1097|Visual:|Aspecto:
+1098|Marca d'água da foto|Marca de agua de la foto
+1099|Marca d'água da foto: desligada  ›  toque para ligar / editar o texto|Marca de agua de la foto: desactivada  ›  toca para activar / editar el texto
+1100|Marca d'água da foto: ligada · "|Marca de agua de la foto: activada · "
+1101|A marca d'água fica no canto inferior esquerdo com o ícone do app (a data/hora da câmera já fica no canto inferior direito) · as fotos na câmera veicular não são alteradas|La marca de agua va abajo a la izquierda con el icono de la app (la fecha/hora de la cámara ya está abajo a la derecha) · las fotos de la cámara de la moto no se modifican
+1102|Visual para motos ainda não instaladas\n(Motos já instaladas são atualizadas e mantêm o visual atual)|Aspecto para motos aún no instaladas\n(Las motos ya instaladas se actualizan y mantienen su aspecto actual)
+1103|Visuais de painel · compre uma vez, receba todas as cores|Aspectos de panel · compra una vez, recibe todos los colores
+1104|O visual completo do painel, todas as cores ·|El aspecto completo del panel, todos los colores ·
+1105|Este link usa o quadro central de outra pessoa|Este enlace usa la central de otra persona
+1106|Litros|Litros
+1107|litros (aprox.)|litros (aprox.)
+1108|Esquecer a compra pendente e recomeçar|Olvidar la compra pendiente y empezar de nuevo
+1109|Esquecer a compra pendente?|¿Olvidar la compra pendiente?
+1110|Esquecer esta compra|Olvidar esta compra
+1111|Cliente do Google Play|Cliente de Google Play
+1112|Seta do app|Flecha de la app
+1113|A seta de teste aparece no painel da moto por 10 segundos (caixa superior; a barra de informações inferior continua)|La flecha de prueba aparece en el panel de la moto durante 10 segundos (recuadro superior; la barra de información inferior se mantiene)
+1114|A seta de teste aparece no painel da moto por 10 segundos (substitui a barra de informações inferior - instale a v16 para movê-la para o canto superior)|La flecha de prueba aparece en el panel de la moto durante 10 segundos (sustituye la barra de información inferior - instala la v16 para moverla a la esquina superior)
+1115|Seta genérica|Flecha genérica
+1116|Data|Fecha
+1117|Hoje|Hoy
+1118|Cole o link de convite ou digite o código da viagem|Pega el enlace de invitación o escribe el código del viaje
+1119|ago|ago

@@ -1,0 +1,160 @@
+480|Restore purchases (bought but not showing)
+481|Restored 
+482|Restored · Tap "Download" on the set you want
+483|Restored: fuel entries added 
+484|Could not restore: 
+485|Right now
+486|Tank size (litres)
+487|Tank size: 
+488|Need help
+489|Get help (LINE 
+490|Request to install
+491|Requesting permission to install the 368G screen\nRequest code 
+492|Step 1
+493|Steps 1-3 of 8 · Check the bike
+494|Steps 1-3 of 8 · Check the bike\nKey on, join the bike's Wi-Fi, then tap the yellow "Check bike" button below
+495|Steps 1-3 of 8 · Check the bike before buying
+496|Steps 1-3 of 8 · Check the bike before buying\nKey on, join the bike's Wi-Fi, then tap "Check bike" · An unsupported bike shows no buy button
+497|Step 4 of 8 · Bike checked, but the request couldn't be sent (no internet)\nTurn off the bike's Wi-Fi so the phone uses mobile data, then tap "Send request"
+498|Step 4 of 8 · Send request
+499|Step 1 done, the factory files are kept on the bike
+500|Step 2
+501|Step 4 of 8 · Buy the install right
+502|Step 4 of 8 · Bought, waiting to confirm\nNeeds internet: the app confirms by itself when opened, or tap "Confirm purchase"
+503|Step 4 of 8 · Confirm purchase
+504|Step 4 of 8 · Bike supported ✓ Buy the install right for 1 bike\nKeep mobile data on, then tap "Buy" (no need to leave the bike's Wi-Fi)
+505|Step 4 of 8 · Waiting for the installer to approve · Code 
+506|Step 4 of 8 · Waiting for approval
+507|Step 5 of 8 · Bought ✓
+508|Step 5 of 8 · Bought ✓\nTap the yellow "Download" button below for the install kit (mobile data)
+509|Step 5 of 8 · Download
+510|Step 5 of 8 · Approved ✓
+511|Step 5 of 8 · Approved ✓\nTap the yellow "Download" button below to get the install kit (uses mobile data)
+512|Step 6 of 8 · Install kit ready\nJoin the bike's Wi-Fi, then tap the yellow "Install" button below
+513|Step 6 of 8 · Install
+514|bars
+515|Message
+516|Text (up to 40 characters), e.g. your name, club, trip name, licence plate
+517|Bad message
+518|Install kit info on the hub is incomplete
+519|368G navigation data (app 1.9.7)\n
+520|Latest navigation data from Google Maps
+521|New version info on the hub is incomplete
+522|Device info (368G app)\nApp 
+523|Skip
+524|Reached the 50 MB per download limit (OpenFreeMap rule), got 
+525|Last time 
+526|Send 
+527|From the 2nd time on, send to
+528|This fill gives about
+529|Each time 
+530|Last service 
+531|once
+532|First fill: averages start from the next one
+533|Colour sets
+534|Locked clips
+535|Clips and photos on the dash cam
+536|Top speed
+537|Average speed
+538|Sensitivity: 
+539|Detection sensitivity
+540|Copy
+541|Copy link
+542|Copied, you can paste it in a chat
+543|Copies the bike's screen software (about 110-130 MB) to the phone so the maker can see how this version differs from the supported ones\n\n
+544|Request 
+545|Install requests
+546|The request you sent will no longer be valid. You'll need to check the bike, send a new request and wait for the installer to approve again\n\nIf you're just waiting for approval, don't cancel, just wait
+547|This request has already been installed
+548|unreadable response
+549|Invalid command
+550|worked out at the next full tank
+551|counted with the next fill
+552|Factory reset
+553|Factory reset (remove everything)
+554|Factory reset?
+555|Factory reset done - key off, wait 30 seconds, then key on; the screen will be as it came from the factory
+556|Fuel cost
+557|Fuel cost 
+558|Fuel cost (baht)
+559|Fuel cost by month
+560|Last reading · 
+561|Default
+562|Actual cost (baht, optional)
+563|Search
+564|Search "
+565|Search this name
+566|Search failed (
+567|Note the ODO and the amount at every fill; the app works out km/L and fuel cost per km · used Fuelio before? Import its file
+568|Record a ride
+569|Record a ride = your phone logs GPS: distance, riding time, speed and route, to make a shareable image (kept on your phone only)\n\n
+570|How ride recording works
+571|Auto-record when joined to the bike's Wi-Fi: 
+572|Navigation ended
+573|Park the bike first; do not ride during the trial\nYou need the colour trial file (.u1t) from the seller on this phone
+574|Parked 
+575|The screen works, but the colour set did not load (own colours)
+576|This removes the new screen, all looks and the 192.168.3.1:8090 web page from the bike. The bike will use the stock screen from the next key on\n\n
+577|Sends an "I'm safe" SMS to your relatives and removes the SOS from your trip friends' screens
+578|from GPS · 
+579|From the bike · 
+580|Save current position as parked bike
+581|Saved this position as the parked bike
+582|More litres than the tank holds - check the number
+583|Simulation: 
+584|Simulation: crash detected
+585|Simulate a crash (nothing is sent)
+586|Crash simulation: cancelled
+587|Crash simulation: 30 seconds elapsed (nothing was actually sent)
+588|Crash simulation finished · in a real event the SOS would have been sent now (nothing was sent)
+589|Parked bike
+590|I'm OK (cancel)
+591|Fuel type
+592|Other fuel type
+593|Join my 368G trip, code 
+594|Invite friends
+595|Paid via Google Play
+596|Name (bike owner)
+597|Bike Wi-Fi name, e.g. ZT_xxxx (empty = pick from the list)
+598|The Wi-Fi name is not valid
+599|Name: 
+600|Ride name (blank = Ride summary)
+601|Name your friends will see on the map
+602|Fuel name, e.g. Super 98
+603|Station name
+604|Rider name
+605|Place name, or paste a Google Maps link
+606|Name in SMS
+607|File name: 
+608|Install kit 
+609|Install kit (owner only)
+610|Install kit: 
+611|Install kit: not on this phone yet, tap "Kit"
+612|Downloaded install kit is incomplete / corrupted, try again
+613|Invalid install kit
+614|This set needs a code first
+615|The colour set did not start; the bike restarted the screen by itself
+616|The colour set did not start; the bike restarted its screen by itself · tap "Send report" to send it to the seller
+617|Period 
+618|Sunset · Story
+619|Sunset · Post
+620|SIM
+621|Main SIM
+622|Device's call SIM
+623|Device's default call SIM (if set to "Ask every time", it will stop at the SIM picker)
+624|Buy
+625|Buy 
+626|Bought on Google Play, but not yet confirmed with the hub (no internet at that time)\n\n1. Turn off the bike's Wi-Fi so the phone uses mobile data\n2. Tap "Confirm purchase"\n\nNo need to buy again, no extra charge
+627|Already bought · Tap "Restore purchases"
+628|bought · not downloaded
+629|Bought, but not confirmed yet (
+630|Bought ✓\n\nTap "Download" for the install kit
+631|Download it to the phone right after buying · New phone / reinstalled app: tap "Restore purchases"\nNeeds internet to buy
+632|Hide 
+633|Download
+634|Download 
+635|Downloading %.1f / %.1f MB
+636|Downloading %d/%d tiles (%.1f MB) - keep the app open
+637|Downloading install kit %.1f / %.1f MB
+638|Downloading along route %d/%d tiles (%.1f MB) - keep the app open
+639|Download and save

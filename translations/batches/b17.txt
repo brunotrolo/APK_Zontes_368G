@@ -1,0 +1,160 @@
+2720|The key is still on
+2721|Key is off · start counting
+2722|You can key on now ✓
+2723|Turn the key off now
+2724|The app starts the 30 seconds by itself when the bike's Wi-Fi goes away\nor tap the button below after turning the key off
+2725|Key off, then tap the button below: the app counts 30 seconds for you\nKeying on too soon, the new screen may not come up
+2726|✓ The app sees the bike (the phone is on the bike's Wi-Fi)
+2727|The bike's Wi-Fi is not seen yet · once joined, this turns green by itself
+2728|Park the bike, key on
+2729|Join the bike's Wi-Fi
+2730|Tap "Check bike"
+2731|Tap "Buy"
+2732|Send the request, then wait for the installer to approve
+2733|Tap "Download"
+2734|Tap "Install"
+2735|Key off, wait 30 seconds, then key on again
+2736|The look comes up on the bike by itself
+2737|See the new screen on the bike
+2738|No need to start the engine · park properly, never while riding
+2739|On the bike: Settings › Info · On the phone: pick Wi-Fi ZT_..., password 12345678
+2740|A check only, nothing in the bike changes · about 1 minute
+2741|Bought on Google Play · 1 purchase = 1 bike
+2742|Keep mobile data on · Send the request code by LINE
+2743|Uses 30-60 MB of mobile data · No need to leave the bike's Wi-Fi
+2744|Phone on the bike's Wi-Fi · 1-3 minutes · Do not turn the key off
+2745|The app counts down for you · keying on too soon, the new screen does not come up
+2746|The look "Standard blue" comes up by itself · change looks in the app
+2747|The bike's own screen menu · choose once, the bike remembers
+2748|V2 bike: choose item 4 "New screen" · V1 bike: the look comes up by itself
+2749|Count 30 seconds
+2750|See how
+2751|How to install the new screen
+2752|Do it yourself · 8 steps · the app guides each one
+2753|Tap any step for the details · about 10-15 minutes in all
+2754|Start step 1
+2755|Do step 6 · join the bike's Wi-Fi first
+2756|Do step 8
+2757|A problem? See how to fix it yourself
+2758|Do this step now
+2759|Step 
+2760| of 8
+2761|✓ This step is done
+2762|Not at this step yet · you are now at step 
+2763|At the bike
+2764|• Park on level ground, stand down firmly\n• Key on so the bike's screen is lit, no need to start the engine\n• Never while riding
+2765|On the phone
+2766|• Phone battery above 30%\n• Keep mobile data on all the time (for buying / the request and the download)\n• Stay next to the bike · No tools needed
+2767|Next: join the bike's Wi-Fi
+2768|Open the phone's Wi-Fi settings
+2769|What the app does
+2770|• Reads the version of the bike's screen software to see whether the new screen is supported\n• Reads only, nothing in the bike changes\n• About 1 minute, do not key off during the check
+2771|The result
+2772|• Bike supported: the "Buy" button shows\n• Bike not supported yet: no buy button, nothing to pay
+2773|• Bike supported: the app sends a request to the installer\n• Bike not supported yet: the app says why, nothing in the bike changes
+2774|How to join the bike's Wi-Fi
+2775|Go to step 
+2776|Before you buy
+2777|Buying
+2778|• Paid through Google Play, the price shows on the buy sheet\n• 1 purchase = 1 bike (the one you checked)\n• No approval to wait for: the "Download" button shows at once\n• New phone / app installed again: tap "Restore purchases", no second payment
+2779|• Keep mobile data on · No need to leave the bike's Wi-Fi\n• If the app says there is no internet: turn the phone's Wi-Fi off for a moment and tap again\n• The app sends the request itself, then shows the request code
+2780|• Tap "Send code" to send the request code to the installer by LINE\n• Once approved the app tells you and the "Download" button shows
+2781|Download the install kit
+2782|• Keep mobile data on · No need to leave the bike's Wi-Fi (home Wi-Fi works too)\n• 30-60 MB, takes 1-3 minutes\n• Keep the app open until it ends · If it breaks off, tap "Download" again: no extra cost\n• If the download does not move: turn the phone's Wi-Fi off for a moment and tap again
+2783|Before you install
+2784|• Key on, phone still on the bike's Wi-Fi (if it dropped, join again as in step 2)\n• Phone next to the bike, screen on, do not switch to another app
+2785|While installing
+2786|• Takes 1-3 minutes\n• Do not key off or start the engine until the app shows "✓ Installed"
+2787|• Choose 1 screen look (you can change it later)\n• Takes 1-3 minutes (5-10 minutes on a bike still on the factory software)\n• Do not key off or start the engine until the app shows "✓ Installed"
+2788|If it breaks off
+2789|Join the bike's Wi-Fi again, then tap "Install" again. No need to buy or download again
+2790|Why wait 30 seconds
+2791|The bike's screen must be fully off first; the new screen starts at the next key on\nKeying on too soon = the screen is still the old one
+2792|Do this
+2793|1. Key off\n2. Wait 30 seconds (the app counts, the phone buzzes when done)\n3. Key on
+2794|V2 bike
+2795|1. Key on, wait for the bike's screen\n2. Open the bike's screen menu (where screens 1 2 3 are chosen)\n3. Choose item 4 "New screen"\nChoose once, the bike remembers
+2796|V1 bike
+2797|After key on the look "Standard blue" comes up by itself\nChange looks: the card "Look on the bike screen (V1 bike)" on the app's home page
+2798|From now on
+2799|• Change looks: the app's "Screen" tab\n• The app tells you when a new screen version is out
+2800|The new screen is up ✓ Done
+2801|Go to step 7
+2802|Screen still the old one? See the fix
+2803|Back to the list of steps
+2804|On the bike's screen
+2805|1. Go to Settings › Info\n2. Open the page with the QR of the official app = the bike's Wi-Fi is on\nYou may leave that page, the Wi-Fi stays on until key off
+2806|1. Open the phone's Wi-Fi settings\n2. Pick the name that starts with ZT_ (this bike's Wi-Fi)\n3. Enter the password 12345678 (the bike's original password)\n4. When the phone says "This Wi-Fi has no internet", choose "Keep" / "Stay connected"\nLeave mobile data on: no need to turn it off
+2807|No Wi-Fi ZT_... found?
+2808|• On the bike, open Settings › Info first: only then is the bike's Wi-Fi on\n• Close the bike's official app if it is still open (the bike takes one phone at a time)\n• Turn the phone's Wi-Fi off and on once, then try again
+2809|Could not open the Wi-Fi settings from the app · open Settings > Wi-Fi on the phone yourself
+2810|V2 bike: on the bike screen, choose item 4 "New screen"\nV1 bike: the look comes up by itself
+2811|Key off, wait 30 seconds
+2812|All done ✓\n\nChange looks on the "Screen" tab · for a problem, open this page again from the card "Install the screen on this bike"
+2813|A problem? Try this first
+2814|The common ones · most are fixed in a few minutes
+2815|The bike's screen is still the old one
+2816|Usually the key was turned on too soon\n1. Key off, wait 30 seconds (the app counts)\n2. Key on\n3. V2 bike: on the bike screen, choose item 4 "New screen"
+2817|The screen says "for safety" or went back to the old one by itself
+2818|The bike switches the new screen off by itself when it failed to start several times in a row (e.g. the key turned off and on quickly)\nJoin the bike's Wi-Fi, then tap this button · the app first asks the bike whether it is really switched off
+2819|The install did not finish / the Wi-Fi dropped
+2820|No need to buy or download again\n1. Leave the key on, wait 1 minute\n2. Join the bike's Wi-Fi again\n3. Tap "Install" again\nPhone near the bike, screen on, do not switch to another app
+2821|Go to the install step
+2822|Not at the install step yet · see the step to do in the list of steps
+2823|Bought, but no download button
+2824|No need to buy again\nKeep mobile data on, then tap this button
+2825|Request sent, but no download button yet
+2826|The installer must approve first\nKeep mobile data on, then tap this button
+2827|Check now
+2828|Still not working
+2829|Send a report to the shop: data from the app and the bike, no Wi-Fi name / password\nor message us on LINE: 
+2830|Send a report to the shop
+2831|Open LINE
+2832|the screen stopped 
+2833| seconds after key on
+2834|the new screen did not stay up long enough 
+2835| times in a row
+2836|the screen failed to start several times
+2837|Join the bike's Wi-Fi first (key on, then join the Wi-Fi ZT_...), then tap again
+2838|The bike did not answer, or this bike has no new screen installed yet\nCheck that the phone is on the bike's Wi-Fi, then try again
+2839|The bike has not switched the new screen off ✓\n\nIf the screen is still the old one: key off, wait 30 seconds, key on, then on the bike screen choose item 4 "New screen"
+2840|The bike switched the new screen off for safety
+2841|The reason the bike noted: 
+2842|\n\nTap "Switch on again", then key off, wait 30 seconds, key on: the new screen comes back\nIf it happens again, send a report to the shop
+2843|The bike did not answer, nothing was switched on\nCheck that the phone is on the bike's Wi-Fi, then tap again
+2844|✓ Switched on again
+2845|The new screen comes back by itself\nIf it is still the old one: on the bike screen, choose item 4 "New screen"
+2846|The key must be off (if it is not, turn it off now)\nLet the bike's screen go fully dark · The phone buzzes after 30 seconds
+2847|The app still sees the bike's Wi-Fi = the key is still on, or was turned on too soon. The new screen may not come up\nTurn the key off: the app counts 30 seconds again
+2848|• Keep mobile data on · No need to leave the bike's Wi-Fi\n• If Google Play's buy page does not open or says there is no internet: turn the phone's Wi-Fi off for a moment and tap again\n• No need to check the bike again: the app remembers this bike
+2849|Check a bike again (another bike / start over)
+2850|Other menu
+2851|Take the new screen off the bike · Back to factory · Send the check report · Check the bike again
+2852|Open the other menu
+2853|The app cannot show the camera of a V1 bike yet\nThe V1 look kit has no camera part yet · looks and the map work as usual
+2854|✓ The phone has internet now, go ahead with this step
+2855|No internet yet\n
+2856|Needs internet · send the request code by LINE, then the app checks by itself
+2857|Uses 30-60 MB · mobile data or a Wi-Fi with internet
+2858|Check approval
+2859|• Phone battery above 30%\n• Keep mobile data on the whole time (used to buy / send the request and to download)\n• A device without mobile data (tablet): for steps 4-5 leave the bike's Wi-Fi and join a Wi-Fi with internet\n• Stay near the bike · no tools needed
+2860|• Keep mobile data on, no need to leave the bike's Wi-Fi\n• If the app says there is no internet: turn the phone's Wi-Fi off for a moment, then tap again\n• A device without mobile data (tablet): leave the bike's Wi-Fi and join a Wi-Fi with internet first\n• The app sends the request by itself, then shows the request code
+2861|• Tap "Send code" to send the request code to the installer by LINE\n• Leave the app open with internet: it checks by itself every minute (or tap "Check approval")\n• Once approved the app tells you and shows the "Download" button
+2862|Send code again
+2863|Check if approved yet
+2864|• Keep mobile data on, no need to leave the bike's Wi-Fi (home Wi-Fi works too)\n• A device without mobile data (tablet): leave the bike's Wi-Fi and join a Wi-Fi with internet first, then come back to the bike's Wi-Fi at step 6\n• Size 30-60 MB, takes 1-3 minutes\n• Keep the app open until it finishes · if it drops, tap "Download" again, no extra charge\n• If the download does not move: turn the phone's Wi-Fi off for a moment, then tap again
+2865|Step 4 of 8 · Bike supported ✓ Buy the install right for 1 bike\n
+2866|Tap "Buy" now (no need to leave the bike's Wi-Fi)
+2867|Step 4 of 8 · Bought, waiting for confirmation\n
+2868|The app confirms by itself within 1 minute, or tap "Confirm purchase"
+2869|Step 5 of 8 · Bought ✓\n
+2870|Tap the yellow button below, "Download", to get the install kit
+2871|Step 4 of 8 · Bike checked, but the request is not sent yet\n
+2872|Internet is back: tap "Send request" (or wait a moment, the app sends it by itself)
+2873|Step 5 of 8 · Approved ✓\n
+2874|Code sent · the app checks by itself every minute; once approved the "Download" button appears
+2875|Tap "Send code" to send it to the installer by LINE · the app tells you once approved
+2876|\nV1 bike
+2877|The bike check is done, but the request could not be sent because the phone had no internet then\n\n
+2878|Internet is back: tap "Send request"
+2879|\n\nNo need to check the bike again, the app remembers it

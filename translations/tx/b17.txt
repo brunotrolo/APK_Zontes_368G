@@ -1,0 +1,160 @@
+2720|A chave ainda está ligada|La llave sigue encendida
+2721|Chave desligada · começar a contar|Llave apagada · empezar a contar
+2722|Pode ligar a chave agora ✓|Ya puedes encender la llave ✓
+2723|Desligue a chave agora|Apaga la llave ahora
+2724|O app inicia os 30 segundos sozinho quando o Wi-Fi da moto some\nou toque no botão abaixo depois de desligar a chave|La app empieza los 30 segundos sola cuando desaparece el Wi-Fi de la moto\no toca el botón de abajo tras apagar la llave
+2725|Desligue a chave e toque no botão abaixo: o app conta 30 segundos para você\nLigando cedo demais, a nova tela pode não aparecer|Apaga la llave y toca el botón de abajo: la app cuenta 30 segundos por ti\nSi la enciendes demasiado pronto, la nueva pantalla puede no aparecer
+2726|✓ O app vê a moto (o celular está no Wi-Fi da moto)|✓ La app ve la moto (el móvil está en el Wi-Fi de la moto)
+2727|O Wi-Fi da moto ainda não foi visto · ao conectar, isto fica verde sozinho|Aún no se ve el Wi-Fi de la moto · al conectarte, esto se pone verde solo
+2728|Estacione a moto, ligue a chave|Aparca la moto, enciende la llave
+2729|Conecte ao Wi-Fi da moto|Conéctate al Wi-Fi de la moto
+2730|Toque em "Verificar moto"|Toca "Revisar moto"
+2731|Toque em "Comprar"|Toca "Comprar"
+2732|Envie a solicitação e aguarde o instalador aprovar|Envía la solicitud y espera a que el instalador apruebe
+2733|Toque em "Baixar"|Toca "Descargar"
+2734|Toque em "Instalar"|Toca "Instalar"
+2735|Desligue a chave, espere 30 segundos e ligue de novo|Apaga la llave, espera 30 segundos y enciéndela de nuevo
+2736|O visual aparece na moto sozinho|El aspecto aparece solo en la moto
+2737|Veja a nova tela na moto|Mira la nueva pantalla en la moto
+2738|Não precisa ligar o motor · estacione direito, nunca pilotando|No hace falta arrancar el motor · aparca bien, nunca conduciendo
+2739|Na moto: Ajustes › Info · No celular: escolha o Wi-Fi ZT_..., senha 12345678|En la moto: Ajustes › Info · En el móvil: elige el Wi-Fi ZT_..., contraseña 12345678
+2740|Só verificação, nada na moto muda · cerca de 1 minuto|Solo revisión, no cambia nada en la moto · alrededor de 1 minuto
+2741|Comprado no Google Play · 1 compra = 1 moto|Comprado en Google Play · 1 compra = 1 moto
+2742|Mantenha os dados móveis ligados · Envie o código da solicitação pelo LINE|Mantén los datos móviles activos · Envía el código de solicitud por LINE
+2743|Usa 30-60 MB de dados móveis · Não precisa sair do Wi-Fi da moto|Usa 30-60 MB de datos móviles · No hace falta salir del Wi-Fi de la moto
+2744|Celular no Wi-Fi da moto · 1-3 minutos · Não desligue a chave|Móvil en el Wi-Fi de la moto · 1-3 minutos · No apagues la llave
+2745|O app faz a contagem para você · ligando cedo demais, a nova tela não aparece|La app cuenta por ti · si la enciendes demasiado pronto, la nueva pantalla no aparece
+2746|O visual "Standard blue" aparece sozinho · troque visuais no app|El aspecto "Standard blue" aparece solo · cambia aspectos en la app
+2747|O menu de tela da própria moto · escolha uma vez, a moto lembra|El menú de pantalla de la propia moto · elige una vez, la moto lo recuerda
+2748|Moto V2: escolha o item 4 "Nova tela" · Moto V1: o visual aparece sozinho|Moto V2: elige el elemento 4 "Nueva pantalla" · Moto V1: el aspecto aparece solo
+2749|Contar 30 segundos|Contar 30 segundos
+2750|Ver como|Ver cómo
+2751|Como instalar a nova tela|Cómo instalar la nueva pantalla
+2752|Faça você mesmo · 8 passos · o app guia cada um|Hazlo tú mismo · 8 pasos · la app guía cada uno
+2753|Toque em qualquer passo para os detalhes · cerca de 10-15 minutos no total|Toca cualquier paso para ver los detalles · unos 10-15 minutos en total
+2754|Começar o passo 1|Empezar el paso 1
+2755|Faça o passo 6 · conecte ao Wi-Fi da moto primeiro|Haz el paso 6 · conéctate al Wi-Fi de la moto primero
+2756|Faça o passo 8|Haz el paso 8
+2757|Algum problema? Veja como resolver sozinho|¿Algún problema? Mira cómo resolverlo tú mismo
+2758|Faça este passo agora|Haz este paso ahora
+2759|Passo |Paso
+2760| de 8| de 8
+2761|✓ Este passo está feito|✓ Este paso está hecho
+2762|Ainda não está neste passo · você está agora no passo |Aún no estás en este paso · ahora estás en el paso
+2763|Na moto|En la moto
+2764|• Estacione em local plano, com o descanso bem firme\n• Ligue a chave para acender a tela da moto, não precisa ligar o motor\n• Nunca pilotando|• Aparca en terreno llano, con el caballete bien firme\n• Enciende la llave para que se ilumine la pantalla, no hace falta arrancar el motor\n• Nunca conduciendo
+2765|No celular|En el móvil
+2766|• Bateria do celular acima de 30%\n• Mantenha os dados móveis ligados o tempo todo (para a compra / solicitação e o download)\n• Fique ao lado da moto · Não precisa de ferramentas|• Batería del móvil por encima del 30%\n• Mantén los datos móviles activos todo el tiempo (para la compra / solicitud y la descarga)\n• Quédate junto a la moto · No hacen falta herramientas
+2767|Próximo: conectar ao Wi-Fi da moto|Siguiente: conectarse al Wi-Fi de la moto
+2768|Abrir os ajustes de Wi-Fi do celular|Abrir los ajustes de Wi-Fi del móvil
+2769|O que o app faz|Qué hace la app
+2770|• Lê a versão do software de tela da moto para ver se a nova tela é compatível\n• Só lê, nada na moto muda\n• Cerca de 1 minuto, não desligue a chave durante a verificação|• Lee la versión del software de pantalla de la moto para ver si la nueva pantalla es compatible\n• Solo lee, no cambia nada en la moto\n• Alrededor de 1 minuto, no apagues la llave durante la revisión
+2771|O resultado|El resultado
+2772|• Moto compatível: aparece o botão "Comprar"\n• Moto ainda não compatível: sem botão de compra, nada a pagar|• Moto compatible: aparece el botón "Comprar"\n• Moto aún no compatible: sin botón de compra, nada que pagar
+2773|• Moto compatível: o app envia uma solicitação ao instalador\n• Moto ainda não compatível: o app diz por quê, nada na moto muda|• Moto compatible: la app envía una solicitud al instalador\n• Moto aún no compatible: la app explica por qué, no cambia nada en la moto
+2774|Como conectar ao Wi-Fi da moto|Cómo conectarse al Wi-Fi de la moto
+2775|Ir para o passo |Ir al paso
+2776|Antes de comprar|Antes de comprar
+2777|Comprando|Comprando
+2778|• Pago pelo Google Play, o preço aparece na tela de compra\n• 1 compra = 1 moto (a que você verificou)\n• Sem aprovação para esperar: o botão "Baixar" aparece na hora\n• Celular novo / app reinstalado: toque em "Restaurar compras", sem pagar de novo|• Pago a través de Google Play, el precio aparece en la hoja de compra\n• 1 compra = 1 moto (la que revisaste)\n• Sin aprobación que esperar: el botón "Descargar" aparece al momento\n• Móvil nuevo / app reinstalada: toca "Restaurar compras", sin segundo pago
+2779|• Mantenha os dados móveis ligados · Não precisa sair do Wi-Fi da moto\n• Se o app disser que não há internet: desligue o Wi-Fi do celular por um momento e toque de novo\n• O app envia a solicitação sozinho e mostra o código da solicitação|• Mantén los datos móviles activos · No hace falta salir del Wi-Fi de la moto\n• Si la app dice que no hay internet: desactiva un momento el Wi-Fi del móvil y vuelve a tocar\n• La app envía la solicitud sola y luego muestra el código de solicitud
+2780|• Toque em "Enviar código" para enviar o código da solicitação ao instalador pelo LINE\n• Depois de aprovado o app avisa e o botão "Baixar" aparece|• Toca "Enviar código" para enviar el código de solicitud al instalador por LINE\n• Una vez aprobado la app te avisa y aparece el botón "Descargar"
+2781|Baixar o kit de instalação|Descargar el kit de instalación
+2782|• Mantenha os dados móveis ligados · Não precisa sair do Wi-Fi da moto (Wi-Fi de casa também serve)\n• 30-60 MB, leva 1-3 minutos\n• Mantenha o app aberto até terminar · Se interromper, toque em "Baixar" de novo: sem custo extra\n• Se o download não avançar: desligue o Wi-Fi do celular por um momento e toque de novo|• Mantén los datos móviles activos · No hace falta salir del Wi-Fi de la moto (el Wi-Fi de casa también sirve)\n• 30-60 MB, tarda 1-3 minutos\n• Mantén la app abierta hasta que termine · Si se interrumpe, toca "Descargar" de nuevo: sin coste extra\n• Si la descarga no avanza: desactiva un momento el Wi-Fi del móvil y vuelve a tocar
+2783|Antes de instalar|Antes de instalar
+2784|• Chave ligada, celular ainda no Wi-Fi da moto (se caiu, conecte de novo como no passo 2)\n• Celular ao lado da moto, tela ligada, não troque para outro app|• Llave encendida, móvil aún en el Wi-Fi de la moto (si se cayó, conéctate de nuevo como en el paso 2)\n• Móvil junto a la moto, pantalla encendida, no cambies a otra app
+2785|Durante a instalação|Durante la instalación
+2786|• Leva 1-3 minutos\n• Não desligue a chave nem ligue o motor até o app mostrar "✓ Instalado"|• Tarda 1-3 minutos\n• No apagues la llave ni arranques el motor hasta que la app muestre "✓ Instalado"
+2787|• Escolha 1 visual de tela (pode trocar depois)\n• Leva 1-3 minutos (5-10 minutos numa moto ainda com o software de fábrica)\n• Não desligue a chave nem ligue o motor até o app mostrar "✓ Instalado"|• Elige 1 aspecto de pantalla (puedes cambiarlo después)\n• Tarda 1-3 minutos (5-10 minutos en una moto aún con el software de fábrica)\n• No apagues la llave ni arranques el motor hasta que la app muestre "✓ Instalado"
+2788|Se interromper|Si se interrumpe
+2789|Conecte de novo ao Wi-Fi da moto e toque em "Instalar" de novo. Não precisa comprar nem baixar de novo|Vuelve a conectarte al Wi-Fi de la moto y toca "Instalar" otra vez. No hace falta comprar ni descargar de nuevo
+2790|Por que esperar 30 segundos|Por qué esperar 30 segundos
+2791|A tela da moto precisa desligar totalmente primeiro; a nova tela inicia na próxima vez que ligar a chave\nLigando cedo demais = a tela continua a antiga|La pantalla de la moto debe apagarse del todo primero; la nueva pantalla arranca al siguiente encendido de llave\nSi la enciendes demasiado pronto = la pantalla sigue siendo la antigua
+2792|Faça assim|Haz esto
+2793|1. Desligue a chave\n2. Espere 30 segundos (o app conta, o celular vibra ao terminar)\n3. Ligue a chave|1. Apaga la llave\n2. Espera 30 segundos (la app cuenta, el móvil vibra al terminar)\n3. Enciende la llave
+2794|Moto V2|Moto V2
+2795|1. Ligue a chave, aguarde a tela da moto\n2. Abra o menu de tela da moto (onde se escolhem as telas 1 2 3)\n3. Escolha o item 4 "Nova tela"\nEscolha uma vez, a moto lembra|1. Enciende la llave, espera la pantalla de la moto\n2. Abre el menú de pantalla de la moto (donde se eligen las pantallas 1 2 3)\n3. Elige el elemento 4 "Nueva pantalla"\nElige una vez, la moto lo recuerda
+2796|Moto V1|Moto V1
+2797|Depois de ligar a chave o visual "Standard blue" aparece sozinho\nTrocar visuais: o cartão "Visual na tela da moto (moto V1)" na página inicial do app|Tras encender la llave el aspecto "Standard blue" aparece solo\nCambiar aspectos: la tarjeta "Aspecto en la pantalla de la moto (moto V1)" en el inicio de la app
+2798|Daqui em diante|De ahora en adelante
+2799|• Trocar visuais: a aba "Painel" do app\n• O app avisa quando sai uma nova versão da tela|• Cambiar aspectos: la pestaña "Panel" de la app\n• La app avisa cuando sale una nueva versión de pantalla
+2800|A nova tela está no ar ✓ Pronto|La nueva pantalla está activa ✓ Listo
+2801|Ir para o passo 7|Ir al paso 7
+2802|Tela ainda a antiga? Veja a solução|¿La pantalla sigue siendo la antigua? Mira la solución
+2803|Voltar à lista de passos|Volver a la lista de pasos
+2804|Na tela da moto|En la pantalla de la moto
+2805|1. Vá em Ajustes › Info\n2. Abra a página com o QR do app oficial = o Wi-Fi da moto está ligado\nVocê pode sair dessa página, o Wi-Fi fica ligado até desligar a chave|1. Ve a Ajustes › Info\n2. Abre la página con el QR de la app oficial = el Wi-Fi de la moto está activo\nPuedes salir de esa página, el Wi-Fi sigue activo hasta apagar la llave
+2806|1. Abra os ajustes de Wi-Fi do celular\n2. Escolha o nome que começa com ZT_ (o Wi-Fi desta moto)\n3. Digite a senha 12345678 (a senha original da moto)\n4. Quando o celular disser "Este Wi-Fi não tem internet", escolha "Manter" / "Permanecer conectado"\nDeixe os dados móveis ligados: não precisa desligar|1. Abre los ajustes de Wi-Fi del móvil\n2. Elige el nombre que empieza por ZT_ (el Wi-Fi de esta moto)\n3. Introduce la contraseña 12345678 (la contraseña original de la moto)\n4. Cuando el móvil diga "Esta Wi-Fi no tiene internet", elige "Mantener" / "Seguir conectado"\nDeja los datos móviles activos: no hace falta desactivarlos
+2807|Nenhum Wi-Fi ZT_... encontrado?|¿No aparece ninguna Wi-Fi ZT_...?
+2808|• Na moto, abra Ajustes › Info primeiro: só então o Wi-Fi da moto liga\n• Feche o app oficial da moto se ainda estiver aberto (a moto aceita um celular por vez)\n• Desligue e ligue o Wi-Fi do celular uma vez e tente de novo|• En la moto, abre primero Ajustes › Info: solo entonces se activa el Wi-Fi de la moto\n• Cierra la app oficial de la moto si sigue abierta (la moto acepta un móvil cada vez)\n• Desactiva y activa el Wi-Fi del móvil una vez y vuelve a intentarlo
+2809|Não foi possível abrir os ajustes de Wi-Fi pelo app · abra Ajustes > Wi-Fi no celular você mesmo|No se pudieron abrir los ajustes de Wi-Fi desde la app · abre Ajustes > Wi-Fi en el móvil tú mismo
+2810|Moto V2: na tela da moto, escolha o item 4 "Nova tela"\nMoto V1: o visual aparece sozinho|Moto V2: en la pantalla de la moto, elige el elemento 4 "Nueva pantalla"\nMoto V1: el aspecto aparece solo
+2811|Desligue a chave, espere 30 segundos|Apaga la llave, espera 30 segundos
+2812|Tudo pronto ✓\n\nTroque visuais na aba "Painel" · em caso de problema, abra esta página de novo pelo cartão "Instalar a tela nesta moto"|Todo listo ✓\n\nCambia aspectos en la pestaña "Panel" · si hay un problema, abre esta página de nuevo desde la tarjeta "Instalar la pantalla en esta moto"
+2813|Algum problema? Tente isto primeiro|¿Algún problema? Prueba esto primero
+2814|Os mais comuns · a maioria se resolve em poucos minutos|Los más comunes · la mayoría se resuelven en pocos minutos
+2815|A tela da moto continua a antiga|La pantalla de la moto sigue siendo la antigua
+2816|Normalmente a chave foi ligada cedo demais\n1. Desligue a chave, espere 30 segundos (o app conta)\n2. Ligue a chave\n3. Moto V2: na tela da moto, escolha o item 4 "Nova tela"|Normalmente la llave se encendió demasiado pronto\n1. Apaga la llave, espera 30 segundos (la app cuenta)\n2. Enciende la llave\n3. Moto V2: en la pantalla de la moto, elige el elemento 4 "Nueva pantalla"
+2817|A tela diz "por segurança" ou voltou sozinha para a antiga|La pantalla dice "por seguridad" o volvió sola a la antigua
+2818|A moto desliga a nova tela sozinha quando ela falha ao iniciar várias vezes seguidas (ex.: chave desligada e ligada rápido)\nConecte ao Wi-Fi da moto e toque neste botão · o app primeiro pergunta à moto se ela está mesmo desligada|La moto desactiva la nueva pantalla sola cuando falla al arrancar varias veces seguidas (p. ej., la llave apagada y encendida rápido)\nConéctate al Wi-Fi de la moto y toca este botón · la app pregunta primero a la moto si de verdad está desactivada
+2819|A instalação não terminou / o Wi-Fi caiu|La instalación no terminó / se cayó el Wi-Fi
+2820|Não precisa comprar nem baixar de novo\n1. Deixe a chave ligada, espere 1 minuto\n2. Conecte de novo ao Wi-Fi da moto\n3. Toque em "Instalar" de novo\nCelular perto da moto, tela ligada, não troque para outro app|No hace falta comprar ni descargar de nuevo\n1. Deja la llave encendida, espera 1 minuto\n2. Vuelve a conectarte al Wi-Fi de la moto\n3. Toca "Instalar" otra vez\nMóvil cerca de la moto, pantalla encendida, no cambies a otra app
+2821|Ir para o passo de instalação|Ir al paso de instalación
+2822|Ainda não está no passo de instalação · veja o passo a fazer na lista de passos|Aún no estás en el paso de instalación · mira el paso a hacer en la lista de pasos
+2823|Comprado, mas sem botão de download|Comprado, pero sin botón de descarga
+2824|Não precisa comprar de novo\nMantenha os dados móveis ligados e toque neste botão|No hace falta comprar de nuevo\nMantén los datos móviles activos y toca este botón
+2825|Solicitação enviada, mas ainda sem botão de download|Solicitud enviada, pero aún sin botón de descarga
+2826|O instalador precisa aprovar primeiro\nMantenha os dados móveis ligados e toque neste botão|El instalador debe aprobar primero\nMantén los datos móviles activos y toca este botón
+2827|Verificar agora|Revisar ahora
+2828|Ainda não funciona|Sigue sin funcionar
+2829|Envie um relatório à loja: dados do app e da moto, sem nome / senha do Wi-Fi\nou fale conosco pelo LINE: |Envía un informe a la tienda: datos de la app y de la moto, sin nombre / contraseña del Wi-Fi\no escríbenos por LINE:
+2830|Enviar relatório à loja|Enviar informe a la tienda
+2831|Abrir o LINE|Abrir LINE
+2832|a tela parou |la pantalla se detuvo
+2833| segundos depois de ligar a chave| segundos tras encender la llave
+2834|a nova tela não ficou ativa tempo suficiente |la nueva pantalla no se mantuvo activa lo suficiente
+2835| vezes seguidas| veces seguidas
+2836|a tela falhou ao iniciar várias vezes|la pantalla falló al arrancar varias veces
+2837|Conecte ao Wi-Fi da moto primeiro (ligue a chave e conecte ao Wi-Fi ZT_...) e toque de novo|Conéctate primero al Wi-Fi de la moto (enciende la llave y conéctate a la Wi-Fi ZT_...) y vuelve a tocar
+2838|A moto não respondeu, ou esta moto ainda não tem a nova tela instalada\nVerifique se o celular está no Wi-Fi da moto e tente de novo|La moto no respondió, o esta moto aún no tiene la nueva pantalla instalada\nComprueba que el móvil está en el Wi-Fi de la moto y vuelve a intentarlo
+2839|A moto não desligou a nova tela ✓\n\nSe a tela continua a antiga: desligue a chave, espere 30 segundos, ligue e, na tela da moto, escolha o item 4 "Nova tela"|La moto no ha desactivado la nueva pantalla ✓\n\nSi la pantalla sigue siendo la antigua: apaga la llave, espera 30 segundos, enciéndela y en la pantalla de la moto elige el elemento 4 "Nueva pantalla"
+2840|A moto desligou a nova tela por segurança|La moto desactivó la nueva pantalla por seguridad
+2841|O motivo registrado pela moto: |El motivo que registró la moto:
+2842|\n\nToque em "Ligar de novo", depois desligue a chave, espere 30 segundos e ligue: a nova tela volta\nSe acontecer de novo, envie um relatório à loja|\n\nToca "Activar de nuevo", luego apaga la llave, espera 30 segundos y enciéndela: la nueva pantalla vuelve\nSi vuelve a pasar, envía un informe a la tienda
+2843|A moto não respondeu, nada foi ligado\nVerifique se o celular está no Wi-Fi da moto e toque de novo|La moto no respondió, no se activó nada\nComprueba que el móvil está en el Wi-Fi de la moto y vuelve a tocar
+2844|✓ Ligado de novo|✓ Activado de nuevo
+2845|A nova tela volta sozinha\nSe continuar a antiga: na tela da moto, escolha o item 4 "Nova tela"|La nueva pantalla vuelve sola\nSi sigue la antigua: en la pantalla de la moto, elige el elemento 4 "Nueva pantalla"
+2846|A chave precisa estar desligada (se não estiver, desligue agora)\nDeixe a tela da moto apagar totalmente · O celular vibra após 30 segundos|La llave debe estar apagada (si no lo está, apágala ahora)\nDeja que la pantalla de la moto se apague del todo · El móvil vibra tras 30 segundos
+2847|O app ainda vê o Wi-Fi da moto = a chave ainda está ligada, ou foi ligada cedo demais. A nova tela pode não aparecer\nDesligue a chave: o app conta 30 segundos de novo|La app aún ve el Wi-Fi de la moto = la llave sigue encendida, o se encendió demasiado pronto. La nueva pantalla puede no aparecer\nApaga la llave: la app vuelve a contar 30 segundos
+2848|• Mantenha os dados móveis ligados · Não precisa sair do Wi-Fi da moto\n• Se a página de compra do Google Play não abrir ou disser que não há internet: desligue o Wi-Fi do celular por um momento e toque de novo\n• Não precisa verificar a moto de novo: o app lembra desta moto|• Mantén los datos móviles activos · No hace falta salir del Wi-Fi de la moto\n• Si la página de compra de Google Play no se abre o dice que no hay internet: desactiva un momento el Wi-Fi del móvil y vuelve a tocar\n• No hace falta revisar la moto de nuevo: la app recuerda esta moto
+2849|Verificar uma moto de novo (outra moto / recomeçar)|Revisar una moto de nuevo (otra moto / empezar de nuevo)
+2850|Outro menu|Otro menú
+2851|Remover a nova tela da moto · Voltar ao de fábrica · Enviar o relatório de verificação · Verificar a moto de novo|Quitar la nueva pantalla de la moto · Volver a fábrica · Enviar el informe de revisión · Revisar la moto de nuevo
+2852|Abrir o outro menu|Abrir el otro menú
+2853|O app ainda não consegue mostrar a câmera de uma moto V1\nO kit de visuais V1 ainda não tem a parte de câmera · visuais e o mapa funcionam normalmente|La app aún no puede mostrar la cámara de una moto V1\nEl kit de aspectos V1 aún no tiene la parte de cámara · los aspectos y el mapa funcionan con normalidad
+2854|✓ O celular tem internet agora, siga com este passo|✓ El móvil ya tiene internet, sigue con este paso
+2855|Ainda sem internet\n|Aún sin internet\n
+2856|Precisa de internet · envie o código da solicitação pelo LINE, depois o app verifica sozinho|Necesita internet · envía el código de solicitud por LINE, luego la app revisa sola
+2857|Usa 30-60 MB · dados móveis ou um Wi-Fi com internet|Usa 30-60 MB · datos móviles o una Wi-Fi con internet
+2858|Verificar aprovação|Revisar aprobación
+2859|• Bateria do celular acima de 30%\n• Mantenha os dados móveis ligados o tempo todo (usados para comprar / enviar a solicitação e para baixar)\n• Aparelho sem dados móveis (tablet): nos passos 4-5 saia do Wi-Fi da moto e conecte a um Wi-Fi com internet\n• Fique perto da moto · não precisa de ferramentas|• Batería del móvil por encima del 30%\n• Mantén los datos móviles activos todo el tiempo (se usan para comprar / enviar la solicitud y para descargar)\n• Dispositivo sin datos móviles (tablet): en los pasos 4-5 sal del Wi-Fi de la moto y conéctate a una Wi-Fi con internet\n• Quédate cerca de la moto · no hacen falta herramientas
+2860|• Mantenha os dados móveis ligados, não precisa sair do Wi-Fi da moto\n• Se o app disser que não há internet: desligue o Wi-Fi do celular por um momento e toque de novo\n• Aparelho sem dados móveis (tablet): saia do Wi-Fi da moto e conecte a um Wi-Fi com internet primeiro\n• O app envia a solicitação sozinho e mostra o código da solicitação|• Mantén los datos móviles activos, no hace falta salir del Wi-Fi de la moto\n• Si la app dice que no hay internet: desactiva un momento el Wi-Fi del móvil y vuelve a tocar\n• Dispositivo sin datos móviles (tablet): sal primero del Wi-Fi de la moto y conéctate a una Wi-Fi con internet\n• La app envía la solicitud sola y luego muestra el código de solicitud
+2861|• Toque em "Enviar código" para enviar o código da solicitação ao instalador pelo LINE\n• Deixe o app aberto com internet: ele verifica sozinho a cada minuto (ou toque em "Verificar aprovação")\n• Depois de aprovado o app avisa e mostra o botão "Baixar"|• Toca "Enviar código" para enviar el código de solicitud al instalador por LINE\n• Deja la app abierta con internet: revisa sola cada minuto (o toca "Revisar aprobación")\n• Una vez aprobado la app te avisa y muestra el botón "Descargar"
+2862|Enviar código de novo|Enviar código de nuevo
+2863|Verificar se já foi aprovado|Revisar si ya está aprobado
+2864|• Mantenha os dados móveis ligados, não precisa sair do Wi-Fi da moto (Wi-Fi de casa também serve)\n• Aparelho sem dados móveis (tablet): saia do Wi-Fi da moto e conecte a um Wi-Fi com internet primeiro, depois volte ao Wi-Fi da moto no passo 6\n• Tamanho 30-60 MB, leva 1-3 minutos\n• Mantenha o app aberto até terminar · se cair, toque em "Baixar" de novo, sem custo extra\n• Se o download não avançar: desligue o Wi-Fi do celular por um momento e toque de novo|• Mantén los datos móviles activos, no hace falta salir del Wi-Fi de la moto (el Wi-Fi de casa también sirve)\n• Dispositivo sin datos móviles (tablet): sal primero del Wi-Fi de la moto y conéctate a una Wi-Fi con internet, luego vuelve al Wi-Fi de la moto en el paso 6\n• Tamaño 30-60 MB, tarda 1-3 minutos\n• Mantén la app abierta hasta que termine · si se corta, toca "Descargar" de nuevo, sin coste extra\n• Si la descarga no avanza: desactiva un momento el Wi-Fi del móvil y vuelve a tocar
+2865|Passo 4 de 8 · Moto compatível ✓ Compre o direito de instalação para 1 moto\n|Paso 4 de 8 · Moto compatible ✓ Compra el derecho de instalación para 1 moto\n
+2866|Toque em "Comprar" agora (não precisa sair do Wi-Fi da moto)|Toca "Comprar" ahora (no hace falta salir del Wi-Fi de la moto)
+2867|Passo 4 de 8 · Comprado, aguardando confirmação\n|Paso 4 de 8 · Comprado, esperando confirmación\n
+2868|O app confirma sozinho em até 1 minuto, ou toque em "Confirmar compra"|La app confirma sola en 1 minuto como máximo, o toca "Confirmar compra"
+2869|Passo 5 de 8 · Comprado ✓\n|Paso 5 de 8 · Comprado ✓\n
+2870|Toque no botão amarelo abaixo, "Baixar", para obter o kit de instalação|Toca el botón amarillo de abajo, "Descargar", para obtener el kit de instalación
+2871|Passo 4 de 8 · Moto verificada, mas a solicitação ainda não foi enviada\n|Paso 4 de 8 · Moto revisada, pero la solicitud aún no se envió\n
+2872|A internet voltou: toque em "Enviar solicitação" (ou aguarde um momento, o app envia sozinho)|Volvió internet: toca "Enviar solicitud" (o espera un momento, la app la envía sola)
+2873|Passo 5 de 8 · Aprovado ✓\n|Paso 5 de 8 · Aprobado ✓\n
+2874|Código enviado · o app verifica sozinho a cada minuto; depois de aprovado aparece o botão "Baixar"|Código enviado · la app revisa sola cada minuto; una vez aprobado aparece el botón "Descargar"
+2875|Toque em "Enviar código" para enviá-lo ao instalador pelo LINE · o app avisa quando for aprovado|Toca "Enviar código" para enviarlo al instalador por LINE · la app avisa cuando se apruebe
+2876|\nMoto V1|\nMoto V1
+2877|A verificação da moto foi feita, mas a solicitação não pôde ser enviada porque o celular estava sem internet\n\n|La revisión de la moto se hizo, pero la solicitud no se pudo enviar porque el móvil no tenía internet\n\n
+2878|A internet voltou: toque em "Enviar solicitação"|Volvió internet: toca "Enviar solicitud"
+2879|\n\nNão precisa verificar a moto de novo, o app lembra dela|\n\nNo hace falta revisar la moto de nuevo, la app la recuerda

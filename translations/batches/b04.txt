@@ -1,0 +1,160 @@
+640|You can download and save it now (you have internet), then join the bike's Wi-Fi and tap Check again\n
+641|Downloaded and saved on your phone ✓\nJoin the bike's Wi-Fi and tap Check again (no internet needed)
+642|Map along the route downloaded\n\nMap data: 
+643|Download map around this location · tap to pick one
+644|Map downloaded\n\nMap data: 
+645|Download incomplete (
+646|Download failed (
+647|Download failed (
+648|Download failed (HTTP 
+649|Download failed (redirect)
+650|better than average
+651|Best 
+652|Diesel
+653|Didn't get the whole file from the bike - try again (nothing changed on the bike)
+654|Pull screen files
+655|Pull screen files (unsupported bikes)
+656|View
+657|Preview · buy
+658|Large preview
+659|Look at the bike screen: it goes dark for a few seconds, then comes back in the new colours\n• Use the Style menu on the screen to see Wild / Sport / Cozy / City\n
+660|See the bike screen (ODO)
+661|View log (send to the app maker)
+662|All stats
+663|Oct
+664|OK
+665|Check before factory reset
+666|Crash detection (beta)
+667|Crash detected
+668|Crash detected · counting down
+669|Crash detected, but "I'm OK" was tapped
+670|Crash detected!
+671|Crash detected! Sending SOS in 
+672|Crash detected: impact 
+673|Crash detected: nobody cancelled within 30 seconds → SOS sent
+674|Check bike
+675|Bike check done, but the request couldn't be sent because the phone has no internet while on the bike's Wi-Fi\n\n
+676|Check again
+677|Check the bike again (restart from step 1)
+678|Crash detection: 
+679|Check again
+680|Checked, nothing changed yet\nTo be removed:
+681|Couldn't check (
+682|Now 
+683|Now: key on, join the bike's Wi-Fi (ZT_...), then tap "Check bike"\nThis only checks, it changes nothing on the bike
+684|I'm here right now (position at the time of sending, not live tracking)
+685|The bike is not sending the coolant temperature right now
+686|About how many litres are in the tank now (tank 
+687|The bike checker from the hub is invalid
+688|Bike's own counter: 
+689|Bike's own counter: read over the bike's Wi-Fi (next screen kit)
+690|The figures match the Fuelio stats page · station names and positions stay on this phone only
+691|Fuel numbers
+692|Hub set up
+693|Hub set up (owner)\nThe fuel log will also send a copy to your Google Sheet
+694|Battery settings
+695|Set tank level
+696|Set to the stock screen - takes effect after key off/on
+697|The location read is unusually far away (
+698|Last position is not at a station · tap to type a name or pick below
+699|The position stays on your phone only and isn't sent anywhere until you tap Send via LINE yourself
+700|Install
+701|Install / upgrade
+702|Reinstall
+703|Reinstall (free): for a bike bought on Google Play, from a phone already used with this bike · The current look stays\nNeeds internet: keep mobile data on (no need to leave the bike's Wi-Fi)
+704|Cannot reinstall (
+705|Installing takes 8 steps, the app guides each one (see them all: tap the "Install the screen on this bike" card):\n1-3. Key on, join the bike's Wi-Fi, check the bike\n4. Send a request, wait for the installer to approve\n5. Download the install kit\n6. Install at the bike\n7-8. Key off, wait 30 seconds, key on, see the new screen\n\n
+706|Install the screen
+707|Install the screen on this bike
+708|Installing the new screen takes 8 steps, the app guides each one (see them all: tap the "Install the screen on this bike" card):\n1-3. Key on, join the bike's Wi-Fi, check the bike\n4. Buy the install right for 1 bike on Google Play\n5. Download the install kit\n6. Install on the bike\n7-8. Key off, wait 30 seconds, key on, see the new screen\n\n
+709|Install done - key off, wait 30 seconds, then key on
+710|Install failed 
+711|Contact the seller
+712|Can't reach the bike - are you on the bike's Wi-Fi?
+713|Can't reach the bike · key on, join the bike's Wi-Fi (ZT_...) on the phone, then try again
+714|Can't reach the map server (
+715|October
+716|Cannot reach Google Play (needs internet: if on the bike's Wi-Fi, turn it off first)
+717|Connect to the bike Wi-Fi first, then tap Check again
+718|Cannot connect to the bike Wi-Fi from the app
+719|Cannot connect to the bike Wi-Fi from the app (
+720|Connect to the bike Wi-Fi from the app
+721|Join the bike's Wi-Fi once and the app saves the screen designer; then design the screen anywhere and send it to the bike the next time you connect
+722|Joined to the bike's Wi-Fi, but this bike doesn't have the new screen yet (this button only updates bikes already installed)\nNew bike: card "Install the screen on this bike" > Start > Check the bike
+723|Connected to the bike Wi-Fi
+724|Can't connect to the bike - make sure the phone is on the bike's Wi-Fi (ZT_...). If the bike has no Wi-Fi yet: on the bike screen go to Settings > Info (the page with the official app's QR code)
+725|Connect every time the app opens
+726|Next
+727|From now on you can change the look in the "Bike screen" tab, and update in the "Update bike screen" row by tapping "Check"
+728|Low
+729|Needs at least 
+730|Needs internet: if on the bike's Wi-Fi, turn it off first
+731|Needs internet to buy: if on the bike's Wi-Fi, turn it off first
+732|Mobile data is needed to download (sending to the bike later needs none)
+733|Mobile data is needed to enter a code
+734|Needs to download 
+735|Needs install kit v36 or newer (download a new kit from the hub)
+736|An invite link (containing /exec?trip=...) is needed at least the first time, so the app knows the hub
+737|Remove new screen
+738|Removes the new screen, colours, bottom bar and all modified screen software. The bike goes back to factory state\n\nTakes 2-5 minutes. Don't key off\nYou can reinstall with "2. Install / upgrade"
+739|Remove the new screen?
+740|Remove the new screen from the bike (back to the stock screen)
+741|The new screen has been removed - key off, wait 30 seconds, then key on; you'll get the stock screen
+742|Arrived
+743|Arrived: 
+744|Due now · tap to see what it needs
+745|Arrived
+746|Suspended
+747|Shoot now
+748|Take photo
+749|A photo of the bike screen in the new colours for the seller would help a lot
+750|A photo of the screen in the new colours for the seller would be great\n\n
+751|Take a photo with the dash cam
+752|Shooting in 
+753|If the screen does not go dark and change colour within 20 seconds, the trial did not start: tap "Send colour trial result" to see why
+754|If you just want the stock screen for a while, no need to remove it: pick the stock theme on the bike screen, or choose "Stock screen" on the bike's web page
+755|If the map isn't open, the app doesn't know the bike was switched off; tap the card and choose "Save current position"\n\n
+756|Test SMS
+757|SMS test 
+758|Test SMS goes to number 1 only (saves money) · Test call: calls number 1 with the selected SIM, you can hang up right away
+759|SOS test (not real)
+760|SOS test from 
+761|SOS test in trip 
+762|Test: turn left onto Mittraphap Road (Highway 2)
+763|Test with trip friends
+764|Test call
+765|Test call 
+766|Trip 
+767|Last ride
+768|Your trips and location will be sent to the server of this link's owner (bike screen updates still always come from the app's own hub)\n\nOnly accept links from people you know and trust
+769|Both
+770|Works while the map or "Record a ride" is on (turn on "Auto-record" so you don't forget) · Crash = phone takes a hard hit while riding
+771|2 more things to do:\n1. Key off, wait 30 seconds, then key on again\n2. On the bike screen, choose item 4 "New screen"\n\n
+772|Couldn't make ride image: 
+773|Done
+774|Why the parked spot sometimes isn't saved
+775|Couldn't do that (
+776|Data sources\n
+777|Not enough free space on the bike
+778|The shared item has no text or link\nIn Google Maps, open the place and tap "Share" (not share a photo)
+779|Not enough space on the phone
+780|Every 10 min
+781|Every 15 min
+782|every 2 years
+783|every 28,000 km
+784|every 3 years or 30,000 km
+785|Every 30 min
+786|Every 5 min
+787|all numbers
+788|Dec
+789|December
+790|10 s countdown
+791|5 s countdown
+792|Counted from the last service at 
+793|Count as which round?
+794|Navigate
+795|Navigate here?
+796|Import 
+797|Import from Fuelio
+798|Import your old fuel log
+799|Imported 

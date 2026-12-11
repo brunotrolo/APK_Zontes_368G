@@ -1,0 +1,160 @@
+2400|Desligar tudo|Desactivar todo
+2401|· Só alertas no celular|· Solo alertas en el móvil
+2402|O app observa os valores que a moto envia enquanto conectado ao Wi-Fi da moto e alerta só no celular · O painel da moto mantém suas luzes de aviso originais (sem alteração, nada é enviado à moto) · Cada alerta aparece uma vez por dia|La app vigila los valores que envía la moto mientras está conectada a su Wi-Fi y avisa solo en el móvil · El panel de la moto mantiene sus testigos originales (sin cambios, no se envía nada a la moto) · Cada alerta aparece una vez al día
+2403|Barras de combustível subiram 2 ou mais → pergunta "Acabou de abastecer?" Toque para registrar no caderno|Barras de combustible suben 2 o más → pregunta "¿Acabas de repostar?" Toca para registrarlo en el libro
+2404|A pressão do pneu continua caindo|La presión del neumático sigue bajando
+2405|Compara as leituras com pneu frio ao longo dos dias|Compara las lecturas con neumático frío a lo largo de los días
+2406|Temperatura alta do líquido de arrefecimento|Temperatura alta del refrigerante
+2407|Acima do limite por mais de 2 minutos|Por encima del límite durante más de 2 minutos
+2408|Pneus frios|Neumáticos fríos
+2409|No início de um trajeto os pneus estão abaixo de 30 °C · Algumas pessoas não querem saber, por isso vem desligado|Al inicio de un trayecto los neumáticos están por debajo de 30 °C · Hay quien prefiere no saberlo, por eso viene desactivado
+2410|Com som|Con sonido
+2411|Desligado = aparece em silêncio na barra de notificações|Desactivado = aparece en silencio en la barra de notificaciones
+2412|Os números iniciais são valores médios; ajuste para a sua moto · Algumas motos não enviam pressão / temperatura dos pneus = esse item não funcionará|Los números iniciales son valores intermedios; ajústalos a tu moto · Algunas motos no envían presión / temperatura de neumáticos = ese elemento no funcionará
+2413|Girar com a moto, estável|Girar con la moto, estable
+2414|Norte sempre para cima|Norte siempre arriba
+2415|Girar com a moto (clássico)|Girar con la moto (clásico)
+2416|Girar com a moto (clássico) · A estrada à frente fica sempre em cima, gira rápido|Girar con la moto (clásico) · La carretera de delante siempre arriba, gira rápido
+2417|Girar com a moto, estável · Celular no bolso, não balança com o piloto, acompanha as curvas cerca de 1 segundo mais devagar|Girar con la moto, estable · Móvil en el bolsillo, no se balancea con el piloto, sigue las curvas aproximadamente 1 segundo más lento
+2418|Norte sempre para cima · O mapa não gira, a seta da moto gira|Norte siempre arriba · El mapa no gira, gira la flecha de la moto
+2419|Rotação do mapa|Rotación del mapa
+2420|Vale na próxima imagem do painel da moto, na hora|Se aplica en la próxima imagen del panel de la moto, al momento
+2421|A loja desligou isto por enquanto|La tienda desactivó esto por ahora
+2422|Desligado · Quando ligado, o título da música / clipe tocando aparece no canto do painel da moto (mesmo espaço da seta de curva · a seta tem sempre prioridade)|Desactivado · Al activarlo, el título de la canción / clip que suena aparece en la esquina del panel de la moto (mismo hueco que la flecha de giro · la flecha siempre va primero)
+2423|Mostrado o tempo todo enquanto toca|Se muestra todo el tiempo que suena
+2424|Mostrado por 8 s quando a música muda|Se muestra 8 s al cambiar de canción
+2425|\nTocando agora:|\nSonando ahora:
+2426|\nToque neste cartão para escolher um estilo|\nToca esta tarjeta para elegir un estilo
+2427|O app lê o título da música / clipe tocando no celular (YouTube · YouTube Music · Spotify · JOOX · outros apps de música), transforma em 1 cartão e envia ao painel da moto só pelo Wi-Fi da moto\n|La app lee el título de la canción / clip que suena en el móvil (YouTube · YouTube Music · Spotify · JOOX · otras apps de música), lo convierte en 1 tarjeta y la envía al panel de la moto solo por el Wi-Fi de la moto\n
+2428|Nenhum áudio é enviado à moto · Nenhuma imagem de vídeo é mostrada · Nada é guardado · Nada é enviado à internet\nSetas de curva, chamadas e mensagens têm sempre prioridade sobre a música|No se envía audio a la moto · No se muestra imagen de vídeo · No se guarda nada · No se envía nada a internet\nLas flechas de giro, llamadas y mensajes siempre van antes que la música
+2429|Mostrar a música tocando agora|Mostrar la música que suena ahora
+2430|Do YouTube · YouTube Music · Spotify · JOOX · outros apps de música|De YouTube · YouTube Music · Spotify · JOOX · otras apps de música
+2431|Quando mostrar|Cuándo mostrar
+2432|Por 8 s quando a música muda|8 s al cambiar de canción
+2433|O tempo todo enquanto toca|Todo el tiempo que suena
+2434|Sempre = o cartão fica visível, o tempo atualiza a cada 10 s · Ao mudar a música = aparece e some sozinho, mais confortável para os olhos (recomendado)|Siempre = la tarjeta se queda, el tiempo se actualiza cada 10 s · Al cambiar de canción = aparece y desaparece sola, más cómodo para la vista (recomendado)
+2435|Capa|Carátula
+2436|Imagem pequena no cartão (se o app de música tiver)|Imagen pequeña en la tarjeta (si la app de música la tiene)
+2437|Ordem: seta de curva › chamada / mensagem › música · Troque / pause a música pelos fones ou pelo celular|Orden: flecha de giro › llamada / mensaje › música · Cambia / pausa la canción con los auriculares o el móvil
+2438|Enviar um cartão de teste ao painel da moto|Enviar una tarjeta de prueba al panel de la moto
+2439|Música de exemplo|Canción de ejemplo
+2440|Artista A|Artista A
+2441|O cartão de teste fica no painel da moto por 8 segundos|La tarjeta de prueba aparece en el panel de la moto durante 8 segundos
+2442|Aviso da loja|Aviso de la tienda
+2443|Ver na galeria de cores ›|Ver en la galería de colores ›
+2444|Abrir ›|Abrir ›
+2445|Dispensar este aviso|Descartar este aviso
+2446|Nova versão do app disponível|Nueva versión de la app disponible
+2447|Atualize pela Play Store para corrigir problemas e receber novos recursos|Actualiza desde Play Store para corregir problemas y obtener novedades
+2448|Peça à loja pelo LINE o novo arquivo do app|Pide a la tienda por LINE el nuevo archivo de la app
+2449|Abrir a Play Store|Abrir Play Store
+2450|Falar com a loja pelo LINE|Contactar con la tienda por LINE
+2451|O app fechou sozinho da última vez|La app se cerró sola la última vez
+2452|· ao abrir|· al abrir
+2453|\nEnviar um relatório para a loja? Ajuda a resolver mais rápido\n(Só dados do app são enviados, nenhuma informação pessoal)|\n¿Enviar un informe a la tienda? Ayuda a solucionarlo antes\n(Solo se envían datos de la app, ninguna información personal)
+2454|Início|Inicio
+2455|Mapa|Mapa
+2456|Compartilhar imagem|Compartir imagen
+2457|Enviar para a loja com dados do app e da moto · nenhuma informação pessoal|Enviar a la tienda con datos de la app y de la moto · ninguna información personal
+2458|Manual|Manual
+2459|Como usar o app e o painel da moto (abre no navegador)|Cómo usar la app y el panel de la moto (se abre en el navegador)
+2460|km · Toque neste cartão e depois em "Revisão feita" se já fez a revisão|km · Toca esta tarjeta y luego "Revisión hecha" si ya hiciste la revisión
+2461|\nNa pasta Android / data / th.screen368g.app / files / Download\n(Abra com um gerenciador de arquivos e copie para outro lugar, porque o arquivo é apagado ao desinstalar o app)|\nEn la carpeta Android / data / th.screen368g.app / files / Download\n(Ábrela con un gestor de archivos y cópialo a otro sitio, porque el archivo se borra al desinstalar la app)
+2462|Você pode atualizar pelo cartão "Atualizar painel da moto" (Ajustes > Painel da moto), toque em "Verificar"\n\nSe quiser instalar de novo (ou testar a etapa de permissão), pode enviar uma solicitação. O visual em uso não muda|Puedes actualizar desde la tarjeta "Actualizar el panel de la moto" (Ajustes > Panel de la moto), toca "Revisar"\n\nSi quieres instalar de nuevo (o probar el paso de permiso), puedes enviar una solicitud. El aspecto en uso no cambiará
+2463|Muitos celulares não conseguem usar a internet enquanto conectados ao Wi-Fi da moto: desligue o Wi-Fi da moto (para usar dados móveis) e toque em "Enviar solicitação" no cartão de instalação do painel\n|Muchos móviles no pueden usar internet mientras están conectados al Wi-Fi de la moto: desactiva el Wi-Fi de la moto (para usar datos móviles) y toca "Enviar solicitud" en la tarjeta de instalación del panel\n
+2464|A partir de agora, troque os visuais na aba "Painel" e atualize pelo cartão "Atualizar painel da moto" (Ajustes > Painel da moto), toque em "Verificar"|A partir de ahora, cambia los aspectos en la pestaña "Panel" y actualiza desde la tarjeta "Actualizar el panel de la moto" (Ajustes > Panel de la moto), toca "Revisar"
+2465|Você pode atualizar pelo cartão "Atualizar painel da moto" (Ajustes > Painel da moto), toque em "Verificar"\n\n|Puedes actualizar desde la tarjeta "Actualizar el panel de la moto" (Ajustes > Panel de la moto), toca "Revisar"\n\n
+2466|\n⚠ Envio de SMS ainda não permitido: se a moto cair, o app não consegue enviar sozinho (toque em "SMS de teste" para permitir)|\n⚠ Envío de SMS aún no permitido: si la moto se cae, la app no puede enviarlo sola (toca "SMS de prueba" para permitirlo)
+2467|SOS pronto · Teste o "SMS de teste" com um parente antes da viagem|SOS listo · Prueba el "SMS de prueba" con un familiar antes del viaje
+2468|Último mostrado no painel da moto|Último mostrado en el panel de la moto
+2469|<h3>Ainda não há editor de painel no seu celular</h3><p>Conecte ao Wi-Fi da moto uma vez (ligue a chave da moto e abra este app na aba Painel) e o app salvará o editor de painel sozinho|<h3>Aún no hay editor de panel en tu móvil</h3><p>Conéctate al Wi-Fi de la moto una vez (gira la llave de la moto y abre esta app en la pestaña Panel) y la app guardará el editor de panel sola
+2470|Gato de olhos grandes: a cor abaixo = a cor do pelo do gato · Visuais de olhos de falcão sempre usam olhos de falcão|Gato de ojos grandes: el color de abajo = el color del pelaje del gato · Los aspectos de ojos de halcón siempre usan ojos de halcón
+2471|Visuais de olhos de falcão sempre usam olhos de falcão · Visuais de olhos de naga e de mapa usam o estilo que você escolher|Los aspectos de ojos de halcón siempre usan ojos de halcón · Los aspectos de ojos de naga y de mapa usan el estilo que elijas
+2472|Selecionar o dia inteiro|Seleccionar el día entero
+2473|Limpar|Borrar
+2474|Perguntar sempre|Preguntar siempre
+2475|A partir de agora o app perguntará se deve salvar como arquivos separados ou juntar num só arquivo|A partir de ahora la app preguntará si guardar como archivos separados o unir en un solo archivo
+2476|Escolher vários clipes|Elegir varios clips
+2477|Espaço livre no celular|Espacio libre en el móvil
+2478|Salvar|Guardar
+2479|clipes, de que forma?|clips, ¿de qué forma?
+2480|A · Arquivos separados (clássico)|A · Archivos separados (clásico)
+2481|arquivos, 1 minuto por clipe · você pode enviar um clipe por vez|archivos, 1 minuto por clip · puedes enviar un clip cada vez
+2482|B · Juntar num arquivo longo|B · Unir en un archivo largo
+2483|Um arquivo|Un archivo
+2484|· em ordem cronológica · visualização contínua (câmera dianteira / traseira cada uma no seu arquivo)|· en orden cronológico · visualización continua (cámara delantera / trasera cada una en su archivo)
+2485|Lembrar esta escolha (mude de novo com este botão: segure "Salvar")|Recordar esta elección (cámbiala de nuevo con este botón: mantén pulsado "Guardar")
+2486|Iniciando...|Iniciando...
+2487|Total|Total
+2488|Juntar clipes num só arquivo|Unir clips en un solo archivo
+2489|Salvar no celular|Guardar en el móvil
+2490|Cancelar o resto|Cancelar el resto
+2491|Parte|Parte
+2492|Obteve|Obtenidos
+2493|· juntado num arquivo longo|· unido en un archivo largo
+2494|arquivos|archivos
+2495|\nNa Galeria, álbum 368G|\nEn la Galería, álbum 368G
+2496|\nClipes com tamanho de imagem diferente do primeiro clipe|\nClips con tamaño de imagen distinto del primer clip
+2497|clipes salvos como arquivos separados|clips guardados como archivos separados
+2498|\nArquivo .ts (este celular não consegue converter, abra com o VLC)|\nArchivo .ts (este móvil no puede convertirlo, ábrelo con VLC)
+2499|\nNão foi possível carregar:|\nNo se pudo cargar:
+2500|· selecione só essa parte e tente de novo|· selecciona solo esa parte y vuelve a intentarlo
+2501|\n(O resto foi cancelado · o que foi salvo continua lá)|\n(Se canceló el resto · lo guardado sigue ahí)
+2502|✓ Salvo|✓ Guardado
+2503|Compartilhar tudo|Compartir todo
+2504|Relatório de problema|Informe de problema
+2505|Assunto:|Asunto:
+2506|App:|App:
+2507|Celular:|Móvil:
+2508|1 foto anexada|1 foto adjunta
+2509|Trajetos|Trayectos
+2510|1 vez|1 vez
+2511|Análise de curvas|Análisis de curvas
+2512|Esta viagem foi registrada antes do app 1.26.0, então não há velocidade por ponto · As próximas viagens terão análise de curvas|Este viaje se registró antes de la app 1.26.0, así que no hay velocidad por punto · Los próximos viajes tendrán análisis de curvas
+2513|Nenhuma curva encontrada (estrada reta, ou você pilotou abaixo de 15 km/h nas curvas)|No se encontraron curvas (carretera recta, o fuiste a menos de 15 km/h en las curvas)
+2514|Curva|Curva
+2515|Esquerda / Direita|Izquierda / Derecha
+2516|Inclinação máx.|Inclinación máx.
+2517|Ângulo de inclinação nas curvas|Ángulo de inclinación en curvas
+2518|Curva com mais inclinação|Curva con más inclinación
+2519|Os números conferem com os do mapa|Los números coinciden con los del mapa
+2520|⚠ Valores aproximados do GPS do celular (1 ponto por segundo), por diversão, não são medições · Pilote com segurança|⚠ Valores aproximados del GPS del móvil (1 punto por segundo), por diversión, no son mediciones · Conduce con seguridad
+2521|Que estilo de pilotagem é econômico|Qué estilo de conducción es económico
+2522|Ainda sem dados · Fique conectado ao Wi-Fi da moto durante a pilotagem (o app recebe o km/L da moto enquanto pilota) e rode mais de 2 km no total em cada faixa de velocidade|Aún no hay datos · Mantente conectado al Wi-Fi de la moto mientras conduces (la app recibe el km/L de la moto durante la conducción) y recorre más de 2 km en total en cada franja de velocidad
+2523|Esta viagem: %s km/h é a mais econômica (~%.1f km/L)|Este viaje: %s km/h es lo más económico (~%.1f km/L)
+2524|km/L da moto na velocidade daquele momento · subidas / vento / carga também influenciam|km/L de la moto a la velocidad de ese momento · las pendientes / el viento / la carga también influyen
+2525|↱ Direita|↱ Derecha
+2526|↰ Esquerda|↰ Izquierda
+2527|%.0f km/h\nRaio ~%.0f m|%.0f km/h\nRadio ~%.0f m
+2528|\n(No app Painel 368G > Início > Viagem com amigos > Entrar, depois cole esta mensagem)|\n(En la app Panel 368G > Inicio > Viaje con amigos > Unirse, luego pega este mensaje)
+2529|número(s) · Abra a página de SOS e toque em "SMS de teste" uma vez para permitir o envio de SMS neste celular|número(s) · Abre la página de SOS y toca "SMS de prueba" una vez para permitir el envío de SMS en este móvil
+2530|Favoritos / Ajustes / Viagens|Favoritos / Ajustes / Viajes
+2531|itens|elementos
+2532|Painel da moto|Panel de la moto
+2533|Visuais / cores|Aspectos / colores
+2534|App|App
+2535|O app fechou sozinho|La app se cerró sola
+2536|Olhos de coruja|Ojos de búho
+2537|Olhos de tigre|Ojos de tigre
+2538|Olhos de gato|Ojos de gato
+2539|Olhos de robô|Ojos de robot
+2540|Olhos de desenho|Ojos de dibujo animado
+2541|Gato de olhos grandes|Gato de ojos grandes
+2542|Laranja|Naranja
+2543|Cinza|Gris
+2544|Branco|Blanco
+2545|Preto|Negro
+2546|Siamês|Siamés
+2547|Tricolor|Tricolor
+2548|\nToque em "Enviar pelo LINE"|\nToca "Enviar por LINE"
+2549|\nNão foi possível juntar num arquivo longo:|\nNo se pudo unir en un archivo largo:
+2550|clipes · tente salvar como A arquivos separados|clips · prueba a guardar como A archivos separados
+2551|Fazer backup|Hacer copia de seguridad
+2552|Incluir no arquivo os lugares favoritos / recentes e as viagens anteriores?\n\nIncluir = um celular novo recebe tudo, mas o arquivo passa a conter lugares onde você esteve (como sua casa). Não envie o arquivo a ninguém|¿Incluir en el archivo los lugares favoritos / recientes y los viajes anteriores?\n\nIncluir = un móvil nuevo lo recibe todo, pero el archivo contendrá lugares donde has estado (como tu casa). No envíes el archivo a nadie
+2553|Incluir|Incluir
+2554|Deixar de fora|Dejar fuera
+2555|\nTambém contém lugares favoritos e viagens (lugares onde você esteve)|\nTambién contiene lugares favoritos y viajes (lugares donde has estado)
+2556|\nNão foi possível juntar no arquivo longo:|\nNo se pudo unir en el archivo largo:
+2557|Mostrar o mapa na moto|Mostrar el mapa en la moto
+2558|Sempre mostrar o mapa (como antes)|Mostrar siempre el mapa (como antes)
+2559|Só conectar · abra o mapa você mesmo quando precisar|Solo conectar · abre el mapa tú cuando lo necesites

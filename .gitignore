@@ -1,0 +1,5 @@
+*.jks
+*.keystore
+*.idsig
+__pycache__/
+decompiled/build/

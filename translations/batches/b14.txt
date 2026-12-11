@@ -1,0 +1,160 @@
+2240|Tap = pick · hold = share / split / delete
+2241|No trips yet\nTap "Start recording" or keep the map open while riding, then share it as a picture
+2242|Multi-day trip in progress
+2243|%d rides
+2244|● recording
+2245|Tap trips to pick them
+2246|Pick at least 2 trips, then tap "Join trips"\ne.g. today and yesterday
+2247|Pick the trips to share first (several trips = one picture)
+2248|Logged rides
+2249|rides
+2250|hottest
+2251|usual for this phone
+2252|Green normal · amber warm (%.0f°+) · red hot (%.0f°+)
+2253|฿/litre
+2254|km since last fill
+2255|below your average
+2256|Your average 
+2257|Not a full tank: km/L is worked out with the next full fill
+2258|Odometer 
+2259|Delete this entry
+2260|This can't be undone
+2261|General
+2262|Bike & connection
+2263|Data & backup
+2264|Owner
+2265|Advanced
+2266|Pictures sent to the bike
+2267|Check
+2268|Smooth map
+2269|Eyes
+2270|My bike · connected
+2271|My bike · not connected
+2272|Bike screen 
+2273|App 
+2274|Auto-connect on key-on: 
+2275|Smooth: 
+2276|256 colours: 
+2277|Follow Google: 
+2278| · up to date
+2279|New
+2280|Back up · restore from a file
+2281|Contact the developer · about the app 
+2282|Install a new bike · registered bikes
+2283| · requests 
+2284| · bikes waiting 
+2285|On: 
+2286| · fuel margin 
+2287| · break every 
+2288|Notes on the bike screen
+2289|One note at a time, 10 seconds each · right side under the fuel station label · while the map is on the bike screen
+2290|margin (km)
+2291|The next station is further than the fuel can go (minus the margin)
+2292|after riding for
+2293|1.5 h
+2294|2 h
+2295|3 h
+2296|A 10-minute stop starts the count again
+2297|Before dark
+2298|On the full-screen map (under the compass)
+2299|District / province
+2300|Uses the internet · sends the position rounded to ~1 km
+2301|Height (m above sea level)
+2302|From height tiles (downloaded now and then) or GPS
+2303|Full-screen map look only · both off = no label
+2304|The map must be on the bike screen · tap to show the note for 10 seconds
+2305|Reset all
+2306|Reset all long-ride help settings?
+2307|Drag the photo to move it · pinch to zoom
+2308|Layout
+2309|Full photo
+2310|Photo on top
+2311|Several photos
+2312|Tap "+ From phone" to add photos (up to 4)
+2313|Darken the photo
+2314|so the numbers are easy to read
+2315|Trip name
+2316|Style
+2317|Full photo: white text on the photo · the colours below are for the other layouts
+2318|Dark
+2319|Light
+2320|Sunset
+2321|Post 4:5
+2322|Story 9:16
+2323|Show on the picture
+2324|From phone
+2325|Photo 
+2326|No photo
+2327|Make it the main photo
+2328|Remove this photo
+2329|Up to 4 photos · tap a photo to remove it first
+2330|Some photos could not be opened
+2331|Up to 4 photos
+2332|Opening the photos, one moment
+2333|Tyre cold: 
+2334| day(s))\nPossible slow leak. Try adding air and check again in a day
+2335|Front tyre pressure keeps dropping
+2336|Rear tyre pressure keeps dropping
+2337|Weak battery at key-on
+2338|%.1f V (below your %.1f V setting) · If it's hard to start, have the shop check the battery
+2339|Engine hotter than normal
+2340|Coolant %.0f °C for over 2 minutes · If you can stop, let the engine rest
+2341|Tyres still cold, take care on the first bend
+2342|Front %.0f °C · Rear %.0f °C · Clears itself once the tyres warm up
+2343|Bike value alerts
+2344| (with sound)
+2345|Ask after refuelling
+2346|Fuel bars %d → %d
+2347| · Odometer %,.0f km
+2348|\nTap to log it (just enter litres and price)
+2349|Just refuelled?
+2350|Log it
+2351|Tap = details · Tap circle = select · Long-press = share / split / delete
+2352|times
+2353|h ridden
+2354|Riding days (darker = longer ride)
+2355|Most economical this month: %s km/h (~%.1f km/L)
+2356| bends
+2357|Tap a circle to select
+2358|View details · Bend analysis
+2359|Send problem report
+2360|Sent to the shop, helps get it fixed faster
+2361|Send to shop
+2362|What is the problem about?
+2363|Describe briefly
+2364|When did it happen, what were you doing?
+2365|e.g. The map did not show on the bike screen when riding out of home
+2366|Attached
+2367|App data
+2368|What the app logged most recently (100 lines)
+2369|Bike data
+2370|Reading from the bike…
+2371|Photo (optional)
+2372|e.g. a screenshot or a photo of the bike screen
+2373|Choose photo
+2374|Not sent: Wi-Fi name / password · email · phone number · location (the app removes them before sending)
+2375|See what will be sent ›
+2376|1 report is still waiting for internet: it will be sent automatically when online
+2377|Read from the bike: 
+2378| lines (kit version · loader log)
+2379|Not connected to the bike Wi-Fi now: no bike data (connect to the bike Wi-Fi first if the problem is on the bike screen)
+2380|The shop has paused reports for now · send via LINE instead
+2381|First describe briefly what happened
+2382|No internet yet
+2383|Report saved on your phone · the app will send it when online (open the app when you have internet)
+2384|Sending…
+2385|Sent ✓
+2386|Report no. 
+2387|\nGive this number to the shop if you chat on LINE
+2388|\nSaved. The app will try again when you open it · or tap "Send via LINE"
+2389|Could not send: 
+2390|Opening photo…
+2391|Can't open this photo
+2392|Added 1 photo (
+2393|Music on the bike screen
+2394|Couldn't read the location from what was shared · drag the map so the pin is on your destination, or go back and search by name\n(You can send a problem report so the shop can teach the app to read this)
+2395|Ask after refuel
+2396|Tyre pressure
+2397|Battery
+2398|Heat
+2399|Cold tyres
