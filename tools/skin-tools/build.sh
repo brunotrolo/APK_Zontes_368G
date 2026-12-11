@@ -14,7 +14,7 @@ KEYSTORE=${KEYSTORE:-$ROOT/release/painel368g-ptbr-release.jks}
 KS_ALIAS=${KS_ALIAS:-painel368g}
 KS_PASS=${KS_PASS:?set KS_PASS to the keystore password}
 KS_KEY_PASS=${KS_KEY_PASS:-$KS_PASS}
-OUT=${OUT:-$ROOT/release/Painel368G_ptBR_en_es_SEM_BLOQUEIO_v1.26.11_skin-export-import.apk}
+OUT=${OUT:-$ROOT/release/Painel368G-v1.26.11-skins.apk}
 
 AJ="$ANDROID_HOME/platforms/android-28/android.jar"
 D8="$ANDROID_HOME/build-tools/34.0.0/d8"

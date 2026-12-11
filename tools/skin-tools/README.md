@@ -1,6 +1,6 @@
 # Skin export/import (Colour sets)
 
-Recurso adicionado ao APK `..._skin-export-import.apk`:
+Recurso adicionado ao APK `release/Painel368G-v1.26.11-skins.apk`:
 
 1. **Exportação automática no download**: quando a app baixa um visual da loja
    para `files/skins/`, uma cópia é gravada na pasta pública de Downloads.
