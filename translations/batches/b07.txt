@@ -1,0 +1,160 @@
+1120|Fuel log stats
+1121|Fuel log
+1122|Fuel log · no fill-ups recorded yet
+1123|Bike log
+1124|Ride summary
+1125|Create trip
+1126|Trip 
+1127|GPS signal lost
+1128|Drive belt
+1129|Backup done\n\nFile 
+1130|Backup failed: 
+1131|August
+1132|Colours of the stock screens · kept on the phone, sent to the bike one at a time
+1133|Light · Story
+1134|Light · Post
+1135|Stock screen colour (skin)
+1136|Colour of the stock screens
+1137|Dark · Story
+1138|Dark · Post
+1139|max km/h
+1140|Send 
+1141|How many times to send SMS
+1142|Which SIM for SOS SMS
+1143|Send SMS from: 
+1144|Send SOS now
+1145|Sending SOS in 
+1146|Send and apply the latest
+1147|Send to bike
+1148|Sending to bike %.1f / %.1f MB
+1149|Send to the bike or delete some designs under "List" first
+1150|Sent to the bike: 
+1151|Couldn't send the joystick message: 
+1152|Can't send messages while riding, for safety\n\nPull over first, then tap
+1153|Message sent: 
+1154|Message friends in the trip
+1155|Can't send message (
+1156|Send request
+1157|Send reinstall request
+1158|Request sent ✓ Code 
+1159|Sending a set replaces the one on the bike, but it stays on the phone, so you can switch back any time · no internet needed to send · the new colours show after key off/on
+1160|Repeat interval
+1161|Send current position to family via LINE
+1162|Test sent · ask friends to check their screen (they need the map or ride recording on · clears itself in 10 minutes)
+1163|Send test to trip
+1164|Send via LINE
+1165|Send the colour trial result (V1 bike)
+1166|Send code
+1167|Send the request code to the installer again
+1168|Send report
+1169|Send bike report (when the installer asks)
+1170|Send latest bike report (
+1171|Sent to Google Sheet: 
+1172|The look is in the bike, every colour\n\nPick the colour on the "Screen" tab > Looks, and set menu item 1 to "New screen"
+1173|Send invite link
+1174|Send the invite link to friends in your LINE group and have everyone open "Map"\nEach friend shows up as a dot with their name on the bike-screen map
+1175|Turn arrow sent to the bike screen: 
+1176|Send only
+1177|Export
+1178|Export (table)
+1179|Export fuel log (table)
+1180|What's sent: SMS to your relatives with a map link of your current location
+1181|Send to bike
+1182|Sent to the bike\n\nKey off, wait for the screen to go dark, key on again: the new colours show · the previous set on the bike was replaced (still on the phone)
+1183|Send now
+1184|Send designs to bike
+1185|Send designs to bike 
+1186|Send the designs made on this phone to the bike
+1187|Sending the map to the bike screen
+1188|Sending the map - but there's no map for this area on the phone yet
+1189|Map is being sent, but the bike screen isn't on the "Map" design - choose the map design on the bike screen
+1190|sent · key off/on
+1191|Sent: 
+1192|Sending in 
+1193|Send to developer
+1194|Send to friends
+1195|Send file
+1196|Send screen files
+1197|Can't send the file to the bike - try again; if it still fails, key off and on
+1198|Send failed (
+1199|Sending failed: 
+1200|Failed to send
+1201|Failed to send (code 
+1202|Couldn't send
+1203|Part 
+1204|The bike screen must be v47 or newer (update the bike screen first: "Update bike screen" card)
+1205|The bike screen is still an old version: update it to v46 or later first ("Update bike screen" card)
+1206|The bike screen is already the latest version
+1207|Stock screen
+1208|Stock screen
+1209|All stock screens · 
+1210|The new screen (all looks + web page 8090)
+1211|Old-version screen switcher web page
+1212|Note (optional)
+1213|Note, e.g. fuel station / full tank
+1214|Note, e.g. extra parts replaced
+1215|Stop
+1216|Stop SOS
+1217|Stop SOS (I'm safe)
+1218|Stop SOS?
+1219|SOS stopped · "Safe now" sent to relatives
+1220|SOS in the trip stopped
+1221|Stop recording
+1222|Stop recording
+1223|Download stopped (what was downloaded is kept)
+1224|Stopped, nothing has changed: 
+1225|Stopped: 
+1226|Or open the app when you have internet and it will send it for you
+1227|When off: every bike works as usual; the list is kept
+1228|When on: customers can use the parts that need the bike (map on the screen, designer, colour sets, update) only with bikes whose state is "Active"\n\nBikes in the list now: 
+1229|Spark plug LMAR8A-9
+1230|Server not found - turn on mobile data, and in Settings > Apps > 368G Screen > Data usage: enable "Mobile data"
+1231|Couldn't find a route (
+1232|Allow
+1233|Allow location (GPS) for the app, then tap "Start recording" again
+1234|Permission granted
+1235|Allow the app to save files, then tap Save again
+1236|Approve
+1237|Approve 
+1238|Approve (active)
+1239|Approve / suspend / remove a phone / lock on-off
+1240|on the bike
+1241|In the gallery, 368G album
+1242|In the gallery, 368G album (.ts file; this phone can't convert it to MP4, you can open it with the VLC app)
+1243|In the gallery, 368G album (MP4 file)
+1244|Leave trip
+1245|Leave trip 
+1246|Off route - finding a new route...
+1247|Design the screen / add a background image anywhere; send it to the bike when on the bike's Wi-Fi
+1248|Auto
+1249|Auto (device's SMS SIM, then try the other SIM)
+1250|Upgrade done - key off, wait 30 seconds, then key on
+1251|Update the bike screen kit to see these values
+1252|Update bike screen 
+1253|Update the bike screen online
+1254|Updating to 
+1255|Update now
+1256|Update from the "Update the bike screen online" row: tap "Check"\n\n
+1257|To update, go to the "Update bike screen from internet" row and tap "Check"\n\nIf you want to reinstall (or try out the permission flow), you can send a request. Your current look won't change
+1258|Update failed\n
+1259|Air (AT)
+1260|In 
+1261|About 
+1262|Other
+1263|Other
+1264|Temperature
+1265|from the bike
+1266|Cannot read the name of the bike Wi-Fi
+1267|Couldn't read the shared location
+1268|Couldn't read the shared location (
+1269|Could not read the fills in the file
+1270|Couldn't read the list · 
+1271|Read only, changes nothing on the bike · Takes 1-3 minutes, stay near the bike with the phone screen on\nThe phone needs 200 MB or more free
+1272|Can't read the backup file (not from this app, or damaged)
+1273|Can't read the screen software file on the bike\n
+1274|Can't read the file
+1275|Unreadable 
+1276|Error: 
+1277|overdue by 
+1278|Install kit 
+1279|Up to 6 designs can be stored

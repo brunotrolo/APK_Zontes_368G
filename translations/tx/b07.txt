@@ -1,0 +1,160 @@
+1120|Estatísticas do caderno de abastecimento|Estadísticas del libro de combustible
+1121|Caderno de abastecimento|Libro de combustible
+1122|Caderno de abastecimento · nenhum abastecimento registrado ainda|Libro de combustible · aún no hay repostajes registrados
+1123|Diário da moto|Diario de la moto
+1124|Resumo do trajeto|Resumen del viaje
+1125|Criar viagem|Crear viaje
+1126|Viagem|Viaje
+1127|Sinal de GPS perdido|Señal GPS perdida
+1128|Correia de transmissão|Correa de transmisión
+1129|Backup concluído\n\nArquivo|Copia de seguridad hecha\n\nArchivo
+1130|O backup falhou:|La copia de seguridad falló:
+1131|agosto|agosto
+1132|Cores das telas originais · guardadas no celular, enviadas para a moto uma de cada vez|Colores de las pantallas de serie · guardados en el móvil, enviados a la moto de uno en uno
+1133|Claro · Story|Claro · Historia
+1134|Claro · Post|Claro · Publicación
+1135|Cor da tela original (skin)|Color de la pantalla de serie (skin)
+1136|Cor das telas originais|Color de las pantallas de serie
+1137|Escuro · Story|Oscuro · Historia
+1138|Escuro · Post|Oscuro · Publicación
+1139|km/h máx.|km/h máx.
+1140|Enviar|Enviar
+1141|Quantas vezes enviar o SMS|Cuántas veces enviar el SMS
+1142|Qual chip usar para o SMS de SOS|Qué SIM usar para el SMS de SOS
+1143|Enviar SMS de:|Enviar SMS desde:
+1144|Enviar SOS agora|Enviar SOS ahora
+1145|Enviando SOS em|Enviando SOS en
+1146|Enviar e aplicar o mais recente|Enviar y aplicar lo más reciente
+1147|Enviar para a moto|Enviar a la moto
+1148|Enviando para a moto %.1f / %.1f MB|Enviando a la moto %.1f / %.1f MB
+1149|Envie para a moto ou apague alguns designs em "Lista" primeiro|Envía a la moto o borra primero algunos diseños en "Lista"
+1150|Enviado para a moto:|Enviado a la moto:
+1151|Não foi possível enviar a mensagem do joystick:|No se pudo enviar el mensaje del joystick:
+1152|Não é possível enviar mensagens pilotando, por segurança\n\nEncoste primeiro e depois toque|No se pueden enviar mensajes mientras conduces, por seguridad\n\nDetente primero y luego toca
+1153|Mensagem enviada:|Mensaje enviado:
+1154|Mandar mensagem aos amigos da viagem|Enviar mensaje a los amigos del viaje
+1155|Não é possível enviar a mensagem (|No se puede enviar el mensaje (
+1156|Enviar solicitação|Enviar solicitud
+1157|Enviar solicitação de reinstalação|Enviar solicitud de reinstalación
+1158|Solicitação enviada ✓ Código|Solicitud enviada ✓ Código
+1159|Enviar um conjunto substitui o que está na moto, mas ele continua no celular, então você pode voltar a qualquer momento · não precisa de internet para enviar · as novas cores aparecem depois de desligar/ligar a chave|Enviar un juego sustituye al que hay en la moto, pero sigue en el móvil, así que puedes volver a él cuando quieras · no hace falta internet para enviar · los colores nuevos aparecen tras apagar/encender la llave
+1160|Intervalo de repetição|Intervalo de repetición
+1161|Enviar posição atual à família pelo LINE|Enviar la posición actual a la familia por LINE
+1162|Teste enviado · peça aos amigos para conferirem a tela (precisam estar com o mapa ou a gravação de trajeto ligados · some sozinho em 10 minutos)|Prueba enviada · pide a los amigos que miren su pantalla (necesitan el mapa o el registro de viaje activos · se borra sola en 10 minutos)
+1163|Enviar teste para a viagem|Enviar prueba al viaje
+1164|Enviar pelo LINE|Enviar por LINE
+1165|Enviar o resultado do teste de cores (moto V1)|Enviar el resultado de la prueba de colores (moto V1)
+1166|Enviar código|Enviar código
+1167|Enviar o código da solicitação ao instalador de novo|Enviar otra vez el código de solicitud al instalador
+1168|Enviar relatório|Enviar informe
+1169|Enviar relatório da moto (quando o instalador pedir)|Enviar informe de la moto (cuando el instalador lo pida)
+1170|Enviar último relatório da moto (|Enviar último informe de la moto (
+1171|Enviado para a Planilha Google:|Enviado a la Hoja de cálculo de Google:
+1172|O visual está na moto, com todas as cores\n\nEscolha a cor na aba "Painel" > Visuais e defina o item 1 do menu como "Novo painel"|El aspecto está en la moto, con todos los colores\n\nElige el color en la pestaña "Panel" > Aspectos y pon el elemento 1 del menú en "Panel nuevo"
+1173|Enviar link de convite|Enviar enlace de invitación
+1174|Envie o link de convite aos amigos no seu grupo do LINE e peça que todos abram o "Mapa"\nCada amigo aparece como um ponto com o nome no mapa do painel da moto|Envía el enlace de invitación a los amigos de tu grupo de LINE y que todos abran el "Mapa"\nCada amigo aparece como un punto con su nombre en el mapa del panel de la moto
+1175|Seta de curva enviada ao painel da moto:|Flecha de giro enviada al panel de la moto:
+1176|Só enviar|Solo enviar
+1177|Exportar|Exportar
+1178|Exportar (tabela)|Exportar (tabla)
+1179|Exportar caderno de abastecimento (tabela)|Exportar libro de combustible (tabla)
+1180|O que é enviado: SMS aos seus parentes com um link do mapa da sua localização atual|Qué se envía: SMS a tus familiares con un enlace al mapa de tu ubicación actual
+1181|Enviar para a moto|Enviar a la moto
+1182|Enviado para a moto\n\nDesligue a chave, espere o painel apagar e ligue de novo: as novas cores aparecem · o conjunto anterior na moto foi substituído (continua no celular)|Enviado a la moto\n\nApaga la llave, espera a que el panel se oscurezca y vuelve a encenderla: aparecen los colores nuevos · el juego anterior de la moto se sustituyó (sigue en el móvil)
+1183|Enviar agora|Enviar ahora
+1184|Enviar designs para a moto|Enviar diseños a la moto
+1185|Enviar designs para a moto|Enviar diseños a la moto
+1186|Enviar os designs feitos neste celular para a moto|Enviar a la moto los diseños hechos en este móvil
+1187|Enviando o mapa para o painel da moto|Enviando el mapa al panel de la moto
+1188|Enviando o mapa - mas ainda não há mapa desta área no celular|Enviando el mapa - pero aún no hay mapa de esta zona en el móvil
+1189|O mapa está sendo enviado, mas o painel da moto não está no design "Mapa" - escolha o design de mapa no painel da moto|Se está enviando el mapa, pero el panel de la moto no está en el diseño "Mapa" - elige el diseño de mapa en el panel de la moto
+1190|enviado · desligue/ligue a chave|enviado · apaga/enciende la llave
+1191|Enviado:|Enviado:
+1192|Enviando em|Enviando en
+1193|Enviar ao desenvolvedor|Enviar al desarrollador
+1194|Enviar aos amigos|Enviar a los amigos
+1195|Enviar arquivo|Enviar archivo
+1196|Enviar arquivos do painel|Enviar archivos del panel
+1197|Não é possível enviar o arquivo para a moto - tente de novo; se continuar falhando, desligue e ligue a chave|No se puede enviar el archivo a la moto - inténtalo de nuevo; si sigue fallando, apaga y enciende la llave
+1198|O envio falhou (|El envío falló (
+1199|O envio falhou:|El envío falló:
+1200|Falha ao enviar|Error al enviar
+1201|Falha ao enviar (código|Error al enviar (código
+1202|Não foi possível enviar|No se pudo enviar
+1203|Parte|Parte
+1204|O painel da moto precisa ser v47 ou mais novo (atualize o painel da moto primeiro: cartão "Atualizar painel da moto")|El panel de la moto debe ser v47 o más nuevo (actualiza primero el panel de la moto: tarjeta "Actualizar el panel de la moto")
+1205|O painel da moto ainda é uma versão antiga: atualize para a v46 ou posterior primeiro (cartão "Atualizar painel da moto")|El panel de la moto aún es una versión antigua: actualízalo primero a la v46 o posterior (tarjeta "Actualizar el panel de la moto")
+1206|O painel da moto já está na versão mais recente|El panel de la moto ya tiene la versión más reciente
+1207|Painel original|Panel de serie
+1208|Painel original|Panel de serie
+1209|Todas as telas originais ·|Todas las pantallas de serie ·
+1210|O novo painel (todos os visuais + página web 8090)|El panel nuevo (todos los aspectos + página web 8090)
+1211|Página web de troca de painel da versão antiga|Página web de cambio de panel de la versión antigua
+1212|Observação (opcional)|Nota (opcional)
+1213|Observação, ex.: posto / tanque cheio|Nota, p. ej. gasolinera / depósito lleno
+1214|Observação, ex.: peças extras trocadas|Nota, p. ej. piezas extra cambiadas
+1215|Parar|Detener
+1216|Parar SOS|Detener SOS
+1217|Parar SOS (estou seguro)|Detener SOS (estoy a salvo)
+1218|Parar SOS?|¿Detener SOS?
+1219|SOS parado · "Estou seguro" enviado aos parentes|SOS detenido · "Ya estoy a salvo" enviado a los familiares
+1220|SOS na viagem parado|SOS en el viaje detenido
+1221|Parar gravação|Detener registro
+1222|Parar gravação|Detener registro
+1223|Download interrompido (o que já foi baixado é mantido)|Descarga detenida (lo descargado se conserva)
+1224|Parado, nada mudou:|Detenido, no cambió nada:
+1225|Parado:|Detenido:
+1226|Ou abra o app quando tiver internet e ele enviará por você|O abre la app cuando tengas internet y lo enviará por ti
+1227|Quando desligado: todas as motos funcionam normalmente; a lista é mantida|Cuando está desactivado: todas las motos funcionan como siempre; la lista se conserva
+1228|Quando ligado: os clientes só podem usar as partes que precisam da moto (mapa no painel, editor, conjuntos de cores, atualização) com motos no estado "Ativa"\n\nMotos na lista agora:|Cuando está activado: los clientes solo pueden usar las partes que necesitan la moto (mapa en el panel, editor, juegos de colores, actualización) con motos en estado "Activa"\n\nMotos en la lista ahora:
+1229|Vela de ignição LMAR8A-9|Bujía LMAR8A-9
+1230|Servidor não encontrado - ligue os dados móveis e, em Ajustes > Apps > Painel 368G > Uso de dados, ative "Dados móveis"|Servidor no encontrado - activa los datos móviles y, en Ajustes > Aplicaciones > Panel 368G > Uso de datos, activa "Datos móviles"
+1231|Não foi possível encontrar uma rota (|No se pudo encontrar una ruta (
+1232|Permitir|Permitir
+1233|Permita a localização (GPS) para o app e toque em "Iniciar registro" de novo|Permite la ubicación (GPS) para la app y toca "Iniciar registro" otra vez
+1234|Permissão concedida|Permiso concedido
+1235|Permita que o app salve arquivos e toque em Salvar de novo|Permite que la app guarde archivos y toca Guardar otra vez
+1236|Aprovar|Aprobar
+1237|Aprovar|Aprobar
+1238|Aprovar (ativa)|Aprobar (activa)
+1239|Aprovar / suspender / remover um celular / ligar-desligar bloqueio|Aprobar / suspender / quitar un móvil / activar-desactivar bloqueo
+1240|na moto|en la moto
+1241|Na galeria, álbum 368G|En la galería, álbum 368G
+1242|Na galeria, álbum 368G (arquivo .ts; este celular não consegue converter para MP4, você pode abrir com o app VLC)|En la galería, álbum 368G (archivo .ts; este móvil no puede convertirlo a MP4, puedes abrirlo con la app VLC)
+1243|Na galeria, álbum 368G (arquivo MP4)|En la galería, álbum 368G (archivo MP4)
+1244|Sair da viagem|Salir del viaje
+1245|Sair da viagem|Salir del viaje
+1246|Fora da rota - procurando nova rota...|Fuera de ruta - buscando nueva ruta...
+1247|Crie o design do painel / adicione uma imagem de fundo em qualquer lugar; envie para a moto quando estiver no Wi-Fi dela|Diseña el panel / añade una imagen de fondo en cualquier lugar; envíalo a la moto cuando estés en su Wi-Fi
+1248|Automático|Automático
+1249|Automático (chip de SMS do aparelho, depois tenta o outro chip)|Automático (SIM de SMS del dispositivo, luego prueba la otra SIM)
+1250|Atualização concluída - desligue a chave, espere 30 segundos e ligue de novo|Actualización hecha - apaga la llave, espera 30 segundos y vuelve a encenderla
+1251|Atualize o kit de painel da moto para ver estes valores|Actualiza el kit de panel de la moto para ver estos valores
+1252|Atualizar painel da moto|Actualizar el panel de la moto
+1253|Atualizar o painel da moto pela internet|Actualizar el panel de la moto por internet
+1254|Atualizando para|Actualizando a
+1255|Atualizar agora|Actualizar ahora
+1256|Atualize pela linha "Atualizar o painel da moto pela internet": toque em "Verificar"\n\n|Actualiza desde la fila "Actualizar el panel de la moto por internet": toca "Revisar"\n\n
+1257|Para atualizar, vá à linha "Atualizar o painel da moto pela internet" e toque em "Verificar"\n\nSe quiser reinstalar (ou testar o fluxo de permissão), você pode enviar uma solicitação. Seu visual atual não muda|Para actualizar, ve a la fila "Actualizar el panel de la moto por internet" y toca "Revisar"\n\nSi quieres reinstalar (o probar el flujo de permiso), puedes enviar una solicitud. Tu aspecto actual no cambiará
+1258|A atualização falhou\n|La actualización falló\n
+1259|Ar (AT)|Aire (AT)
+1260|Em|En
+1261|Cerca de|Unos
+1262|Outro|Otro
+1263|Outros|Otros
+1264|Temperatura|Temperatura
+1265|da moto|de la moto
+1266|Não é possível ler o nome do Wi-Fi da moto|No se puede leer el nombre del Wi-Fi de la moto
+1267|Não foi possível ler o local compartilhado|No se pudo leer el lugar compartido
+1268|Não foi possível ler o local compartilhado (|No se pudo leer el lugar compartido (
+1269|Não foi possível ler os abastecimentos no arquivo|No se pudieron leer los repostajes del archivo
+1270|Não foi possível ler a lista ·|No se pudo leer la lista ·
+1271|Só leitura, não altera nada na moto · Leva 1-3 minutos, fique perto da moto com a tela do celular ligada\nO celular precisa de 200 MB ou mais livres|Solo lectura, no cambia nada en la moto · Tarda 1-3 minutos, quédate cerca de la moto con la pantalla del móvil encendida\nEl móvil necesita 200 MB libres o más
+1272|Não é possível ler o arquivo de backup (não é deste app ou está danificado)|No se puede leer el archivo de copia (no es de esta app o está dañado)
+1273|Não é possível ler o arquivo de software do painel na moto\n|No se puede leer el archivo de software del panel en la moto\n
+1274|Não é possível ler o arquivo|No se puede leer el archivo
+1275|Ilegível|Ilegible
+1276|Erro:|Error:
+1277|atrasado em|atrasado por
+1278|Kit de instalação|Kit de instalación
+1279|Até 6 designs podem ser guardados|Se pueden guardar hasta 6 diseños

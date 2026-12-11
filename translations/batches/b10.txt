@@ -1,0 +1,160 @@
+1600|✓ Active
+1601|✓ Screen files pulled
+1602|✕ Close
+1603|✕ Suspended
+1604|✗ This bike isn't supported yet
+1605|✗ Not sent 
+1606|﻿Date/time,ODO,Baht,Litres,Price/litre,Distance (km),km/L,Baht/km,Notes\n
+1607|﻿Date time,ODO,Baht,Litres,Price/L,Distance (km),km/L,Baht/km,Full,Type,Station,Note\n
+1608|🆘 SOS active · 
+1609|🆘 SOS is active\n
+1610|🔒 Lock: on (tap to switch off)
+1611|🔓 Lock: off - every bike still works (tap to switch on)
+1612|🔔 Waiting for approval: 
+1613|🟢 Monitoring
+1614|Key on · the map is already running
+1615|Key on (
+1616|Bike ready · tap to connect and put the map on the screen
+1617|The phone does not let the app work in the background (set Battery to Unrestricted)
+1618|Connect by itself at key on
+1619|No bike Bluetooth chosen yet
+1620|"Nearby devices" not allowed yet
+1621|The full name of the bike Wi-Fi is not set yet
+1622|Location not allowed yet
+1623|Key on · joining the bike Wi-Fi...
+1624|Connected by itself · map on the screen in 
+1625|Bike connected · tap to put the map on the screen
+1626|Bike connected · tap to open the app
+1627|Joined the bike Wi-Fi by itself in 
+1628| s · waiting for a tap to start the map
+1629|Bike Wi-Fi not found (is "Bike Wi-Fi on at key on" switched on in the screen kit?)
+1630|Map on the bike screen started
+1631|Could not start the map by itself (
+1632|Permission given · at the next key on the map will come up without a tap
+1633|Not complete · 
+1634| · map starts by itself
+1635| · tap the notification to start the map
+1636|When the key is turned on the bike's Bluetooth connects to the phone; the app then joins the bike Wi-Fi and puts the map on the screen by itself.\nBluetooth is only the signal that the key is on: the app sends nothing over Bluetooth and does not touch the bike's key system.
+1637|1. Bike Bluetooth: 
+1638|not chosen yet
+1639|2. Bike Wi-Fi (full name + password): 
+1640|full name not set yet, e.g. ZT_xxxx
+1641|3. App battery: 
+1642|Unrestricted
+1643|still restricted (the phone may close the app in the background)
+1644|4. Permissions: Nearby devices · Location · Notifications
+1645|5. Start the map without a tap: 
+1646|permission given
+1647|not asked yet (for now a notification asks for one tap)
+1648|The screen kit on the bike must also have "Bike Wi-Fi on at key on" switched on
+1649|Last: 
+1650|Give the missing permissions (item 4)
+1651|Change the bike Bluetooth (item 1)
+1652|Choose the bike Bluetooth (item 1)
+1653|Set the bike Wi-Fi (item 2)
+1654|Set Battery to Unrestricted (item 3)
+1655|Ask for the permission to start the map by itself (item 5 · key on first)
+1656|Try now (as if the key was just turned on)
+1657|test
+1658|Switch on
+1659|Choose the bike Bluetooth first (item 1)
+1660|Switched on · turn the key off and on to try
+1661|Switched on, but not complete: 
+1662|No paired Bluetooth device found\nPair the phone with the bike's Bluetooth in the phone's Bluetooth settings first (the name starts with ICANTRON_BT)
+1663|  ← bike Bluetooth
+1664|Choose the bike Bluetooth
+1665|Could not open the app's settings page. Go to phone Settings > Apps > 368G Screen > Battery > Unrestricted
+1666|Battery > Unrestricted (allow background activity)
+1667|Keep the key on so the bike's Bluetooth is connected to the phone, then wait a moment: Android will show a window to allow
+1668|Could not open Android's window (
+1669|Permission not given (Android did not find the bike's Bluetooth, or it was not allowed)\nThe app still connects by itself, but one tap on the notification is needed to start the map
+1670|Could not open the dial screen (
+1671|Finding the position, then preparing the SMS for you to send
+1672|: tap "Send SMS", then the send button in the message app
+1673|: message prepared for you to send (Google Play version)
+1674|Could not open the message app by itself; use the button in the notification
+1675|SOS stopped · tap send on "safe now" in the message app
+1676|Send SMS
+1677|Call
+1678|Send position SMS to relatives
+1679|Call number 1
+1680|Share position to LINE / other app
+1681|Google Play version: when SOS runs, the app tells the friends in the trip by itself, then opens the message app with the relatives' numbers and the position link filled in - tap send once · Call: tap "Call number 1", then the call button
+1682| · every 
+1683| min the app prepares the latest position for you to send again
+1684|\nSMS cost the SIM's normal price · you have 10 seconds to cancel after pressing
+1685|Message app opened (send it yourself)
+1686|Could not open the message app
+1687|Could not open the share screen
+1688|Google Play version: send it yourself in the message app
+1689|Key on · the map is running · joining the bike's Wi-Fi again
+1690|Disconnect
+1691|Connected to the bike
+1692|Connected to the bike · tap to put the map on the screen
+1693|Connected to the bike · tap to open the app
+1694|Give the bought looks to: 
+1695|No colour-set / look codes found for this bike
+1696|This phone can now use 
+1697| · already had 
+1698|\n
+1699| more set(s) are on 2 phones already: remove the old phone from the bike first, then tap again
+1700|\n\nAsk the customer to open the Colour library in the app with internet on (Google Play version: tap "Restore purchases")
+1701| set(s)
+1702|New file
+1703|New file not sent to the bike yet
+1704|Download again
+1705|Send to the bike again
+1706|New file downloaded ✓\n\nAt the bike: join the bike's Wi-Fi, then press "Send to the bike again". The new file replaces the one on the bike
+1707|Heat while riding
+1708|Logs the phone's temperature every 30 s while the map runs · kept on the phone only
+1709|Log heat
+1710|Logged automatically while the map is on the bike screen · no internet, sent nowhere
+1711|Put the map on the bike screen and ride as usual; the app logs every 30 s by itself.\nCome back here after the ride to see the phone's temperature over the whole ride
+1712|Logging now · 
+1713|Last ride · 
+1714| · phone screen on all the time
+1715| · phone screen off all the time
+1716| · charging 
+1717| · not charging
+1718|This ride is too short for a graph (needs more than 1 minute)
+1719|This phone does not report its battery temperature
+1720|Normal
+1721|Warm
+1722|Hot
+1723|Charging
+1724|Pictures a second sent to the bike screen
+1725|Summary
+1726|Phone's highest temperature
+1727|Time warm
+1728|None
+1729|Time hot
+1730|Bike screen (chip) highest
+1731|— (needs the next screen kit)
+1732|Phone screen
+1733|off 
+1734| / on 
+1735|Warm = 39 °C or more, or Android says the phone is getting warm · Hot = 43 °C or more, or Android starts slowing the phone down\nThe temperature logged is the phone battery's (the one every phone reports)
+1736|Export file (CSV)
+1737|Earlier rides
+1738|Export the heat log
+1739|Can't export: 
+1740|Logged rides (
+1741|Delete all logs
+1742|Delete all heat logs on this phone?
+1743|Notify when a new bike screen version is out
+1744|Checked once a day with internet · one notice per version · nothing is sent to the bike by itself
+1745|New files for 
+1746| set(s) · tap to download again
+1747| · on the bike 
+1748|On the bike 
+1749| · up to date
+1750|Logs the phone's temperature while the map runs · see the graph after the ride
+1751|Bike screen update available
+1752|Later
+1753|On the bike's Wi-Fi · the app asks you to confirm before sending · don't key off while installing
+1754|Downloaded to the phone ✓ · at the bike: key on, join the bike's Wi-Fi, then press "Send update to the bike" on this card
+1755|Download now while you have internet
+1756| · send to the bike later without internet
+1757|Send update to the bike
+1758| saved ✓\n\nAt the bike: key on, join the bike's Wi-Fi, then press "Send update to the bike" on the card on the home page\n(no internet needed then)
+1759|New bike screen version

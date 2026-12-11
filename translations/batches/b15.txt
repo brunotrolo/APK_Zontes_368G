@@ -1,0 +1,160 @@
+2400|Turn all off
+2401| · Phone alerts only
+2402|The app watches the values the bike sends while connected to the bike Wi-Fi, and alerts you on the phone only · The bike screen keeps its original warning lights (unchanged, nothing is sent to the bike) · Each alert shows once a day
+2403|Fuel bars up by 2 or more → asks "Just refuelled?" Tap to log it in the log book
+2404|Tyre pressure keeps dropping
+2405|Compares cold-tyre readings across days
+2406|High coolant temperature
+2407|Above the limit for more than 2 minutes
+2408|Cold tyres
+2409|At the start of a ride the tyres are below 30 °C · Some people don't want to know, so it's off by default
+2410|With sound
+2411|Off = appears silently in the notification bar
+2412|The starting numbers are middle-of-the-road values; adjust them for your bike · Some bikes don't send tyre pressure / tyre temperature = that item won't work
+2413|Rotate with bike, steady
+2414|North always up
+2415|Rotate with bike (classic)
+2416|Rotate with bike (classic) · The road ahead is always at the top, turns quickly
+2417|Rotate with bike, steady · Phone in a pocket, doesn't swing with the rider, follows turns about 1 second slower
+2418|North always up · The map doesn't rotate, the bike arrow rotates instead
+2419|Map rotation
+2420|Takes effect on the next image on the bike screen right away
+2421|The shop has turned this off for now
+2422|Off · When on, the title of the song / clip playing appears in the corner of the bike screen (same slot as the turn arrow · the arrow always comes first)
+2423|Shown the whole time it plays
+2424|Shown for 8 s when the song changes
+2425|\nNow playing: 
+2426|\nTap this card to choose a style
+2427|The app reads the title of the song / clip playing on your phone (YouTube · YouTube Music · Spotify · JOOX · other music apps), makes it into 1 card, and sends it to the bike screen over the bike's Wi-Fi only\n
+2428|No audio is sent to the bike · No video picture shown · Nothing is stored · Nothing is sent to the internet\nTurn arrows, incoming calls and messages always come before music
+2429|Show the music now playing
+2430|From YouTube · YouTube Music · Spotify · JOOX · other music apps
+2431|When to show
+2432|For 8 s when the song changes
+2433|The whole time it plays
+2434|Always = the card stays up, time updates every 10 s · On song change = appears then disappears by itself, easy on the eyes (recommended)
+2435|Cover art
+2436|Small image on the card (if the music app has one)
+2437|Order: turn arrow › incoming call / message › music · Change song / pause using earphones or the phone
+2438|Send a test card to the bike screen
+2439|Sample song
+2440|Artist A
+2441|The test card is on the bike screen for 8 seconds
+2442|Shop announcement
+2443|View in the colour library ›
+2444|Open ›
+2445|Dismiss this announcement
+2446|New app version available
+2447|Update from Play Store to fix problems and get new features
+2448|Ask the shop on LINE for the new app file
+2449|Open Play Store
+2450|Contact the shop on LINE
+2451|The app closed by itself last time
+2452| · when opening
+2453|\nSend a report to the shop? It helps get it fixed faster\n(Only app data is sent, no personal information)
+2454|Home
+2455|Map
+2456|Share image
+2457|Send to the shop with app and bike data · no personal information
+2458|Manual
+2459|How to use the app and the bike screen (opens in browser)
+2460| km · Tap this card, then tap "Service done" if you've had your service check
+2461|\nIn the folder Android / data / th.screen368g.app / files / Download\n(Open it with a file manager, then copy it somewhere else, because the file is deleted when the app is uninstalled)
+2462|You can update from the "Update bike screen" card (Settings > Bike screen), tap "Check"\n\nIf you want to install again (or try the permission step), you can send a request. The look in use won't change
+2463|Many phones can't use the internet while connected to the bike Wi-Fi: turn off the bike Wi-Fi (to use mobile data), then tap "Send request" on the bike-screen install card\n
+2464|From now on, change looks in the "Screen" tab and update from the "Update bike screen" card (Settings > Bike screen), tap "Check"
+2465|You can update from the "Update bike screen" card (Settings > Bike screen), tap "Check"\n\n
+2466|\n⚠ SMS sending not allowed yet: if the bike falls, the app can't send by itself (tap "Test SMS" to allow)
+2467|SOS ready · Try "Test SMS" to a relative before your trip
+2468|Last shown on the bike screen 
+2469|<h3>No screen editor on your phone yet</h3><p>Connect to the bike Wi-Fi once (turn on the bike key, then open this app on the Screen tab) and the app will save the screen editor by itself
+2470|Big-eyed cat: the colour below = the cat's fur colour · Hawk-eye looks always use hawk eyes
+2471|Hawk-eye looks always use hawk eyes · Naga-eye looks and map looks use the style you choose
+2472|Select the whole day
+2473|Clear
+2474|Ask every time
+2475|From now on the app will ask whether to save as separate files or join into one file
+2476|Choose multiple clips
+2477|Phone free space 
+2478|Save 
+2479| clips, which kind?
+2480|A · Separate files (classic)
+2481| files, 1 minute per clip · you can send one clip at a time
+2482|B · Join into one long file
+2483|One file 
+2484| · in time order · continuous viewing (front / rear camera each in its own file)
+2485|Remember this choice (change it again with this button: long-press "Save")
+2486|Starting...
+2487|Total
+2488|Join clips into one file
+2489|Save to phone
+2490|Cancel the rest
+2491|Part 
+2492|Got 
+2493| · joined into a long file 
+2494| files
+2495|\nIn the Gallery, album 368G
+2496|\nClips whose picture size differs from the first clip 
+2497| clips saved as separate files
+2498|\n.ts file (this phone can't convert it, open it with VLC) 
+2499|\nCouldn't load: 
+2500| · select only that part and try again
+2501|\n(Cancelled the rest · what was saved is still there)
+2502|✓ Saved
+2503|Share all
+2504|Problem report
+2505|Subject: 
+2506|App: 
+2507|Phone: 
+2508|1 photo attached
+2509|Rides 
+2510|1 time
+2511|Bend analysis
+2512|This trip was logged before app 1.26.0, so there is no speed per point · Next trips will have bend analysis
+2513|No bends found (straight road, or you rode slower than 15 km/h in the bends)
+2514|Bend
+2515|Left / Right
+2516|Max lean
+2517|Lean angle in bends
+2518|Bend with the most lean
+2519|Numbers match those on the map
+2520|⚠ Rough values from the phone's GPS (1 point per second), for fun, not measured values · Ride safely
+2521|What riding style is economical
+2522|No data yet · Stay connected to the bike Wi-Fi while riding (the app gets km/L while riding from the bike) and ride more than 2 km in total in each speed range
+2523|This trip: %s km/h is the most economical (~%.1f km/L)
+2524|km/L from the bike at the speed at that time · slopes / wind / load also matter
+2525|↱ Right
+2526|↰ Left
+2527|%.0f km/h\nRadius ~%.0f m
+2528|\n(In the 368G Screen app > Home > Trip with friends > Join, then paste this message)
+2529| number(s) · Open the SOS page and tap "Test SMS" once to allow sending SMS on this phone
+2530|Favourites / Settings / Trips 
+2531| items
+2532|Bike screen
+2533|Looks / colours
+2534|App
+2535|App closed by itself
+2536|Owl eyes
+2537|Tiger eyes
+2538|Cat eyes
+2539|Robot eyes
+2540|Cartoon eyes
+2541|Big-eyed cat
+2542|Orange
+2543|Grey
+2544|White
+2545|Black
+2546|Siamese
+2547|Calico
+2548|\nTap "Send via LINE" instead
+2549|\nCould not join into one long file: 
+2550| clips · try saving as ก separate files
+2551|Back up
+2552|Include favourite / recent places and past trips in the file?\n\nInclude = a new phone gets everything, but the file then holds places you have been (such as home). Do not send the file to anyone
+2553|Include
+2554|Leave out
+2555|\nIt also holds favourite places and trips (places you have been)
+2556|\nCould not join into the long file: 
+2557|Show the map on the bike
+2558|Always show the map (as before)
+2559|Connect only · open the map yourself when needed

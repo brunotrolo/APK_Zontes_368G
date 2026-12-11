@@ -1,0 +1,90 @@
+3040|Check another bike (new bike / install on another bike)
+3041|\n\nButton "Send the model to the shop": the app sends the screen program's build code to the shop itself (no Wi-Fi name / bike number); you can then send the report by LINE
+3042|Send the model to the shop
+3043|This V1 bike can use the shop's look kit\n\nWhat you get\n• More than 30 full-screen looks + shop looks (free / paid), the same as V2 bikes\n• Pick a look in the app, the screen changes at once while parked\n• The app's map on the bike's screen\n• Bike values in the app: fuel, tyre pressure, battery, distance\n• Your own photo as the background\n\n
+3044|4 steps\n1 Buy the install for 1 bike through Google Play (the price Google Play shows)\n2 The app confirms with the shop by itself\n3 The app downloads the kit\n4 Join the bike's Wi-Fi and tap "Install" (2-3 minutes)
+3045|4 steps\n1 Send the request, then send the code to the shop by LINE (the shop tells you the install fee by LINE)\n2 The shop approves\n3 The app downloads the kit\n4 Join the bike's Wi-Fi and tap "Install" (2-3 minutes)
+3046|Looking whether this V1 bike is installed already...
+3047|Could not see whether this V1 bike is installed
+3048|The bike did not answer · turn the key on, join the bike's Wi-Fi and tap "Try again"
+3049|\n\nA bike that is installed already needs no new purchase / request
+3050|Not installed yet, go on
+3051|This V1 bike is installed ✓
+3052|No need to buy / send a request again\n\nChange looks · look shop · my photo · bike buttons: page "V1 screen"\nMap: tab "Map"\nWhen there is a new kit, the card "V1 screen" on the home page tells you
+3053|Open the page V1 screen
+3054|No internet yet · leave the bike's Wi-Fi (or turn mobile data on) and tap "Send the model to the shop" again\n\nOr tap "Send report" to send it to the shop by LINE
+3055|The shop knows this bike model already · update the app to the newest version, then check the bike again
+3056|Model sent to the shop ✓
+3057|Screen program: 
+3058|\nThe shop will see whether it can be supported and tell you in the app's announcements\n\nTo speed it up: tap "Pull the screen file" under More and send the file to the shop by LINE
+3059|Send the report by LINE
+3060|\n\nYou can tap "Send report" and send it to the shop by LINE instead
+3061|Change looks / look shop: the card "V1 screen" on the home page, or the tab "V1 screen" (bike parked, the screen changes at once)\nBike values (fuel, tyres, battery) show on the home page when you join the bike's Wi-Fi\n
+3062|The bike's V1 kit now belongs to this phone (the old phone gets no new kits any more)\n\nHave the customer join the bike's Wi-Fi and tap "Check the bike" once with internet
+3063|The bike's V1 kit now belongs to this phone\n
+3064|Could not reach Google Play (the app tried once more by itself)\n\n1. Open the Play Store app once, come back and tap "Buy" again\n2. Still not working: update the Play Store (Play Store > profile picture > Settings > About > Update Play Store) or restart the phone\n3. Internet is needed: if you are on the bike's Wi-Fi, turn mobile data on too\n\nNothing has been charged
+3065|Google Play dropped while the payment page was open\n\nIt is not known yet whether you paid: first look in Play Store > profile picture > Payments & subscriptions > Budget & history\n• The item is there: tap "Restore purchases" (do not buy again)\n• It is not: you can tap "Buy" again
+3066|Look shop (V1 bike)
+3067|The shop's looks for V1 bikes · kept on the phone, then sent to the bike
+3068|A look sent to the bike stays there until you remove it; the bike's own looks all stay · pick a look on the page "V1 screen" · looks with moving pictures / a start-up scene are still pictures on a V1 bike
+3069|Joined the V1 bike · kit 
+3070| · shop looks on the bike 
+3071|Screen look · buy once, get every colour · works on V1 and V2 bikes
+3072|Not there for V1 bikes yet (works on V2 bikes)
+3073|Waiting for the V1 file
+3074|✓ On the bike · pick it on the page V1 screen ›
+3075|This look has no file for V1 bikes yet\n\nThe shop is making them one by one · looks with much movement, or with things only V2 bikes have, may get no V1 version\nAlready bought: it works on V2 bikes as before, and you get the V1 version as soon as the shop adds it
+3076|Pick the look on the page V1 screen
+3077|Remove this look from the bike
+3078|Look sent to the bike ✓
+3079|\n\nThe look is on the bike now, with every colour (group "ลายร้าน")\nPick it on the page "V1 screen" · stop the bike before changing
+3080|Remove this look from the bike?
+3081|\n\nEvery colour of this look is removed from the bike (if it is in use, the bike goes back to the standard look)\nThe file stays on the phone, you can send it again at any time
+3082|Remove from the bike
+3083|Removed from the bike
+3084|Could not remove it · join the bike's Wi-Fi and try again
+3085|Every screen look + every look that comes out later, free\nStock screen colours not included
+3086|Every screen look now (%d of them work on a V1 bike
+3087|This look has no file for V1 bikes yet
+3088|The shop has no V1 file of this look yet (or the hub is an older version)
+3089|Bike not found · key on and join the bike's Wi-Fi first
+3090|The bike's look kit cannot take shop looks yet (update the V1 look kit to P14 or newer first)
+3091|The bike is receiving another file · wait a moment and send again
+3092|The look file is larger than the bike takes
+3093|The bike refused this file (it is not a V1 look) · tap "Download again", then send once more
+3094|‹ Back to the look shop
+3095|Look shop · buy / download more looks ›
+3096|The look kit on the bike is 
+3097| · shop looks and bike values in the app need kit P14 or newer (update the kit from the card on the home page)
+3098|Bike buttons · set the button that switches pages of a look
+3099|Use with an iPhone (a second phone) ›
+3100|Bike buttons (V1 bike)
+3101|Opening the buttons page from the bike...
+3102|The buttons page cannot be opened yet\nKey on, then join the bike's Wi-Fi (ZT_...) in the phone's settings\n\nTap here to try again
+3103|The look on the bike now has no map window\nChange to the map look and the phone's map fills the bike's screen\n\nStop the bike first · change back to the old look on the tab "Screen"
+3104|Could not change the look · join the bike's Wi-Fi and try again, or pick the map look on the tab "Screen"
+3105|Update
+3106|A new kit for this bike
+3107|Kit 
+3108| · tap "Update" and follow the steps
+3109|This kit was installed from another phone · to get new kits on this phone: tell the shop
+3110|For V2 bikes · V1 bikes: see the tab Screen
+3111|V1 bike · round screen, look kit P · tab Screen
+3112|One app for V1 and V2 bikes · the home page, the Screen tab and Colour sets follow the bike model
+3113|This bike's screen is installed ✓ (V1 bike)\nChange look / Colour sets: tab "Screen" · map: tab "Map"
+3114|No new purchase / request needed\n\nChange look · Colour sets · my photo · bike buttons: tab "Screen"\nMap: tab "Map"\nWhen there is a new kit, the home page shows the row "A new kit for this bike" by itself
+3115|Open the tab Screen
+3116|Change look / Colour sets: tab "Screen" (stop the bike, the screen changes at once)\nBike values (fuel, tyres, battery) show on the home page when on the bike's Wi-Fi\n
+3117|Looks for a V1 bike · kept on the phone, sent to the bike one look at a time
+3118|A look sent to the bike stays there until removed; the bike's own looks all stay · pick the look on the tab "Screen" · moving pictures / start-up scenes are still pictures on a V1 bike
+3119|✓ On the bike · pick it on the tab Screen ›
+3120|Pick the look on the tab Screen
+3121|\n\nThe look is on the bike, every colour (group "Shop looks")\nPick it on the tab "Screen" · stop the bike before changing
+3122|Looks on the V1 bike's screen · tap a look = big picture · stop the bike before changing
+3123|Looks for a V1 bike, kept on the phone, sent to the bike one at a time
+3124|Turn the key on and the look "Standard blue" shows by itself\nChange look / Colour sets: the app's tab "Screen"
+3125|\n\nStep 1: download (needs internet: mobile data or a Wi-Fi with internet)\nStep 2: join the bike's Wi-Fi, then tap "Install" on the row "A new kit for this bike" on the home page
+3126|Step 2: turn the bike's key on, join the bike's Wi-Fi, then tap "Install the new kit" (or the button "Install" on the row "A new kit for this bike" on the home page)
+3127|\n\nStep 1: download (needs internet)\nStep 2: join the bike's Wi-Fi, then tap "Install" on the row "A new kit for this bike" on the home page
+3128|\nNothing to do · when there is a new kit, the home page shows the row "A new kit for this bike" by itself
+3129| · looks from Colour sets and bike values in the app need kit P14 or newer (update the kit: the row "A new kit" on the home page, or tell the shop)

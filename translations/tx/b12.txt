@@ -1,0 +1,160 @@
+1920|· ⚠ o sensor deste celular tem alcance pequeno: alarmes falsos podem ser frequentes|· ⚠ el sensor de este móvil tiene poco rango: pueden darse falsas alarmas a menudo
+1921|\n⚠ O Android não deixa o app mostrar tela cheia sobre a tela de bloqueio: ative "Notificações em tela cheia" nos ajustes do app|\n⚠ Android no deja que la app muestre pantalla completa sobre la pantalla de bloqueo: activa "Notificaciones a pantalla completa" en los ajustes de la app
+1922|\n\nEste arquivo também tem os números dos parentes do seu SOS: não envie a ninguém|\n\nEste archivo también contiene los números de familiares de tu SOS: no se lo envíes a nadie
+1923|Visto por último|Visto por última vez
+1924|🆘 Teste|🆘 Prueba
+1925|Estacionada|Aparcada
+1926|Não com a moto em movimento, para sua segurança\n\nPare primeiro e depois toque|No con la moto en movimiento, por tu seguridad\n\nDetente primero y luego toca
+1927|Navegar até eles (Google Maps)|Navegar hasta ellos (Google Maps)
+1928|Abrir a posição num mapa|Abrir la posición en un mapa
+1929|A posição é de quando foram vistos por último: um amigo que ainda está pilotando já se moveu|La posición es de la última vez que se vieron: un amigo que sigue conduciendo ya se ha movido
+1930|· abra a página de SOS e confira os ajustes|· abre la página de SOS y revisa los ajustes
+1931|⚠ Esta rota pode usar uma via expressa / rodovia (não foi possível evitar): fique atento às placas|⚠ Esta ruta puede usar una vía rápida / autopista (no se pudo evitar): atento a las señales
+1932|Mapas no celular: contando…|Mapas en el móvil: contando…
+1933|O local de estacionamento antigo foi removido (a moto está com você, não naquele local)|Se quitó el lugar de aparcamiento antiguo (la moto está contigo, no en ese lugar)
+1934|Ainda não há moto estacionada · o app salva quando você desliga a chave (o mapa ou a gravação de trajeto precisa estar ligado durante a pilotagem), ou toque no cartão e escolha "Salvar localização atual"|Aún no hay moto aparcada · la app la guarda al apagar la llave (el mapa o el registro de viaje deben estar activos mientras conduces), o toca la tarjeta y elige "Guardar ubicación actual"
+1935|Se nem o mapa nem a gravação de trajeto estiverem ligados, o app não sabe que a moto foi desligada; toque no cartão e escolha "Salvar posição atual"\n\n|Si ni el mapa ni el registro de viaje están activos, la app no sabe que se apagó la moto; toca la tarjeta y elige "Guardar posición actual"\n\n
+1936|Pelo caderno de abastecimento: ~|Según el libro de combustible: ~
+1937|· rodado desde:|· recorrido desde:
+1938|O número da moto (na última conexão)|El número de la moto (en la última conexión)
+1939|O caderno e a moto diferem em ~|El libro y la moto difieren en ~
+1940|· o número da moto é usado (ele lê o sensor do tanque)|· se usa el número de la moto (lee el sensor del depósito)
+1941|de 8 · as barras são usadas (sem número da moto)|de 8 · se usan las barras (sin número de la moto)
+1942|(PNG, 256 cores)|(PNG, 256 colores)
+1943|Imagens de mapa com 256 cores|Imágenes de mapa de 256 colores
+1944|Imagens com menos da metade do tamanho chegam mais rápido à moto · desligue se as cores do mapa na moto parecerem erradas|Las imágenes de menos de la mitad de tamaño llegan antes a la moto · desactívalo si los colores del mapa en la moto se ven mal
+1945|Testar em outros visuais de mapa|Probar en otros aspectos de mapa
+1946|Só no visual de olhos|Solo en el aspecto de ojos
+1947|Âmbar dourado|Ámbar dorado
+1948|Verde esmeralda|Verde esmeralda
+1949|Castanho escuro|Marrón oscuro
+1950|Azul oceano|Azul océano
+1951|sonolento|somnoliento
+1952|feliz|feliz
+1953|animado|emocionado
+1954|bravo|feroz
+1955|preocupado|preocupado
+1956|olhando para a esquerda|mirando a la izquierda
+1957|olhando para a direita|mirando a la derecha
+1958|Não é possível abrir as imagens dos olhos no app|No se pueden abrir las imágenes de los ojos en la app
+1959|Os olhos foram enviados, mas o visual na moto não tem janela de imagem - escolha o visual de olhos (ou um visual de mapa) no painel da moto|Los ojos se enviaron, pero el aspecto de la moto no tiene ventana de imagen - elige el aspecto de ojos (o un aspecto de mapa) en el panel de la moto
+1960|Olhos vivos no painel da moto · humor:|Ojos vivos en el panel de la moto · estado de ánimo:
+1961|quadros/s · leva cerca de|fotogramas/s · tarda unos
+1962|imagens de olhos/s · uma piscada é|imágenes de ojos/s · un parpadeo es
+1963|imagens|imágenes
+1964|\nCelular: enviando|\nMóvil: enviando
+1965|\nA moto ainda não mostra os olhos - envie um print desta página ao desenvolvedor|\nLa moto aún no muestra los ojos - envía una captura de esta página al desarrollador
+1966|Olhos vivos|Ojos vivos
+1967|Cor dos olhos|Color de ojos
+1968|Olhos no painel da moto que piscam e mudam com o trajeto (o visual de olhos)|Ojos en el panel de la moto que parpadean y cambian con el viaje (el aspecto de ojos)
+1969|Olhos humanos (imagens)|Ojos humanos (imágenes)
+1970|Olhos de naga (expressões que mudam)|Ojos de naga (caras que cambian)
+1971|Dourado|Dorado
+1972|Esmeralda|Esmeralda
+1973|Azul gelo|Azul hielo
+1974|Rubi|Rubí
+1975|Violeta|Violeta
+1976|Prata|Plata
+1977|Igual ao visual na moto|Igual que el aspecto de la moto
+1978|assustado|sobresaltado
+1979|olá|hola
+1980|100 km completados|100 km recorridos
+1981|Olá|Hola
+1982|Tipo de olhos|Tipo de ojos
+1983|Cor dos olhos de naga|Color de los ojos de naga
+1984|Nome que os olhos cumprimentam|Nombre al que saludan los ojos
+1985|para os olhos humanos (imagens)|para los ojos humanos (imágenes)
+1986|usado ao testar em outro visual de mapa (um visual de olhos escolhe sozinho)|se usa al probar en otro aspecto de mapa (un aspecto de ojos elige solo)
+1987|Não definido · os olhos de naga dizem "Olá ..." quando aparecem|Sin definir · los ojos de naga dicen "Hola ..." al aparecer
+1988|ex.: Beto (no máximo 16 caracteres)|p. ej. Toni (16 caracteres como máximo)
+1989|dias|días
+1990|Noite %s|Noche %s
+1991|Dia %d|Día %d
+1992|Os primeiros e últimos 500 m de cada trajeto não são mostrados|No se muestran los primeros y últimos 500 m de cada viaje
+1993|Vários dias|Varios días
+1994|Viagens anteriores · juntar viagens|Viajes anteriores · unir viajes
+1995|Viagem de vários dias · dia %d|Viaje de varios días · día %d
+1996|Ainda sem trajeto · cada trajeto conta para esta viagem até você tocar em "Encerrar viagem"|Aún no hay trayecto · cada trayecto cuenta para este viaje hasta que pulses "Terminar viaje"
+1997|%.1f km no total · hoje %.1f km · tempo de pilotagem %s|%.1f km en total · hoy %.1f km · tiempo de conducción %s
+1998|· %d dias no total|· %d días en total
+1999|Encerrar viagem|Terminar viaje
+2000|Encerrar a viagem de vários dias|Terminar el viaje de varios días
+2001|Iniciar uma viagem de vários dias (noites fora ainda contam como uma viagem)|Iniciar un viaje de varios días (las noches fuera siguen contando como un viaje)
+2002|Viagens anteriores (juntar / compartilhar / apagar)|Viajes anteriores (unir / compartir / borrar)
+2003|• Uma parada de até 2 horas conta como a mesma viagem · as 500 viagens mais recentes ficam no celular (as mais antigas que as 30 mais recentes guardam um trajeto simplificado)\n|• Una parada de hasta 2 horas cuenta como el mismo viaje · se guardan en el móvil los 500 viajes más recientes (los anteriores a los 30 más recientes conservan una ruta simplificada)\n
+2004|• Viagem de vários dias: toque em "Vários dias" antes de sair. Chave desligada ou uma noite fora, continua a mesma viagem até você tocar em "Encerrar viagem" (se esquecer: depois de 3 dias sem trajeto o app encerra)\n|• Viaje de varios días: pulsa "Varios días" antes de salir. Con la llave apagada o una noche fuera, sigue siendo el mismo viaje hasta que pulses "Terminar viaje" (si lo olvidas: tras 3 días sin trayectos la app lo termina)\n
+2005|• Esqueceu de tocar: abra "Viagens anteriores", marque os dias que quiser e toque em "Juntar viagens"|• Si olvidaste pulsarlo: abre "Viajes anteriores", marca los días que quieras y pulsa "Unir viajes"
+2006|Esta viagem ainda não tem trajeto|Este viaje aún no tiene trayectos
+2007|%.1f km no total · %d dias|%.1f km en total · %d días
+2008|\n\nO próximo trajeto será uma nova viagem\nEsta viagem fica em "Viagens anteriores": compartilhe a imagem quando quiser|\n\nEl próximo trayecto será un viaje nuevo\nEste viaje queda en "Viajes anteriores": comparte su imagen cuando quieras
+2009|A partir de agora cada trajeto conta para uma única viagem, mesmo depois de desligar a chave ou passar uma noite fora, até você tocar em "Encerrar viagem"\n\n|A partir de ahora cada trayecto cuenta para un único viaje, incluso tras apagar la llave o pasar una noche fuera, hasta que pulses "Terminar viaje"\n\n
+2010|• Esqueceu de encerrar: depois de 3 dias sem trajeto o app encerra a viagem\n• O app ainda precisa gravar todo dia como antes (o mapa ligado, "Gravar" ou gravação automática)|• Si olvidas terminarlo: tras 3 días sin trayectos la app termina el viaje\n• La app sigue teniendo que registrar cada día como antes (el mapa activo, "Registrar" o el registro automático)
+2011|\n• O trajeto sendo gravado agora faz parte dela|\n• El trayecto que se está registrando ahora forma parte de él
+2012|\n\nVocê acabou de rodar %.1f km (terminou há %d minutos)\nDeve fazer parte desta viagem?|\n\nAcabas de recorrer %.1f km (terminó hace %d minutos)\n¿Debe formar parte de este viaje?
+2013|Iniciar uma viagem de vários dias|Iniciar un viaje de varios días
+2014|Iniciar · com ele|Iniciar · con él
+2015|Iniciar · sem ele|Iniciar · sin él
+2016|Viagem de vários dias iniciada · toque em "Encerrar viagem" quando chegar em casa|Viaje de varios días iniciado · pulsa "Terminar viaje" cuando llegues a casa
+2017|Hoje ·|Hoy ·
+2018|Ontem ·|Ayer ·
+2019|· a viagem de vários dias em andamento|· el viaje de varios días en curso
+2020|· %d trajetos|· %d trayectos
+2021|· ● gravando|· ● registrando
+2022|Marque as viagens que quiser e toque em "Juntar viagens" ou "Compartilhar imagem"\nSegure uma viagem = separar viagens juntadas / apagar|Marca los viajes que quieras y pulsa "Unir viajes" o "Compartir imagen"\nMantén pulsado un viaje = separar viajes unidos / borrar
+2023|%d viagens marcadas · %.1f km no total|%d viajes marcados · %.1f km en total
+2024|Viagens anteriores|Viajes anteriores
+2025|Juntar viagens|Unir viajes
+2026|Marque primeiro a viagem para compartilhar (várias marcadas = uma imagem de todas)|Marca primero el viaje que quieres compartir (varios marcados = una imagen de todos)
+2027|Marque pelo menos 2 viagens e toque em "Juntar viagens"\nex.: hoje e ontem|Marca al menos 2 viajes y pulsa "Unir viajes"\np. ej. hoy y ayer
+2028|Juntar numa só viagem|Unir en un solo viaje
+2029|Juntar as %d viagens marcadas numa só (%.1f km)\n\nA imagem mostra a soma e a distância de cada dia\nVocê pode separar depois: segure a viagem|Unir los %d viajes marcados en uno (%.1f km)\n\nLa imagen muestra la suma y la distancia de cada día\nPuedes separarlos después: mantén pulsado el viaje
+2030|Juntar|Unir
+2031|Compartilhar a imagem desta viagem|Compartir la imagen de este viaje
+2032|Separar a viagem juntada (voltar a %d viagens)|Separar el viaje unido (volver a %d viajes)
+2033|Esta é a viagem de vários dias em andamento\nToque em "Encerrar viagem" primeiro e depois ela pode ser separada|Este es el viaje de varios días en curso\nPulsa primero "Terminar viaje" y luego se podrá separar
+2034|Apagar esta viagem|Borrar este viaje
+2035|%s · %.1f km\n\nApagada do celular para sempre|%s · %.1f km\n\nBorrado del móvil para siempre
+2036|Esta viagem está sendo gravada · toque em "Parar" primeiro e depois apague|Este viaje se está registrando · pulsa primero "Detener" y luego bórralo
+2037|Distância de cada dia|Distancia de cada día
+2038|Onde as noites foram passadas|Dónde se pasaron las noches
+2039|Olhos de falcão (expressões que mudam)|Ojos de halcón (caras que cambian)
+2040|Muda com a velocidade|Cambia con la velocidad
+2041|Cor dos olhos de naga / falcão|Color de los ojos de naga / halcón
+2042|o visual naga aceita os olhos de naga e os de falcão|el aspecto naga admite los ojos de naga y los de halcón
+2043|o visual falcão usa os olhos de falcão sozinho · no visual naga você escolhe|el aspecto halcón usa los ojos de halcón solo · en el aspecto naga eliges tú
+2044|Olhos no painel da moto|Ojos en el panel de la moto
+2045|Os olhos que o app desenha no painel da moto enquanto o mapa está ligado · para os visuais de olhos|Los ojos que la app dibuja en el panel de la moto mientras el mapa está activo · para los aspectos de ojos
+2046|Desligado: a janela de olhos do visual mostra o mapa|Desactivado: la ventana de ojos del aspecto muestra el mapa
+2047|Os olhos aparecem no lugar do mapa em todos os visuais de mapa (para testar antes de ter um visual de olhos)|Los ojos aparecen en lugar del mapa en todos los aspectos de mapa (para probarlos antes de tener un aspecto de ojos)
+2048|Olhos de naga|Ojos de naga
+2049|Olhos de falcão|Ojos de halcón
+2050|O visual falcão sempre usa os olhos de falcão · o visual naga deixa você escolher|El aspecto halcón siempre usa los ojos de halcón · el aspecto naga te deja elegir
+2051|No início os olhos dizem "Olá" e este nome · vazio = sem cumprimento|Al empezar los ojos dicen "Hola" y este nombre · vacío = sin saludo
+2052|Qual cor em qual velocidade|Qué color a qué velocidad
+2053|Abaixo de|Por debajo de
+2054|a|a
+2055|Acima de|Por encima de
+2056|− / + muda 5 km/h · toque no nome de uma cor para mudar a cor daquela faixa|− / + mueve 5 km/h · toca el nombre de un color para cambiar el color de esa franja
+2057|Voltar aos valores do app|Volver a los valores de la app
+2058|Cor desta faixa|Color de esta franja
+2059|Teste antes do trajeto|Pruébalo antes del viaje
+2060|Deslize para ver a cor dos olhos numa velocidade|Desliza para ver el color de los ojos a una velocidad
+2061|Exemplo · na moto os olhos piscam e mudam de humor com o trajeto|Ejemplo · en la moto los ojos parpadean y cambian de ánimo con el viaje
+2062|A cor real é a do visual na moto (aqui, dourado)|El color real es el del aspecto de la moto (aquí, dorado)
+2063|Desligado · toque para ligar os olhos|Desactivado · toca para activar los ojos
+2064|cor pela velocidade|color según la velocidad
+2065|cor do visual|color del aspecto
+2066|cumprimenta|saluda
+2067|km/h|km/h
+2068|Os olhos de imagem são para visuais de mapa · no visual naga / falcão a moto continua mostrando os olhos daquele visual|Los ojos de imagen son para aspectos de mapa · en el aspecto naga / halcón la moto sigue mostrando los ojos de ese aspecto
+2069|− / + muda 5 km/h (as velocidades ficam pelo menos 10 de distância) · toque no nome de uma cor para mudar a cor daquela faixa|− / + mueve 5 km/h (las velocidades quedan al menos a 10 de distancia) · toca el nombre de un color para cambiar el color de esa franja
+2070|A imagem acima mostra os olhos de imagem · esta cor é para os olhos no visual naga / falcão|La imagen de arriba muestra los ojos de imagen · este color es para los ojos del aspecto naga / halcón
+2071|Adicionar como parada|Añadir como parada
+2072|Ir para cá (em vez da rota atual)|Ir aquí (en lugar de la ruta actual)
+2073|Ir para cá|Ir aquí
+2074|Adicionar como parada (antes do destino)|Añadir como parada (antes del destino)
+2075|⭐ Salvar como favorito|⭐ Guardar como favorito
+2076|📍 Marcar o local com um alfinete|📍 Fijar el lugar con un pin
+2077|Já há 5 paradas · remova uma primeiro|Ya hay 5 paradas · quita una primero
+2078|· chega antes de escurecer ✓|· llega antes del anochecer ✓
+2079|· chega depois de escurecer ~|· llega después del anochecer ~

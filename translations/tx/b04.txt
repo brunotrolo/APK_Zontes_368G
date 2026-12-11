@@ -1,0 +1,160 @@
+640|Você pode baixar e salvar agora (tem internet), depois conecte ao Wi-Fi da moto e toque em Verificar de novo\n|Puedes descargarlo y guardarlo ahora (tienes internet), luego conéctate al Wi-Fi de la moto y toca Revisar otra vez\n
+641|Baixado e salvo no celular ✓\nConecte ao Wi-Fi da moto e toque em Verificar de novo (não precisa de internet)|Descargado y guardado en el móvil ✓\nConéctate al Wi-Fi de la moto y toca Revisar otra vez (no hace falta internet)
+642|Mapa ao longo da rota baixado\n\nDados do mapa:|Mapa a lo largo de la ruta descargado\n\nDatos del mapa:
+643|Baixar mapa ao redor deste local · toque para escolher|Descargar mapa alrededor de este lugar · toca para elegir
+644|Mapa baixado\n\nDados do mapa:|Mapa descargado\n\nDatos del mapa:
+645|Download incompleto (|Descarga incompleta (
+646|O download falhou (|La descarga falló (
+647|O download falhou (|La descarga falló (
+648|O download falhou (HTTP|La descarga falló (HTTP
+649|O download falhou (redirecionamento)|La descarga falló (redirección)
+650|melhor que a média|mejor que la media
+651|Melhor|Mejor
+652|Diesel|Diésel
+653|Não recebeu o arquivo inteiro da moto - tente de novo (nada mudou na moto)|No se recibió el archivo completo de la moto - inténtalo de nuevo (no cambió nada en la moto)
+654|Copiar arquivos do painel|Copiar archivos del panel
+655|Copiar arquivos do painel (motos não compatíveis)|Copiar archivos del panel (motos no compatibles)
+656|Ver|Ver
+657|Pré-visualizar · comprar|Vista previa · comprar
+658|Pré-visualização grande|Vista previa grande
+659|Olhe o painel da moto: ele escurece por alguns segundos e volta com as novas cores\n• Use o menu Estilo no painel para ver Wild / Sport / Cozy / City\n|Mira el panel de la moto: se oscurece unos segundos y vuelve con los colores nuevos\n• Usa el menú Estilo del panel para ver Wild / Sport / Cozy / City\n
+660|Ver o painel da moto (ODO)|Ver el panel de la moto (ODO)
+661|Ver registro (enviar ao criador do app)|Ver registro (enviar al creador de la app)
+662|Todas as estatísticas|Todas las estadísticas
+663|out|oct
+664|OK|OK
+665|Verificar antes da restauração de fábrica|Revisar antes del restablecimiento de fábrica
+666|Detecção de queda (beta)|Detección de caídas (beta)
+667|Queda detectada|Caída detectada
+668|Queda detectada · contagem regressiva|Caída detectada · cuenta atrás
+669|Queda detectada, mas "Estou bem" foi tocado|Caída detectada, pero se tocó "Estoy bien"
+670|Queda detectada!|¡Caída detectada!
+671|Queda detectada! Enviando SOS em|¡Caída detectada! Enviando SOS en
+672|Queda detectada: impacto|Caída detectada: impacto
+673|Queda detectada: ninguém cancelou em 30 segundos → SOS enviado|Caída detectada: nadie canceló en 30 segundos → SOS enviado
+674|Verificar moto|Revisar moto
+675|Verificação da moto concluída, mas a solicitação não pôde ser enviada porque o celular fica sem internet no Wi-Fi da moto\n\n|Revisión de la moto hecha, pero no se pudo enviar la solicitud porque el móvil no tiene internet en el Wi-Fi de la moto\n\n
+676|Verificar de novo|Revisar otra vez
+677|Verificar a moto de novo (recomeçar do passo 1)|Revisar la moto otra vez (empezar de nuevo desde el paso 1)
+678|Detecção de queda:|Detección de caídas:
+679|Verificar de novo|Revisar otra vez
+680|Verificado, nada mudou ainda\nSerá removido:|Revisado, aún no cambió nada\nSe quitará:
+681|Não foi possível verificar (|No se pudo revisar (
+682|Agora|Ahora
+683|Agora: ligue a chave, conecte ao Wi-Fi da moto (ZT_...) e toque em "Verificar moto"\nIsto só verifica, não altera nada na moto|Ahora: gira la llave, conéctate al Wi-Fi de la moto (ZT_...) y toca "Revisar moto"\nEsto solo revisa, no cambia nada en la moto
+684|Estou aqui agora (posição no momento do envio, não é rastreamento ao vivo)|Estoy aquí ahora (posición en el momento del envío, no es seguimiento en vivo)
+685|A moto não está enviando a temperatura do líquido de arrefecimento agora|La moto no está enviando la temperatura del refrigerante ahora
+686|Aproximadamente quantos litros há no tanque agora (tanque|Aproximadamente cuántos litros hay en el depósito ahora (depósito
+687|O verificador da moto vindo do quadro central é inválido|El comprobador de la moto de la central del grupo no es válido
+688|Contador da própria moto:|Contador propio de la moto:
+689|Contador da própria moto: lido pelo Wi-Fi da moto (próximo kit de painel)|Contador propio de la moto: leído por el Wi-Fi de la moto (próximo kit de panel)
+690|Os números conferem com a página de estatísticas do Fuelio · nomes e posições dos postos ficam só neste celular|Las cifras coinciden con la página de estadísticas de Fuelio · los nombres y posiciones de las gasolineras se quedan solo en este móvil
+691|Números de combustível|Cifras de combustible
+692|Quadro central configurado|Central del grupo configurada
+693|Quadro central configurado (dono)\nO caderno de abastecimento também enviará uma cópia para sua Planilha Google|Central del grupo configurada (dueño)\nEl libro de combustible también enviará una copia a tu Hoja de cálculo de Google
+694|Ajustes de bateria|Ajustes de batería
+695|Definir nível do tanque|Definir nivel del depósito
+696|Definido como painel original - vale depois de desligar/ligar a chave|Configurado como panel de serie - surte efecto tras apagar/encender la llave
+697|A localização lida está estranhamente longe (|La ubicación leída está inusualmente lejos (
+698|A última posição não é num posto · toque para digitar um nome ou escolha abaixo|La última posición no es en una gasolinera · toca para escribir un nombre o elige abajo
+699|A posição fica só no seu celular e não é enviada a lugar nenhum até você tocar em Enviar pelo LINE|La posición se queda solo en tu móvil y no se envía a ningún sitio hasta que toques Enviar por LINE
+700|Instalar|Instalar
+701|Instalar / atualizar|Instalar / actualizar
+702|Reinstalar|Reinstalar
+703|Reinstalar (grátis): para moto comprada pelo Google Play, de um celular já usado com esta moto · O visual atual é mantido\nPrecisa de internet: mantenha os dados móveis ligados (não precisa sair do Wi-Fi da moto)|Reinstalar (gratis): para una moto comprada en Google Play, desde un móvil ya usado con esta moto · Se mantiene el aspecto actual\nNecesita internet: mantén los datos móviles activados (no hace falta salir del Wi-Fi de la moto)
+704|Não é possível reinstalar (|No se puede reinstalar (
+705|A instalação tem 8 passos e o app guia cada um (veja todos: toque no cartão "Instalar o painel nesta moto"):\n1-3. Ligue a chave, conecte ao Wi-Fi da moto, verifique a moto\n4. Envie uma solicitação e aguarde o instalador aprovar\n5. Baixe o kit de instalação\n6. Instale na moto\n7-8. Desligue a chave, espere 30 segundos, ligue e veja o novo painel\n\n|La instalación tiene 8 pasos y la app guía cada uno (velos todos: toca la tarjeta "Instalar el panel en esta moto"):\n1-3. Gira la llave, conéctate al Wi-Fi de la moto, revisa la moto\n4. Envía una solicitud y espera a que el instalador apruebe\n5. Descarga el kit de instalación\n6. Instala en la moto\n7-8. Apaga la llave, espera 30 segundos, enciéndela y mira el panel nuevo\n\n
+706|Instalar o painel|Instalar el panel
+707|Instalar o painel nesta moto|Instalar el panel en esta moto
+708|A instalação do novo painel tem 8 passos e o app guia cada um (veja todos: toque no cartão "Instalar o painel nesta moto"):\n1-3. Ligue a chave, conecte ao Wi-Fi da moto, verifique a moto\n4. Compre o direito de instalação para 1 moto no Google Play\n5. Baixe o kit de instalação\n6. Instale na moto\n7-8. Desligue a chave, espere 30 segundos, ligue e veja o novo painel\n\n|La instalación del panel nuevo tiene 8 pasos y la app guía cada uno (velos todos: toca la tarjeta "Instalar el panel en esta moto"):\n1-3. Gira la llave, conéctate al Wi-Fi de la moto, revisa la moto\n4. Compra el derecho de instalación para 1 moto en Google Play\n5. Descarga el kit de instalación\n6. Instala en la moto\n7-8. Apaga la llave, espera 30 segundos, enciéndela y mira el panel nuevo\n\n
+709|Instalação concluída - desligue a chave, espere 30 segundos e ligue de novo|Instalación hecha - apaga la llave, espera 30 segundos y vuelve a encenderla
+710|A instalação falhou|La instalación falló
+711|Falar com o vendedor|Contactar al vendedor
+712|Não foi possível acessar a moto - você está no Wi-Fi da moto?|No se puede acceder a la moto - ¿estás en el Wi-Fi de la moto?
+713|Não foi possível acessar a moto · ligue a chave, conecte o celular ao Wi-Fi da moto (ZT_...) e tente de novo|No se puede acceder a la moto · gira la llave, conecta el móvil al Wi-Fi de la moto (ZT_...) y vuelve a intentarlo
+714|Não foi possível acessar o servidor de mapas (|No se puede acceder al servidor de mapas (
+715|outubro|octubre
+716|Não foi possível acessar o Google Play (precisa de internet: se estiver no Wi-Fi da moto, desligue-o primeiro)|No se puede acceder a Google Play (necesita internet: si estás en el Wi-Fi de la moto, desactívalo primero)
+717|Conecte ao Wi-Fi da moto primeiro e toque em Verificar de novo|Conéctate primero al Wi-Fi de la moto y toca Revisar otra vez
+718|Não é possível conectar ao Wi-Fi da moto pelo app|No se puede conectar al Wi-Fi de la moto desde la app
+719|Não é possível conectar ao Wi-Fi da moto pelo app (|No se puede conectar al Wi-Fi de la moto desde la app (
+720|Conectar ao Wi-Fi da moto pelo app|Conectar al Wi-Fi de la moto desde la app
+721|Conecte ao Wi-Fi da moto uma vez e o app salva o editor de painel; depois crie o design em qualquer lugar e envie para a moto na próxima conexão|Conéctate al Wi-Fi de la moto una vez y la app guarda el editor de panel; luego diseña el panel en cualquier lugar y envíalo a la moto la próxima vez que te conectes
+722|Conectado ao Wi-Fi da moto, mas esta moto ainda não tem o novo painel (este botão só atualiza motos já instaladas)\nMoto nova: cartão "Instalar o painel nesta moto" > Iniciar > Verificar a moto|Conectado al Wi-Fi de la moto, pero esta moto aún no tiene el panel nuevo (este botón solo actualiza motos ya instaladas)\nMoto nueva: tarjeta "Instalar el panel en esta moto" > Iniciar > Revisar la moto
+723|Conectado ao Wi-Fi da moto|Conectado al Wi-Fi de la moto
+724|Não é possível conectar à moto - confira se o celular está no Wi-Fi da moto (ZT_...). Se a moto ainda não tem Wi-Fi: no painel da moto vá em Ajustes > Informações (a página com o QR code do app oficial)|No se puede conectar a la moto - comprueba que el móvil esté en el Wi-Fi de la moto (ZT_...). Si la moto aún no tiene Wi-Fi: en el panel de la moto ve a Ajustes > Información (la página con el código QR de la app oficial)
+725|Conectar sempre que o app abrir|Conectar cada vez que se abra la app
+726|Avançar|Siguiente
+727|A partir de agora você pode trocar o visual na aba "Painel da moto" e atualizar na linha "Atualizar painel da moto" tocando em "Verificar"|A partir de ahora puedes cambiar el aspecto en la pestaña "Panel de la moto" y actualizar en la fila "Actualizar el panel de la moto" tocando "Revisar"
+728|Baixa|Baja
+729|Precisa de pelo menos|Necesita al menos
+730|Precisa de internet: se estiver no Wi-Fi da moto, desligue-o primeiro|Necesita internet: si estás en el Wi-Fi de la moto, desactívalo primero
+731|Precisa de internet para comprar: se estiver no Wi-Fi da moto, desligue-o primeiro|Necesita internet para comprar: si estás en el Wi-Fi de la moto, desactívalo primero
+732|Dados móveis são necessários para baixar (enviar para a moto depois não precisa)|Hacen falta datos móviles para descargar (enviar a la moto después no los necesita)
+733|Dados móveis são necessários para digitar um código|Hacen falta datos móviles para introducir un código
+734|Precisa baixar|Necesita descargar
+735|Precisa do kit de instalação v36 ou mais novo (baixe um kit novo do quadro central)|Necesita el kit de instalación v36 o más nuevo (descarga un kit nuevo de la central del grupo)
+736|Um link de convite (contendo /exec?trip=...) é necessário pelo menos na primeira vez, para o app conhecer o quadro central|Hace falta un enlace de invitación (con /exec?trip=...) al menos la primera vez, para que la app conozca la central del grupo
+737|Remover novo painel|Quitar panel nuevo
+738|Remove o novo painel, as cores, a barra inferior e todo o software de painel modificado. A moto volta ao estado de fábrica\n\nLeva 2-5 minutos. Não desligue a chave\nVocê pode reinstalar com "2. Instalar / atualizar"|Quita el panel nuevo, los colores, la barra inferior y todo el software de panel modificado. La moto vuelve al estado de fábrica\n\nTarda 2-5 minutos. No apagues la llave\nPuedes reinstalar con "2. Instalar / actualizar"
+739|Remover o novo painel?|¿Quitar el panel nuevo?
+740|Remover o novo painel da moto (voltar ao painel original)|Quitar el panel nuevo de la moto (volver al panel de serie)
+741|O novo painel foi removido - desligue a chave, espere 30 segundos e ligue de novo; você verá o painel original|Se quitó el panel nuevo - apaga la llave, espera 30 segundos y vuelve a encenderla; verás el panel de serie
+742|Chegou|Llegó
+743|Chegou:|Llegó:
+744|Vence agora · toque para ver o que precisa|Vence ahora · toca para ver qué necesita
+745|Chegou|Llegó
+746|Suspenso|Suspendido
+747|Fotografar agora|Fotografiar ahora
+748|Tirar foto|Hacer foto
+749|Uma foto do painel da moto com as novas cores ajudaria muito o vendedor|Una foto del panel de la moto con los colores nuevos ayudaría mucho al vendedor
+750|Uma foto do painel com as novas cores para o vendedor seria ótima\n\n|Una foto del panel con los colores nuevos para el vendedor sería genial\n\n
+751|Tirar foto com a câmera veicular|Hacer foto con la cámara de la moto
+752|Fotografando em|Fotografiando en
+753|Se o painel não escurecer e mudar de cor em 20 segundos, o teste não começou: toque em "Enviar resultado do teste de cores" para ver o motivo|Si el panel no se oscurece y cambia de color en 20 segundos, la prueba no empezó: toca "Enviar resultado de la prueba de colores" para ver por qué
+754|Se você só quer o painel original por um tempo, não precisa remover: escolha o tema original no painel da moto ou "Painel original" na página web da moto|Si solo quieres el panel de serie un tiempo, no hace falta quitarlo: elige el tema de serie en el panel de la moto o "Panel de serie" en la página web de la moto
+755|Se o mapa não estiver aberto, o app não sabe que a moto foi desligada; toque no cartão e escolha "Salvar posição atual"\n\n|Si el mapa no está abierto, la app no sabe que se apagó la moto; toca la tarjeta y elige "Guardar posición actual"\n\n
+756|SMS de teste|SMS de prueba
+757|Teste de SMS|Prueba de SMS
+758|O SMS de teste vai só para o número 1 (economiza) · Chamada de teste: liga para o número 1 com o chip escolhido, você pode desligar na hora|El SMS de prueba va solo al número 1 (ahorra) · Llamada de prueba: llama al número 1 con la SIM elegida, puedes colgar enseguida
+759|Teste de SOS (não é real)|Prueba de SOS (no es real)
+760|Teste de SOS de|Prueba de SOS de
+761|Teste de SOS na viagem|Prueba de SOS en el viaje
+762|Teste: vire à esquerda na Avenida Paulista|Prueba: gira a la izquierda en la Avenida Principal
+763|Testar com amigos da viagem|Probar con amigos del viaje
+764|Chamada de teste|Llamada de prueba
+765|Chamada de teste|Llamada de prueba
+766|Viagem|Viaje
+767|Último trajeto|Último viaje
+768|Suas viagens e sua localização serão enviadas ao servidor do dono deste link (as atualizações do painel da moto sempre vêm do quadro central do próprio app)\n\nSó aceite links de pessoas que você conhece e em quem confia|Tus viajes y tu ubicación se enviarán al servidor del dueño de este enlace (las actualizaciones del panel de la moto siempre vienen de la central propia de la app)\n\nAcepta solo enlaces de personas que conoces y en quienes confías
+769|Ambos|Ambos
+770|Funciona enquanto o mapa ou "Gravar um trajeto" estiver ligado (ative "Gravar automaticamente" para não esquecer) · Queda = o celular sofre um impacto forte durante a pilotagem|Funciona mientras el mapa o "Registrar un viaje" están activos (activa "Registro automático" para no olvidarte) · Caída = el móvil recibe un golpe fuerte mientras conduces
+771|Faltam 2 coisas:\n1. Desligue a chave, espere 30 segundos e ligue de novo\n2. No painel da moto, escolha o item 4 "Novo painel"\n\n|Quedan 2 cosas:\n1. Apaga la llave, espera 30 segundos y vuelve a encenderla\n2. En el panel de la moto, elige el elemento 4 "Panel nuevo"\n\n
+772|Não foi possível gerar a imagem do trajeto:|No se pudo crear la imagen del viaje:
+773|Concluído|Hecho
+774|Por que às vezes o local estacionado não é salvo|Por qué a veces no se guarda el lugar de aparcamiento
+775|Não foi possível fazer isso (|No se pudo hacer (
+776|Fontes de dados\n|Fuentes de datos\n
+777|Espaço livre insuficiente na moto|No hay suficiente espacio libre en la moto
+778|O item compartilhado não tem texto nem link\nNo Google Maps, abra o local e toque em "Compartilhar" (não compartilhe uma foto)|El elemento compartido no tiene texto ni enlace\nEn Google Maps, abre el lugar y toca "Compartir" (no compartas una foto)
+779|Espaço insuficiente no celular|No hay suficiente espacio en el móvil
+780|A cada 10 min|Cada 10 min
+781|A cada 15 min|Cada 15 min
+782|a cada 2 anos|cada 2 años
+783|a cada 28.000 km|cada 28.000 km
+784|a cada 3 anos ou 30.000 km|cada 3 años o 30.000 km
+785|A cada 30 min|Cada 30 min
+786|A cada 5 min|Cada 5 min
+787|todos os números|todos los números
+788|dez|dic
+789|dezembro|diciembre
+790|Contagem de 10 s|Cuenta atrás de 10 s
+791|Contagem de 5 s|Cuenta atrás de 5 s
+792|Contado a partir da última revisão em|Contado desde la última revisión a los
+793|Contar como qual revisão?|¿Contar como qué revisión?
+794|Navegar|Navegar
+795|Navegar até aqui?|¿Navegar hasta aquí?
+796|Importar|Importar
+797|Importar do Fuelio|Importar de Fuelio
+798|Importar seu caderno de abastecimento antigo|Importar tu antiguo libro de combustible
+799|Importado|Importado

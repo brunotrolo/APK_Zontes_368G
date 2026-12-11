@@ -1,0 +1,160 @@
+800|Less than last time (
+801|Fuel
+802|Fuel based on 
+803|Fuel used (L)
+804|Fuel total 
+805|Engine oil 10W40 + drain bolt washer
+806|Brake fluid DOT 4
+807|Final drive oil 80W90 + O-ring/washer
+808|Fuel left ~
+809|Fuel left ~12 km ...
+810|Coolant
+811|On the bike now: 
+812|Tell us the last round done
+813|Save
+814|SOS log (newest first)
+815|Log fill-up
+816|Save clip to phone
+817|Couldn't save the clip
+818|Parked bike saved - see it in the app
+819|Save as earlier fill
+820|Save to device
+821|Save and connect
+822|Saved
+823|Saved (first entry: averages start from the next fill-up)
+824|Saved · a partial fill: km/L is worked out with the next full tank
+825|Saved · the phone is on the bike Wi-Fi already; next time the app connects by itself
+826|Saved · next round 
+827|Can't save the file on the phone - make sure the phone has at least 200 MB free
+828|Couldn't save
+829|Couldn't save (
+830|baht
+831|baht fuel cost
+832|baht/km
+833|Baht/L
+834|baht/L, e.g. 38.5
+835|Biggest bill 
+836|Normal (4 g)
+837|Normal (4 g) · recommended
+838|estimate
+839|from about 
+840|from about 2,700 baht · 
+841|Estimate: last reading + distance counted by the phone
+842|Save: short English SMS, 1 message each time (Thai = 2 messages)
+843|Matching the route to Google Maps...
+844|Unlocked 
+845|Unlock and download
+846|Could not unlock: 
+847|Destination
+848|Release now
+849|Station
+850|Fuel station 
+851|Fuel stations: cached on phone 
+852|Fuel stations: not requested yet
+853|Fuel stations: found 
+854|Fuel stations: load failed (
+855|Fuel stations: no mobile data (
+856|Station near this spot
+857|Close
+858|Switch off
+859|Switch the lock off?
+860|Switch off
+861|Off
+862|Off (tap to turn on)
+863|Off - tap to turn on
+864|Off · uses the Wi-Fi the phone is on
+865|Turn map off
+866|Colour trial result
+867|Test SMS result
+868|Rider
+869|The installer approved request %s\n\nTap "Download" to get install kit %s (%.1f MB) over mobile data\nWhen done, join the bike's Wi-Fi and tap "Install"
+870|The installer has approved ✓\n\nTap "Download" to get the install kit
+871|The installer declined request 
+872|May
+873|Nov
+874|SOS ready · try "Send test SMS" to your relatives before a trip
+875|Ready · sends SMS + location to 
+876|Ready · sends to 
+877|November
+878|May
+879|typed in
+880|Not enough space on the bike
+881|Area too large: over 
+882|free · not downloaded
+883|Free, no SMS, no call · Trip friends will see you in red as "SOS test" on their bike screen/app, with a phone alert for 10 minutes
+884|Later
+885|Later the screen program stopped; the bike restarted the screen by itself (own colours again)
+886|m
+887|Jan
+888|January
+889|Jun
+890|June
+891|Mar
+892|March
+893|New version available 
+894|Designs waiting to send to the bike: 
+895|Phone limit reached
+896|The phone is on another Wi-Fi (not the bike's) · go to Wi-Fi settings and pick the bike's ZT_...
+897|Phones that lose internet when joined to the bike's Wi-Fi can use this method
+898|This phone cannot buy through Google Play (sign in to the Play Store or update it first)
+899|This phone has no impact sensor
+900|Some phones (Infinix, Samsung, realme, etc.) kill background apps to save battery; set this app's battery to "Unrestricted"\n\n
+901|Many phones have no internet while on the bike's Wi-Fi: turn off the bike's Wi-Fi (use mobile data), then tap "Start" > Send pending request\n
+902|Phone doesn't list its SIMs · using the device's call SIM
+903|Phone doesn't list its SIMs · using auto
+904|Cancel
+905|Cancel (nothing happened)
+906|SOS cancelled
+907|SOS cancelled: 
+908|Cancel request
+909|Cancel request 
+910|Cancel the pending request
+911|Discarded a misread destination (over 1,500 km away)
+912|Cancel route
+913|Cancel route to 
+914|Cancelled, not sent
+915|Cancelled, SOS not sent
+916|Not bought yet: 
+917|Could not confirm the purchase yet (
+918|Still waiting for the installer to approve (code 
+919|Couldn't send the request yet (
+920|Couldn't send to Google Sheet yet (
+921|Location not found yet
+922|Could not check with the hub yet (
+923|still factory
+924|No data from Google Maps yet\nStart navigation in Google Maps first, then come back and tap here
+925|No data from the bike yet
+926|No install requests yet
+927|No parked bike yet · the app saves it when you key off (map must be on while riding), or tap the card and choose "Save current location"
+928|No station name yet
+929|No install kit yet
+930|No install kit on the hub yet\nAdd the .u3k file link to the "ชุดติดตั้ง" sheet first
+931|No install kit on this phone yet\nTap "Kit" > Download from hub (needs internet)
+932|No rides yet · tap "Start recording" or keep the map on while riding, then share as an image
+933|No ride to share yet
+934|No entries yet
+935|No records yet · tap "Serviced" after every visit
+936|No entries yet · log the ODO at every fill-up and the app works out km/L
+937|No records yet · note the ODO at every fill, the app works out km/L · Fuelio import available
+938|No service record yet: following the schedule · tap "Service done" with the last service ODO to count the way the bike does
+939|No trial result on the bike yet
+940|No code yet · contact to buy
+941|No list yet · internet needed the first time
+942|No new version on the hub yet
+943|No photos yet · tap "Take photo" above
+944|Nothing else to do yet, tap "Check bike" first
+945|No relative's number yet
+946|No friends sharing location yet
+947|No map here yet (no mobile data)
+948|No map here yet - download it in the app
+949|No map on the phone yet
+950|No map on the phone yet\n\nTap "Download" at home first (on home Wi-Fi or mobile data), then turn the map on when joined to the bike's Wi-Fi
+951|ODO unknown
+952|Location unknown - open the map first, then send the message again
+953|Phone location unknown yet\n\nTurn on location (GPS), open Google Maps for a moment, then tap again
+954|Not now
+955|Not yet
+956|This item is not on sale in Google Play yet
+957|not bought
+958|Not checked yet (needs internet)
+959|Not set up · add 1-3 relatives' numbers; in an emergency hold 3 sec to send SMS + location

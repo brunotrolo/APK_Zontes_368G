@@ -1,0 +1,160 @@
+2240|Toque = escolher · segure = compartilhar / separar / apagar|Toque = elegir · mantén pulsado = compartir / separar / borrar
+2241|Ainda sem viagens\nToque em "Iniciar registro" ou mantenha o mapa aberto durante a pilotagem e depois compartilhe como imagem|Aún no hay viajes\nToca "Iniciar registro" o mantén el mapa abierto mientras conduces y luego compártelo como imagen
+2242|Viagem de vários dias em andamento|Viaje de varios días en curso
+2243|%d trajetos|%d trayectos
+2244|● gravando|● registrando
+2245|Toque nas viagens para escolher|Toca los viajes para elegirlos
+2246|Escolha pelo menos 2 viagens e toque em "Juntar viagens"\nex.: hoje e ontem|Elige al menos 2 viajes y pulsa "Unir viajes"\np. ej. hoy y ayer
+2247|Escolha primeiro as viagens para compartilhar (várias viagens = uma imagem)|Elige primero los viajes que quieres compartir (varios viajes = una imagen)
+2248|Trajetos registrados|Trayectos registrados
+2249|trajetos|trayectos
+2250|mais quente|más caliente
+2251|normal para este celular|normal para este móvil
+2252|Verde normal · âmbar morno (%.0f°+) · vermelho quente (%.0f°+)|Verde normal · ámbar templado (%.0f°+) · rojo caliente (%.0f°+)
+2253|R$/litro|$/litro
+2254|km desde o último abastecimento|km desde el último repostaje
+2255|abaixo da sua média|por debajo de tu media
+2256|Sua média|Tu media
+2257|Não é tanque cheio: o km/L é calculado no próximo abastecimento completo|No es depósito lleno: el km/L se calcula con el próximo repostaje completo
+2258|Hodômetro|Odómetro
+2259|Apagar este registro|Borrar este registro
+2260|Isto não pode ser desfeito|Esto no se puede deshacer
+2261|Geral|General
+2262|Moto e conexão|Moto y conexión
+2263|Dados e backup|Datos y copia de seguridad
+2264|Dono|Dueño
+2265|Avançado|Avanzado
+2266|Imagens enviadas para a moto|Imágenes enviadas a la moto
+2267|Verificar|Revisar
+2268|Mapa fluido|Mapa fluido
+2269|Olhos|Ojos
+2270|Minha moto · conectada|Mi moto · conectada
+2271|Minha moto · não conectada|Mi moto · no conectada
+2272|Painel da moto|Panel de la moto
+2273|App|App
+2274|Conectar sozinho ao ligar a chave:|Conexión automática al girar la llave:
+2275|Fluido:|Fluido:
+2276|256 cores:|256 colores:
+2277|Seguir o Google:|Seguir Google:
+2278|· atualizado|· actualizado
+2279|Novo|Nuevo
+2280|Backup · restaurar de arquivo|Copia de seguridad · restaurar desde archivo
+2281|Falar com o desenvolvedor · sobre o app|Contactar al desarrollador · acerca de la app
+2282|Instalar numa moto nova · motos registradas|Instalar en una moto nueva · motos registradas
+2283|· solicitações|· solicitudes
+2284|· motos aguardando|· motos esperando
+2285|Ligado:|Activado:
+2286|· margem de combustível|· margen de combustible
+2287|· pausa a cada|· descanso cada
+2288|Avisos no painel da moto|Avisos en el panel de la moto
+2289|Um aviso por vez, 10 segundos cada · lado direito abaixo da etiqueta do posto · enquanto o mapa está no painel da moto|Un aviso cada vez, 10 segundos cada uno · lado derecho bajo la etiqueta de la gasolinera · mientras el mapa está en el panel de la moto
+2290|margem (km)|margen (km)
+2291|O próximo posto está mais longe do que o combustível alcança (menos a margem)|La próxima gasolinera está más lejos de lo que alcanza el combustible (menos el margen)
+2292|depois de pilotar por|tras conducir durante
+2293|1,5 h|1,5 h
+2294|2 h|2 h
+2295|3 h|3 h
+2296|Uma parada de 10 minutos recomeça a contagem|Una parada de 10 minutos reinicia la cuenta
+2297|Antes de escurecer|Antes del anochecer
+2298|No mapa em tela cheia (abaixo da bússola)|En el mapa a pantalla completa (bajo la brújula)
+2299|Cidade / estado|Municipio / provincia
+2300|Usa a internet · envia a posição arredondada para ~1 km|Usa internet · envía la posición redondeada a ~1 km
+2301|Altitude (m acima do nível do mar)|Altitud (m sobre el nivel del mar)
+2302|Dos blocos de altitude (baixados de vez em quando) ou do GPS|De las teselas de altitud (descargadas de vez en cuando) o del GPS
+2303|Só no visual de mapa em tela cheia · ambos desligados = sem etiqueta|Solo en el aspecto de mapa a pantalla completa · ambos desactivados = sin etiqueta
+2304|O mapa precisa estar no painel da moto · toque para mostrar o aviso por 10 segundos|El mapa debe estar en el panel de la moto · toca para mostrar el aviso durante 10 segundos
+2305|Redefinir tudo|Restablecer todo
+2306|Redefinir todos os ajustes de ajuda para viagens longas?|¿Restablecer todos los ajustes de ayuda para viajes largos?
+2307|Arraste a foto para movê-la · pinça para zoom|Arrastra la foto para moverla · pellizca para hacer zoom
+2308|Layout|Diseño
+2309|Foto inteira|Foto completa
+2310|Foto em cima|Foto arriba
+2311|Várias fotos|Varias fotos
+2312|Toque em "+ Do celular" para adicionar fotos (até 4)|Toca "+ Del móvil" para añadir fotos (hasta 4)
+2313|Escurecer a foto|Oscurecer la foto
+2314|para os números ficarem fáceis de ler|para que los números se lean fácilmente
+2315|Nome da viagem|Nombre del viaje
+2316|Estilo|Estilo
+2317|Foto inteira: texto branco sobre a foto · as cores abaixo são para os outros layouts|Foto completa: texto blanco sobre la foto · los colores de abajo son para los demás diseños
+2318|Escuro|Oscuro
+2319|Claro|Claro
+2320|Pôr do sol|Atardecer
+2321|Post 4:5|Publicación 4:5
+2322|Story 9:16|Historia 9:16
+2323|Mostrar na imagem|Mostrar en la imagen
+2324|Do celular|Del móvil
+2325|Foto|Foto
+2326|Sem foto|Sin foto
+2327|Tornar a foto principal|Hacerla la foto principal
+2328|Remover esta foto|Quitar esta foto
+2329|Até 4 fotos · toque numa foto para removê-la primeiro|Hasta 4 fotos · toca una foto para quitarla primero
+2330|Algumas fotos não puderam ser abertas|Algunas fotos no se pudieron abrir
+2331|Até 4 fotos|Hasta 4 fotos
+2332|Abrindo as fotos, um momento|Abriendo las fotos, un momento
+2333|Pneu frio:|Neumático frío:
+2334|dia(s))\nPossível vazamento lento. Tente calibrar e confira de novo em um dia|día(s))\nPosible fuga lenta. Prueba a inflarlo y vuelve a comprobarlo en un día
+2335|A pressão do pneu dianteiro continua caindo|La presión del neumático delantero sigue bajando
+2336|A pressão do pneu traseiro continua caindo|La presión del neumático trasero sigue bajando
+2337|Bateria fraca ao ligar a chave|Batería débil al girar la llave
+2338|%.1f V (abaixo do seu ajuste de %.1f V) · Se estiver difícil de dar partida, peça para a oficina verificar a bateria|%.1f V (por debajo de tu ajuste de %.1f V) · Si cuesta arrancar, que el taller revise la batería
+2339|Motor mais quente que o normal|Motor más caliente de lo normal
+2340|Líquido de arrefecimento a %.0f °C por mais de 2 minutos · Se puder parar, deixe o motor descansar|Refrigerante a %.0f °C durante más de 2 minutos · Si puedes parar, deja descansar el motor
+2341|Pneus ainda frios, cuidado na primeira curva|Neumáticos aún fríos, cuidado en la primera curva
+2342|Dianteiro %.0f °C · Traseiro %.0f °C · Some sozinho quando os pneus esquentam|Delantero %.0f °C · Trasero %.0f °C · Se borra solo cuando se calientan los neumáticos
+2343|Alertas de valores da moto|Alertas de valores de la moto
+2344|(com som)|(con sonido)
+2345|Perguntar depois de abastecer|Preguntar tras repostar
+2346|Barras de combustível %d → %d|Barras de combustible %d → %d
+2347|· Hodômetro %,.0f km|· Odómetro %,.0f km
+2348|\nToque para registrar (só informe litros e preço)|\nToca para registrarlo (solo introduce litros y precio)
+2349|Acabou de abastecer?|¿Acabas de repostar?
+2350|Registrar|Registrar
+2351|Toque = detalhes · Toque no círculo = selecionar · Segure = compartilhar / separar / apagar|Toque = detalles · Toca el círculo = seleccionar · Mantén pulsado = compartir / separar / borrar
+2352|vezes|veces
+2353|h pilotadas|h conducidas
+2354|Dias de pilotagem (mais escuro = trajeto mais longo)|Días de conducción (más oscuro = trayecto más largo)
+2355|Mais econômico este mês: %s km/h (~%.1f km/L)|Más económico este mes: %s km/h (~%.1f km/L)
+2356|curvas|curvas
+2357|Toque num círculo para selecionar|Toca un círculo para seleccionar
+2358|Ver detalhes · Análise de curvas|Ver detalles · Análisis de curvas
+2359|Enviar relatório de problema|Enviar informe de problema
+2360|Enviado para a loja, ajuda a resolver mais rápido|Enviado a la tienda, ayuda a solucionarlo antes
+2361|Enviar para a loja|Enviar a la tienda
+2362|Sobre o que é o problema?|¿De qué trata el problema?
+2363|Descreva brevemente|Descríbelo brevemente
+2364|Quando aconteceu, o que você estava fazendo?|¿Cuándo pasó y qué estabas haciendo?
+2365|ex.: O mapa não apareceu no painel da moto ao sair de casa|p. ej. El mapa no apareció en el panel de la moto al salir de casa
+2366|Anexado|Adjunto
+2367|Dados do app|Datos de la app
+2368|O que o app registrou mais recentemente (100 linhas)|Lo último que registró la app (100 líneas)
+2369|Dados da moto|Datos de la moto
+2370|Lendo da moto…|Leyendo de la moto…
+2371|Foto (opcional)|Foto (opcional)
+2372|ex.: um print ou uma foto do painel da moto|p. ej. una captura o una foto del panel de la moto
+2373|Escolher foto|Elegir foto
+2374|Não enviado: nome / senha do Wi-Fi · e-mail · número de telefone · localização (o app remove antes de enviar)|No se envía: nombre / contraseña del Wi-Fi · correo · número de teléfono · ubicación (la app los quita antes de enviar)
+2375|Ver o que será enviado ›|Ver qué se enviará ›
+2376|1 relatório ainda está aguardando internet: será enviado automaticamente quando houver conexão|1 informe sigue esperando internet: se enviará automáticamente cuando haya conexión
+2377|Lido da moto:|Leído de la moto:
+2378|linhas (versão do kit · registro do carregador)|líneas (versión del kit · registro del cargador)
+2379|Não conectado ao Wi-Fi da moto agora: sem dados da moto (conecte ao Wi-Fi da moto primeiro se o problema for no painel)|No conectado al Wi-Fi de la moto ahora: sin datos de la moto (conéctate primero al Wi-Fi de la moto si el problema está en el panel)
+2380|A loja pausou os relatórios por enquanto · envie pelo LINE|La tienda pausó los informes por ahora · envíalo por LINE
+2381|Primeiro descreva brevemente o que aconteceu|Primero describe brevemente lo que pasó
+2382|Ainda sem internet|Aún sin internet
+2383|Relatório salvo no celular · o app enviará quando houver conexão (abra o app quando tiver internet)|Informe guardado en el móvil · la app lo enviará cuando haya conexión (abre la app cuando tengas internet)
+2384|Enviando…|Enviando…
+2385|Enviado ✓|Enviado ✓
+2386|Relatório nº|Informe n.º
+2387|\nInforme este número à loja se conversar pelo LINE|\nDa este número a la tienda si hablas por LINE
+2388|\nSalvo. O app tentará de novo quando você abri-lo · ou toque em "Enviar pelo LINE"|\nGuardado. La app lo volverá a intentar al abrirla · o toca "Enviar por LINE"
+2389|Não foi possível enviar:|No se pudo enviar:
+2390|Abrindo foto…|Abriendo foto…
+2391|Não é possível abrir esta foto|No se puede abrir esta foto
+2392|1 foto adicionada (|1 foto añadida (
+2393|Música no painel da moto|Música en el panel de la moto
+2394|Não foi possível ler a localização do que foi compartilhado · arraste o mapa para o alfinete ficar no destino, ou volte e busque pelo nome\n(Você pode enviar um relatório de problema para a loja ensinar o app a ler isso)|No se pudo leer la ubicación de lo compartido · arrastra el mapa para que el pin quede en tu destino, o vuelve y busca por nombre\n(Puedes enviar un informe de problema para que la tienda enseñe a la app a leerlo)
+2395|Perguntar depois de abastecer|Preguntar tras repostar
+2396|Pressão dos pneus|Presión de los neumáticos
+2397|Bateria|Batería
+2398|Calor|Calor
+2399|Pneus frios|Neumáticos fríos

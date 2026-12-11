@@ -1,0 +1,157 @@
+0|(O Android não deixa um app ligar o GPS sozinho enquanto está fechado; por isso abra o app uma vez ao começar a pilotar)|(Android no permite que una app active el GPS sola mientras está cerrada; por eso abre la app una vez al empezar a conducir)
+1|Buscando arquivo... (fique perto da moto e mantenha a tela do celular ligada)|Obteniendo archivo... (quédate cerca de la moto y mantén la pantalla del móvil encendida)
+2|última vez|última vez
+3|Verificado|Comprobado
+4|Enviado|Enviado
+5|Conectado à moto|Conectado a la moto
+6|Software do painel preparado|Software del panel preparado
+7|Software do painel na moto|Software del panel en la moto
+8|Completo, confere com a moto ✓|Completo, coincide con la moto ✓
+9|Arquivos completos e corretos|Archivos completos y correctos
+10|›  toque para trocar|›  toca para cambiar
+11|›  toque para escolher|›  toca para elegir
+12|(últimos 5 abastecimentos|(últimos 5 repostajes
+13|(solicitação repetida)|(solicitud repetida)
+14|(padrão)|(predeterminado)
+15|(da moto)|(de la moto)
+16|(salvo manualmente)|(guardado manualmente)
+17|(pago pelo Google Play)|(pagado con Google Play)
+18|(pago pelo Google Play) ·|(pagado con Google Play) ·
+19|(repete só para o número 1)|(se repite solo al número 1)
+20|(local em|(ubicación a las
+21|(os existentes não são alterados) e configurações|(los existentes no se tocan) y ajustes
+22|(estim.)|(estim.)
+23|(ainda não definido)|(aún no definido)
+24|(mostradores duplos)|(relojes dobles)
+25|(caderno de abastecimento)|(libro de combustible)
+26|(mais importante)|(lo más importante)
+27|(não desligue a chave)|(no apagues la llave)
+28|(permita "Telefone" para o app)|(permite "Teléfono" para la app)
+29|(o original fica guardado na moto e pode ser restaurado; leva cerca de 3-5 minutos a mais)|(el original se guarda en la moto y se puede restaurar; tarda unos 3-5 minutos más)
+30|daqui (em linha reta)|desde aquí (en línea recta)
+31|(neon quadrado)|(neón cuadrado)
+32|(app Painel 368G) - não é uma emergência real|(app Panel 368G) - no es una emergencia real
+33|(arquivo de atualização: não instala em moto nova)|(archivo de actualización: no se instala en una moto nueva)
+34|(se falhar, tenta o outro chip)|(si falla, prueba la otra SIM)
+35|(opcional)|(opcional)
+36|- aguardando localização (mantenha o mapa aberto)|- esperando ubicación (mantén el mapa abierto)
+37|- nada foi restaurado|- no se restauró nada
+38|?\nSua posição deixará de ser compartilhada com os amigos|?\nTu posición dejará de compartirse con los amigos
+39|MB\n\nMelhor no Wi-Fi de casa; mantenha o app aberto até terminar|MB\n\nMejor en el Wi-Fi de casa; mantén la app abierta hasta que termine
+40|[via|[vía
+44|· %.1f MB/s|· %.1f MB/s
+45|· tempo esgotado (a cada|· se acabó el tiempo (cada
+46|· kit|· kit
+47|· Cair num buraco ou frear forte e seguir viagem não conta · Se o celular cair da moto ou a bateria acabar, isto não pode ajudar|· Caer en un bache o frenar fuerte y seguir no cuenta · Si el móvil se cae de la moto o se agota la batería, esto no puede ayudar
+48|· detecção de queda: aguardando mapa/registro de trajeto|· detección de caída: esperando mapa/registro de viaje
+49|· detecção de queda: monitorando|· detección de caída: vigilando
+50|· instalado|· instalado
+51|· conectado|· conectado
+52|· conecta ao tocar|· se conecta al tocar
+53|· conecta quando o app abre|· se conecta al abrir la app
+54|· mínimo|· mínimo
+55|· tanque|· depósito
+56|· vence em|· vence a los
+57|· Se estiver numa viagem, os amigos veem um SOS vermelho no painel da moto deles e recebem um alerta no celular · Você tem 10 segundos para cancelar antes do envio|· Si estás en un viaje, los amigos ven un SOS rojo en el panel de su moto y reciben una alerta en el móvil · Tienes 10 segundos para cancelar antes del envío
+58|· às|· a las
+59|· celulares|· móviles
+60|· continua funcionando normalmente|· sigue funcionando como siempre
+61|· ainda sem registro no app|· aún sin registro en la app
+62|· Não comprado|· No comprado
+63|· códigos de conjunto de cores|· códigos de juegos de colores
+64|· compatível|· compatible
+65|· compatível (moto original)|· compatible (moto de serie)
+66|· aguardando|· esperando
+67|· tentou|· intentado
+68|· pode enviar uma vez no Wi-Fi da moto|· se puede enviar una vez en el Wi-Fi de la moto
+69|· para sozinho após 10 min longe da moto|· se detiene sola tras 10 min lejos de la moto
+70|· média|· media
+71|· revisão|· revisión
+72|· lembrete|· recordatorio
+73|· Os amigos precisam do app 1.12.0 ou mais novo · Peça um print se algo parecer errado|· Los amigos necesitan la app 1.12.0 o más nueva · Pídeles una captura si algo se ve mal
+74|· design mais recente escolhido, aparece depois de desligar e ligar a chave|· diseño más reciente elegido, aparece tras apagar y encender la llave
+75|· restante ~|· restante ~
+76|· visto por último|· visto por última vez
+77|· amigos da viagem avisados|· amigos del viaje avisados
+78|· depois liga para o número 1|· luego llama al número 1
+79|· em cache:|· en caché:
+80|· design mais recente aplicado|· diseño más reciente aplicado
+81|· design mais recente aplicado, o painel da moto muda em 2-3 segundos|· diseño más reciente aplicado, el panel de la moto cambia en 2-3 segundos
+82|· funciona em 2 celulares|· funciona en 2 móviles
+83|· Funciona em 2 celulares · Para a moto à qual este celular está conectado|· Funciona en 2 móviles · Para la moto a la que está conectado este móvil
+84|· 2 celulares · só na primeira moto em que o código for usado|· 2 móviles · solo en la primera moto en la que se use el código
+85|· mais recentes primeiro|· más recientes primero
+86|km|km
+87|km  ▾|km  ▾
+88|km (|km (
+89|km restantes (a concessionária definiu em|km restantes (el concesionario lo fijó en
+90|km + 4.000 (do jeito que a moto conta)|km + 4.000 (como lo cuenta la moto)
+91|km ·|km ·
+92|km · toque em "Revisado" se já foi feito|km · toca "Revisado" si ya está hecho
+93|km · custo de combustível|km · coste de combustible
+94|km · nenhum posto encontrado num raio de 25 km|km · no hay gasolinera en 25 km
+95|km ·|km ·
+96|km · atrasado em|km · atrasado por
+97|km restantes · toque para ver o que precisa|km restantes · toca para ver qué necesita
+98|km · informe o hodômetro para o app fazer a contagem e lembrar você|km · introduce el odómetro para que la app haga la cuenta atrás y te avise
+99|km, lembrete|km, recordatorio
+100|km desde o último abastecimento (|km desde el último repostaje (
+101|km/h|km/h
+102|km/h), não é queda|km/h), no es una caída
+103|km/L|km/L
+104|km/L|km/L
+105|km/L ·|km/L ·
+106|, precisa de ajuda urgente\n|, necesita ayuda urgente\n
+107|mensagens (+ "Estou bem" ao parar)|mensajes (+ "Estoy bien" al parar)
+108|mensagem(ns) por número · Se todas forem enviadas, até|mensaje(s) por número · Si se envían todos, hasta
+109|amigo(s)|amigo(s)
+110|completo e correto|completo y correcto
+111|vez(es)|vez/veces
+112|abastecimentos (o resto já está aqui, ignorado)|repostajes (el resto ya está aquí, omitido)
+113|abastecimentos ·|repostajes ·
+114|abastecimentos · último ODO|repostajes · último ODO
+115|vezes, a cada|veces, cada
+116|#|#
+117|uma vez|una vez
+118|envios feitos · toque em "Parar SOS" quando estiver seguro|envíos hechos · toca "Detener SOS" cuando estés a salvo
+119|clipes|clips
+120|motos|motos
+121|(Ajustes > Motos registradas)|(Ajustes > Motos registradas)
+122|· aguardando|· esperando
+123|\n\nAntes de ativar, confira se todas as motos de clientes em uso estão na lista (os clientes precisam atualizar o app para 1.18 e conectar à moto uma vez com internet)\nVocê pode desativar a qualquer momento|\n\nAntes de activar, asegúrate de que todas las motos de clientes en uso estén en la lista (los clientes deben actualizar la app a 1.18 y conectarse a la moto una vez con internet)\nPuedes desactivarlo en cualquier momento
+124|de|de
+125|h|h
+126|h atrás|h atrás
+127|conjuntos ·|juegos ·
+128|precisa|necesita
+129|Teste de SOS (não é uma emergência real)|Prueba de SOS (no es una emergencia real)
+130|via|vía
+131|opaco|opaco
+132|a cada|cada
+133||
+134|min|min
+135|min · repete para|min · se repite a
+136|min,|min,
+137|min)|min)
+138|min atrás|min atrás
+139|R$|$
+140|reais|$
+141|baht ·|baht ·
+142|baht · ainda não comprado|baht · aún no comprado
+143|reais)|$)
+144|R$/km|$/km
+145|R$/L|$/L
+146|reais|$
+147|cerca de|unos
+148|está seguro agora (|ya está a salvo (
+149|pronto|listo
+150|imagens/s|imágenes/s
+151|m|m
+152|m (|m (
+153|m de distância · toque para trocar|m de distancia · toca para cambiar
+154|caiu|se cayó
+155|registros|registros
+156|registros (os existentes não são alterados) e configurações|registros (los existentes no se tocan) y ajustes
+157|fotos|fotos
+158|L|L
+159|L ·|L ·

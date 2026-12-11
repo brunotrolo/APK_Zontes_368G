@@ -1,0 +1,160 @@
+2880|Internet is on, go ahead · keep the app open until it finishes
+2881|Leave the app open with internet: it checks by itself every minute and tells you once approved, with the download button\nTo check yourself: Other > Check now if approved
+2882|Bike supported ✓ but the bike's Wi-Fi name cannot be read yet
+2883|The purchase is tied to this bike by the bike's Wi-Fi name (ZT_...). The app cannot read the name yet, so the purchase page is not opened · nothing has been charged\n\n
+2884|Try this:\n1. Turn on the phone's "Location" (GPS) and allow the location permission for this app (Android lets an app read the Wi-Fi name only with this permission)\n2. With the phone on the bike's Wi-Fi (ZT_...), tap "Check bike" again\n\n
+2885|Still not working: tap "Send report" and send it to the shop by LINE
+2886|This V1 bike can use the shop's look kit\n\nYou get: more than 30 full-screen looks · pick a look in the app, it changes at once while parked · the map from the app fills the bike's screen\n\n
+2887|\n\nAfter buying, the app downloads the kit and installs it, no waiting for the shop to approve (the same steps as a V2 bike)
+2888|\n\nNext: tap "Send code" to send this code to the installer by chat, then wait for approval\nThe app tells you once approved (leave the app open with internet, it checks every minute)
+2889|)\n\nNo need to check the bike again, the app has kept the request
+2890|\n\nWith internet the app sends it by itself, or tap "Send request" on the bike screen install card
+2891|1. Leave the bike's Wi-Fi so the phone has internet (mobile data or a Wi-Fi with internet), then keep this app open for 10 seconds (the app fetches the checker and keeps it)\n2. Join the bike's Wi-Fi again, then tap check bike\n\nNothing has changed on the bike
+2892|Last check 
+2893| · the shop has not approved yet
+2894|)\n\nIf you have not sent the code to the installer yet, tap "Send code"\nYou can leave the app open: it checks by itself every minute; once approved the "Download" button appears
+2895| · could not check
+2896|Purchase confirmed (no. %s)\n\nTap "Download" to get install kit %s (%.1f MB), needs internet\nWhen done, join the bike's Wi-Fi and tap "Install"
+2897|The installer approved request %s\n\nTap "Download" to get install kit %s (%.1f MB), needs internet\nWhen done, join the bike's Wi-Fi and tap "Install"
+2898|\n\nYou can tap "Download" again, no extra charge
+2899|\n\nStep 1: download (needs internet: mobile data or a Wi-Fi with internet)\nStep 2: join the bike's Wi-Fi, then tap "Update kit" again to install
+2900|Bought through Google Play, but it could not be confirmed with the hub yet (no internet at that time)\n\n
+2901|Internet is back: tap "Confirm purchase"
+2902|\n\nNo need to buy again, no extra charge
+2903|Bike supported ✓ (V1 bike)\n\n368G look kit for this V1 bike, 1 bike\n• More than 30 full-screen looks, picked in the app, changed at once while parked\n• The map from the app fills the bike's screen\n• New kits are free updates\n• Only for the bike that was checked · installing again on the same bike is free\n\n
+2904|\n\nNo internet now, so you cannot buy yet\n
+2905|\nThen tap "Buy" on the install card again (no need to check the bike again)
+2906|)\n\nNo need to buy again, the app has kept the purchase
+2907|Install again (free): a bike already bought through Google Play, from a phone that was used with this bike · the look in use does not change\nNeeds internet
+2908| (on now ✓)
+2909|Restoring needs internet\n\n
+2910|This device has no mobile data, and the bike's Wi-Fi has no internet:\n1. Leave the bike's Wi-Fi and join a Wi-Fi with internet (home Wi-Fi, or a hotspot from another phone)\n2. Come back to this app and tap again\nNo need to check the bike again · join the bike's Wi-Fi again only when you tap "Install"
+2911|Turn on mobile data or join a Wi-Fi with internet, then tap again
+2912|Join a Wi-Fi with internet (home Wi-Fi, or a hotspot from another phone), then tap again
+2913|⚠ No internet now: keep mobile data on (no need to leave the bike's Wi-Fi)
+2914|⚠ This device has no mobile data: leave the bike's Wi-Fi and join a Wi-Fi with internet first (home / hotspot)
+2915|⚠ No internet now: turn on mobile data or join a Wi-Fi with internet
+2916|⚠ No internet now: join a Wi-Fi with internet (home / hotspot)
+2917|1. Leave the bike's Wi-Fi so the phone has internet (mobile data or a Wi-Fi with internet), then keep this app open for 10 seconds (the app fetches it and keeps it)\n2. Join the bike's Wi-Fi again, then tap factory reset again\n\nNothing has changed on the bike
+2918|No internet
+2919|• Keep mobile data on, no need to leave the bike's Wi-Fi\n• If the Google Play purchase page does not open or says there is no internet: turn the phone's Wi-Fi off for a moment, then tap again\n• A device without mobile data (tablet): leave the bike's Wi-Fi and join a Wi-Fi with internet first\n• No need to check the bike again, the app remembers this bike
+2920|No need to buy again\nGive the phone internet (mobile data or a Wi-Fi with internet), then tap this button
+2921|The installer has to approve first\nGive the phone internet (mobile data or a Wi-Fi with internet), then tap this button
+2922|▼ Waiting for the shop · tap this button to check now
+2923|▼ Tap this yellow button to send the code to the shop by LINE
+2924|\nSend a request to the installer; once approved you can install by yourself (needs internet)
+2925|Keep mobile data on (no need to leave the bike's Wi-Fi), then tap again · if it is on and still fails (no data left / no signal): leave the bike's Wi-Fi and join a Wi-Fi with internet
+2926|+ Add a photo from the phone (My photo)
+2927|Remove this photo from the bike
+2928|Remove this photo from the bike?
+2929|This photo is on the bike's screen now: after removing it the screen goes back to the look the photo was made from\nThe photo in the phone stays
+2930|The photo goes from the bike · the photo in the phone stays
+2931|Remove this photo
+2932|Removing the photo from the bike...
+2933|My photo (V1 bike)
+2934|The bike's photo page cannot be opened yet\nTurn the bike's key on, then join the bike's Wi-Fi (ZT_...) in the phone's settings\n\nTap here to try again
+2935|Opening the photo page from the bike...
+2936|↻ Check for a new kit now ›
+2937|Checking for a new kit...
+2938|Send the order number to the shop (receipt that cannot be used)
+2939|Send the order number to the shop 
+2940|Just checked · wait 1 minute and tap again
+2941|Download now
+2942|Step 4 of 8 · 
+2943|Waiting for Google to confirm the payment
+2944|Paid, the shop cannot take it yet
+2945|\n\nOrder number 
+2946|This receipt cannot be used to install
+2947|Order number 
+2948|If you paid, the shop can help, do not pay again:\nTap "Send to the shop by LINE" and the shop approves the install or refunds you\n\nThe app says: 
+2949|Send to the shop by LINE
+2950|Remove this message
+2951|Remove the message about the receipt that cannot be used?
+2952|Remove it only after the shop has helped or you got the money back\nThe order number is also in the Google Play receipt e-mail
+2953|Joined the bike · checking whether the look has a map window
+2954|Joined the bike · waiting for GPS before sending the map
+2955|\nOrder number 
+2956|Step 4 of 8 · waiting for Google to confirm the payment\n
+2957|Paying by bank / PromptPay can take 1-10 minutes · do not buy again · the app checks by itself every minute
+2958|Step 4 of 8 · paid ✓ the shop cannot take it yet\n
+2959|The shop's system has a short problem, the money is not lost · the app tries again by itself every 5 minutes · do not remove the app / clear its data
+2960|Google is still waiting for the payment\n\nPaying by bank / PromptPay / at a store can take 1-10 minutes\nDo not buy again · the app checks by itself every minute and goes on by itself
+2961|Paid ✓ but the shop's system cannot take it for now\n\nThe money is not lost, the receipt stays in the app · the app tries again by itself every 5 minutes\nDo not remove the app / clear its data · the shop has been told
+2962|Paid for the 368G install right through Google Play, but it cannot be installed\n
+2963|Order number: 
+2964|(the app does not know it, see the Google Play receipt e-mail)
+2965|Time: 
+2966|The app says: 
+2967|⚠ Receipt 
+2968|cannot be used · send this number to the shop (More) the shop can help, do not pay again\n
+2969|Kit on the bike: 
+2970|not checked for a new kit yet
+2971|✓ New kit 
+2972|The kit on the bike is the latest
+2973|Cannot check: no internet
+2974|The shop gives no new kit to this phone
+2975|Cannot check now
+2976|Kit on the bike now: 
+2977|\nNew kit: 
+2978|\n\nStep 1: download (uses internet)\nStep 2: join the bike's Wi-Fi, then tap "Install the new kit" on the card
+2979|\nNothing to do · the card tells you when there is a new kit
+2980|Connect to the internet and tap again
+2981|\n\nIf you think this is wrong, send a message to the shop by LINE
+2982|Try again in a moment
+2983|Try again
+2984|▼ The money is not lost · tap to try again
+2985|▼ No need to buy again · tap to check now
+2986|This request was not found
+2987|\n\nIf you have not paid, you can buy again
+2988|This bike has no new screen installed with this app (no installer kept on the bike) · nothing was changed on the bike
+2989|-- changing the fuel-use unit of the stock screen
+2990|V1 bike (your choice)
+2991|V2 bike (your choice)
+2992|Automatic · now: V1 bike
+2993|Automatic · now: V2 bike
+2994|Send these steps to an iPhone / a friend
+2995|Use with an iPhone (the bike's web page)\n\n
+2996|Android phone (the one with this app): buy looks · enter codes · send looks to the bike · map · eyes · bike values\niPhone: change to a look that is on the bike already, through the bike's web page (no app needed)\n\nOn the iPhone\n1. Turn the bike's key on\n2. iPhone: Settings > Wi-Fi > pick the bike's Wi-Fi (its name starts with ZT_) · the password is on the bike's screen, page Information\n3. The iPhone says "No Internet Connection" = normal (the bike's Wi-Fi has no internet), keep using it\n4. Open Safari and type 192.168.3.1:8090\n   (keep it on the Home Screen: Share button > Add to Home Screen)\n5. Pick a look / colour (stop the bike first)\n\nTwo phones: join the bike's Wi-Fi with one phone at a time · a look bought on the Android phone and sent to the bike can be picked on the iPhone right away\n\nThe iPhone can: change look / colour · my photo · set the bike's buttons\nThe iPhone cannot: buy looks / enter codes · map on the bike · eyes on the bike · bike values in the app
+2997|\n\nThe bike's Wi-Fi password, if never changed: 12345678
+2998|L/100 km (factory)
+2999|This bike has no new screen installed · nothing was changed on the bike
+3000|The screen kit on the bike is older than the installer the bike keeps · update the bike screen first (Settings > Bike screen), then tap again · nothing was changed on the bike
+3001|The bike could not save the setting (its storage may be full) · nothing was changed on the bike
+3002|The bike did not answer that it changed · join the bike's Wi-Fi and try again
+3003|The look on the bike now has no map window, and the look kit on the bike has no map look (needs kit P4 or newer)\n\nThe map can be opened, but the picture will not show on the bike
+3004|Change to the map look?
+3005|The look on the bike now has no map window\nChange to the map look and the phone's map fills the bike's screen\n\nStop the bike first · change back to the old look on the page "V1 screen"
+3006|Change the look and open the map
+3007|Open without changing the look
+3008|Could not change the look · join the bike's Wi-Fi and try again, or pick the map look on the page "V1 screen"
+3009|Look shop
+3010|V1 screen
+3011|Bike model (V1 / V2)
+3012|Fuel-use unit (stock screen)
+3013|Use with an iPhone
+3014|A second phone that is an iPhone / a friend with an iPhone: change looks from the bike's web page · send the steps
+3015|\nThis kit was installed from another phone · to get new kits on this phone: tell the shop
+3016|\nKit on the bike 
+3017| · shop looks and bike values in the app need kit P14 or newer
+3018|For V2 bikes · V1 bikes: see the page V1 screen
+3019|Automatic (recommended) · the app goes by the bike it joined last
+3020|V1 bike · round screen, look kit P · page V1 screen
+3021|V2 bike · new screen kit v · tab Screen
+3022|Bike model
+3023|One app for V1 and V2 bikes · the home page, the screen tab and the look shop follow the bike model
+3024|km/L or the factory's L/100 km
+3025|On the bike now: 
+3026| · our looks always show km/L
+3027|Reading the unit from the bike
+3028|Change to the factory unit?\nThe bike's stock screen will show fuel use as L/100 km, as it left the dealer\n\nChanges\n✓ Round-needle screen, TRIP page: L/100 km\n✓ The labels "average / now" go back to the factory's\n\nDoes not change\n– Our looks (still km/L)\n– The new screen · the map · values in the app\n– You can change back at any time
+3029|Change back to km/L?\nThe bike's stock screen (round-needle screen, TRIP page) will show fuel use as km/L, our way\n\nOur looks · the new screen · the map do not change
+3030|Changing the unit
+3031|Changed ✓
+3032|The stock screen will show 
+3033|Key off, wait 30 seconds, key on\nOur looks do not change (always km/L)
+3034|Check another bike?
+3035|Use this when you changed bikes, or to install on another bike\nA bike that is already installed needs no new check (after a check the app says "installed", no need to buy again)
+3036|This bike's screen is installed ✓ (V1 bike)\nChange looks / look shop / map: page "V1 screen"
+3037|This bike's screen is installed ✓\nChange looks on the tab "Screen" · update in Settings > Bike screen
+3038|Check another bike · iPhone · more ›
+3039|Use with an iPhone (a second phone)

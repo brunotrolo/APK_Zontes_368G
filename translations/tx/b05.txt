@@ -1,0 +1,160 @@
+800|Menos que da última vez (|Menos que la última vez (
+801|Combustível|Combustible
+802|Combustível com base em|Combustible según
+803|Combustível usado (L)|Combustible usado (L)
+804|Combustível total|Combustible total
+805|Óleo do motor 10W40 + arruela do bujão|Aceite de motor 10W40 + arandela del tapón de vaciado
+806|Fluido de freio DOT 4|Líquido de frenos DOT 4
+807|Óleo da transmissão final 80W90 + anel O-ring/arruela|Aceite de transmisión final 80W90 + junta tórica/arandela
+808|Combustível restante ~|Combustible restante ~
+809|Combustível restante ~12 km ...|Combustible restante ~12 km ...
+810|Líquido de arrefecimento|Refrigerante
+811|Na moto agora:|En la moto ahora:
+812|Informe a última revisão feita|Indica la última revisión hecha
+813|Salvar|Guardar
+814|Registro de SOS (mais recentes primeiro)|Registro de SOS (más recientes primero)
+815|Registrar abastecimento|Registrar repostaje
+816|Salvar clipe no celular|Guardar clip en el móvil
+817|Não foi possível salvar o clipe|No se pudo guardar el clip
+818|Moto estacionada salva - veja no app|Moto aparcada guardada - mírala en la app
+819|Salvar como abastecimento anterior|Guardar como repostaje anterior
+820|Salvar no aparelho|Guardar en el dispositivo
+821|Salvar e conectar|Guardar y conectar
+822|Salvo|Guardado
+823|Salvo (primeiro registro: as médias começam no próximo abastecimento)|Guardado (primer registro: las medias empiezan en el siguiente repostaje)
+824|Salvo · abastecimento parcial: o km/L é calculado no próximo tanque cheio|Guardado · repostaje parcial: el km/L se calcula con el próximo depósito lleno
+825|Salvo · o celular já está no Wi-Fi da moto; da próxima vez o app conecta sozinho|Guardado · el móvil ya está en el Wi-Fi de la moto; la próxima vez la app se conecta sola
+826|Salvo · próxima revisão|Guardado · próxima revisión
+827|Não é possível salvar o arquivo no celular - verifique se há pelo menos 200 MB livres|No se puede guardar el archivo en el móvil - comprueba que haya al menos 200 MB libres
+828|Não foi possível salvar|No se pudo guardar
+829|Não foi possível salvar (|No se pudo guardar (
+830|reais|$
+831|reais de combustível|$ de combustible
+832|R$/km|$/km
+833|R$/L|$/L
+834|R$/L, ex.: 6,29|$/L, p. ej. 1,65
+835|Maior valor|Mayor importe
+836|Normal (4 g)|Normal (4 g)
+837|Normal (4 g) · recomendado|Normal (4 g) · recomendado
+838|estimativa|estimación
+839|a partir de cerca de|desde unos
+840|a partir de cerca de 2.700 baht ·|desde unos 2.700 baht ·
+841|Estimativa: última leitura + distância contada pelo celular|Estimación: última lectura + distancia contada por el móvil
+842|Economia: SMS curto em inglês, 1 mensagem por vez (com acentos = 2 mensagens)|Ahorro: SMS corto en inglés, 1 mensaje cada vez (con acentos = 2 mensajes)
+843|Ajustando a rota ao Google Maps...|Ajustando la ruta a Google Maps...
+844|Desbloqueado|Desbloqueado
+845|Desbloquear e baixar|Desbloquear y descargar
+846|Não foi possível desbloquear:|No se pudo desbloquear:
+847|Destino|Destino
+848|Solte agora|Suelta ahora
+849|Posto|Gasolinera
+850|Posto de combustível|Gasolinera
+851|Postos de combustível: em cache no celular|Gasolineras: en caché en el móvil
+852|Postos de combustível: ainda não solicitado|Gasolineras: aún no solicitado
+853|Postos de combustível: encontrados|Gasolineras: encontradas
+854|Postos de combustível: falha ao carregar (|Gasolineras: error al cargar (
+855|Postos de combustível: sem dados móveis (|Gasolineras: sin datos móviles (
+856|Posto perto deste local|Gasolinera cerca de este lugar
+857|Fechar|Cerrar
+858|Desligar|Desactivar
+859|Desligar o bloqueio?|¿Desactivar el bloqueo?
+860|Desligar|Desactivar
+861|Desligado|Desactivado
+862|Desligado (toque para ligar)|Desactivado (toca para activar)
+863|Desligado - toque para ligar|Desactivado - toca para activar
+864|Desligado · usa o Wi-Fi em que o celular está|Desactivado · usa el Wi-Fi al que está conectado el móvil
+865|Desligar o mapa|Desactivar el mapa
+866|Resultado do teste de cores|Resultado de la prueba de colores
+867|Resultado do SMS de teste|Resultado del SMS de prueba
+868|Piloto|Piloto
+869|O instalador aprovou a solicitação %s\n\nToque em "Baixar" para obter o kit de instalação %s (%.1f MB) pelos dados móveis\nQuando terminar, conecte ao Wi-Fi da moto e toque em "Instalar"|El instalador aprobó la solicitud %s\n\nToca "Descargar" para obtener el kit de instalación %s (%.1f MB) con datos móviles\nAl terminar, conéctate al Wi-Fi de la moto y toca "Instalar"
+870|O instalador aprovou ✓\n\nToque em "Baixar" para obter o kit de instalação|El instalador aprobó ✓\n\nToca "Descargar" para obtener el kit de instalación
+871|O instalador recusou a solicitação|El instalador rechazó la solicitud
+872|mai|may
+873|nov|nov
+874|SOS pronto · teste "Enviar SMS de teste" aos seus parentes antes de uma viagem|SOS listo · prueba "Enviar SMS de prueba" a tus familiares antes de un viaje
+875|Pronto · envia SMS + localização para|Listo · envía SMS + ubicación a
+876|Pronto · envia para|Listo · envía a
+877|novembro|noviembre
+878|maio|mayo
+879|digitado|escrito a mano
+880|Espaço insuficiente na moto|No hay suficiente espacio en la moto
+881|Área grande demais: acima de|Área demasiado grande: más de
+882|grátis · não baixado|gratis · no descargado
+883|Grátis, sem SMS, sem chamada · Os amigos da viagem verão você em vermelho como "Teste de SOS" no painel da moto/app, com alerta no celular por 10 minutos|Gratis, sin SMS ni llamada · Los amigos del viaje te verán en rojo como "Prueba de SOS" en el panel de su moto/app, con una alerta en el móvil durante 10 minutos
+884|Depois|Más tarde
+885|Depois o programa do painel parou; a moto reiniciou o painel sozinha (cores próprias de novo)|Luego el programa del panel se detuvo; la moto reinició el panel sola (colores propios otra vez)
+886|m|m
+887|jan|ene
+888|janeiro|enero
+889|jun|jun
+890|junho|junio
+891|mar|mar
+892|março|marzo
+893|Nova versão disponível|Nueva versión disponible
+894|Designs aguardando envio para a moto:|Diseños pendientes de enviar a la moto:
+895|Limite de celulares atingido|Se alcanzó el límite de móviles
+896|O celular está em outro Wi-Fi (não o da moto) · vá aos ajustes de Wi-Fi e escolha o ZT_... da moto|El móvil está en otro Wi-Fi (no el de la moto) · ve a los ajustes de Wi-Fi y elige el ZT_... de la moto
+897|Celulares que perdem a internet ao conectar ao Wi-Fi da moto podem usar este método|Los móviles que pierden internet al conectarse al Wi-Fi de la moto pueden usar este método
+898|Este celular não pode comprar pelo Google Play (entre na Play Store ou atualize-a primeiro)|Este móvil no puede comprar en Google Play (inicia sesión en Play Store o actualízala primero)
+899|Este celular não tem sensor de impacto|Este móvil no tiene sensor de impacto
+900|Alguns celulares (Infinix, Samsung, realme etc.) fecham apps em segundo plano para economizar bateria; defina a bateria deste app como "Sem restrições"\n\n|Algunos móviles (Infinix, Samsung, realme, etc.) cierran las apps en segundo plano para ahorrar batería; pon la batería de esta app en "Sin restricciones"\n\n
+901|Muitos celulares ficam sem internet no Wi-Fi da moto: desligue o Wi-Fi da moto (use dados móveis) e toque em "Iniciar" > Enviar solicitação pendente\n|Muchos móviles no tienen internet en el Wi-Fi de la moto: desactiva el Wi-Fi de la moto (usa datos móviles) y toca "Iniciar" > Enviar solicitud pendiente\n
+902|O celular não lista os chips · usando o chip de chamadas do aparelho|El móvil no muestra sus SIM · usando la SIM de llamadas del dispositivo
+903|O celular não lista os chips · usando automático|El móvil no muestra sus SIM · usando automático
+904|Cancelar|Cancelar
+905|Cancelar (nada aconteceu)|Cancelar (no pasó nada)
+906|SOS cancelado|SOS cancelado
+907|SOS cancelado:|SOS cancelado:
+908|Cancelar solicitação|Cancelar solicitud
+909|Cancelar solicitação|Cancelar solicitud
+910|Cancelar a solicitação pendente|Cancelar la solicitud pendiente
+911|Destino lido errado descartado (a mais de 1.500 km)|Se descartó un destino mal leído (a más de 1.500 km)
+912|Cancelar rota|Cancelar ruta
+913|Cancelar rota até|Cancelar ruta a
+914|Cancelado, não enviado|Cancelado, no enviado
+915|Cancelado, SOS não enviado|Cancelado, SOS no enviado
+916|Ainda não comprado:|Aún no comprado:
+917|Ainda não foi possível confirmar a compra (|Aún no se pudo confirmar la compra (
+918|Ainda aguardando o instalador aprovar (código|Aún esperando a que el instalador apruebe (código
+919|Ainda não foi possível enviar a solicitação (|Aún no se pudo enviar la solicitud (
+920|Ainda não foi possível enviar para a Planilha Google (|Aún no se pudo enviar a la Hoja de cálculo de Google (
+921|Local ainda não encontrado|Lugar aún no encontrado
+922|Ainda não foi possível verificar com o quadro central (|Aún no se pudo comprobar con la central del grupo (
+923|ainda de fábrica|aún de fábrica
+924|Ainda sem dados do Google Maps\nInicie a navegação no Google Maps primeiro, depois volte e toque aqui|Aún no hay datos de Google Maps\nInicia primero la navegación en Google Maps, luego vuelve y toca aquí
+925|Ainda sem dados da moto|Aún no hay datos de la moto
+926|Ainda não há solicitações de instalação|Aún no hay solicitudes de instalación
+927|Ainda não há moto estacionada · o app salva quando você desliga a chave (o mapa precisa estar ligado durante a pilotagem), ou toque no cartão e escolha "Salvar localização atual"|Aún no hay moto aparcada · la app la guarda al apagar la llave (el mapa debe estar activo mientras conduces), o toca la tarjeta y elige "Guardar ubicación actual"
+928|Ainda sem nome do posto|Aún sin nombre de gasolinera
+929|Ainda não há kit de instalação|Aún no hay kit de instalación
+930|Ainda não há kit de instalação no quadro central\nAdicione primeiro o link do arquivo .u3k na aba "ชุดติดตั้ง" da planilha|Aún no hay kit de instalación en la central del grupo\nAñade primero el enlace del archivo .u3k en la hoja "ชุดติดตั้ง"
+931|Ainda não há kit de instalação neste celular\nToque em "Kit" > Baixar do quadro central (precisa de internet)|Aún no hay kit de instalación en este móvil\nToca "Kit" > Descargar de la central del grupo (necesita internet)
+932|Ainda sem trajetos · toque em "Iniciar registro" ou mantenha o mapa ligado durante a pilotagem e depois compartilhe como imagem|Aún no hay viajes · toca "Iniciar registro" o mantén el mapa activo mientras conduces y luego compártelo como imagen
+933|Ainda não há trajeto para compartilhar|Aún no hay viaje para compartir
+934|Ainda sem registros|Aún no hay registros
+935|Ainda sem registros · toque em "Revisado" depois de cada visita|Aún no hay registros · toca "Revisado" después de cada visita
+936|Ainda sem registros · anote o ODO a cada abastecimento e o app calcula o km/L|Aún no hay registros · anota el ODO en cada repostaje y la app calcula el km/L
+937|Ainda sem registros · anote o ODO a cada abastecimento, o app calcula o km/L · importação do Fuelio disponível|Aún no hay registros · anota el ODO en cada repostaje, la app calcula el km/L · se puede importar de Fuelio
+938|Ainda sem registro de revisão: seguindo o plano · toque em "Revisão feita" com o ODO da última revisão para contar como a moto conta|Aún no hay registro de revisión: siguiendo el plan · toca "Revisión hecha" con el ODO de la última revisión para contar como lo hace la moto
+939|Ainda não há resultado de teste na moto|Aún no hay resultado de prueba en la moto
+940|Ainda sem código · fale com o vendedor para comprar|Aún sin código · contacta para comprar
+941|Ainda sem lista · precisa de internet na primeira vez|Aún no hay lista · necesita internet la primera vez
+942|Ainda não há versão nova no quadro central|Aún no hay versión nueva en la central del grupo
+943|Ainda sem fotos · toque em "Tirar foto" acima|Aún no hay fotos · toca "Hacer foto" arriba
+944|Nada mais a fazer ainda, toque em "Verificar moto" primeiro|Aún no hay nada más que hacer, toca primero "Revisar moto"
+945|Ainda sem número de parente|Aún no hay número de familiar
+946|Ainda não há amigos compartilhando a localização|Aún no hay amigos compartiendo su ubicación
+947|Ainda não há mapa aqui (sem dados móveis)|Aún no hay mapa aquí (sin datos móviles)
+948|Ainda não há mapa aqui - baixe no app|Aún no hay mapa aquí - descárgalo en la app
+949|Ainda não há mapa no celular|Aún no hay mapa en el móvil
+950|Ainda não há mapa no celular\n\nToque em "Baixar" em casa primeiro (no Wi-Fi de casa ou dados móveis), depois ligue o mapa quando estiver conectado ao Wi-Fi da moto|Aún no hay mapa en el móvil\n\nToca "Descargar" primero en casa (con el Wi-Fi de casa o datos móviles) y luego activa el mapa al conectarte al Wi-Fi de la moto
+951|ODO desconhecido|ODO desconocido
+952|Localização desconhecida - abra o mapa primeiro e envie a mensagem de novo|Ubicación desconocida - abre primero el mapa y vuelve a enviar el mensaje
+953|Localização do celular ainda desconhecida\n\nAtive a localização (GPS), abra o Google Maps por um instante e toque de novo|Ubicación del móvil aún desconocida\n\nActiva la ubicación (GPS), abre Google Maps un momento y vuelve a tocar
+954|Agora não|Ahora no
+955|Ainda não|Todavía no
+956|Este item ainda não está à venda no Google Play|Este artículo aún no está a la venta en Google Play
+957|não comprado|no comprado
+958|Ainda não verificado (precisa de internet)|Aún no comprobado (necesita internet)
+959|Não configurado · adicione 1-3 números de parentes; numa emergência, segure 3 s para enviar SMS + localização|Sin configurar · añade 1-3 números de familiares; en una emergencia mantén pulsado 3 s para enviar SMS + ubicación

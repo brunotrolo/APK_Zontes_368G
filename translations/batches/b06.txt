@@ -1,0 +1,160 @@
+960|Hub not set up yet
+961|Hub not set up yet\n\nTap "Settings" below and paste the hub link (the link ending in /exec)
+962|Hub not set up yet\nTap "Settings" and paste the hub link
+963|Not on the bike's Wi-Fi yet
+964|Not connected to the bike's Wi-Fi yet\n\nKey on > Settings > Info (the page with the official app's QR) to turn on the bike's Wi-Fi, then join the bike's Wi-Fi (ZT_...) on the phone · You can leave that page, the Wi-Fi stays on
+965|Not connected to the bike's Wi-Fi yet\n\nKey on > Settings > Info (the page with the official app's QR) to turn on the bike's Wi-Fi, then join the bike's Wi-Fi (ZT_...) on the phone · You can leave that page, the Wi-Fi stays on\nAlso keep mobile data on
+966|Not on the bike's Wi-Fi yet
+967|Not on the bike's Wi-Fi (sending works once connected)
+968|Not on the bike's Wi-Fi yet · key on, join the bike's Wi-Fi (ZT_...) on your phone, then tap this tab again
+969|Not on the bike's Wi-Fi\nKey on, then join the bike's Wi-Fi with the phone first
+970|Not connected to the bike
+971|Not navigating
+972|Not registered
+973|Permission not granted
+974|Location (GPS) permission not granted
+975|SMS permission not granted
+976|SMS permission not granted
+977|Permission to read Google Maps navigation not granted yet
+978|Call permission not granted
+979|Not in a trip yet
+980|Not in a trip yet
+981|Not in a trip yet (join a trip on the home screen first)
+982|Not in a trip yet · friends in the trip show as dots on the bike screen map
+983|Trial not started, nothing changed on the bike: 
+984|No route yet - wait for the app to finish calculating the route (needs internet)
+985|No relative's number added
+986|Front tyre
+987|Rear tyre
+988|Confirm purchase
+989|Purchase confirmed (no. %s)\n\nTap "Download" for install kit %s (%.1f MB) over mobile data\nThen join the bike's Wi-Fi and tap "Install"
+990|Confirm factory reset
+991|Confirm removing the new screen
+992|Roll back
+993|Roll back to previous version
+994|Bike is installing... do not key off
+995|The bike is already updating, please wait
+996|My bike
+997|This bike is already installed (
+998|This bike has been suspended from use with the app. Contact the seller
+999|This bike still has the factory screen software - an install kit v36 or newer is needed (download a new kit from the hub). Nothing has changed on the bike
+1000|This bike has no screen kit installed
+1001|This bike is not registered\nThe parts that need the bike (map on the screen, designer, colour sets) work only with bikes registered with the seller
+1002|This bike is waiting for the seller to approve its registration\nThe parts that need the bike (map on the screen, designer, colour sets) work once it is approved
+1003|This bike is already used with the full number of phones. Contact the seller to remove an old phone
+1004|This bike runs a software version that isn't supported yet - tap "Check the bike" and send the report
+1005|This bike runs a software version that isn't supported yet - tap "Send report" to send it to the screen maker. Nothing has changed on the bike
+1006|Bike parked here · 
+1007|Bike said: 
+1008|The bike took too long to respond - try again
+1009|The bike disconnected midway - try again (nothing has changed if it hadn't reached the install step yet)
+1010|Registered bikes: 
+1011|Registered bikes (owner)
+1012|The bike already has the latest version, nothing to do
+1013|The bike screen kit does not take looks yet (update the screen to v53 first)
+1014|The bike does not have the screen kit that takes colour files yet
+1015|The bike does not have the screen kit that takes colour files yet (update the screen first)
+1016|Bike supported - latest version installed (
+1017|Bike supported - an older version is installed (
+1018|Bike supported - the new screen isn't installed yet. Pick a look and tap "Install"
+1019|Bike supported - the screen software is still factory: during install, the app will first prepare the screen software (1 extra step)
+1020|Bike supported ✓ Installed (
+1021|Bike supported ✓ Not installed yet
+1022|Bike supported ✓ Factory bike (the app will prepare the screen software first when installing)
+1023|Bike supported ✓\n\n368G screen kit for this one bike\n• Many new screen looks, change them in the app\n• Free screen updates over the internet\n• For the checked bike only · Reinstalling on the same bike is free\n\n
+1024|The bike opened the colour set normally (per the log)
+1025|The bike showed the colour set normally (per the log) · tap "Send report" to send it to the seller
+1026|Vehicle in file: 
+1027|The bike does not answer
+1028|Bike rejected it (
+1029|The bike refused the command
+1030|The bike didn't accept the arrow (
+1031|The bike isn't accepting the map (
+1032|Bike rejected the file (HTTP 
+1033|The bike rejected this file
+1034|Total (baht)
+1035|Your request code: 
+1036|The code is right but the set is not in the list (reload the list)
+1037|Unlock code
+1038|The Wi-Fi password must be 8-63 characters (leave empty if the bike Wi-Fi has no password)
+1039|Bike Wi-Fi password (at least 8 characters)
+1040|Code too short
+1041|Waiting for the payment with Google (e.g. paying at a shop)\n\nOnce paid, the app continues by itself when opened, or tap "Confirm purchase" on the install card
+1042|Waiting for the payment with Google (e.g. paying at a shop)\nOnce paid, tap "Restore purchases" on this page
+1043|Wait for me
+1044|Round 
+1045|Around me 
+1046|Next round 
+1047|Next round · 
+1048|This tank went 
+1049|Last round you told us: 
+1050|Last service round done
+1051|Waited too long for the bike - open the bike's Update page to see the result
+1052|Waiting for the seller to approve
+1053|Please wait
+1054|Waiting for GPS
+1055|Waiting for GPS...
+1056|Awaiting approval
+1057|Waiting for network confirmation (resend manually if it fails)
+1058|Suspend this bike
+1059|Distance 
+1060|Distance
+1061|Design from a friend received · it is in the waiting list; tap "Send to bike" on the bike's Wi-Fi
+1062|Price 
+1063|Price per litre (if litres unknown)
+1064|Prices differ by dealer and by the parts actually replaced
+1065|rough service prices
+1066|List
+1067|Waiting list is full (6 designs); delete one first
+1068|Further ahead
+1069|Details
+1070|This version has no in-app purchases
+1071|Latest version: 
+1072|Maps image
+1073|Maps image (full image)
+1074|My pictures
+1075|Photos taken
+1076|Full-resolution photo from the bike's camera, saved to your phone gallery (368G album)\nSet a countdown, then go stand in front of the camera (the rear camera is at the back of the bike)
+1077|Shop / dealer (optional)
+1078|Reinstall
+1079|Registered
+1080|Delete
+1081|Delete parked bike
+1082|Remove install kit from phone
+1083|Delete the service record of round 
+1084|Remove phone: 
+1085|Delete entry ODO 
+1086|Remove from phone (not sent to the bike yet)
+1087|Remove from phone
+1088|Remove from phone (can download again)
+1089|Delete this design?
+1090|Delete all maps on the phone
+1091|Tyres · Battery
+1092|Tyre values appear once the wheels turn (the sensors sleep while parked)
+1093|Temporary colour trial on a V1 bike:\n• Nothing is written to the bike permanently (only a short result log)\n• The screen goes dark for a few seconds and comes back in the new colours; use the Style menu on the screen to see every page\n
+1094|Temporary colour trial
+1095|Temporary colour trial (V1 bike)
+1096|Look, all colours · 
+1097|Look: 
+1098|Photo watermark
+1099|Photo watermark: off  ›  tap to turn on / edit text
+1100|Photo watermark: on · "
+1101|The watermark goes in the bottom left with the app icon (the camera's date/time is already in the bottom right) · photos on the dash cam are not changed
+1102|Look for bikes not installed yet\n(Bikes already installed get upgraded and keep their current look)
+1103|Screen looks · buy once, get every colour
+1104|The whole screen look, every colour · 
+1105|This link uses someone else's hub
+1106|Litres
+1107|litres (approx.)
+1108|Forget the waiting purchase and start over
+1109|Forget the waiting purchase?
+1110|Forget this purchase
+1111|Google Play customer
+1112|App arrow
+1113|Test arrow shows on the bike screen for 10 seconds (top box; the bottom info bar stays)
+1114|Test arrow shows on the bike screen for 10 seconds (replaces the bottom info bar - install v16 to move it to the top corner)
+1115|Generic arrow
+1116|Date
+1117|Today
+1118|Paste invite link or type trip code
+1119|Aug

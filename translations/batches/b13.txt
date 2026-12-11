@@ -1,0 +1,160 @@
+2080|Fastest
+2081|Shortest
+2082|Alternative
+2083| · hairpin bends 
+2084| 
+2085|Choose a route · to 
+2086|Home
+2087|Stay
+2088|Shop
+2089|Edit favourite
+2090|Save as a favourite
+2091|12 favourites already · remove an old one first (long tap)
+2092|What Google Maps shared has no position (Google's link does not open outside its app) · searching the name instead · none is right = drop a pin yourself
+2093|Stop 
+2094| ( 
+2095| more)
+2096|Route
+2097|Stops and route overview
+2098|+ Add a stop
+2099|Long-ride helpers
+2100|Fill-up warning
+2101|Rest reminder
+2102|Sunset
+2103|Not there before dark / 30 minutes before dark (no internet needed)
+2104|Hairpin bend warning
+2105|While navigating only · about 300 m before · some bends may be missed
+2106|Steep road warning
+2107|Steeper than ~8% for over 1 km · needs internet when the route is made
+2108|District / province + height
+2109|Under the compass on the full-screen map · names need internet (the position is sent rounded to ~1 km)
+2110|Choose the route before leaving
+2111|Pick from 2-3 routes · off = the fastest at once, as before
+2112|Try the notes on the bike screen
+2113|The map must be on the bike screen
+2114|The next station is further than the fuel lasts · keep 
+2115| km (tap to change)
+2116|Off (tap to change)
+2117|After riding without a break for 
+2118| · a 10-minute stop starts again
+2119|Keep 
+2120|Every 1 h 30 min
+2121|Every 2 h
+2122|Every 3 h
+2123|Stop reached
+2124|Hairpin bend
+2125|Steep road
+2126|Rest
+2127|Try a note on the bike screen (10 seconds)
+2128|The note shows while the map is on the bike screen · start the map and try again
+2129|Destination 
+2130| · fill up here
+2131|Drop a pin
+2132|Move the map so the pin is on the place · two fingers to zoom
+2133|The pinned place
+2134|Go (replace route)
+2135| · 
+2136|Near: 
+2137|Add a stop
+2138|Where to?
+2139|A stop before 
+2140|Favourites
+2141|Add
+2142|Tap = go there · long tap = rename / remove · save from search results, the pin page or a place shared from Google Maps
+2143|Stations ahead (on the route)
+2144|Fuel station
+2145|On the route
+2146|Off the route ~
+2147|Recent places
+2148|Drop a pin yourself
+2149|Move the map so the pin is on the place
+2150|Rename / icon
+2151|Remove this favourite
+2152|Remove "
+2153|" from the favourites?
+2154|Add a favourite
+2155|Here (where I am now)
+2156|Search a name (then choose ⭐ on a result)
+2157|The position is not known yet · turn GPS on and try again
+2158|Reading the place from the link...
+2159|Cannot read a place from the link · type the name or drop a pin
+2160|Searching
+2161| (also trying the short name: 
+2162|) · the phone needs internet
+2163|" · try a shorter name or drop a pin
+2164|Found 
+2165| places
+2166| · nearest first
+2167| · tap the right one
+2168|None is right → drop a pin
+2169|Starts at the first result: move it to the place and tap go
+2170|Next: stop 
+2171|Next: destination · 
+2172|Stop 
+2173| left
+2174| right
+2175| bends in a row · slow down
+2176|Slow down
+2177|Steep downhill 
+2178|Steep uphill 
+2179| ahead
+2180|About 
+2181|% for 
+2182| · brake in steps
+2183|Next station in 
+2184|No station for 
+2185| to the destination
+2186|Fill up at this station
+2187| · fuel for 
+2188|Next station in ~
+2189| to dark (
+2190| · headlight on
+2191|Headlight on · ride with care
+2192|Ridden 
+2193| · time for a rest
+2194|Stop in a safe place
+2195|Stop 1 reached
+2196|Next: destination
+2197|Hairpin bend left 300 m
+2198|3 bends in a row · slow down
+2199|Steep downhill 500 m ahead
+2200|About 9% for 2.4 km · brake in steps
+2201|Next station in 72 km · fuel for 58 km
+2202|45 minutes to dark (17:52)
+2203|Ridden 2 h 0 min · time for a rest
+2204|From the app's list of stations
+2205|No height data yet (needs internet when the route is made)
+2206|No stations along the route yet (
+2207|No route yet · tap "Go to..." on the map page
+2208|Stops
+2209|Here
+2210|Passed
+2211|Remove stop 
+2212|Skip the next stop
+2213|▲ ▼ = change the order · × = remove · a stop reached (within 60 m) is ticked by the app · 5 stops at most
+2214|Route overview
+2215|Arrive ~
+2216|Highest 
+2217| m (km 
+2218|) · lowest 
+2219| m · orange = steep
+2220|Loading the height data...
+2221|Loading the stations along the route...
+2222|Stations: OpenStreetMap (Overpass)
+2223|All of this is approximate (some stations may be missing from the map · some bends may not be warned): never rely on it alone
+2224|Fuel for 
+2225|Before a stretch without stations
+2226|⚠ No station for 
+2227| (km 
+2228|) · fill up at km 
+2229|Hairpin bends: 
+2230|km 
+2231|Steep downhill ~
+2232|Steep uphill ~
+2233| 
+2234| of riding about here
+2235|Rest at a station / café nearby
+2236| · sunset 
+2237| · after sunset (
+2238|km 
+2239|Height: Terrain Tiles (Mapzen / AWS Open Data · SRTM and others)

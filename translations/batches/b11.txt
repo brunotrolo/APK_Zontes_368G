@@ -1,0 +1,160 @@
+1760|tap to see
+1761|New bike screen version 
+1762|Try-out: the app pretends the bike has version 
+1763|\nSee the card on the home page and one notification\n\nOn the next real connection the app reads the bike's true version and the card goes away
+1764|sending stopped (SOS was stopped)
+1765| · no GPS signal, watching a little longer
+1766| then no GPS signal for 1 minute (unknown whether the bike stopped)
+1767|Nobody cancelled · SOS is starting (see the log below for the result)
+1768|Could not stop SOS: 
+1769|Android did not let the SOS service start (
+1770|) · one round is sent straight from the app, no repeats
+1771|SOS could send one round only (Android blocks background work) · open the SOS page to go on
+1772|\nTap "Send SMS", then press send in the message app
+1773|Message prepared for you to send (no SMS permission)
+1774|\nSending SMS...
+1775|SMS (direct) 
+1776|No permission to call · tried to open the dial screen, tap call yourself
+1777|SOS now runs in the foreground
+1778|SOS goes on (Android closed the app for a moment)
+1779|Android closed the app during SOS · going on from round 
+1780|SOS runs together with the map / ride log (Android did not allow its own foreground) · best keep the SOS page open
+1781|Android did not let SOS go to the foreground (
+1782|SOS runs in short mode for 3 minutes · open the SOS page so it can repeat
+1783|The 3 minutes of short-mode SOS are over · open the SOS page so it can repeat
+1784|: message prepared for you to send (SMS permission not granted)
+1785|Android closed the SOS service (sent 
+1786| times) · open the SOS page and send again if still needed
+1787|\n\nWithout it: hold the SOS button again, the app tells the friends in the trip, calls, and opens the message app with the numbers and the text filled in (you press send yourself)
+1788|\n⚠ No relative's number yet: after a crash no SMS would reach anyone
+1789|\n⚠ SMS permission not granted: after a crash the app cannot send by itself (press "Send test SMS" to allow)
+1790|\n⚠ Notifications not allowed: no countdown screen would come up after a crash
+1791|No SOS is running
+1792|Not a permanent colour file (wrong size)
+1793|The permanent colour file is cut off
+1794|The permanent colour file is not valid
+1795|The permanent colour file is incomplete (no 
+1796|The permanent colour is not installed on this bike yet. Do steps 1 and 2 first
+1797|  The bike does not have this colour file yet, sending (about 1-2 minutes)
+1798|Stopped part-way, the bike still works as usual: 
+1799|Not passed, nothing changed on the bike: 
+1800|Press "Send report" to send it to the installer
+1801|!! The colour was switched off for safety (
+1802|) · send the report to the installer, then press "Switch on again" when the installer says so
+1803|Check passed: this bike can take the permanent colour · nothing was changed on the bike\n\nPress "Send report" to send the result to the installer first, then wait until the installer says step 2 may be done
+1804|Installed (still the bike's own colours)\n\nTurn the key off, wait 30 seconds, turn it on: the screen must come up as always\nThen press "Send report", and only then do step 3, choose a colour
+1805|Set to the bike's own colours
+1806|Colour chosen: 
+1807|\n\nTurn the key off, wait 30 seconds, turn it on: the screen changes colour
+1808|Switched on again · it shows after key off, 30 seconds, key on
+1809|Removed, the bike is back to original\n(the colour showing now goes after key off / key on)
+1810|installed only in part (press Remove, then start again)
+1811|Permanent colour: 
+1812|Colour chosen: 
+1813|the bike's own colours
+1814|Colour on the screen now: 
+1815|Permanent screen colour (V1 bike · test)
+1816|The same colours as the short trial, but they stay at every key-on\n\n• The bike's screen program is not changed: a colour loader and 2 lines in the start-up file are added (the old file is kept)\n• If the screen goes dark after key-on, the system switches the colour off by itself and restarts the screen in its own colours\n• It can be removed at any time, the bike is back to original\n\n
+1817|This is a test version: do one step at a time and send the report to the installer after each\nThe permanent colour file (.u1p) from the installer must be on the phone first
+1818|Choose the permanent colour file
+1819|1. Full check (changes nothing on the bike)
+1820|2. Install (still the own colours)
+1821|3. Choose a colour
+1822|Show the state
+1823|Switch on again (after the system switched the colour off)
+1824|Remove (everything back to original)
+1825|Send the last result to the installer
+1826|Choose another permanent colour file
+1827|Full check
+1828|The app sends the checker to the bike and checks whether this bike can take the permanent colour\nNothing is changed on the bike · less than 1 minute
+1829|Pass step 1 "Full check" first, and send the report to the installer
+1830|Install the permanent colour
+1831|This writes to the bike:\n• the colour loader and its guard\n• 2 lines in the bike's start-up file (the old file is kept)\n\nThe colours stay the bike's own until one is chosen in step 3 · the bike's screen program is not changed and not restarted\n\nPark the bike, keep the key on, do not turn it off meanwhile (less than 1 minute)
+1832|State of the permanent colour
+1833|Switch the colour on again
+1834|Use it when the system switched the colour off for safety and the installer said to switch it on\nIt shows after key off / key on
+1835|Remove the permanent colour
+1836|This removes the colour loader, the colour files and the 2 lines in the start-up file from the bike\nThe bike is back to original · park the bike, keep the key on, do not turn it off meanwhile
+1837|No result to send yet
+1838|Choose a colour (shows after key off / key on)
+1839|The app sets this colour on the bike (if the bike does not have this colour file yet, it is sent first, about 1-2 minutes)\nThe screen does not change at once: key off, wait 30 seconds, key on\n\nPark the bike, keep the key on, keep the phone near the bike
+1840|installed
+1841|not installed yet
+1842|The connection to the bike dropped during the check, nothing changed on the bike · try again
+1843|Result not known yet: the connection to the bike dropped during the step (the bike finishes this step by itself)\n\nDo not turn the key off yet · connect to the bike's Wi-Fi again, wait 1 minute, then press "Show the state" and "Send report"
+1844|Arrive 
+1845|Worked out by the app: fuel log + fuel bars
+1846|Worked out by the app: fuel log
+1847|Worked out by the app: fuel bars (the log does not match)
+1848|Worked out by the app: fuel bars
+1849| · ODO estimated
+1850|The bike says 
+1851|Left in tank
+1852|Average (log)
+1853|Since full fill
+1854|L
+1855|The log says ~
+1856| L left, but the fuel bars show 
+1857| of 8 · a fill-up not written down? Tap to open the fuel log
+1858|The bike's own number
+1859|Write down 2 full fill-ups in a row in the fuel log, then the app works out the range itself
+1860|Incoming call
+1861| call
+1862|New message
+1863|Last shown on the bike: 
+1864|The bike did not take the card (
+1865|Calls and messages on the bike screen
+1866|Off · when on, the caller's name and the sender of a LINE / Messenger message show in the corner of the bike screen (the box of the turn arrow)
+1867|The app is not allowed to read notifications yet
+1868|Name and message
+1869|Sender's name only
+1870|\nTap this card to choose what shows, or to switch it off
+1871|When on, the app reads two kinds of notifications of this phone:\n• a call that is ringing (the caller's name or number)\n• new messages of LINE and Messenger (the sender's name, and the message if you choose to show it)\n\n
+1872|The app turns it into one card picture and sends it to the bike screen over the bike's Wi-Fi only.\nNothing is stored, nothing goes to the internet, nothing goes to the seller.\n\n
+1873|Chats you muted on the phone, and anything during Do Not Disturb, do not show on the bike.\nFor your safety do not read messages while riding: stop first.
+1874|Sender's name only (recommended)
+1875|Switch off
+1876|Sending a test card...
+1877|Test: Somchai
+1878|The test card is on the bike screen for 8 seconds (the corner of the turn arrow)
+1879|Shape of the last notification (for a problem report)
+1880|No call or message since the app started\nHave someone call or message you first, then tap here again
+1881|Shape of the last notification (no name, no text)
+1882|The bike's screen kit is too old for this card: update the screen kit first
+1883|The fuel log file on this phone cannot be read, so nothing was saved over it (your history is kept) · restore your latest backup file, or contact the seller
+1884|The service log file on this phone cannot be read, so nothing was saved over it (your history is kept) · restore your latest backup file, or contact the seller
+1885|The fuel log file on this phone cannot be read
+1886|The app will not save over it, so your history is not lost\nRestore your latest backup file (Settings > Restore from a file) or send this message to the seller
+1887|The log file on this phone was damaged: the app took the copy from before
+1888|The last entry you wrote may be missing: check, and write it again if needed
+1889|A time in the future cannot be chosen: now is used instead
+1890|The price is too high - check the numbers again
+1891|Fuel entries with impossible numbers left out: 
+1892| by itself (no friend in the trip for over 24 hours) · join again with the same invitation link
+1893|\nOpen the map or press "Start recording": only then your friends see where you are
+1894| and then the bike stops for good · a loud alarm sounds for 30 seconds: press "I am fine" · nobody presses = your trip friends are told, and the notification shows "Send SMS" and "Call" buttons for somebody nearby to press (the Google Play version cannot send an SMS or call by itself)
+1895|\n⚠ Google Play version: after a crash the app cannot send an SMS or call your relatives by itself: somebody has to press the button in the notification · trip friends are told automatically (when you are in a trip and have internet)
+1896|No answer from the bike · the map stops by itself after 10 minutes standing still
+1897|The app only has the "approximate" location. The map and ride recording need the "precise" one.\n\nOpen the app's settings > Permissions > Location and switch "Use precise location" on
+1898|Open settings
+1899|The log files on this phone cannot be read, so no backup file was made (it would be empty) · restore an older backup file first
+1900|The service log file on this phone cannot be read
+1901|Approximate location
+1902|The app only has the "approximate" location: the position in the SOS message may be kilometres off.\n\nOpen the app's settings > Permissions > Location and switch "Use precise location" on
+1903|Trip with friends
+1904|Left the trip by itself: 
+1905|\nPhone: draw 
+1906| · pack 
+1907| · send 
+1908| ms per picture
+1909|Cannot make the map picture (
+1910|\nThe phone is very hot: 1 map picture a second until it cools
+1911|\nThe phone is warm: slightly fewer map pictures
+1912|SOS numbers: 
+1913| · open the SOS page and press "Send test SMS" once to allow SMS on this phone
+1914|This file has no SOS numbers (made by an older app) · set your relatives' numbers on the SOS page again
+1915|The ODO is more than the last one (
+1916|) by over 2,000 km\nIs that right? Check the number of digits
+1917|Right, save
+1918|Not on the bike's Wi-Fi
+1919| · this phone's sensor reads up to %.1f g, so %.1f g is used

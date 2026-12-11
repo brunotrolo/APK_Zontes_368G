@@ -1,0 +1,160 @@
+320|\nSMS is charged at your SIM's normal rate · Works without internet (the trip part needs internet)
+321|\n\n(You can screenshot this page and send it to the app developer)
+322|\n\n1. Tap "Send code" and send it to the installer on LINE (ID: 
+323|\n\nSize %.1f MB
+324|\n\nSize %.1f MB (mobile data)\nDon't turn the key off during installation
+325|\n\nFactory backup on the bike checked and complete · backup files are kept in /media/emmc\nAfter restoring, key off for 30 seconds, then key on
+326|\n\nNext step: tap "Send code" to send this code to the installer via chat, then wait for approval\nOnce approved, the app will let you know (when you open the app with internet on your phone)
+327|\n\nHelp get this version supported sooner: tap "Pull screen files" and send the files to the maker (read only, changes nothing on the bike)
+328|\n\nNo internet now: turn off the bike's Wi-Fi so the phone uses mobile data, then tap "Buy" on the install card again (no need to check the bike again)
+329|\n\nIf this phone has no internet while joined to the bike's Wi-Fi: leave the bike's Wi-Fi, tap "Check" > Download and save, then join the bike's Wi-Fi and tap Check again
+330|\n\nProblem found: 
+331|\n\nBike code (tell the seller if asked): 
+332|\n\nA registration request was sent to the seller. The name the seller sees: 
+333|\n\nSend to the maker: tap "Send file" and choose Google Drive (the file is big, uploading to Drive and sharing the link with the maker is easiest)
+334|\n\nThe parts that do not need the bike (group trip, SOS, fuel book) always work
+335|\n\nThe blue line will show on the bike screen map ("Map" must be on and mobile data available)
+336|\n\nTap here for details
+337|\n\nTakes 1-3 minutes (5-10 minutes on a bike still running factory software). Don't key off during this\nKeep the phone near the bike with its screen on
+338|\n\nTakes 1-3 minutes (5-10 minutes on a bike still running the factory software). Don't key off during this\nKeep the phone near the bike with its screen on
+339|\n\nUses the file saved on your phone (no internet needed)\nDon't turn the key off during installation
+340|\n\nThis is an update file (for friends). It can only upgrade bikes that are already installed. A new bike needs a .u3k file
+341|\nTap "Send code" to send it to the installer · The app will tell you once approved
+342|\nTap "Send report" to send it to the screen maker
+343|\nTap "Send latest bike report" to send it to the screen maker
+344|\nApp text size 
+345|\nNext in 
+346|\nSMS cost depends on your carrier (e.g. 6 baht/message = 
+347|\nAuto record: on (starts when the app opens on the bike's Wi-Fi)
+348|\nParked
+349|\nBike screen draws 
+350|\nDownloaded 
+351|\nCheck the bike and send a new request
+352|\nInstalled 
+353|\nContact: 
+354|\nContact the installer first, then send a new request
+355|\nJoin the bike's Wi-Fi (Settings > Info on the bike screen), then tap "Start"
+356|\nJoined to bike Wi-Fi: 
+357|\nFrom now on the bike owner's app can change the look / design the screen / update on its own
+358|\nUses mobile data: keep it on, no need to leave the bike's Wi-Fi
+359|\nIt was probably misread, so no navigation there
+360|\nSome items could not be restored: 
+361|\nSome parts were removed (each part is removed completely, one at a time). The bike starts normally
+362|\nNothing has changed on the bike
+363|\nNothing has changed on the bike - tap "Send report" to send it to the screen maker
+364|\nBike: 
+365|\nThe bike still works normally (
+366|\nWhen the customer opens the app with internet, it will prompt them to download (app 1.9.8 or later) · must be installed within 48 hours
+367|\nLatest: 
+368|\nStatus: 
+369|\nAll 
+370|\nSend a request to the installer. Once approved, you can install it yourself (needs mobile data)
+371|\nAbout 
+372|\nStay near the bike and keep the phone screen on
+373|\nIn 
+374|\nis in the Downloads / 368G folder\n\nKeep it somewhere safe (it holds your ODO and fill-up records). On a new device, tap "Restore from file"
+375|\nAvg 
+376|\nChoose a SIM with credit / an SMS plan
+377|\nTap this card to see data from Google Maps
+378|\nTap the card for more options
+379|\nTap here to edit the numbers
+380|\nTap to stop once you're safe
+381|\nMaps on phone: 
+382|\nthen tap this tab again
+383|\nAsk your relatives to check they received it
+384|\nThis file is for checking only, please don't post it anywhere else
+385|\n• None - the bike is already factory
+386|\n🆘 Test
+387|\n🔔 Install requests awaiting approval: 
+388|\n🔔 Bikes waiting for registration: 
+389|gold (Wild page)
+390|id=name|...
+391|redgold (Wild page)
+392|Jul
+393|Feb
+394|Sep
+395|Tap "Send report" to send it to the seller
+396|Hold for 3 seconds
+397|Keep holding... 
+398|Tap the same button again
+399|km
+400|km/L
+401|km/L
+402|km/L, e.g. 30
+403|July
+404|Fill in 2 boxes, the app works out the 3rd
+405|Bad answer from the hub
+406|The hub gave an invalid response (is it deployed as a Web app for Anyone?)
+407|The hub does not support this yet
+408|Impact 
+409|Impact %.1f g at %.0f km/h · waiting to see if the bike keeps moving
+410|Back
+411|Rolled back to the previous version - key off, wait 30 seconds, then key on
+412|Back to the bike's stock screen
+413|Go back
+414|Go back to the version before the last upgrade
+415|The camera is shooting, please wait (up to 15 seconds)
+416|The camera is busy, try again
+417|Dash cam
+418|The dash cam has stale connections (full) · key off, wait 30 seconds, key on, then try again
+419|Front camera
+420|Rear camera
+421|The camera keeps 1-minute clips for roughly the last 6-7 hours (older ones get overwritten) · clips have no sound\nTo keep a clip, tap "Save" to store it on your phone
+422|The camera isn't responding, try again
+423|September
+424|Bike registration
+425|Approval expired
+426|Restoring...
+427|Restoring purchases…
+428|Already restoring, try again in a moment
+429|Asking to reinstall...
+430|Recording ride
+431|About to send SOS
+432|Simulating a crash
+433|Already downloading
+434|Checking...
+435|Checking the code…
+436|Checking for the latest version...
+437|Connecting to the bike Wi-Fi...
+438|Connecting to the bike
+439|Asking the hub...
+440|Shooting...
+441|Another task is running on the bike, wait for it to finish
+442|Saving...
+443|Saving photo...
+444|Confirming the purchase with the hub...
+445|Confirming the purchase…
+446|Sending 
+447|Sending test SMS...
+448|Sending...
+449|Sending to bike...
+450|Sending request...
+451|Sending test arrow...
+452|Already sending
+453|Sending to the bike 
+454|Sending the map to the bike screen
+455|Getting location, then sending SMS to relatives
+456|Getting location...
+457|Finding a route...
+458|Recording
+459|Reading the location shared from Google Maps...\n(uses mobile data, up to 20 seconds)
+460|Reading the list from the dash cam...
+461|Reading file...
+462|Checking request 
+463|Checking whether this bike was already bought...
+464|Opening clip...
+465|Opening photo...
+466|Converting to MP4...
+467|Showing on the bike screen
+468|Downloading 
+469|Loading...
+470|Loading clip from the bike...
+471|Loading clip from the bike... 
+472|Loading clip to play...
+473|Loading clip to play... 
+474|Loading requests...
+475|Loading the map here over mobile data...
+476|km
+477|Litres (if known)
+478|February
+479|Restore purchases

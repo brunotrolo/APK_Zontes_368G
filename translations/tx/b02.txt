@@ -1,0 +1,159 @@
+320|\nO SMS é cobrado pela tarifa normal do seu chip · Funciona sem internet (a parte da viagem precisa de internet)|\nEl SMS se cobra a la tarifa normal de tu SIM · Funciona sin internet (la parte del viaje necesita internet)
+321|\n\n(Você pode tirar um print desta página e enviar ao desenvolvedor do app)|\n\n(Puedes hacer una captura de esta página y enviarla al desarrollador de la app)
+322|\n\n1. Toque em "Enviar código" e envie ao instalador pelo LINE (ID:|\n\n1. Toca "Enviar código" y envíalo al instalador por LINE (ID:
+323|\n\nTamanho %.1f MB|\n\nTamaño %.1f MB
+324|\n\nTamanho %.1f MB (dados móveis)\nNão desligue a chave durante a instalação|\n\nTamaño %.1f MB (datos móviles)\nNo apagues la llave durante la instalación
+325|\n\nBackup de fábrica na moto verificado e completo · os arquivos de backup ficam em /media/emmc\nDepois de restaurar, desligue a chave por 30 segundos e ligue de novo|\n\nCopia de fábrica en la moto comprobada y completa · los archivos de copia se guardan en /media/emmc\nTras restaurar, apaga la llave 30 segundos y vuelve a encenderla
+326|\n\nPróximo passo: toque em "Enviar código" para mandar este código ao instalador pelo chat e aguarde a aprovação\nQuando aprovado, o app avisará você (ao abrir o app com internet no celular)|\n\nSiguiente paso: toca "Enviar código" para mandar este código al instalador por chat y espera la aprobación\nCuando se apruebe, la app te avisará (al abrir la app con internet en el móvil)
+327|\n\nAjude a acelerar o suporte a esta versão: toque em "Copiar arquivos do painel" e envie os arquivos ao fabricante (só leitura, não altera nada na moto)|\n\nAyuda a que esta versión tenga soporte antes: toca "Copiar archivos del panel" y envía los archivos al creador (solo lectura, no cambia nada en la moto)
+328|\n\nSem internet agora: desligue o Wi-Fi da moto para o celular usar dados móveis e toque em "Comprar" no cartão de instalação de novo (não precisa verificar a moto de novo)|\n\nSin internet ahora: desactiva el Wi-Fi de la moto para que el móvil use datos móviles y toca "Comprar" en la tarjeta de instalación otra vez (no hace falta revisar la moto otra vez)
+329|\n\nSe este celular fica sem internet quando conectado ao Wi-Fi da moto: saia do Wi-Fi da moto, toque em "Verificar" > Baixar e salvar, depois conecte ao Wi-Fi da moto e toque em Verificar de novo|\n\nSi este móvil no tiene internet al estar en el Wi-Fi de la moto: sal del Wi-Fi de la moto, toca "Revisar" > Descargar y guardar, luego conéctate al Wi-Fi de la moto y toca Revisar otra vez
+330|\n\nProblema encontrado:|\n\nProblema encontrado:
+331|\n\nCódigo da moto (informe ao vendedor se pedido):|\n\nCódigo de la moto (díselo al vendedor si lo pide):
+332|\n\nUma solicitação de registro foi enviada ao vendedor. O nome que o vendedor vê:|\n\nSe envió una solicitud de registro al vendedor. El nombre que ve el vendedor:
+333|\n\nEnviar ao fabricante: toque em "Enviar arquivo" e escolha Google Drive (o arquivo é grande; enviar ao Drive e compartilhar o link com o fabricante é o mais fácil)|\n\nEnviar al creador: toca "Enviar archivo" y elige Google Drive (el archivo es grande; subirlo a Drive y compartir el enlace con el creador es lo más fácil)
+334|\n\nAs partes que não precisam da moto (viagem em grupo, SOS, caderno de abastecimento) sempre funcionam|\n\nLas partes que no necesitan la moto (viaje en grupo, SOS, libro de combustible) siempre funcionan
+335|\n\nA linha azul aparecerá no mapa do painel da moto (o "Mapa" precisa estar ligado e com dados móveis disponíveis)|\n\nLa línea azul aparecerá en el mapa del panel de la moto (el "Mapa" debe estar activado y con datos móviles disponibles)
+336|\n\nToque aqui para detalhes|\n\nToca aquí para ver detalles
+337|\n\nLeva 1-3 minutos (5-10 minutos numa moto ainda com o software de fábrica). Não desligue a chave durante o processo\nMantenha o celular perto da moto com a tela ligada|\n\nTarda 1-3 minutos (5-10 minutos en una moto que aún tiene el software de fábrica). No apagues la llave mientras tanto\nMantén el móvil cerca de la moto con la pantalla encendida
+338|\n\nLeva 1-3 minutos (5-10 minutos numa moto ainda com o software de fábrica). Não desligue a chave durante o processo\nMantenha o celular perto da moto com a tela ligada|\n\nTarda 1-3 minutos (5-10 minutos en una moto que aún tiene el software de fábrica). No apagues la llave mientras tanto\nMantén el móvil cerca de la moto con la pantalla encendida
+339|\n\nUsa o arquivo salvo no seu celular (não precisa de internet)\nNão desligue a chave durante a instalação|\n\nUsa el archivo guardado en tu móvil (no hace falta internet)\nNo apagues la llave durante la instalación
+340|\n\nEste é um arquivo de atualização (para amigos). Ele só atualiza motos que já estão instaladas. Uma moto nova precisa de um arquivo .u3k|\n\nEste es un archivo de actualización (para amigos). Solo actualiza motos que ya están instaladas. Una moto nueva necesita un archivo .u3k
+341|\nToque em "Enviar código" para mandar ao instalador · O app avisará quando for aprovado|\nToca "Enviar código" para mandarlo al instalador · La app te avisará cuando se apruebe
+342|\nToque em "Enviar relatório" para mandar ao fabricante do painel|\nToca "Enviar informe" para mandarlo al creador del panel
+343|\nToque em "Enviar último relatório da moto" para mandar ao fabricante do painel|\nToca "Enviar último informe de la moto" para mandarlo al creador del panel
+344|\nTamanho do texto do app|\nTamaño del texto de la app
+345|\nPróximo em|\nSiguiente en
+346|\nO custo do SMS depende da operadora (ex.: R$ 0,50/mensagem =|\nEl coste del SMS depende de tu operador (p. ej. $0,10/mensaje =
+347|\nGravação automática: ligada (começa quando o app abre no Wi-Fi da moto)|\nRegistro automático: activado (empieza al abrir la app en el Wi-Fi de la moto)
+348|\nEstacionada|\nAparcada
+349|\nO painel da moto desenha|\nEl panel de la moto dibuja
+350|\nBaixado|\nDescargado
+351|\nVerifique a moto e envie uma nova solicitação|\nRevisa la moto y envía una nueva solicitud
+352|\nInstalado|\nInstalado
+353|\nContato:|\nContacto:
+354|\nFale com o instalador primeiro e depois envie uma nova solicitação|\nContacta primero al instalador y luego envía una nueva solicitud
+355|\nConecte ao Wi-Fi da moto (Ajustes > Informações no painel da moto) e toque em "Iniciar"|\nConéctate al Wi-Fi de la moto (Ajustes > Información en el panel de la moto) y toca "Iniciar"
+356|\nConectado ao Wi-Fi da moto:|\nConectado al Wi-Fi de la moto:
+357|\nA partir de agora o app do dono da moto pode trocar o visual / criar o design do painel / atualizar por conta própria|\nA partir de ahora la app del dueño de la moto puede cambiar el aspecto / diseñar el panel / actualizar por su cuenta
+358|\nUsa dados móveis: mantenha ligado, não precisa sair do Wi-Fi da moto|\nUsa datos móviles: mantenlos activados, no hace falta salir del Wi-Fi de la moto
+359|\nProvavelmente foi lido errado, então não há navegação até lá|\nProbablemente se leyó mal, así que no hay navegación hasta allí
+360|\nAlguns itens não puderam ser restaurados:|\nAlgunos elementos no se pudieron restaurar:
+361|\nAlgumas partes foram removidas (cada parte é removida por completo, uma por vez). A moto liga normalmente|\nSe quitaron algunas partes (cada parte se quita por completo, una a una). La moto arranca normalmente
+362|\nNada mudou na moto|\nNo cambió nada en la moto
+363|\nNada mudou na moto - toque em "Enviar relatório" para mandar ao fabricante do painel|\nNo cambió nada en la moto - toca "Enviar informe" para mandarlo al creador del panel
+364|\nMoto:|\nMoto:
+365|\nA moto continua funcionando normalmente (|\nLa moto sigue funcionando normalmente (
+366|\nQuando o cliente abrir o app com internet, ele pedirá para baixar (app 1.9.8 ou posterior) · precisa ser instalado em até 48 horas|\nCuando el cliente abra la app con internet, se le pedirá descargar (app 1.9.8 o posterior) · debe instalarse en 48 horas
+367|\nMais recente:|\nMás reciente:
+368|\nStatus:|\nEstado:
+369|\nTodos|\nTodos
+370|\nEnvie uma solicitação ao instalador. Depois de aprovado, você pode instalar sozinho (precisa de dados móveis)|\nEnvía una solicitud al instalador. Una vez aprobada, puedes instalarlo tú mismo (necesita datos móviles)
+371|\nCerca de|\nUnos
+372|\nFique perto da moto e mantenha a tela do celular ligada|\nQuédate cerca de la moto y mantén la pantalla del móvil encendida
+373|\nEm|\nEn
+374|\nestá na pasta Downloads / 368G\n\nGuarde em local seguro (ele tem seus registros de ODO e abastecimentos). Num aparelho novo, toque em "Restaurar de arquivo"|\nestá en la carpeta Descargas / 368G\n\nGuárdalo en un lugar seguro (contiene tus registros de ODO y repostajes). En un dispositivo nuevo, toca "Restaurar desde archivo"
+375|\nMédia|\nMedia
+376|\nEscolha um chip com crédito / plano de SMS|\nElige una SIM con saldo / plan de SMS
+377|\nToque neste cartão para ver dados do Google Maps|\nToca esta tarjeta para ver datos de Google Maps
+378|\nToque no cartão para mais opções|\nToca la tarjeta para más opciones
+379|\nToque aqui para editar os números|\nToca aquí para editar los números
+380|\nToque para parar quando estiver seguro|\nToca para detener cuando estés a salvo
+381|\nMapas no celular:|\nMapas en el móvil:
+382|\ndepois toque nesta aba de novo|\nluego toca esta pestaña otra vez
+383|\nPeça aos seus parentes para confirmarem que receberam|\nPide a tus familiares que comprueben que lo recibieron
+384|\nEste arquivo é só para verificação, por favor não publique em nenhum outro lugar|\nEste archivo es solo para comprobación, por favor no lo publiques en ningún otro sitio
+385|\n• Nenhuma - a moto já está original de fábrica|\n• Ninguna - la moto ya está de fábrica
+386|\n🆘 Teste|\n🆘 Prueba
+387|\n🔔 Solicitações de instalação aguardando aprovação:|\n🔔 Solicitudes de instalación pendientes de aprobación:
+388|\n🔔 Motos aguardando registro:|\n🔔 Motos esperando registro:
+389|dourado (página Wild)|dorado (página Wild)
+391|vermelho-dourado (página Wild)|rojo dorado (página Wild)
+392|jul|jul
+393|fev|feb
+394|set|sep
+395|Toque em "Enviar relatório" para mandar ao vendedor|Toca "Enviar informe" para mandarlo al vendedor
+396|Segure por 3 segundos|Mantén pulsado 3 segundos
+397|Continue segurando...|Sigue pulsando...
+398|Toque no mesmo botão de novo|Toca el mismo botón otra vez
+399|km|km
+400|km/L|km/L
+401|km/L|km/L
+402|km/L, ex.: 30|km/L, p. ej. 30
+403|julho|julio
+404|Preencha 2 campos, o app calcula o 3º|Rellena 2 casillas, la app calcula la 3.ª
+405|Resposta inválida do quadro central|Respuesta incorrecta de la central del grupo
+406|O quadro central deu uma resposta inválida (está publicado como App da Web para Qualquer pessoa?)|La central del grupo dio una respuesta no válida (¿está publicada como aplicación web para Cualquier persona?)
+407|O quadro central ainda não suporta isso|La central del grupo aún no admite esto
+408|Impacto|Impacto
+409|Impacto de %.1f g a %.0f km/h · aguardando para ver se a moto continua andando|Impacto de %.1f g a %.0f km/h · esperando a ver si la moto sigue moviéndose
+410|Voltar|Atrás
+411|Voltou para a versão anterior - desligue a chave, espere 30 segundos e ligue de novo|Se volvió a la versión anterior - apaga la llave, espera 30 segundos y vuelve a encenderla
+412|Voltar ao painel original da moto|Volver al panel de serie de la moto
+413|Voltar|Volver
+414|Voltar à versão anterior à última atualização|Volver a la versión anterior a la última actualización
+415|A câmera está gravando, aguarde (até 15 segundos)|La cámara está grabando, espera (hasta 15 segundos)
+416|A câmera está ocupada, tente de novo|La cámara está ocupada, inténtalo de nuevo
+417|Câmera veicular|Cámara de la moto
+418|A câmera veicular tem conexões travadas (lotada) · desligue a chave, espere 30 segundos, ligue de novo e tente outra vez|La cámara tiene conexiones colgadas (llena) · apaga la llave, espera 30 segundos, enciéndela y vuelve a intentarlo
+419|Câmera dianteira|Cámara delantera
+420|Câmera traseira|Cámara trasera
+421|A câmera guarda clipes de 1 minuto das últimas 6-7 horas aproximadamente (os mais antigos são sobrescritos) · os clipes não têm som\nPara guardar um clipe, toque em "Salvar" para armazená-lo no celular|La cámara guarda clips de 1 minuto de aproximadamente las últimas 6-7 horas (los más antiguos se sobrescriben) · los clips no tienen sonido\nPara conservar un clip, toca "Guardar" para guardarlo en el móvil
+422|A câmera não está respondendo, tente de novo|La cámara no responde, inténtalo de nuevo
+423|setembro|septiembre
+424|Registro da moto|Registro de la moto
+425|A aprovação expirou|La aprobación caducó
+426|Restaurando...|Restaurando...
+427|Restaurando compras…|Restaurando compras…
+428|Já está restaurando, tente de novo em instantes|Ya se está restaurando, inténtalo en un momento
+429|Solicitando reinstalação...|Solicitando reinstalación...
+430|Gravando trajeto|Registrando viaje
+431|Prestes a enviar o SOS|A punto de enviar el SOS
+432|Simulando uma queda|Simulando una caída
+433|Já está baixando|Ya se está descargando
+434|Verificando...|Comprobando...
+435|Verificando o código…|Comprobando el código…
+436|Procurando a versão mais recente...|Buscando la versión más reciente...
+437|Conectando ao Wi-Fi da moto...|Conectando al Wi-Fi de la moto...
+438|Conectando à moto|Conectando a la moto
+439|Consultando o quadro central...|Consultando la central del grupo...
+440|Fotografando...|Fotografiando...
+441|Outra tarefa está em andamento na moto, aguarde terminar|Hay otra tarea en curso en la moto, espera a que termine
+442|Salvando...|Guardando...
+443|Salvando foto...|Guardando foto...
+444|Confirmando a compra com o quadro central...|Confirmando la compra con la central del grupo...
+445|Confirmando a compra…|Confirmando la compra…
+446|Enviando|Enviando
+447|Enviando SMS de teste...|Enviando SMS de prueba...
+448|Enviando...|Enviando...
+449|Enviando para a moto...|Enviando a la moto...
+450|Enviando solicitação...|Enviando solicitud...
+451|Enviando seta de teste...|Enviando flecha de prueba...
+452|Já está enviando|Ya se está enviando
+453|Enviando para a moto|Enviando a la moto
+454|Enviando o mapa para o painel da moto|Enviando el mapa al panel de la moto
+455|Obtendo a localização e depois enviando SMS aos parentes|Obteniendo la ubicación y luego enviando SMS a los familiares
+456|Obtendo a localização...|Obteniendo la ubicación...
+457|Procurando uma rota...|Buscando una ruta...
+458|Gravando|Grabando
+459|Lendo o local compartilhado do Google Maps...\n(usa dados móveis, até 20 segundos)|Leyendo el lugar compartido desde Google Maps...\n(usa datos móviles, hasta 20 segundos)
+460|Lendo a lista da câmera veicular...|Leyendo la lista de la cámara de la moto...
+461|Lendo arquivo...|Leyendo archivo...
+462|Verificando a solicitação|Comprobando la solicitud
+463|Verificando se esta moto já foi comprada...|Comprobando si esta moto ya se compró...
+464|Abrindo clipe...|Abriendo clip...
+465|Abrindo foto...|Abriendo foto...
+466|Convertendo para MP4...|Convirtiendo a MP4...
+467|Mostrando no painel da moto|Mostrando en el panel de la moto
+468|Baixando|Descargando
+469|Carregando...|Cargando...
+470|Carregando clipe da moto...|Cargando clip de la moto...
+471|Carregando clipe da moto...|Cargando clip de la moto...
+472|Carregando clipe para reproduzir...|Cargando clip para reproducir...
+473|Carregando clipe para reproduzir...|Cargando clip para reproducir...
+474|Carregando solicitações...|Cargando solicitudes...
+475|Carregando o mapa aqui pelos dados móveis...|Cargando el mapa aquí con datos móviles...
+476|km|km
+477|Litros (se souber)|Litros (si lo sabes)
+478|fevereiro|febrero
+479|Restaurar compras|Restaurar compras

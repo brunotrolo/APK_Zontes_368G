@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- RASCUNHO de tradução (pt-BR) dos recursos do app 368G. Revisão humana necessária. -->
+<resources>
+<string name="about_text">Painel 368G versão %1$s
+
+Mapa: OpenFreeMap © OpenMapTiles · Dados © OpenStreetMap contributors (ODbL)
+Rotas: OSRM (FOSSGIS) · Busca: Nominatim
+Fontes: Chakra Petch, IBM Plex Sans Thai (SIL OFL)</string>
+<string name="app_name">Painel 368G</string>
+<string name="btn_cancel">Cancelar</string>
+<string name="btn_check">Verificar</string>
+<string name="btn_clips">Clipes</string>
+<string name="btn_fill_up">Abastecer</string>
+<string name="btn_history">Histórico</string>
+<string name="btn_kit">Kit</string>
+<string name="btn_open">Abrir</string>
+<string name="btn_photo">Foto</string>
+<string name="btn_rec_start">Iniciar registro</string>
+<string name="btn_requests">Solicitações</string>
+<string name="btn_save">Salvar</string>
+<string name="btn_send_line">Enviar pelo LINE</string>
+<string name="btn_share_pic">Compartilhar imagem</string>
+<string name="btn_start">Iniciar</string>
+<string name="btn_take_back">Trazer de volta</string>
+<string name="btn_test">Testar</string>
+<string name="cam_line">Ver vídeos das câmeras dianteira/traseira, salvos no celular · toque em Foto para fotografar com a câmera da moto (requer Wi‑Fi da moto)</string>
+<string name="card_arrows">Setas de curva no painel da moto</string>
+<string name="card_fuel">Caderno de abastecimento</string>
+<string name="card_install">Instalar o painel desta moto</string>
+<string name="card_last_ride">Último trajeto</string>
+<string name="card_owner_install">Instalar em moto nova · proprietário</string>
+<string name="card_parked">Local estacionado</string>
+<string name="card_service">Revisão por quilometragem</string>
+<string name="card_skins">Galeria de cores</string>
+<string name="card_skins_sub">Conjuntos de cores da tela original da moto, guardados no celular e enviados ao painel um de cada vez</string>
+<string name="card_sos">SOS de emergência</string>
+<string name="card_studio">Personalizar o painel sem conectar à moto</string>
+<string name="card_trip">Viagem com amigos</string>
+<string name="card_update">Atualizar painel da moto</string>
+<string name="common_google_play_services_enable_button">Ativar</string>
+<string name="common_google_play_services_enable_text">%1$s só funciona com o Google Play Services ativado.</string>
+<string name="common_google_play_services_enable_title">Ativar o Google Play Services</string>
+<string name="common_google_play_services_install_button">Instalar</string>
+<string name="common_google_play_services_install_text">O app %1$s não funciona sem o Google Play Services, o qual não está instalado no seu dispositivo.</string>
+<string name="common_google_play_services_install_title">Instalar o Google Play Services</string>
+<string name="common_google_play_services_notification_channel_name">Disponibilidade do Google Play Services</string>
+<string name="common_google_play_services_notification_ticker">Erro do Google Play Services</string>
+<string name="common_google_play_services_unknown_issue">O app %1$s está com problemas com o Google Play Services. Tente novamente.</string>
+<string name="common_google_play_services_unsupported_text">O app %1$s não funciona sem o Google Play Services, o qual não é compatível com seu dispositivo.</string>
+<string name="common_google_play_services_update_button">Atualizar</string>
+<string name="common_google_play_services_update_text">%1$s só funciona com uma versão atualizada do Google Play Services.</string>
+<string name="common_google_play_services_update_title">Atualizar o Google Play Services</string>
+<string name="common_google_play_services_updating_text">%1$s não funciona sem o Google Play Services, o qual está sendo atualizado no momento.</string>
+<string name="common_google_play_services_wear_update_text">É necessária uma nova versão do Google Play Services. Ele será atualizado em breve.</string>
+<string name="common_open_on_phone">Abrir no smartphone</string>
+<string name="common_signin_button_text">Fazer login</string>
+<string name="common_signin_button_text_long">Fazer login com o Google</string>
+<string name="cust_hint_check">▼ Primeiro: toque no botão amarelo para verificar a moto</string>
+<string name="cust_hint_download">▼ Toque no botão amarelo para baixar</string>
+<string name="cust_hint_install">▼ Toque no botão amarelo para instalar na moto</string>
+<string name="cust_hint_send">▼ Toque no botão amarelo para enviar a solicitação</string>
+<string name="err_hub_link">Link do quadro central inválido.
+Deve ser https://script.google.com/macros/s/.../exec</string>
+<string name="err_no_picker">Não foi possível abrir o seletor de arquivos</string>
+<string name="hero_avg">Consumo médio dos últimos 5 abastecimentos (caderno de abastecimento)</string>
+<string name="hero_none">Sem dados ainda · conecte ao Wi‑Fi da moto ou registre um abastecimento</string>
+<string name="hero_range">Combustível restante · autonomia</string>
+<string name="hint_hub">Link do quadro central (.../exec)</string>
+<string name="hint_trip_name">Nome na viagem, ex.: Fulano</string>
+<string name="home_hello">Olá!</string>
+<string name="hub_help">Obtido com o líder do grupo (ou pelo link de convite da viagem) · o dono usa o link com ?owner=</string>
+<string name="map_help"><![CDATA[Setas, mapa e linha azul continuam funcionando mesmo ao trocar de tela, fechar o app ou desligar a tela do celular.
+Linha azul: no Google Maps, abra o local > Compartilhar > Painel 368G, ou use a busca no topo.]]></string>
+<string name="pill_connected">Moto conectada</string>
+<string name="pill_not_connected">Moto não conectada</string>
+<string name="pill_other_wifi">Conectado a outro Wi‑Fi</string>
+<string name="route_go_to">Ir para...</string>
+<string name="sec_bike_screen">Painel da moto</string>
+<string name="sec_data">Dados</string>
+<string name="sec_general">Geral</string>
+<string name="sec_help">Ajuda</string>
+<string name="sec_my_bike">Minha moto</string>
+<string name="sec_riding">Durante a pilotagem</string>
+<string name="sec_while_riding">Durante a pilotagem</string>
+<string name="set_about">Sobre o app</string>
+<string name="set_about_sub">Versão %1$s</string>
+<string name="set_backup">Backup</string>
+<string name="set_backup_sub">Caderno de abastecimento + configurações em arquivo · não inclui códigos do proprietário nem de instalação</string>
+<string name="set_contact">Contatar o desenvolvedor</string>
+<string name="set_contact_sub">Dúvidas, relatar problemas, enviar código de solicitação</string>
+<string name="set_device_info">Enviar dados do aparelho</string>
+<string name="set_device_info_sub">Modelo do celular e versão do app, use ao relatar problemas</string>
+<string name="set_follow_google">Seguir o Google Maps</string>
+<string name="set_follow_google_sub">Ao navegar com o Google Maps ao mesmo tempo: aproxima antes da curva conforme a distância do Google e alinha a linha azul no mesmo sentido</string>
+<string name="set_hub">Quadro central</string>
+<string name="set_language">Idioma</string>
+<string name="set_restore">Restaurar de arquivo</string>
+<string name="set_restore_sub">Escolha um arquivo de backup salvo anteriormente</string>
+<string name="set_smooth">Mapa fluido</string>
+<string name="set_smooth_sub">Envia imagens com mais frequência; motos v50 ou superiores deslocam o mapa sozinhas entre as imagens · se o painel travar, desative</string>
+<string name="set_text_size">Tamanho da letra</string>
+<string name="set_theme">Aparência do app</string>
+<string name="set_trip_name">Nome na viagem</string>
+<string name="stat_kml">km/L</string>
+<string name="stat_last_ride">Último trajeto</string>
+<string name="stat_odo">Último ODO</string>
+<string name="status_bar_notification_info_overflow">999+</string>
+<string name="tab_cam">Câmera</string>
+<string name="tab_home">Início</string>
+<string name="tab_map">Mapa</string>
+<string name="tab_screen">Painel</string>
+<string name="tab_settings">Ajustes</string>
+<string name="tile_cam">Câmera da moto</string>
+<string name="tile_fuel">Caderno de abastecimento</string>
+<string name="tile_map">Mapa no painel</string>
+<string name="tile_screen">Painel e cores</string>
+<string name="tile_sos">Emergência</string>
+<string name="tile_trip">Viagem</string>
+<string name="unit_baht_km">custo/km</string>
+<string name="unit_km">km</string>
+<string name="unit_kml">km/L</string>
+<string name="val_not_set">Não definido</string>
+<string name="val_set">Definido</string>
+<string name="val_set_owner">Definido (proprietário)</string>
+<string name="web_no_page"><![CDATA[Conectado ao Wi‑Fi da moto, mas ela ainda não tem a tela do painel.
+
+Moto sem o novo painel instalado: toque neste texto ou vá em "Início" > cartão "Instalar o painel desta moto".
+
+Já instalado: aguarde um momento após ligar a chave, o app tenta de novo sozinho.]]></string>
+<string name="web_offline">Ainda sem comunicação com a moto.
+
+Ligue a chave da moto e conecte o celular ao Wi‑Fi dela (ZT_...).
+O app se conecta sozinho quando estiver pronto.</string>
+</resources>
