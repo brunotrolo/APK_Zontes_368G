@@ -699,6 +699,12 @@
 
     move-result-object v0
 
+    invoke-static {p0}, Lth/screen368g/app/SkinImport;->load(Landroid/content/Context;)Ljava/util/List;
+
+    move-result-object v1
+
+    invoke-interface {v0, v1}, Ljava/util/List;->addAll(Ljava/util/Collection;)Z
+
     invoke-static {p0}, Lth/screen368g/app/Gen;->v1(Landroid/content/Context;)Z
 
     move-result p0
@@ -1719,6 +1725,8 @@
     move-result v4
 
     if-eqz v4, :cond_10
+
+    invoke-static {v0, v3}, Lth/screen368g/app/SkinImport;->exportToDownloads(Landroid/content/Context;Ljava/io/File;)V
 
     .line 346
     invoke-virtual {v5}, Ljava/lang/String;->isEmpty()Z

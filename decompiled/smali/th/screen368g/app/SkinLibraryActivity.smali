@@ -5039,6 +5039,26 @@
 
     invoke-virtual {v1}, Landroid/widget/LinearLayout;->removeAllViews()V
 
+    new-instance v5, Lth/screen368g/app/SkinImportButton;
+
+    invoke-direct {v5, v0}, Lth/screen368g/app/SkinImportButton;-><init>(Landroid/app/Activity;)V
+
+    const-string v2, "K1386_PICK_FILE"
+
+    invoke-static {v2}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    const/4 v3, 0x0
+
+    invoke-direct {v0, v2, v3, v5}, Lth/screen368g/app/SkinLibraryActivity;->btn(Ljava/lang/String;ZLandroid/view/View$OnClickListener;)Landroid/widget/TextView;
+
+    move-result-object v2
+
+    invoke-virtual {v2, v5}, Landroid/widget/TextView;->setOnLongClickListener(Landroid/view/View$OnLongClickListener;)V
+
+    invoke-virtual {v1, v2}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
+
     .line 156
     iget-object v1, v0, Lth/screen368g/app/SkinLibraryActivity;->skins:Ljava/util/List;
 
@@ -7858,5 +7878,30 @@
 
     invoke-super {p0}, Landroid/app/Activity;->onDestroy()V
 
+    return-void
+.end method
+
+.method protected onActivityResult(IILandroid/content/Intent;)V
+    .locals 2
+
+    invoke-super {p0, p1, p2, p3}, Landroid/app/Activity;->onActivityResult(IILandroid/content/Intent;)V
+
+    invoke-static {p0, p1, p2, p3}, Lth/screen368g/app/SkinImport;->handleResult(Landroid/app/Activity;IILandroid/content/Intent;)Ljava/lang/String;
+
+    move-result-object v0
+
+    if-eqz v0, :done
+
+    invoke-static {p0}, Lth/screen368g/app/Skins;->cached(Landroid/content/Context;)Ljava/util/List;
+
+    move-result-object v1
+
+    iput-object v1, p0, Lth/screen368g/app/SkinLibraryActivity;->skins:Ljava/util/List;
+
+    invoke-direct {p0}, Lth/screen368g/app/SkinLibraryActivity;->paint()V
+
+    invoke-direct {p0, v0}, Lth/screen368g/app/SkinLibraryActivity;->info(Ljava/lang/String;)V
+
+    :done
     return-void
 .end method

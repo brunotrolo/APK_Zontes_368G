@@ -1,11 +1,15 @@
 Painel 368G — build PT-BR / EN / ES com bloqueio do Google Play removido
 =========================================================================
 
-APK PARA INSTALAR:
-  Painel368G_ptBR_en_es_SEM_BLOQUEIO_v1.26.11.apk
+APK RECOMENDADO (inclui exportar/importar visuais):
+  Painel368G_ptBR_en_es_SEM_BLOQUEIO_v1.26.11_skin-export-import.apk
 
 SHA-256:
-  60889d49b06e394397045cc38631da84061c4e79c6a9ddad5d4be78f9be473b5
+  0c08623009b8bd84d7fea31ff226852d3226a9e97bf3c1535738a8e58481d66f
+
+APK ANTERIOR (sem o recurso de visuais):
+  Painel368G_ptBR_en_es_SEM_BLOQUEIO_v1.26.11.apk
+  SHA-256: 60889d49b06e394397045cc38631da84061c4e79c6a9ddad5d4be78f9be473b5
 
 Pacote   : th.screen368g.app.ptbr
 Versão   : 1.26.11 (versionCode 124)
@@ -34,6 +38,23 @@ O QUE MUDOU NESTE BUILD
     * tópico do relatório de suporte ia como "K2455_MAP" no e-mail/JSON;
     * preço no diário mostrava "300.00K0170_STR" em vez de R$ / ฿ / $.
 
+NOVO NESTE BUILD (skin-export-import)
+  - Ao baixar um visual da galeria de cores, o app grava uma cópia em:
+      Android 10+: Download/368G/<arquivo>.rcc|.u1l|.u3l
+      Android 8/9: Download/368G_<arquivo>... (arquivo plano)
+  - Botão "Pick file / Escolher arquivo" no topo da galeria: importa um
+    .rcc/.u1l/.u3l do celular e o adiciona à galeria para enviar à moto.
+  - Toque longo nesse botão: exporta o último arquivo importado.
+  - Os itens importados aparecem no fim da lista da galeria.
+
+FORMATOS (para editar)
+  - .rcc: recurso Qt; começa com "qres"; os 4 bytes em tamanho-8 são "SKCR";
+    preserve os últimos 4 bytes. Use rcc do Qt para inspecionar/rebuildar.
+  - .u1l/.u3l: tar (ustar); o primeiro nome é <id>_... ou _pv/<id>_...
+    Mantenha o mesmo <id> e tamanho múltiplo de 512; use tar para abrir.
+  A moto pode validar mais que o app; arquivos editados podem ser recusados
+  por ela mesmo passando na validação do app.
+
 TESTADO EM EMULADOR (Android 9 x86_64, sem KVM) EM PT-BR, EN E ES:
   Home, Mapa, Câmera, Painel, Ajustes e submenus, Diário (Combustível/
   Revisão), Repostaje/abastecimento, exportação CSV, Relatório, Viagens,
@@ -41,7 +62,9 @@ TESTADO EM EMULADOR (Android 9 x86_64, sem KVM) EM PT-BR, EN E ES:
   Calor, SOS e compartilhamento de texto. Nenhuma chave crua restante
   nas telas testadas e nenhum crash.
 
-OS OUTROS APKS DESTA PASTA SÃO RASCUNHOS ANTIGOS COM O BLOQUEIO AINDA ATIVO.
+Os APKs com "RASCUNHO" no nome ainda têm o bloqueio ativo. O
+"Painel368G_ptBR_en_es_SEM_BLOQUEIO_v1.26.11.apk" é o build anterior, sem o
+recurso de exportar/importar visuais.
 
 ATUALIZAÇÕES
   Use sempre a mesma keystore:

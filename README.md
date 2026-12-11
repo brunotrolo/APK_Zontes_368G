@@ -20,6 +20,8 @@ java -jar uber-apk-signer.jar -a app_unsigned.apk \
 A keystore NÃO está no repositório (é ignorada pelo git), mas está no diretório local `release/`.
 Atualizações devem usar a mesma chave para instalar por cima.
 
+Para o build com export/import de visuais, use `tools/skin-tools/build.sh`: ele compila o helper Java, gera `classes3.dex`, injeta no APK depois do apktool e assina. Veja `tools/skin-tools/README.md`.
+
 ## Limitações conhecidas
 - Chaves internas de tradução são IDs em inglês (`K0001_...`), invisíveis ao usuário.
 - Página web da moto (8090) só em th/en/zh → abre em inglês.
@@ -35,7 +37,7 @@ O que foi alterado no build final:
 - Removidos os smali de `com/pairip/**` (não eram referenciados por nenhum outro código do app).
 - Traduzido o rótulo do serviço `NavListener` (era a última string tailandesa visível, exibida nas configurações de acesso a notificações).
 
-O apk final é **`release/Painel368G_ptBR_en_es_SEM_BLOQUEIO_v1.26.11.apk`** (assinado v2+v3, zipalinhado).
+O apk recomendado é **`release/Painel368G_ptBR_en_es_SEM_BLOQUEIO_v1.26.11_skin-export-import.apk`** (assinado v2+v3, zipalinhado). O build anterior, sem o recurso de visuais, continua em `..._SEM_BLOQUEIO_v1.26.11.apk`.
 
 ### Instalação no celular
 1. Desinstale qualquer versão de rascunho anterior com o mesmo pacote (`th.screen368g.app.ptbr`).
@@ -67,13 +69,24 @@ O apk final é **`release/Painel368G_ptBR_en_es_SEM_BLOQUEIO_v1.26.11.apk`** (as
 2. **Tópico do relatório de suporte** era enviado como `K2455_MAP` no e-mail/JSON. Agora `ReportActivity.collect()` passa o tópico por `Lang.t`.
 3. **Preço no diário de combustível** aparecia como `300.00K0170_STR`. O símbolo de moeda (`K0170_STR`) era concatenado cru; agora passa por `Lang.t` (R$ / ฿ / $).
 
+### Exportar / importar visuais (novo)
+- **Download automático**: ao baixar um visual da galeria de cores, o app copia o arquivo para a pasta pública:
+  - Android 10+: `Download/368G/<arquivo>.rcc|.u1l|.u3l`;
+  - Android 8/9: `Download/368G_<arquivo>...` (arquivo plano).
+- **Importar**: botão **“Pick file / Escolher arquivo”** no topo da galeria; aceita `.rcc`, `.u1l` e `.u3l`, valida o formato e adiciona o item à galeria (com card “Send to bike”).
+- **Exportar o último importado**: toque longo no mesmo botão.
+- Os itens importados aparecem no fim da lista; role até o fim para achar o card.
+- Implementação em `tools/skin-tools/` (`SkinImport.java`, `SkinImportButton.java`, stubs e `build.sh`). O APK final tem um `classes3.dex` extra injetado depois do apktool.
+- Formatos: `.rcc` é recurso Qt (`qres` no início, `SKCR` em `tamanho-8`); `.u1l/.u3l` são tar (ustar) com nome interno `<id>_...`. Detalhes em `tools/skin-tools/README.md`. A moto pode validar mais que o app.
+- Testado no emulador: importação de `.rcc` e `.u3l` e exportação com SHA-256 idêntico ao arquivo interno. No Android 9 o fallback grava `Download/368G_<nome>`; no Android 10+ grava `Download/368G/<nome>`.
+
 ### Reproduzir o teste em emulador (sem KVM)
 Este ambiente não expõe `/dev/kvm`. O emulador Android x86_64 sobe mesmo assim forçando TCG:
 ```
 export ANDROID_I_WANT_MY_TCG=yes
 emulator -avd test28 -no-window -no-audio -no-boot-anim -no-snapshot \
   -accel off -gpu swiftshader_indirect -memory 3072 -cores 4
-adb install -r release/Painel368G_ptBR_en_es_SEM_BLOQUEIO_v1.26.11.apk
+adb install -r release/Painel368G_ptBR_en_es_SEM_BLOQUEIO_v1.26.11_skin-export-import.apk
 ```
 SDK usado: `~/.local/android-sdk` (cmdline-tools + emulator + platform-tools), AVD `test28` (Android 9 x86_64).
 
