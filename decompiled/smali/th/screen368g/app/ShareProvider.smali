@@ -4,7 +4,7 @@
 
 
 # static fields
-.field static final AUTH:Ljava/lang/String; = "th.screen368g.app.share"
+.field static final AUTH:Ljava/lang/String; = "th.screen368g.app.ptbr.share"
 
 
 # direct methods
@@ -129,7 +129,7 @@
     .line 28
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string v1, "content://th.screen368g.app.share/"
+    const-string v1, "content://th.screen368g.app.ptbr.share/"
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 

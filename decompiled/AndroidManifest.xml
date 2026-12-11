@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="36" android:compileSdkVersionCodename="16" package="th.screen368g.app" platformBuildVersionCode="36" platformBuildVersionName="16">
+<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="36" android:compileSdkVersionCodename="16" package="th.screen368g.app.ptbr" platformBuildVersionCode="36" platformBuildVersionName="16">
     <uses-permission android:name="android.permission.INTERNET"/>
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
     <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
@@ -93,7 +93,7 @@
         <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:launchMode="singleTop" android:name="th.screen368g.app.SosActivity"/>
         <service android:exported="false" android:foregroundServiceType="location|shortService" android:name="th.screen368g.app.SosService"/>
         <service android:exported="false" android:foregroundServiceType="location" android:name="th.screen368g.app.RideService"/>
-        <provider android:authorities="th.screen368g.app.share" android:exported="false" android:grantUriPermissions="true" android:name="th.screen368g.app.ShareProvider"/>
+        <provider android:authorities="th.screen368g.app.ptbr.share" android:exported="false" android:grantUriPermissions="true" android:name="th.screen368g.app.ShareProvider"/>
         <service android:exported="true" android:label="ลูกศรนำทางและแจ้งเตือนบนจอ 368G" android:name="th.screen368g.app.NavListener" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
             <intent-filter>
                 <action android:name="android.service.notification.NotificationListenerService"/>
@@ -123,7 +123,7 @@
         </service>
         <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
         <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
-        <provider android:authorities="th.screen368g.app.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+        <provider android:authorities="th.screen368g.app.ptbr.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
             <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
         </provider>
         <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
