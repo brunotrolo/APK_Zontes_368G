@@ -1,0 +1,51 @@
+Painel 368G — build PT-BR / EN / ES com bloqueio do Google Play removido
+=========================================================================
+
+APK PARA INSTALAR:
+  Painel368G_ptBR_en_es_SEM_BLOQUEIO_v1.26.11.apk
+
+SHA-256:
+  60889d49b06e394397045cc38631da84061c4e79c6a9ddad5d4be78f9be473b5
+
+Pacote   : th.screen368g.app.ptbr
+Versão   : 1.26.11 (versionCode 124)
+Assinatura: v2 + v3, zipalinhado
+Android  : 8.0+ (minSdk 26, targetSdk 36)
+
+COMO INSTALAR
+  1. Se você já instalou algum dos APKs de rascunho com o mesmo pacote,
+     desinstale antes (o pacote "th.screen368g.app.ptbr").
+  2. Ative "instalar apps desconhecidos" para o app de arquivos/navegador.
+  3. Abra o APK e instale.
+  4. Ele convive com o app original (th.screen368g.app), porque tem pacote
+     e assinatura próprios.
+
+O QUE MUDOU NESTE BUILD
+  - Removida a proteção PairIP do Google Play (a que abria a tela
+    "obter no Google Play" e impedia o app de rodar).
+  - Manifest agora aponta para a classe real do app (th.screen368g.app.App).
+  - Removidos LicenseActivity, meta-data com.android.stamp.* e a permissão
+    com.android.vending.CHECK_LICENSE.
+  - Classes smali com/pairip/** removidas.
+  - Traduções pt-BR / EN / ES aplicadas; última string tailandesa visível
+    (rótulo do serviço de notificações) traduzida.
+  - Corrigidos 3 bugs de tradução encontrados nos testes em execução:
+    * marca d'água da câmera mostrava a chave "K0259_368G_SCREEN";
+    * tópico do relatório de suporte ia como "K2455_MAP" no e-mail/JSON;
+    * preço no diário mostrava "300.00K0170_STR" em vez de R$ / ฿ / $.
+
+TESTADO EM EMULADOR (Android 9 x86_64, sem KVM) EM PT-BR, EN E ES:
+  Home, Mapa, Câmera, Painel, Ajustes e submenus, Diário (Combustível/
+  Revisão), Repostaje/abastecimento, exportação CSV, Relatório, Viagens,
+  Planejamento de rota, Pin, Aspectos V1, Studio, Biblioteca de cores,
+  Calor, SOS e compartilhamento de texto. Nenhuma chave crua restante
+  nas telas testadas e nenhum crash.
+
+OS OUTROS APKS DESTA PASTA SÃO RASCUNHOS ANTIGOS COM O BLOQUEIO AINDA ATIVO.
+
+ATUALIZAÇÕES
+  Use sempre a mesma keystore:
+    release/painel368g-ptbr-release.jks  (alias: painel368g)
+  Credenciais em: release/painel368g-ptbr-release.README.txt
+  Se a keystore for perdida, será preciso desinstalar o app para instalar
+  uma nova versão assinada com outra chave.

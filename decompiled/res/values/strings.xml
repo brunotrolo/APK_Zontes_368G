@@ -131,4 +131,5 @@ Já instalado: aguarde um momento após ligar a chave, o app tenta de novo sozin
 
 Ligue a chave da moto e conecte o celular ao Wi‑Fi dela (ZT_...).
 O app se conecta sozinho quando estiver pronto.</string>
+    <string name="nav_listener_label">Setas de navegação e notificações na tela 368G</string>
 </resources>

@@ -33,7 +33,7 @@
         </intent>
     </queries>
     <uses-permission android:name="com.android.vending.BILLING"/>
-    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:enableOnBackInvokedCallback="false" android:extractNativeLibs="false" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:name="com.pairip.application.Application" android:networkSecurityConfig="@xml/network_security_config" android:theme="@android:style/Theme.DeviceDefault.NoActionBar" android:usesCleartextTraffic="true">
+    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:enableOnBackInvokedCallback="false" android:extractNativeLibs="false" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:name="th.screen368g.app.App" android:networkSecurityConfig="@xml/network_security_config" android:theme="@android:style/Theme.DeviceDefault.NoActionBar" android:usesCleartextTraffic="true">
         <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:exported="true" android:launchMode="singleTask" android:name="th.screen368g.app.MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
@@ -94,7 +94,7 @@
         <service android:exported="false" android:foregroundServiceType="location|shortService" android:name="th.screen368g.app.SosService"/>
         <service android:exported="false" android:foregroundServiceType="location" android:name="th.screen368g.app.RideService"/>
         <provider android:authorities="th.screen368g.app.ptbr.share" android:exported="false" android:grantUriPermissions="true" android:name="th.screen368g.app.ShareProvider"/>
-        <service android:exported="true" android:label="ลูกศรนำทางและแจ้งเตือนบนจอ 368G" android:name="th.screen368g.app.NavListener" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+        <service android:exported="true" android:label="@string/nav_listener_label" android:name="th.screen368g.app.NavListener" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
             <intent-filter>
                 <action android:name="android.service.notification.NotificationListenerService"/>
             </intent-filter>
@@ -140,9 +140,5 @@
                 <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
             </intent-filter>
         </receiver>
-        <activity android:exported="false" android:name="com.pairip.licensecheck.LicenseActivity"/>
-        <meta-data android:name="com.android.stamp.source" android:value="https://play.google.com/store"/>
-        <meta-data android:name="com.android.stamp.type" android:value="STAMP_TYPE_DISTRIBUTION_APK"/>
     </application>
-    <uses-permission android:name="com.android.vending.CHECK_LICENSE"/>
 </manifest>

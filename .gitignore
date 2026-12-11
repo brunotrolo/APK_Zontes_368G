@@ -1,5 +1,6 @@
 *.jks
 *.keystore
 *.idsig
+release/painel368g-ptbr-release.README.txt
 __pycache__/
 decompiled/build/

@@ -2205,7 +2205,7 @@
 
     const-string p2, "wm_text"
 
-    const-string v0, "K0259_368G_SCREEN"
+    const-string v0, ""
 
     invoke-interface {p1, p2, v0}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 
@@ -2267,7 +2267,7 @@
 
     if-eqz p3, :cond_0
 
-    const-string p1, "K0259_368G_SCREEN"
+    const-string p1, ""
 
     :cond_0
     const-string p3, "wm_text"

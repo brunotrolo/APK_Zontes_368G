@@ -130,4 +130,5 @@ Ya instalado: espera un momento después de girar la llave, la app lo intentará
 
 Gira la llave de la moto y conecta el móvil al Wi‑Fi de la moto (ZT_...).
 La app se conecta sola cuando esté lista.</string>
+    <string name="nav_listener_label">Flechas de navegación y notificaciones en la pantalla 368G</string>
 </resources>

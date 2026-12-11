@@ -3172,6 +3172,10 @@
 
     const-string v1, "K0259_368G_SCREEN"
 
+    invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
     invoke-interface {p0, v0, v1}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0

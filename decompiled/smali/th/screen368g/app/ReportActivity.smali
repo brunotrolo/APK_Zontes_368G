@@ -812,6 +812,10 @@
     const-string v1, "K2535_APP_CLOSED_BY_ITSELF"
 
     :goto_0
+    invoke-static {v1}, Lth/screen368g/app/Lang;->t(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
     iput-object v1, v0, Lth/screen368g/app/Report$R;->topic:Ljava/lang/String;
 
     .line 140

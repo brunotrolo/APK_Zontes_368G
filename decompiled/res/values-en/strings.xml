@@ -130,4 +130,5 @@ The app connects by itself when ready.</string>
     <string name="common_open_on_phone">Open on phone</string>
     <string name="common_signin_button_text">Sign in</string>
     <string name="common_signin_button_text_long">Sign in with Google</string>
+    <string name="nav_listener_label">Navigation arrows and notifications on the 368G screen</string>
 </resources>
